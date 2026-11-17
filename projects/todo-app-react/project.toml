@@ -1,6 +1,7 @@
 repo = 'C:/Users/confo/repos/todo-app-react'
 
 auto_push = true
+branch = "dev"
 [stack.web]
 kind      = "ts"
 dir = "."
