@@ -1,0 +1,17 @@
+port            = 4242
+parallel        = 3
+review_parallel = 1
+
+[agent]
+cmd     = "claude"
+args    = ["-p", "--permission-mode", "acceptEdits"]
+prompt  = "stdin"
+timeout = "45m"
+
+[agent.review]
+args    = ["-p", "--permission-mode", "plan"]
+
+[roles]
+overseer = "Plan tickets and specs, dispatch runs, turn feedback into tickets. Ask the architect instead of guessing. Do not write large amounts of code."
+worker   = "Implement one ticket. Stay inside its files and budget. If something is unclear, ov ask and stop. Finish with ov done."
+reviewer = "Check the diff against the criteria, the spec and the vision. Hold direction calls. Be terse. Finish with ov review."
