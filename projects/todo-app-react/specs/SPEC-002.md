@@ -11,3 +11,6 @@ Likely scope: consistent color palette/theme, spacing/typography scale, polished
 - Any brand colors or visual style reference (e.g. light/dark, minimal/playful) to follow, or is Claude free to choose a palette?
 - Is dark mode in scope now or later?
 - Any specific components the user finds most plain (e.g. Calendar vs TaskList vs progress bar), or all equally?
+
+## Feedback
+fail: yeah you can choose, dark mode definitely in scope; I love dark mode! I'll leave it in your capable "hands".
