@@ -1,3 +1,3 @@
 # Vision
 
-A Todo app that user can open and use to track their tasks for the day. Include a calendar and create, read, update, delete tasks.
+This is a Todo app that a user can use to track their tasks for the day. Includes a calendar and logic to create, update, and delete tasks. Tasks can be checked as complete and the daily tracker has a progress bar that fills up as user marks tasks as done.
