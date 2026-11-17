@@ -1,5 +1,6 @@
 repo = 'C:/Users/confo/repos/todo-app-react'
 
+auto_push = true
 [stack.web]
 kind      = "ts"
 dir = "."
