@@ -1,10 +1,11 @@
 port            = 4242
 web_dir         = 'C:/Users/confo/repos/go-board/web'
-parallel        = 3
+parallel = 3
 review_parallel = 1
 
+daily_budget_usd = 0
 [agent]
-cmd     = "claude"
+cmd = "claude"
 args = ["-p", "--permission-mode", "acceptEdits", "--allowedTools", "Bash(ov:*) Bash(git:*) Bash(go:*) Bash(npm:*) Bash(npx:*) Bash(node:*)"]
 prompt  = "stdin"
 timeout = "45m"
