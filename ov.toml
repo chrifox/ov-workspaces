@@ -1,4 +1,5 @@
 port            = 4242
+web_dir         = 'C:/Users/confo/repos/go-board/web'
 parallel        = 3
 review_parallel = 1
 
