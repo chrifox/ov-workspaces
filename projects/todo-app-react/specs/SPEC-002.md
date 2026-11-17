@@ -1,7 +1,7 @@
 +++
 id     = "SPEC-002"
 title  = "Visual polish for Todo app"
-status = "draft"
+status = "accepted"
 +++
 Feedback FB-001: app works but looks plain; make it feel more polished.
 
@@ -14,3 +14,4 @@ Likely scope: consistent color palette/theme, spacing/typography scale, polished
 
 ## Feedback
 fail: yeah you can choose, dark mode definitely in scope; I love dark mode! I'll leave it in your capable "hands".
+pass: you can choose, dark mode yes please, up to you do your best
