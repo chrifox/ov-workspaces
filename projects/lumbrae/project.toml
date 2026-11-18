@@ -1,6 +1,7 @@
 repo = 'C:/Users/confo/repos/lumbrae'
 branch = 'main'
 
+setup_skipped = ["vision"]
 [stack.unity]
 kind      = "unity"
 dir       = "."
