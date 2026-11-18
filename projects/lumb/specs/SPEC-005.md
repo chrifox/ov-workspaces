@@ -1,6 +1,9 @@
 +++
 id     = "SPEC-005"
 title  = "create tickets for the next milestone"
-status = "draft"
+status = "accepted"
 +++
 create tickets for the next milestone
+
+## Feedback
+pass: accepted by you
