@@ -1,6 +1,7 @@
 repo = 'C:/Users/confo/repos/HiveWeb'
 branch = 'dev'
 
+setup_skipped = ["goal"]
 [stack.web]
 kind      = "ts"
 dir       = "."
