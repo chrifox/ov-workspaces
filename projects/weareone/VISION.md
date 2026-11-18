@@ -1,3 +1,3 @@
 #Vision
 
-A small simple game built with Unity to test and dogfood the overseer tool. Open brief.
+A small simple Unity game to dogfood the overseer tool. Open brief.
