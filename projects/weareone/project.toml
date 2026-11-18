@@ -1,6 +1,7 @@
 repo = 'C:/Users/confo/repos/weareone'
 branch = 'dev'
 
+setup_skipped = ["goal"]
 [stack.unity]
 kind      = "unity"
 dir       = "."
