@@ -1,5 +1,5 @@
 repo = 'C:/Users/confo/repos/todo-app-react'
-branch = 'main'
+branch = "dev"
 
 setup_skipped = ["goal"]
 auto_push = true
