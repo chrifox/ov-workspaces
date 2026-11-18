@@ -1,0 +1,8 @@
+[M-001]
+title    = "Early prototype"
+goal     = "Reach a playable demo with barebones behaviour and minimal assets."
+status   = "active"
+version  = ""
+shipped  = ""
+criteria = ["Character movement with WASD, sprinting (shift), crouching (ctrl) and jumping (space)", "Simple character model with basic animations for walk, run, jump, crouch", "Basic environment with terrain/obstacles. Flora, fauna, rocks, buildings etc. (placeholder assets are fine)", "Character collisions with terrain and obstacles."]
+
