@@ -1,7 +1,7 @@
 # Vision
 
 Purpose: A third-person Unity action-adventure where you restore light/shadow balance region by region, curing or killing the life warped by imbalance.
-Audience: Players of Fable, Skyrim and Cyberpunk who want reactive characters, freedom of approach and hard consequences over a huge map.
+Audience: Story-driven RPG players who want a visibly changing hero, dense reactive characters, freedom of approach and lasting consequences over sheer map size.
 Feel: Lonely wonder, mythic and dreamlike but grounded; lighting does the heavy lifting; short readable fights; the world visibly reacts to you.
 Principles: Light and shadow are neither good nor evil; every choice costs something; depth over breadth; each phase ships standalone; solo-dev scope.
 Non-goals: No lantern or dying-light premise, no hidden protagonist past, no voiced protagonist, no photoreal art, no large open world, no companions in v1.
