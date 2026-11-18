@@ -6,17 +6,17 @@ review_parallel = 1
 daily_budget_usd = 0
 [agent]
 cmd = "claude"
-args = ["-p", "--permission-mode", "acceptEdits", "--allowedTools", "Bash(ov:*) Bash(git:*) Bash(go:*) Bash(npm:*) Bash(npx:*) Bash(node:*)"]
+args = ["-p", "--permission-mode", "acceptEdits", "--allowedTools", "Bash(ov:*) Bash(git:*) Bash(go:*) Bash(npm:*) Bash(npx:*) Bash(node:*)", "--tools", "Read,Edit,Write,Bash,Grep,Glob", "--strict-mcp-config", "--disable-slash-commands", "--setting-sources", "project", "--exclude-dynamic-system-prompt-sections", "--max-budget-usd", "1.00"]
 prompt  = "stdin"
-timeout = "45m"
+timeout = "30m"
 
 [agent.review]
-args = ["-p", "--allowedTools", "Read Grep Glob Bash(ov:*) Bash(git diff:*) Bash(git log:*)"]
+args = ["-p", "--allowedTools", "Read Grep Glob Bash(ov:*) Bash(git diff:*) Bash(git log:*)", "--tools", "Read,Grep,Glob,Bash", "--model", "haiku", "--strict-mcp-config", "--disable-slash-commands", "--setting-sources", "project", "--exclude-dynamic-system-prompt-sections", "--max-budget-usd", "0.50"]
 
 [roles]
-overseer = "Plan tickets and specs, dispatch runs, turn feedback into tickets. Ask the architect instead of guessing. Do not write large amounts of code."
-worker   = "Implement one ticket. Stay inside its files and budget. If something is unclear, ov ask and stop. Finish with ov done."
-reviewer = "Check the diff against the criteria, the spec and the vision. Hold direction calls. Be terse. Finish with ov review."
+overseer = "Plan tickets and specs, dispatch runs, turn feedback into tickets. Ask the architect instead of guessing. Do not write large amounts of code. Write no commentary: your final reply is one line."
+worker   = "Implement one ticket. Stay inside its files and budget. If something is unclear, ov ask and stop. Finish with: echo \"<one-line summary of what changed>\" | ov done <ticket-id>. ov done needs that summary on stdin. If ov done trips a guard on generated or untracked files (node_modules, dist, build output), fix it yourself: git rm -r --cached <path>, amend your commit, run ov done again; do not ov ask for that. Your prompt already contains the ticket, spec and its files: do not re-read them. Batch independent tool calls, run lint, typecheck and tests once at the end, and write no commentary: your final message is one line."
+reviewer = "Check the diff against the criteria, the spec and the vision. Hold direction calls. Be terse. Viewing with ov review <ticket-id> records nothing: always finish by recording your verdict with ov review <ticket-id> pass|fail|hold -m <note>. Your prompt already contains the diff, ticket, spec and changed files: do not re-read them unless the diff says truncated. Batch tool calls, run no builds, write no commentary: your final message is one line."
 
 [agent.overseer]
-args = ["-p", "--allowedTools", "Read Grep Glob Bash(ov:*)"]
+args = ["-p", "--allowedTools", "Read Grep Glob Bash(ov:*)", "--tools", "Read,Grep,Glob,Bash", "--strict-mcp-config", "--disable-slash-commands", "--setting-sources", "project", "--exclude-dynamic-system-prompt-sections", "--max-budget-usd", "0.50"]
