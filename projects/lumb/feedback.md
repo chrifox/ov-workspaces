@@ -11,3 +11,6 @@ sprint should persist until player releases key (later running out of stamina wi
 crouch not working
 add a dodge/roll
 
+## FB-004 2026-11-18 805d93b26bbb26b8e57df76ae831c4987489906b
+ok
+
