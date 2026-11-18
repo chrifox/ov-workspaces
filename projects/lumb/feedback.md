@@ -6,3 +6,8 @@ Foundation is in, happy with character movement. Before continuing with features
 ## FB-002 2026-11-18 96511f369c7e76917540b134ef870b19277e762b
 ok
 
+## FB-003 2026-11-18 12b29c61fedba2a969ef359bb264a1dedb5c2d69
+sprint should persist until player releases key (later running out of stamina will also prevent sprinting)
+crouch not working
+add a dodge/roll
+
