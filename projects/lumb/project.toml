@@ -4,6 +4,7 @@ branch = 'main'
 setup_skipped = ["vision", "goal"]
 autopilot = true
 auto_push = true
+plan_approval = true
 [stack.unity]
 kind      = "unity"
 dir       = "."
