@@ -1,6 +1,7 @@
 repo = 'C:/Users/confo/repos/todo-app-react'
 branch = 'main'
 
+setup_skipped = ["goal"]
 [stack.web]
 kind      = "ts"
 dir       = "."
