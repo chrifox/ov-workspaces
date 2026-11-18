@@ -2,7 +2,7 @@ repo = 'C:/Users/confo/repos/lumb'
 branch = 'main'
 
 setup_skipped = ["vision", "goal"]
-autopilot = true
+autopilot = false
 auto_push = true
 plan_approval = true
 [stack.unity]
