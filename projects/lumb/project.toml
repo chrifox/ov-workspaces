@@ -1,4 +1,4 @@
-repo = 'C:/Users/confo/repos/lumbrae'
+repo = 'C:/Users/confo/repos/lumb'
 branch = 'main'
 
 setup_skipped = ["vision", "goal"]

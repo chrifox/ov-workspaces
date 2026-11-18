@@ -18,7 +18,7 @@ ject name and game title; no longer a placeholder).
 
 Engine
 - Unity 6 LTS (6000.0.x), URP.
-- Rationale: cheaper for a vertical slice, suits stylized art, and the palette RP. HDRP adds cost with no benefit here.
+- Rationale: cheaper for a vertical slice, suits stylized art, and the palette shift is easy to drive. HDRP adds cost with no benefit here.
 
 Region one: The Overgrown Hollow
 rces (3):
