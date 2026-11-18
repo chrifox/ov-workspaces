@@ -3,7 +3,7 @@ branch = "dev"
 
 setup_skipped = ["goal"]
 auto_push = true
-autopilot = false
+autopilot = true
 [stack.web]
 kind      = "ts"
 dir       = "."
