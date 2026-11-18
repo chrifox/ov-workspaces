@@ -3,6 +3,7 @@ branch = 'main'
 
 setup_skipped = ["vision", "goal"]
 autopilot = false
+auto_push = true
 [stack.unity]
 kind      = "unity"
 dir       = "."
