@@ -6,8 +6,8 @@ autopilot = true
 [stack.unity]
 kind      = "unity"
 dir       = "."
-lint      = "Unity -batchmode -nographics -projectPath . -quit -logFile -"
-test      = "Unity -batchmode -nographics -projectPath . -runTests -testPlatform EditMode -logFile -"
+lint      = '"C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Unity.exe" -batchmode -nographics -projectPath . -quit -logFile -'
+test      = '"C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Unity.exe" -batchmode -nographics -projectPath . -runTests -testPlatform EditMode -logFile -'
 build     = ""
 dead      = ""
 tests     = ["*Tests.cs", "**/Tests/**"]
