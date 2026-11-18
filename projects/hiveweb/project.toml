@@ -12,3 +12,7 @@ build     = "npm run build --if-present"
 tests     = ["*.test.ts", "*.test.tsx"]
 manifests = ["package.json", "package-lock.json"]
 source    = [".ts", ".tsx"]
+
+[board]
+kind = "linear"
+mine = true
