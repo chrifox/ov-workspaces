@@ -8,7 +8,7 @@ Non-goals: No lantern or dying-light premise, no hidden protagonist past, no voi
 
 ## Detail
 
-Working title Lumbrae (lumen + umbra), unchecked for clashes. Source: lumbrae/game-design.md.
+Working title Lumb (lumen + umbra), unchecked for clashes.
 
 Premise: Someone broke the balance of the world on purpose. Where it tips either way, life is warped into monsters. Restoring a region (read the imbalance, collect fragments, return them to the shrine) unlocks more of the world and changes it: routes, safe zones, enemy behaviour. Restore light/shadow balance region by region, curing or killing the life warped by imbalance and uncovering the mystery that caused the imbalance.
 
