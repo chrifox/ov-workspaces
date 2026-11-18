@@ -8,7 +8,7 @@ daily_budget_usd = 0
 cmd = "claude"
 args = ["-p", "--permission-mode", "acceptEdits", "--allowedTools", "Bash(ov:*) Bash(git:*) Bash(go:*) Bash(npm:*) Bash(npx:*) Bash(node:*)", "--tools", "Read,Edit,Write,Bash,Grep,Glob", "--strict-mcp-config", "--disable-slash-commands", "--setting-sources", "project", "--exclude-dynamic-system-prompt-sections", "--max-budget-usd", "1.00"]
 prompt  = "stdin"
-timeout = "20m"
+timeout = "30m"
 
 [agent.review]
 args = ["-p", "--allowedTools", "Read Grep Glob Bash(ov:*) Bash(git diff:*) Bash(git log:*)", "--tools", "Read,Grep,Glob,Bash", "--model", "haiku", "--strict-mcp-config", "--disable-slash-commands", "--setting-sources", "project", "--exclude-dynamic-system-prompt-sections", "--max-budget-usd", "0.50"]
