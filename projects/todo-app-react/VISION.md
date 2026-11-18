@@ -1,2 +1,1 @@
-# Vision
-
+modern todo app fully featured for busy people
