@@ -1,2 +1,12 @@
 repo = 'C:/Users/confo/repos/todo-app-react'
 branch = 'main'
+
+[stack.web]
+kind      = "ts"
+dir       = "."
+lint      = "npx tsc -b"
+test      = "npm test --if-present"
+build     = "npm run build --if-present"
+tests     = ["*.test.ts", "*.test.tsx"]
+manifests = ["package.json", "package-lock.json"]
+source    = [".ts", ".tsx"]
