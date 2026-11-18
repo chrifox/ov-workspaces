@@ -4,6 +4,7 @@ parallel = 3
 review_parallel = 1
 
 daily_budget_usd = 0
+hidden_projects = ["hiveweb"]
 [agent]
 cmd = "claude"
 args = ["-p", "--permission-mode", "acceptEdits", "--allowedTools", "Bash(ov:*) Bash(git:*) Bash(go:*) Bash(npm:*) Bash(npx:*) Bash(node:*)"]
