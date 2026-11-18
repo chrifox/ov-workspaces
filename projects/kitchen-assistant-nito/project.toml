@@ -1,7 +1,7 @@
 repo = 'C:/Users/confo/repos/kitchen-assistant-nito'
 branch = 'dev'
 
-setup_skipped = ["vision"]
+setup_skipped = ["vision", "goal"]
 [stack.web]
 kind      = "ts"
 dir       = "."
