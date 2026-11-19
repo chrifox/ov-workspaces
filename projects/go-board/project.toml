@@ -3,7 +3,7 @@ branch = 'main'
 
 setup_skipped = ["goal"]
 plan_approval = false
-autopilot = true
+autopilot = false
 [stack.main]
 kind      = "go"
 dir       = "."
