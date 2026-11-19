@@ -2,6 +2,7 @@ repo = 'C:/Users/confo/repos/go-board'
 branch = 'main'
 
 setup_skipped = ["goal"]
+plan_approval = true
 [stack.main]
 kind      = "go"
 dir       = "."
