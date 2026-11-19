@@ -15,19 +15,5 @@ tests     = ["*_test.go"]
 manifests = ["go.mod"]
 source    = [".go"]
 
-[stack.unity]
-kind      = "unity"
-dir       = "scaffolds/unity"
-lint      = "\"C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.9f1\\Editor\\Unity.exe\" -batchmode -nographics -projectPath . -quit -logFile -"
-test      = "\"C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.9f1\\Editor\\Unity.exe\" -batchmode -nographics -projectPath . -runTests -testPlatform EditMode -logFile -"
-build     = ""
-dead      = ""
-tests     = ["*Tests.cs", "**/Tests/**"]
-manifests = ["manifest.json", "packages-lock.json"]
-source    = [".cs"]
-ignore    = ["*.meta", "*.unity", "*.prefab", "*.asset", "*.mat", "*.anim", "*.controller", "*.shadergraph"]
-seed      = ["Library"]
-notes     = "Unity project, run through the editor in batchmode only: never open the editor GUI. Verify with ov check. Every file and folder under Assets/ has a .meta file that must be committed with it: never hand-edit a .meta guid and never delete an asset without its .meta. Do not hand-edit scenes, prefabs or other YAML assets: put behaviour in C# scripts with [SerializeField] fields and build objects from code or editor scripts. Use one assembly definition per feature folder, with EditMode tests in a Tests folder that has its own asmdef. Tickets that edit the same scene or prefab will conflict on merge, so Overseer: chain them with --deps. Art, audio, models, editor-only steps and playtesting cannot be done by an agent: Overseer, label them meatbag; Worker, run ov ask with what you need and stop, never invent binary assets."
-
 [generated]
 tracked = ["web/dist/"]
