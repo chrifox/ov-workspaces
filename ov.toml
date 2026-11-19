@@ -7,7 +7,7 @@ daily_budget_usd = 0
 hidden_projects = ["hiveweb"]
 [agent]
 cmd = "claude"
-args = ["-p", "--permission-mode", "acceptEdits", "--allowedTools", "Bash(ov:*) Bash(git:*) Bash(go:*) Bash(npm:*) Bash(npx:*) Bash(node:*)"]
+args = ["-p", "--permission-mode", "acceptEdits", "--allowedTools", "Bash(ov:*) Bash(git:*) Bash(go:*) Bash(npm:*) Bash(npx:*) Bash(node:*)", "--disallowedTools", "Bash(go install:*)"]
 prompt  = "stdin"
 timeout = "30m"
 
