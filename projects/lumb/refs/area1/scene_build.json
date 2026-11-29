@@ -31,6 +31,13 @@
         "spot": 70
       }
     ],
+    "keep_clear": [
+      [
+        42.5,
+        39.5,
+        14
+      ]
+    ],
     "scatter": {
       "zones": {
         "twilight": [
@@ -58,14 +65,16 @@
           "breakdown",
           "chokepoint_webs",
           "traces",
-          "door_webs"
+          "door_webs",
+          "glow_mushrooms"
         ],
         "forge": [
           "rock_faceted",
           "drip_dry",
           "breakdown",
           "workshop",
-          "roots"
+          "roots",
+          "glow_mushrooms"
         ],
         "dark_glow": [
           "rock_faceted",
@@ -74,6 +83,16 @@
           "chokepoint_webs",
           "traces",
           "door_webs",
+          "glow_mushrooms"
+        ],
+        "dark_water": [
+          "rock_faceted",
+          "drip_dry",
+          "breakdown",
+          "chokepoint_webs",
+          "traces",
+          "door_webs",
+          "lake_edge",
           "glow_mushrooms"
         ]
       },
@@ -232,7 +251,8 @@
               "Z03": 0.5,
               "twilight": 0.3,
               "dark": 0.25,
-              "dark_glow": 0.25
+              "dark_glow": 0.25,
+              "dark_water": 0.25
             },
             "inset": 0.4,
             "lift": 0.3,
@@ -312,8 +332,8 @@
       "floor_taper": 0.6
     },
     "spacing": {
-      "wall": 0.75,
-      "floor": 1.0
+      "wall": 0.4,
+      "floor": 0.5
     },
     "soften": 1,
     "link": {
@@ -625,6 +645,7 @@
       "max_feature": 1.0
     },
     "channel": true,
+    "chunk": 20.0,
     "outline": {
       "round": 10,
       "noise": 0.9,
