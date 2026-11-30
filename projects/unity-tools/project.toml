@@ -1,0 +1,16 @@
+repo = 'C:/Users/confo/repos/unity-tools'
+branch = 'main'
+setup_skipped = ["vision", "goal"]
+group = "Go Board & AI project tooling"
+
+[stack.py]
+kind      = "python"
+dir       = "."
+lint      = ""
+test      = "python -m pytest"
+build     = ""
+dead      = ""
+tests     = ["test_*.py", "*_test.py", "**/tests/**"]
+manifests = ["pyproject.toml", "requirements.txt", "poetry.lock", "uv.lock"]
+source    = [".py"]
+ignore    = ["__pycache__/**", ".venv/**"]

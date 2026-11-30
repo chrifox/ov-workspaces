@@ -1,0 +1,40 @@
+[M-001]
+title    = "v1: unattended day"
+goal     = "Autopilot runs all day on go-board with no human action except monkey tickets, hold verdicts and resuming after a usage limit"
+status   = "shipped"
+version  = "v0.1.0"
+shipped  = "2026-11-20"
+criteria = ["8h autopilot run lands >=10 tickets with 0 manual restarts or re-runs of waiting tickets", "A usage-limit hit turns autopilot off, returns active tickets to ready without costing an attempt, and shows the reason on the dashboard", "Timeouts and API errors retry automatically and never park a ticket for a human before max_attempts", "No ticket stays active-and-stale for more than 10 minutes, including after ov serve restarts", "Autopilot no longer disables itself when idle", "ov done runs lint, build and tests so merge-time check failures are under 10% of tickets", "Board integration (Linear) verified against a real Linear workspace: sync imports, resyncs and removes drafts correctly, and ticket progress (started, in review, done) is reflected back on the Linear issue"]
+
+[M-002]
+title    = "QA reports and playtests"
+goal     = "ov runs a health report for every project and a playtest report with screenshots for Unity projects at the end of each milestone, and a human can review the findings and turn them into tickets."
+status   = "shipped"
+version  = "v0.2.0"
+shipped  = "2026-11-23"
+criteria = ["ov qa produces a health report with a delta against the previous milestone for any project", "A Unity project with a qa command gets a playtest report with findings and screenshots through the versioned contract", "Shipping a milestone starts the QA run automatically", "Findings can be reviewed, marked, carried forward and turned into tickets in the UI", "A new project can discover what the QA step needs"]
+
+[M-003]
+title    = "UX P1: state visibility and broken flows"
+goal     = "Users can see state, trust disabled and busy controls, and use the board on phones and in dark mode."
+status   = "shipped"
+version  = "v0.2.1"
+shipped  = "2026-11-30"
+criteria = ["Pressed, hover, disabled and failed states are visually distinct", "Project nav, health drawers and QA run control work on small screens", "Pages show loading and error states"]
+
+[M-004]
+title    = "UX P2: accessibility and interaction gaps"
+goal     = "Keyboard, screen reader, voice-control and touch users can operate every control."
+status   = "shipped"
+version  = "v0.2.2"
+shipped  = "2026-11-30"
+criteria = ["No label-in-name violations", "Focus is managed for dialogs and removed rows", "Tap targets are at least 24px"]
+
+[M-005]
+title    = "UX P3: friction and consistency"
+goal     = "Actions, copy and save behaviour are consistent and low-friction."
+status   = "shipped"
+version  = "v0.2.3"
+shipped  = "2026-11-30"
+criteria = ["Destructive actions use one confirm dialog and danger styling", "One save model across settings"]
+
