@@ -1,0 +1,20 @@
+repo = 'C:/Users/confo/repos/CommunityAPI'
+branch = 'dev'
+setup_skipped = ["vision", "goal"]
+
+group = "Hive"
+
+[stack.main]
+kind      = "dotnet"
+dir       = "."
+lint      = "dotnet build --nologo"
+test      = "dotnet test --nologo"
+build     = "dotnet build --nologo"
+dead      = ""
+tests     = ["*Tests.cs", "**/*Tests/**"]
+manifests = ["*.csproj", "Directory.Packages.props", "packages.lock.json"]
+source    = [".cs"]
+seed      = ["obj", "bin"]
+
+[ignore]
+paths = ["*/Migrations"]

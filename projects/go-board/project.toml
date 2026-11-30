@@ -2,9 +2,11 @@ repo = 'C:/Users/confo/repos/go-board'
 branch = 'main'
 
 setup_skipped = ["goal"]
-plan_approval = true
+plan_approval = false
 autopilot = false
 auto_push = true
+group = "Go Board & AI project tooling"
+
 [stack.main]
 kind      = "go"
 dir = "."
@@ -97,3 +99,6 @@ dead      = ""
 tests     = ["*Tests.cs", "**/Tests/**"]
 manifests = ["package.json"]
 source    = [".cs"]
+
+[guards]
+max_unreviewed = 0

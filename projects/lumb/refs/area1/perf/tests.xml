@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="70" result="Passed" total="70" passed="70" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-28 10:02:34Z" end-time="2026-11-28 10:02:40Z" duration="6.1743905">
+  <test-suite type="TestSuite" id="1000" name="T-002" fullname="T-002" runstate="Runnable" testcasecount="620" result="Passed" start-time="2026-11-28 10:02:34Z" end-time="2026-11-28 10:02:40Z" duration="6.174391" total="70" passed="70" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1670" name="Lumb.Regions.ShadeAquifer.Area1.Tests.dll" fullname="C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-204/Library/ScriptAssemblies/Lumb.Regions.ShadeAquifer.Area1.Tests.dll" runstate="Runnable" testcasecount="70" result="Passed" start-time="2026-11-28 10:02:34Z" end-time="2026-11-28 10:02:40Z" duration="6.143492" total="70" passed="70" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="10524" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1671" name="Lumb" fullname="Lumb" runstate="Runnable" testcasecount="70" result="Passed" start-time="2026-11-28 10:02:34Z" end-time="2026-11-28 10:02:40Z" duration="6.142892" total="70" passed="70" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1672" name="Regions" fullname="Lumb.Regions" runstate="Runnable" testcasecount="70" result="Passed" start-time="2026-11-28 10:02:34Z" end-time="2026-11-28 10:02:40Z" duration="6.142640" total="70" passed="70" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1673" name="ShadeAquifer" fullname="Lumb.Regions.ShadeAquifer" runstate="Runnable" testcasecount="70" result="Passed" start-time="2026-11-28 10:02:34Z" end-time="2026-11-28 10:02:40Z" duration="6.142403" total="70" passed="70" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestSuite" id="1674" name="Area1" fullname="Lumb.Regions.ShadeAquifer.Area1" runstate="Runnable" testcasecount="70" result="Passed" start-time="2026-11-28 10:02:34Z" end-time="2026-11-28 10:02:40Z" duration="6.142149" total="70" passed="70" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="TestSuite" id="1675" name="Tests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests" runstate="Runnable" testcasecount="70" result="Passed" start-time="2026-11-28 10:02:34Z" end-time="2026-11-28 10:02:40Z" duration="6.141790" total="70" passed="70" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-suite type="TestFixture" id="1590" name="Area1SkinTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-28 10:02:34Z" end-time="2026-11-28 10:02:36Z" duration="2.137111" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1591" name="EveryZoneFloorSitsOnItsZoneFootprint" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.EveryZoneFloorSitsOnItsZoneFootprint" methodname="EveryZoneFloorSitsOnItsZoneFootprint" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1087157714" result="Passed" start-time="2026-11-28 10:02:34Z" end-time="2026-11-28 10:02:36Z" duration="1.690419" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1594" name="GreyboxKeepsItsCollidersButNotItsRenderers" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.GreyboxKeepsItsCollidersButNotItsRenderers" methodname="GreyboxKeepsItsCollidersButNotItsRenderers" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1062571846" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.149885" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1592" name="KitPiecesAreInstancedNotDuplicated" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.KitPiecesAreInstancedNotDuplicated" methodname="KitPiecesAreInstancedNotDuplicated" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1706554676" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.129965" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1593" name="SkinUsesTheCaveMaterialsAndTheLakeIsWater" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.SkinUsesTheCaveMaterialsAndTheLakeIsWater" methodname="SkinUsesTheCaveMaterialsAndTheLakeIsWater" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1446616800" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.144515" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1595" name="Area1Tests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" testcasecount="27" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.249043" total="27" passed="27" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1600" name="BossUsesSkeletonModelAsStandIn" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.BossUsesSkeletonModelAsStandIn" methodname="BossUsesSkeletonModelAsStandIn" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="2072212689" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.002260" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1620" name="BuildParentsEverythingUnderArea1Root" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.BuildParentsEverythingUnderArea1Root" methodname="BuildParentsEverythingUnderArea1Root" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1095855170" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.054749" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1621" name="CaveLightingMakesAmbientNearBlack" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.CaveLightingMakesAmbientNearBlack" methodname="CaveLightingMakesAmbientNearBlack" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="756679176" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.006049" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1610" name="CorpseStartAndChestAreOnTheLakeShoreBeforeTheSpiders" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.CorpseStartAndChestAreOnTheLakeShoreBeforeTheSpiders" methodname="CorpseStartAndChestAreOnTheLakeShoreBeforeTheSpiders" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="598555175" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.000831" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1603" name="ElevationsAreTheLabelledHeightsScaled" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.ElevationsAreTheLabelledHeightsScaled" methodname="ElevationsAreTheLabelledHeightsScaled" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="994197079" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.000244" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1598" name="EveryMainAreaButTheBossRoomHasSpiders" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.EveryMainAreaButTheBossRoomHasSpiders" methodname="EveryMainAreaButTheBossRoomHasSpiders" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1281780839" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.000637" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1604" name="EveryRampIsStraightShortAndWalkable" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.EveryRampIsStraightShortAndWalkable" methodname="EveryRampIsStraightShortAndWalkable" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="278330873" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.000912" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1612" name="EveryZoneHasFloorCeilingAndWallsWithColliders" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.EveryZoneHasFloorCeilingAndWallsWithColliders" methodname="EveryZoneHasFloorCeilingAndWallsWithColliders" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="215230306" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.053311" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1608" name="EveryZoneIsReachableFromTheLakeAndTheExitFromTheGateCavern" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.EveryZoneIsReachableFromTheLakeAndTheExitFromTheGateCavern" methodname="EveryZoneIsReachableFromTheLakeAndTheExitFromTheGateCavern" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="2145630527" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.001084" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1606" name="LinkEndsLieOnTheEdgesOfTheirZones" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.LinkEndsLieOnTheEdgesOfTheirZones" methodname="LinkEndsLieOnTheEdgesOfTheirZones" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1452767264" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.000949" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1614" name="LinkFloorColliderFollowsTheRampLine" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.LinkFloorColliderFollowsTheRampLine" methodname="LinkFloorColliderFollowsTheRampLine" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1580907012" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.061019" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1613" name="LinkProfileIsRoundWithFlatFloorAndFullHeadroom" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.LinkProfileIsRoundWithFlatFloorAndFullHeadroom" methodname="LinkProfileIsRoundWithFlatFloorAndFullHeadroom" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1042951027" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.004482" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1619" name="LiveSmithHealthFeedsRestoreAndRaisesMeter" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.LiveSmithHealthFeedsRestoreAndRaisesMeter" methodname="LiveSmithHealthFeedsRestoreAndRaisesMeter" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="449458401" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.015895" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1601" name="MapHasTwelveZonesAndTheFourMajorOnesComeFirst" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.MapHasTwelveZonesAndTheFourMajorOnesComeFirst" methodname="MapHasTwelveZonesAndTheFourMajorOnesComeFirst" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="2129704748" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.001142" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1602" name="MapNorthIsUpThePageAndTheLakeIsFurthestNorth" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.MapNorthIsUpThePageAndTheLakeIsFurthestNorth" methodname="MapNorthIsUpThePageAndTheLakeIsFurthestNorth" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1517102016" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.001550" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1618" name="MeterClampsAndNotifies" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.MeterClampsAndNotifies" methodname="MeterClampsAndNotifies" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1996922699" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.000461" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1617" name="MeterThresholdAndRestoreRoundTrip" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.MeterThresholdAndRestoreRoundTrip" methodname="MeterThresholdAndRestoreRoundTrip" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1145519625" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.000446" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1597" name="NestHoldsThreeToFiveSpidersAndEveryMobIsASpider" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.NestHoldsThreeToFiveSpidersAndEveryMobIsASpider" methodname="NestHoldsThreeToFiveSpidersAndEveryMobIsASpider" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="2098034017" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.002865" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1622" name="PlayerGlowIsSmallPointLightChildOfPlayer" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.PlayerGlowIsSmallPointLightChildOfPlayer" methodname="PlayerGlowIsSmallPointLightChildOfPlayer" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="23626749" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.009272" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1607" name="RampsStayClearOfEveryOtherZone" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.RampsStayClearOfEveryOtherZone" methodname="RampsStayClearOfEveryOtherZone" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="425687262" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.016053" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1615" name="SpawnsChestAndExitAreInsideTheCave" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.SpawnsChestAndExitAreInsideTheCave" methodname="SpawnsChestAndExitAreInsideTheCave" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1868145232" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.001698" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1596" name="SpawnsLieWithinEncounterBounds" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.SpawnsLieWithinEncounterBounds" methodname="SpawnsLieWithinEncounterBounds" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1236775793" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.000672" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1616" name="SpidersAndSmithStandOnTheirZoneFloors" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.SpidersAndSmithStandOnTheirZoneFloors" methodname="SpidersAndSmithStandOnTheirZoneFloors" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1130412119" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.000512" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1599" name="TallyClearsOnceAfterEveryDeath" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.TallyClearsOnceAfterEveryDeath" methodname="TallyClearsOnceAfterEveryDeath" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="424592275" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.000761" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1605" name="TheLakeHasOneStraightWayOutToTheNest" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.TheLakeHasOneStraightWayOutToTheNest" methodname="TheLakeHasOneStraightWayOutToTheNest" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="165783843" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.001331" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1611" name="ThePlungePointIsLakeWaterBelowTheShoreAndTheWellIsAboveIt" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.ThePlungePointIsLakeWaterBelowTheShoreAndTheWellIsAboveIt" methodname="ThePlungePointIsLakeWaterBelowTheShoreAndTheWellIsAboveIt" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="74762864" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.000544" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1609" name="WayOnGateSitsOnTheRampBetweenTheNestAndTheCrossroads" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.WayOnGateSitsOnTheRampBetweenTheNestAndTheCrossroads" methodname="WayOnGateSitsOnTheRampBetweenTheNestAndTheCrossroads" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="78348738" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.000709" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1623" name="Area1XpTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.026271" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1624" name="ClearingTheSpiderCavernGrantsSpiderKillXpOnceEach" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests.ClearingTheSpiderCavernGrantsSpiderKillXpOnceEach" methodname="ClearingTheSpiderCavernGrantsSpiderKillXpOnceEach" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests" runstate="Runnable" seed="810278703" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.007781" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1625" name="EachMobTypeHasPositiveXp" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests.EachMobTypeHasPositiveXp" methodname="EachMobTypeHasPositiveXp" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests" runstate="Runnable" seed="1336349781" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:36Z" duration="0.000717" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1626" name="AreaExitTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:37Z" duration="0.223130" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1627" name="ExitIsLockedWhileSmithUnresolved" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests.ExitIsLockedWhileSmithUnresolved" methodname="ExitIsLockedWhileSmithUnresolved" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" seed="1604286652" result="Passed" start-time="2026-11-28 10:02:36Z" end-time="2026-11-28 10:02:37Z" duration="0.059562" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1629" name="OpensWhenSmithIsRestored" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests.OpensWhenSmithIsRestored" methodname="OpensWhenSmithIsRestored" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" seed="1644146256" result="Passed" start-time="2026-11-28 10:02:37Z" end-time="2026-11-28 10:02:37Z" duration="0.046315" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1631" name="UnboundStateStaysLocked" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests.UnboundStateStaysLocked" methodname="UnboundStateStaysLocked" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" seed="448541194" result="Passed" start-time="2026-11-28 10:02:37Z" end-time="2026-11-28 10:02:37Z" duration="0.051986" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1630" name="UsingWhenOpenEndsAreaOnce" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests.UsingWhenOpenEndsAreaOnce" methodname="UsingWhenOpenEndsAreaOnce" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" seed="1699614841" result="Passed" start-time="2026-11-28 10:02:37Z" end-time="2026-11-28 10:02:37Z" duration="0.030550" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1628" name="UsingWhileLockedDoesNothing" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests.UsingWhileLockedDoesNothing" methodname="UsingWhileLockedDoesNothing" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" seed="736789229" result="Passed" start-time="2026-11-28 10:02:37Z" end-time="2026-11-28 10:02:37Z" duration="0.032603" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1632" name="BossFightTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-28 10:02:37Z" end-time="2026-11-28 10:02:37Z" duration="0.010583" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1633" name="DamageStopsAtFirstFloorAndOpensWindow" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.DamageStopsAtFirstFloorAndOpensWindow" methodname="DamageStopsAtFirstFloorAndOpensWindow" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="583386404" result="Passed" start-time="2026-11-28 10:02:37Z" end-time="2026-11-28 10:02:37Z" duration="0.000872" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1639" name="DialogueLookupCoversEveryEventAndPhase" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.DialogueLookupCoversEveryEventAndPhase" methodname="DialogueLookupCoversEveryEventAndPhase" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="335811330" result="Passed" start-time="2026-11-28 10:02:37Z" end-time="2026-11-28 10:02:37Z" duration="0.001629" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1635" name="EachRestoreAdvancesAPhaseAndLastOneResolvesOnce" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.EachRestoreAdvancesAPhaseAndLastOneResolvesOnce" methodname="EachRestoreAdvancesAPhaseAndLastOneResolvesOnce" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="1331035337" result="Passed" start-time="2026-11-28 10:02:37Z" end-time="2026-11-28 10:02:37Z" duration="0.000921" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1637" name="ExitStaysShutUntilRestoredThenOpensOnce" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.ExitStaysShutUntilRestoredThenOpensOnce" methodname="ExitStaysShutUntilRestoredThenOpensOnce" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="2038172124" result="Passed" start-time="2026-11-28 10:02:37Z" end-time="2026-11-28 10:02:37Z" duration="0.001040" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1640" name="FightIsData" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.FightIsData" methodname="FightIsData" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="1929680968" result="Passed" start-time="2026-11-28 10:02:37Z" end-time="2026-11-28 10:02:37Z" duration="0.000408" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1636" name="MissedWindowHealsEnragesAndNeverKills" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.MissedWindowHealsEnragesAndNeverKills" methodname="MissedWindowHealsEnragesAndNeverKills" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="1216540767" result="Passed" start-time="2026-11-28 10:02:37Z" end-time="2026-11-28 10:02:37Z" duration="0.000818" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1638" name="SavedOutcomeLoadsGateOpen" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.SavedOutcomeLoadsGateOpen" methodname="SavedOutcomeLoadsGateOpen" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="1805158468" result="Passed" start-time="2026-11-28 10:02:37Z" end-time="2026-11-28 10:02:37Z" duration="0.000408" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1634" name="WindowsLastSevenSixAndFiveSeconds" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.WindowsLastSevenSixAndFiveSeconds" methodname="WindowsLastSevenSixAndFiveSeconds" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="1331489009" result="Passed" start-time="2026-11-28 10:02:37Z" end-time="2026-11-28 10:02:37Z" duration="0.000209" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1641" name="CaveCorruptionTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-28 10:02:37Z" end-time="2026-11-28 10:02:39Z" duration="1.977758" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1643" name="AttachedSystemsUseTheirCaps" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.AttachedSystemsUseTheirCaps" methodname="AttachedSystemsUseTheirCaps" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="984423975" result="Passed" start-time="2026-11-28 10:02:37Z" end-time="2026-11-28 10:02:38Z" duration="1.293605" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1646" name="FilmOverlaysTheLakeRockWithoutShadows" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.FilmOverlaysTheLakeRockWithoutShadows" methodname="FilmOverlaysTheLakeRockWithoutShadows" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="874463083" result="Passed" start-time="2026-11-28 10:02:38Z" end-time="2026-11-28 10:02:38Z" duration="0.141782" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1644" name="FogIsBrighterThanBeforeAndAmbientStaysCapped" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.FogIsBrighterThanBeforeAndAmbientStaysCapped" methodname="FogIsBrighterThanBeforeAndAmbientStaysCapped" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="1403167170" result="Passed" start-time="2026-11-28 10:02:38Z" end-time="2026-11-28 10:02:38Z" duration="0.127469" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1645" name="MistIsALowLakeParticleSystemWithItsCap" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.MistIsALowLakeParticleSystemWithItsCap" methodname="MistIsALowLakeParticleSystemWithItsCap" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="748406970" result="Passed" start-time="2026-11-28 10:02:38Z" end-time="2026-11-28 10:02:38Z" duration="0.145293" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1642" name="ParticleCapsIncludingDustStayWithinTheTotal" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.ParticleCapsIncludingDustStayWithinTheTotal" methodname="ParticleCapsIncludingDustStayWithinTheTotal" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="994302266" result="Passed" start-time="2026-11-28 10:02:38Z" end-time="2026-11-28 10:02:39Z" duration="0.121622" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1647" name="RestoringHidesMistAndFilmAndDarkeningShowsThemAgain" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.RestoringHidesMistAndFilmAndDarkeningShowsThemAgain" methodname="RestoringHidesMistAndFilmAndDarkeningShowsThemAgain" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="1432598796" result="Passed" start-time="2026-11-28 10:02:39Z" end-time="2026-11-28 10:02:39Z" duration="0.144928" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1648" name="CaveLightingTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-28 10:02:39Z" end-time="2026-11-28 10:02:39Z" duration="0.014658" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1651" name="BuildCreatesOneLightPerTableEntry" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests.BuildCreatesOneLightPerTableEntry" methodname="BuildCreatesOneLightPerTableEntry" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" runstate="Runnable" seed="821528749" result="Passed" start-time="2026-11-28 10:02:39Z" end-time="2026-11-28 10:02:39Z" duration="0.001985" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1649" name="EveryZoneHasAPlanAndOnlyTheLakeHasNoLights" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests.EveryZoneHasAPlanAndOnlyTheLakeHasNoLights" methodname="EveryZoneHasAPlanAndOnlyTheLakeHasNoLights" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" runstate="Runnable" seed="759784644" result="Passed" start-time="2026-11-28 10:02:39Z" end-time="2026-11-28 10:02:39Z" duration="0.001161" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1652" name="ExceptionsAreListedWithReasons" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests.ExceptionsAreListedWithReasons" methodname="ExceptionsAreListedWithReasons" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" runstate="Runnable" seed="1295747383" result="Passed" start-time="2026-11-28 10:02:39Z" end-time="2026-11-28 10:02:39Z" duration="0.000289" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1650" name="NoWalkableFloorPointIsLitByMoreThanFourTableLights" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests.NoWalkableFloorPointIsLitByMoreThanFourTableLights" methodname="NoWalkableFloorPointIsLitByMoreThanFourTableLights" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" runstate="Runnable" seed="137988310" result="Passed" start-time="2026-11-28 10:02:39Z" end-time="2026-11-28 10:02:39Z" duration="0.007778" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1653" name="SmithCampLineTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-28 10:02:39Z" end-time="2026-11-28 10:02:39Z" duration="0.017492" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1654" name="ThreeBandsGiveThreeDifferentLines" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests.ThreeBandsGiveThreeDifferentLines" methodname="ThreeBandsGiveThreeDifferentLines" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests" runstate="Runnable" seed="164040155" result="Passed" start-time="2026-11-28 10:02:39Z" end-time="2026-11-28 10:02:39Z" duration="0.000333" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1655" name="ThresholdValuesStayInTheMiddleBand" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests.ThresholdValuesStayInTheMiddleBand" methodname="ThresholdValuesStayInTheMiddleBand" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests" runstate="Runnable" seed="600041125" result="Passed" start-time="2026-11-28 10:02:39Z" end-time="2026-11-28 10:02:39Z" duration="0.000146" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1656" name="WaterCalmTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-28 10:02:39Z" end-time="2026-11-28 10:02:39Z" duration="0.001827" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1659" name="OnlyPointsBelowTheSurfaceAndInsideItsFootprintAreUnderwater" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests.OnlyPointsBelowTheSurfaceAndInsideItsFootprintAreUnderwater" methodname="OnlyPointsBelowTheSurfaceAndInsideItsFootprintAreUnderwater" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests" runstate="Runnable" seed="1721082769" result="Passed" start-time="2026-11-28 10:02:39Z" end-time="2026-11-28 10:02:39Z" duration="0.000514" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1658" name="ScrollSpeedsStayBelowShimmerLevels" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests.ScrollSpeedsStayBelowShimmerLevels" methodname="ScrollSpeedsStayBelowShimmerLevels" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests" runstate="Runnable" seed="1373806126" result="Passed" start-time="2026-11-28 10:02:39Z" end-time="2026-11-28 10:02:39Z" duration="0.000170" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1657" name="SmoothnessAndNormalScaleStayBelowGlintingLevels" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests.SmoothnessAndNormalScaleStayBelowGlintingLevels" methodname="SmoothnessAndNormalScaleStayBelowGlintingLevels" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests" runstate="Runnable" seed="720399851" result="Passed" start-time="2026-11-28 10:02:39Z" end-time="2026-11-28 10:02:39Z" duration="0.000118" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1660" name="ZoneVisibilityTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-28 10:02:39Z" end-time="2026-11-28 10:02:40Z" duration="1.475606" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1669" name="CurrentZoneWallsStayVisible" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests.CurrentZoneWallsStayVisible" methodname="CurrentZoneWallsStayVisible" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests" runstate="Runnable" seed="1737313973" result="Passed" start-time="2026-11-28 10:02:39Z" end-time="2026-11-28 10:02:40Z" duration="1.359359" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1664" name="ExitRampFollowsItsCavern" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests.ExitRampFollowsItsCavern" methodname="ExitRampFollowsItsCavern" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests" runstate="Runnable" seed="75324613" result="Passed" start-time="2026-11-28 10:02:40Z" end-time="2026-11-28 10:02:40Z" duration="0.000256" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1661" name="HopsAreZeroAtStartAndOneAtLinkedZones" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests.HopsAreZeroAtStartAndOneAtLinkedZones" methodname="HopsAreZeroAtStartAndOneAtLinkedZones" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests" runstate="Runnable" seed="1600653236" result="Passed" start-time="2026-11-28 10:02:40Z" end-time="2026-11-28 10:02:40Z" duration="0.000280" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1663" name="LinkIsVisibleWhenEitherEndIs" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests.LinkIsVisibleWhenEitherEndIs" methodname="LinkIsVisibleWhenEitherEndIs" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests" runstate="Runnable" seed="1890123785" result="Passed" start-time="2026-11-28 10:02:40Z" end-time="2026-11-28 10:02:40Z" duration="0.000228" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1668" name="NamedPiecesGroupByTheirZoneOrLinkNotTheirBounds" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests.NamedPiecesGroupByTheirZoneOrLinkNotTheirBounds" methodname="NamedPiecesGroupByTheirZoneOrLinkNotTheirBounds" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests" runstate="Runnable" seed="1627579720" result="Passed" start-time="2026-11-28 10:02:40Z" end-time="2026-11-28 10:02:40Z" duration="0.000387" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1665" name="OutsideEveryZoneKeepsLastZone" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests.OutsideEveryZoneKeepsLastZone" methodname="OutsideEveryZoneKeepsLastZone" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests" runstate="Runnable" seed="870260293" result="Passed" start-time="2026-11-28 10:02:40Z" end-time="2026-11-28 10:02:40Z" duration="0.000394" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1667" name="SkinRenderersAreToggledByZone" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests.SkinRenderersAreToggledByZone" methodname="SkinRenderersAreToggledByZone" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests" runstate="Runnable" seed="1860642213" result="Passed" start-time="2026-11-28 10:02:40Z" end-time="2026-11-28 10:02:40Z" duration="0.112072" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1666" name="UnknownZoneShowsNothing" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests.UnknownZoneShowsNothing" methodname="UnknownZoneShowsNothing" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests" runstate="Runnable" seed="1443973586" result="Passed" start-time="2026-11-28 10:02:40Z" end-time="2026-11-28 10:02:40Z" duration="0.000270" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1662" name="ZonesTwoLinksAwayAreHidden" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests.ZonesTwoLinksAwayAreHidden" methodname="ZonesTwoLinksAwayAreHidden" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.ZoneVisibilityTests" runstate="Runnable" seed="2026678530" result="Passed" start-time="2026-11-28 10:02:40Z" end-time="2026-11-28 10:02:40Z" duration="0.000155" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[Saving results to: C:/Users/confo/AppData/LocalLow/DefaultCompany/T-002\TestResults.xml
+]]></output>
+                  </test-case>
+                </test-suite>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

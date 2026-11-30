@@ -1,0 +1,610 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 30304)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 26504)
+VBCSCompiler prewarm took 22.77 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.9f1 (8c45277fb9c5) revision 9192743'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Core' Language: 'en' Physical Memory: 16271 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-28T10:01:54Z
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-confo" at "2026-11-28T10:01:54.303807Z"
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Unity.exe
+-batchmode
+-nographics
+-projectPath
+.
+-runTests
+-testPlatform
+EditMode
+-testFilter
+Lumb.Regions.ShadeAquifer.Area1.Tests
+-testResults
+C:/Users/confo/ov-workspace/projects/lumb/refs/area1/perf/tests.xml
+-logFile
+C:/Users/confo/ov-workspace/projects/lumb/refs/area1/perf/tests.log
+Successfully changed project path to: C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-204
+C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-204
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [12284]  Target information:
+
+Player connection [12284]  * "[IP] 172.20.240.1 [Port] 55505 [Flags] 2 [Guid] 4253548341 [EditorId] 4253548341 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-IM3BL4I) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [12284]  * "[IP] 192.168.1.251 [Port] 55505 [Flags] 2 [Guid] 4253548341 [EditorId] 4253548341 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-IM3BL4I) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [12284] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [12284] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 25472, path: "C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              d16d52d59b2540b5b91af053c5246ec9
+  Correlation Id:          466348771c85ffdb2cdb952821072639
+  External correlation Id: 1091346553738850620
+  Machine Id:              v0vDZfvCllqFa66I8/2rp8eteNQ=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-confo" (connect: 0.00s, validation: 0.02s, handshake: 0.24s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-confo-notifications" at "2026-11-28T10:01:54.5630929Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-BFN3-6SAE-B49S-EY3J-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 1475909-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.02
+[Licensing::Module] Licensing Background thread has ended after 0.28s
+[Package Manager] Connected to IPC stream "Upm-10524" after 0.4 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-BFN3-6SAE-B49S-EY3J-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 1475909-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 0e24cb505e94dd6bfd34f6108e966131
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-204Unity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.9f1 (8c45277fb9c5)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-204/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56524
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.684294 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.494 seconds
+Domain Reload Profiling: 6859ms
+	BeginReloadAssembly (433ms)
+		CreateAndSetChildDomain (5ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (288ms)
+	initialDomainReloadingComplete (999ms)
+	LoadAllAssembliesAndSetupDomain (2636ms)
+		LoadAssemblies (431ms)
+		TypeCache.Refresh (2459ms)
+			TypeCache.ScanAssembly (2090ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (2496ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (182ms)
+			ProcessInitializeOnLoadAttributes (149ms)
+			ProcessInitializeOnLoadMethodAttributes (1073ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-BFN3-6SAE-B49S-EY3J-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 1475909-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 30 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.inputsystem@1.19.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.inputsystem@21a28c3a6c83)
+    com.unity.splines@2.9.2 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.splines@c3dd4719f1ee)
+    com.unity.searcher@4.9.5 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.settings-manager@2.1.1 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.settings-manager@0b8638c5ce86)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.cinemachine@6.6.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.cinemachine@39083c3c55f9)
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.render-pipelines.universal@2a6014b851d8)
+    com.unity.ugui@2.6.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.ugui@ff4f88904a57)
+    com.unity.test-framework@1.8.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.test-framework@01a8b42f9cf6)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.render-pipelines.core@77e675a23c5f)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.shadergraph@807b608040c3)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.collections@c70d71c1212e)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.animation)
+    com.unity.mathematics@1.4.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.test-framework.performance@816c370aad5b)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-204
+DisplayProgressbar: Compiling Scripts
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+ExitCode: 0 Duration: 6s394ms
+[1002/1361  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1309/1361  1s] Csc Library/Bee/artifacts/1900b0aE.dag/Lumb.Regions.ShadeAquifer.Area1.dll (+2 others)
+[1322/1361  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Opening.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Opening.dll, with 148 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1323/1361  1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Save.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Save.dll, with 148 defines and 272 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1324/1361  1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Sandbox.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Sandbox.dll, with 148 defines and 293 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1325/1361  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Regions.ShadeAquifer.Area1.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Regions.ShadeAquifer.Area1.dll, with 148 defines and 278 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1326/1361  1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Collectibles.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Collectibles.dll, with 148 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1327/1361  1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Collectibles.Tests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Collectibles.Tests.dll, with 146 defines and 306 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1328/1361  1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Sandbox.Tests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Sandbox.Tests.dll, with 146 defines and 313 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1329/1361  1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Opening.Tests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Opening.Tests.dll, with 146 defines and 302 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1330/1361  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Save.Tests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Save.Tests.dll, with 146 defines and 305 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1331/1361  1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Progression.Tests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Progression.Tests.dll, with 146 defines and 302 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1332/1361  2s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Regions.ShadeAquifer.Area1.Tests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Regions.ShadeAquifer.Area1.Tests.dll, with 146 defines and 308 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1334/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Regions.ShadeAquifer.Area1.dll
+[1349/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Regions.ShadeAquifer.Area1.pdb
+[1354/1361  1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Slice.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Slice.Editor.dll, with 146 defines and 308 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1358/1361  1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Regions.ShadeAquifer.Area1.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Regions.ShadeAquifer.Area1.Editor.dll, with 146 defines and 306 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+*** Tundra build success (6.33 seconds), 17 items updated, 1361 evaluated
+AssetDatabase: script compilation time: 7.670497s
+Begin MonoManager ReloadAssembly
+Total cache size 267227912
+Total cache size after purge 267227912, took 00:00:00.4231975
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 8.47 ms, found 0 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:False
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.336 seconds
+Domain Reload Profiling: 4161ms
+	BeginReloadAssembly (445ms)
+		DisableScriptedObjects (41ms)
+		CreateAndSetChildDomain (87ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (102ms)
+	LoadAllAssembliesAndSetupDomain (2228ms)
+		LoadAssemblies (1927ms)
+		TypeCache.Refresh (162ms)
+			TypeCache.ScanAssembly (147ms)
+		AnalyzeDomain (103ms)
+			BuildScriptInfoCaches (87ms)
+			ResolveRequiredComponents (13ms)
+	FinalizeReload (1338ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (171ms)
+			ProcessInitializeOnLoadAttributes (245ms)
+			ProcessInitializeOnLoadMethodAttributes (143ms)
+			AfterProcessingInitializeOnLoad (12ms)
+		AwakeInstancesAfterBackupRestoration (41ms)
+Starting new worker id: 0 with log in C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-204/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=fe7635ee203c3e3429aa26e13c20b828): Total: 21.580 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=10581 ms
+		Asset DB Callback time: managed=247 ms, native=50 ms
+		Scripting: domain reloads=1, domain reload time=2924 ms, compile time=7674 ms, other=102 ms
+		Project Asset Count: scripts=1039, non-scripts=1806
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 49.268ms
+	ApplyChangesToAssetFolders: 0.511ms
+	Scan: 119.278ms
+	Collect global state as custom dependencies: 28.309ms
+	OnSourceAssetsModified: 1.018ms
+	CategorizeScriptCompilationAssets: 397.261ms
+	ProcessAssetsWithTransientArtifactChanges: 89.997ms
+	CategorizeAssets: 58.911ms
+	CompileScripts: 7673.602ms
+	ImportOutOfDateAssets: 1368.553ms (1351.272ms without children)
+		UnloadImportedAssets: 4.179ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.904ms
+		ImportSchedulerStart: 12.155ms
+	PostProcessAllAssets: 248.262ms
+		VCAutoAddAssetPostprocess 1.040ms
+		XRBuildSystem.XRAssetImported 0.139ms
+		MonoPostProcessAllAssets: 246.372ms
+			AssetPostprocessor.OnPostprocessAllAssets 143.117ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 32.179ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 22.876ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 8.097ms
+			AssetChangedListener.OnPostprocessAllAssets 2.695ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 2.635ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.612ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.274ms
+			SyncVS.PostprocessSyncProject 1.992ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.854ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.286ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.013ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.920ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.841ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.711ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.543ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.498ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.458ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.419ms
+			PostProcessor.OnPostprocessAllAssets 0.412ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.382ms
+			CinemachineSettings.OnPostprocessAllAssets 0.355ms
+			AssetEvents.OnPostprocessAllAssets 0.353ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.346ms
+			DomainReloadProcessor.OnPostprocessAllAssets 0.285ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.276ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.233ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.213ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.210ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.205ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.205ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.189ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.177ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.133ms
+	PostAssetChangesProfiler: 1.602ms
+	UnloadStreamsBegin: 3.003ms
+	PersistCurrentRevisions: 0.102ms
+	GenerateScriptTypeHashes: 1.847ms
+	GenerateScriptTypeSerializationHashes: 3.557ms
+	Untracked: 11512.325ms
+
+Application.AssetDatabase Initial Refresh End
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Scanning for USB devices : 6.935ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-T-002
+Unloading 29 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4384 unused Assets / (2.2 MB). Loaded Objects now: 5410.
+Memory consumption went from 337.4 MB to 335.1 MB.
+Total: 10.207900 ms (FindLiveObjects: 0.779500 ms CreateObjectMapping: 0.275200 ms MarkObjects: 7.506200 ms  DeleteObjects: 1.355200 ms)
+
+Microsoft Media Foundation video decoding to texture disabled: graphics device is Null, only Direct3D 11 and Direct3D 12 (only on desktop) are supported for hardware-accelerated video decoding.
+[Project] Loading completed in 38.070 seconds
+	Project init time: 				37.758 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.444 seconds
+		Asset Database init time: 		0.857 seconds
+		Global illumination init time: 	0.004 seconds
+		Assemblies load time: 			14.079 seconds
+		Unity extensions init time: 	0.017 seconds
+		Asset Database refresh time: 	21.580 seconds
+	Scene opening time: 			0.165 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1795860152290,"processId":10524,"projectLoad":38.069807999999995,"projectInit":37.7581145,"templateInit":0.0,"packageManagerInit":0.4444758,"assetDatabaseInit":0.8568696,"globalIlluminationInit":0.0036423,"assembliesLoad":14.0789498,"unityExtensionsInit":0.0174369,"assetDatabaseRefresh":21.5801201,"sceneOpening":0.1649846}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1795860152291,"processId":10524,"editorVersion":"6000.6.9f1 (8c45277fb9c5)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+[Licensing::Client] Successfully resolved entitlement details
+Running tests for ExecutionSettings with details:
+targetPlatform = 
+playerHeartbeatTimeout = 600
+filters[0] = 
+   Filter with settings:
+   testMode = EditMode
+   targetPlatform = 
+   testNames = null
+   groupNames = Lumb.Regions.ShadeAquifer.Area1.Tests
+   categoryNames = null
+   assemblyNames = null
+ignoreTests = {}
+featureFlags = null
+
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:InitializeAndExecuteRun (string[]) (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/CommandLineTest/Executer.cs:53)
+UnityEditor.TestTools.TestRunner.CommandLineTest.TestStarter:InitializeAndExecuteRun () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/CommandLineTest/TestStarter.cs:64)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/CommandLineTest/Executer.cs Line: 53)
+
+[UnityConnectServicesConfig] config is NOT valid, switching to default
+Created GICache directory at C:/Users/confo/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.016s, timestamps: [38.074 - 38.090]
+[Licensing::Client] Successfully resolved entitlement details
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (0 B). Loaded Objects now: 5570.
+Memory consumption went from 351.8 MB to 351.8 MB.
+Total: 10.825100 ms (FindLiveObjects: 0.523100 ms CreateObjectMapping: 0.145800 ms MarkObjects: 9.890400 ms  DeleteObjects: 0.015400 ms)
+
+Worker ready: AssetImportWorkerHW0 0
+Executing IPrebuildSetup for: Unity.PerformanceTesting.Editor.TestRunBuilder.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<ExecuteMethods>d__8<UnityEngine.TestTools.IPrebuildSetup>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:48)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<Execute>d__7<UnityEngine.TestTools.IPrebuildSetup>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:34)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteStep () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:194)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteCallback () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:129)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs Line: 48)
+
+Request Asset Garbage Collect because used heap size increased from 351.9 MB to 0.62 GB, exceeding the threshold of 256.0 MB.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1734 unused Assets / (237.9 MB). Loaded Objects now: 5585.
+Memory consumption went from 0.63 GB to 407.6 MB.
+Total: 14.660400 ms (FindLiveObjects: 0.688000 ms CreateObjectMapping: 0.394600 ms MarkObjects: 10.292700 ms  DeleteObjects: 2.943600 ms)
+
+Request Asset Garbage Collect because used heap size increased from 359.4 MB to 0.68 GB, exceeding the threshold of 256.0 MB.
+Unloading 23 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1761 unused Assets / (258.2 MB). Loaded Objects now: 5585.
+Memory consumption went from 0.67 GB to 433.4 MB.
+Total: 14.616500 ms (FindLiveObjects: 0.772200 ms CreateObjectMapping: 0.194900 ms MarkObjects: 10.784600 ms  DeleteObjects: 2.573700 ms)
+
+Saving results to: C:/Users/confo/AppData/LocalLow/DefaultCompany/T-002\TestResults.xml
+Saving results to: C:/Users/confo/ov-workspace/projects/lumb/refs/area1/perf/tests.xml
+Executing IPostBuildCleanup for: Unity.PerformanceTesting.Editor.TestRunBuilder.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<ExecuteMethods>d__8<UnityEngine.TestTools.IPostBuildCleanup>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:48)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<Execute>d__7<UnityEngine.TestTools.IPostBuildCleanup>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:34)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteStep () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:194)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteCallback () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:129)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs Line: 48)
+
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1003 unused Assets / (198.0 MB). Loaded Objects now: 5574.
+Memory consumption went from 0.55 GB to 366.6 MB.
+Total: 13.613600 ms (FindLiveObjects: 0.680700 ms CreateObjectMapping: 0.224800 ms MarkObjects: 11.434800 ms  DeleteObjects: 0.970300 ms)
+
+DisplayProgressbar: Undo
+Test run completed. Exiting with code 0 (Ok). Run completed.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:ExitApplication (UnityEditor.TestTools.TestRunner.CommandLineTest.Executer/ReturnCodes,string) (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/CommandLineTest/Executer.cs:81)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:ExitIfRunIsCompleted () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/CommandLineTest/Executer.cs:74)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/CommandLineTest/Executer.cs Line: 81)
+
+MonoPathRemapper: Attempts to remap: 14382; Successful remaps: 432
+Serialized file version minimum: 23, current 23
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-confo-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-confo channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 00000000000062BC, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000008580, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000062BC, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000008580, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3008
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1795860162402,"processId":10524,"allocatedMemory":15249027,"memoryLabels":[{"Default":184755},{"Permanent":15516},{"NewDelete":71983},{"Thread":4197944},{"Manager":19133},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":840306},{"Material":132},{"GfxDevice":55968},{"Animation":952},{"Audio":696},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":33088},{"Input":42840},{"JobScheduler":264},{"TextLib":336},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1259880},{"BaseObject":49360},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":4424},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":594529},{"StaticString":3808},{"Utility":2673174},{"Curl":2559},{"PoolAlloc":2264},{"AI":80},{"TypeTree":17165},{"ScriptManager":12688},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":288},{"WebRequest":552},{"VR":49650},{"SceneManager":608},{"Video":64},{"LazyScriptCache":32},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":464},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14536},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":128},{"EditorUtility":115847},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4482282},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":40465},{"Upm":1912},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":211},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3226},{"Windowing":456},{"Licensing":840},{"AssetReference":32},{"IPCStream":32}]}

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="10" result="Failed(Child)" total="10" passed="9" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-28 12:45:47Z" end-time="2026-11-28 12:45:50Z" duration="3.5604617">
+  <test-suite type="TestSuite" id="1000" name="T-002" fullname="T-002" runstate="Runnable" testcasecount="654" result="Failed" site="Child" start-time="2026-11-28 12:45:47Z" end-time="2026-11-28 12:45:50Z" duration="3.560462" total="10" passed="9" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1696" name="Lumb.Regions.ShadeAquifer.Area1.Tests.dll" fullname="C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-214/Library/ScriptAssemblies/Lumb.Regions.ShadeAquifer.Area1.Tests.dll" runstate="Runnable" testcasecount="76" result="Failed" site="Child" start-time="2026-11-28 12:45:47Z" end-time="2026-11-28 12:45:50Z" duration="3.517707" total="10" passed="9" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="3136" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1697" name="Lumb" fullname="Lumb" runstate="Runnable" testcasecount="76" result="Failed" site="Child" start-time="2026-11-28 12:45:47Z" end-time="2026-11-28 12:45:50Z" duration="3.516796" total="10" passed="9" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1698" name="Regions" fullname="Lumb.Regions" runstate="Runnable" testcasecount="76" result="Failed" site="Child" start-time="2026-11-28 12:45:47Z" end-time="2026-11-28 12:45:50Z" duration="3.516397" total="10" passed="9" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1699" name="ShadeAquifer" fullname="Lumb.Regions.ShadeAquifer" runstate="Runnable" testcasecount="76" result="Failed" site="Child" start-time="2026-11-28 12:45:47Z" end-time="2026-11-28 12:45:50Z" duration="3.516035" total="10" passed="9" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestSuite" id="1700" name="Area1" fullname="Lumb.Regions.ShadeAquifer.Area1" runstate="Runnable" testcasecount="76" result="Failed" site="Child" start-time="2026-11-28 12:45:47Z" end-time="2026-11-28 12:45:50Z" duration="3.515592" total="10" passed="9" failed="1" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-suite type="TestSuite" id="1701" name="Tests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests" runstate="Runnable" testcasecount="76" result="Failed" site="Child" start-time="2026-11-28 12:45:47Z" end-time="2026-11-28 12:45:50Z" duration="3.515142" total="10" passed="9" failed="1" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <failure>
+                  <message><![CDATA[One or more child tests had errors]]></message>
+                </failure>
+                <test-suite type="TestFixture" id="1610" name="Area1SkinTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" testcasecount="10" result="Failed" site="Child" start-time="2026-11-28 12:45:47Z" end-time="2026-11-28 12:45:50Z" duration="3.505493" total="10" passed="9" failed="1" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <failure>
+                    <message><![CDATA[One or more child tests had errors]]></message>
+                  </failure>
+                  <test-case id="1617" name="CapsuleWalksEveryLinkAndZoneFloorOnTheProxies" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.CapsuleWalksEveryLinkAndZoneFloorOnTheProxies" methodname="CapsuleWalksEveryLinkAndZoneFloorOnTheProxies" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1529302108" result="Passed" start-time="2026-11-28 12:45:47Z" end-time="2026-11-28 12:45:49Z" duration="1.957873" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1611" name="EveryZoneFloorSitsOnItsZoneFootprint" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.EveryZoneFloorSitsOnItsZoneFootprint" methodname="EveryZoneFloorSitsOnItsZoneFootprint" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1781417950" result="Passed" start-time="2026-11-28 12:45:49Z" end-time="2026-11-28 12:45:49Z" duration="0.205790" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1614" name="GreyboxLosesRenderersAndLosesCollidersOnlyWhereAProxyExists" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.GreyboxLosesRenderersAndLosesCollidersOnlyWhereAProxyExists" methodname="GreyboxLosesRenderersAndLosesCollidersOnlyWhereAProxyExists" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="654973854" result="Passed" start-time="2026-11-28 12:45:49Z" end-time="2026-11-28 12:45:49Z" duration="0.133882" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1612" name="KitPiecesAreInstancedNotDuplicated" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.KitPiecesAreInstancedNotDuplicated" methodname="KitPiecesAreInstancedNotDuplicated" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="779321729" result="Passed" start-time="2026-11-28 12:45:49Z" end-time="2026-11-28 12:45:49Z" duration="0.210926" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1620" name="LinkArchesKeepFloorWidthAndHeadClearance" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.LinkArchesKeepFloorWidthAndHeadClearance" methodname="LinkArchesKeepFloorWidthAndHeadClearance" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1458293268" result="Failed" start-time="2026-11-28 12:45:49Z" end-time="2026-11-28 12:45:49Z" duration="0.145856" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[2->9 t=0.9 left hits Col_Z10 at 2.125038 < 2.2]]></message>
+                      <stack-trace><![CDATA[at Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.AssertClear (UnityEngine.Vector3 from, UnityEngine.Vector3 dir, System.Single range, System.String label) [0x0002d] in C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-214\Assets\Game\Regions\ShadeAquifer\Area1\Tests\Area1SkinTests.cs:179
+at Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.LinkArchesKeepFloorWidthAndHeadClearance () [0x00118] in C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-214\Assets\Game\Regions\ShadeAquifer\Area1\Tests\Area1SkinTests.cs:169
+]]></stack-trace>
+                    </failure>
+                  </test-case>
+                  <test-case id="1616" name="MissingProxyKeepsGreyboxAndWarns" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.MissingProxyKeepsGreyboxAndWarns" methodname="MissingProxyKeepsGreyboxAndWarns" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="940195480" result="Passed" start-time="2026-11-28 12:45:49Z" end-time="2026-11-28 12:45:50Z" duration="0.241968" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[
+IgnoreFailingMessages:true
+Area1Collision: no Col_Z01 proxy, keeping the greybox colliders for Z01
+Area1Collision: no Col_Z02 proxy, keeping the greybox colliders for Z02
+Area1Collision: no Col_Z03 proxy, keeping the greybox colliders for Z03
+Area1Collision: no Col_Z04 proxy, keeping the greybox colliders for Z04
+Area1Collision: no Col_Z05 proxy, keeping the greybox colliders for Z05
+Area1Collision: no Col_Z06 proxy, keeping the greybox colliders for Z06
+Area1Collision: no Col_Z07 proxy, keeping the greybox colliders for Z07
+Area1Collision: no Col_Z08 proxy, keeping the greybox colliders for Z08
+Area1Collision: no Col_Z09 proxy, keeping the greybox colliders for Z09
+Area1Collision: no Col_Z10 proxy, keeping the greybox colliders for Z10
+Area1Collision: no Col_Z11 proxy, keeping the greybox colliders for Z11
+Area1Collision: no Col_Z12 proxy, keeping the greybox colliders for Z12
+Area1Collision: no Col_Link_0 proxy, keeping the greybox colliders for Link_0
+Area1Collision: no Col_Link_1 proxy, keeping the greybox colliders for Link_1
+Area1Collision: no Col_Link_2 proxy, keeping the greybox colliders for Link_2
+Area1Collision: no Col_Link_3 proxy, keeping the greybox colliders for Link_3
+Area1Collision: no Col_Link_4 proxy, keeping the greybox colliders for Link_4
+Area1Collision: no Col_Link_5 proxy, keeping the greybox colliders for Link_5
+Area1Collision: no Col_Link_6 proxy, keeping the greybox colliders for Link_6
+Area1Collision: no Col_Link_7 proxy, keeping the greybox colliders for Link_7
+Area1Collision: no Col_Link_8 proxy, keeping the greybox colliders for Link_8
+Area1Collision: no Col_Link_9 proxy, keeping the greybox colliders for Link_9
+Area1Collision: no Col_Link_10 proxy, keeping the greybox colliders for Link_10
+Area1Collision: no Col_Link_11 proxy, keeping the greybox colliders for Link_11
+
+IgnoreFailingMessages:false
+]]></output>
+                  </test-case>
+                  <test-case id="1615" name="ProxiesHaveMeshCollidersAndNoRenderers" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.ProxiesHaveMeshCollidersAndNoRenderers" methodname="ProxiesHaveMeshCollidersAndNoRenderers" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="401684290" result="Passed" start-time="2026-11-28 12:45:50Z" end-time="2026-11-28 12:45:50Z" duration="0.126574" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1613" name="SkinUsesTheCaveMaterialsAndTheLakeIsWater" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.SkinUsesTheCaveMaterialsAndTheLakeIsWater" methodname="SkinUsesTheCaveMaterialsAndTheLakeIsWater" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="846048289" result="Passed" start-time="2026-11-28 12:45:50Z" end-time="2026-11-28 12:45:50Z" duration="0.169125" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1619" name="SlabGetsABoxAndSmallRocksAndWebsGetNone" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.SlabGetsABoxAndSmallRocksAndWebsGetNone" methodname="SlabGetsABoxAndSmallRocksAndWebsGetNone" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1980904249" result="Passed" start-time="2026-11-28 12:45:50Z" end-time="2026-11-28 12:45:50Z" duration="0.120724" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1618" name="SphereCastAgainstAProxyWallHits" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.SphereCastAgainstAProxyWallHits" methodname="SphereCastAgainstAProxyWallHits" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="96622425" result="Passed" start-time="2026-11-28 12:45:50Z" end-time="2026-11-28 12:45:50Z" duration="0.164379" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[Saving results to: C:/Users/confo/AppData/LocalLow/DefaultCompany/T-002\TestResults.xml
+]]></output>
+                  </test-case>
+                </test-suite>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,24 +1,41 @@
 port            = 4242
 web_dir         = 'C:/Users/confo/repos/go-board/web'
-parallel = 3
+parallel = 2
 review_parallel = 1
 
 daily_budget_usd = 0
+run_budget_usd = 3
+max_turns = 20
 hidden_projects = ["hiveweb"]
-plan_parallel = 3
+plan_parallel = 2
+groups = ["Hive", "Go Board & AI project tooling"]
+auto_resume_usage_limit = true
+
 [agent]
 cmd = "claude"
-args = ["-p", "--permission-mode", "acceptEdits", "--allowedTools", "Bash(ov:*) Bash(git:*) Bash(go:*) Bash(npm:*) Bash(npx:*) Bash(node:*)", "--disallowedTools", "Bash(go install:*)"]
+args = ["-p", "--permission-mode", "acceptEdits", "--allowedTools", "Bash(ov:*) Bash(git:*) Bash(go:*) Bash(gofmt:*) Bash(npm:*) Bash(npx:*) Bash(node:*) Bash(dotnet:*) Bash(*Unity.exe*) Bash(*-batchmode*) Bash(unity-tools:*)", "--disallowedTools", "Bash(go install:*)", "--tools", "Bash,Edit,Read,Write,Grep,Glob", "--exclude-dynamic-system-prompt-sections", "--disable-slash-commands", "--strict-mcp-config"]
 prompt  = "stdin"
 timeout = "30m"
+max_turns = 30
+model       = "sonnet"
+retry_model = "opus"
 
 [agent.review]
-args = ["-p", "--allowedTools", "Read Grep Glob Bash(ov:*) Bash(git diff:*) Bash(git log:*)"]
+model = "sonnet"
+max_turns = 25
+args = ["-p", "--tools", "Read,Grep,Glob,Bash", "--allowedTools", "Read Grep Glob Bash(ov:*) Bash(git diff:*) Bash(git log:*)", "--exclude-dynamic-system-prompt-sections", "--disable-slash-commands", "--strict-mcp-config"]
 
 [roles]
 overseer = "Plan tickets and specs, dispatch runs, turn feedback into tickets. Ask the architect instead of guessing. Do not write large amounts of code. Write no commentary: your final reply is one line."
-worker   = "Implement one ticket. Stay inside its files and budget. If something is unclear, ov ask and stop. Finish with: echo \"<one-line summary of what changed>\" | ov done <ticket-id>. ov done needs that summary on stdin. If ov done trips a guard on generated or untracked files (node_modules, dist, build output), fix it yourself: git rm -r --cached <path>, amend your commit, run ov done again; do not ov ask for that. Your prompt already contains the ticket, spec and its files: do not re-read them. Batch independent tool calls, run lint, typecheck and tests once at the end, and write no commentary: your final message is one line."
+worker   = "Implement one ticket. Stay inside its files. The line budget is advisory: finish normally if the criteria need more. If something is unclear, ov ask and stop. Finish with: echo \"<one-line summary of what changed>\" | ov done <ticket-id>. ov done needs that summary on stdin. If ov done trips a guard on generated or untracked files (node_modules, dist, build output), fix it yourself: git rm -r --cached <path>, amend your commit, run ov done again; do not ov ask for that. Your prompt already contains the ticket, spec and its files: do not re-read them. Your cwd is the ticket worktree: never cd and never use PowerShell. Change files with Edit or Write only, never sed, python or heredocs. Batch independent tool calls. Always pass head_limit 20 or less to Grep. Read big files with offset and limit or find lines with Grep -n; pipe build and test output through tail -40. Run gofmt, lint and typecheck once when the work is complete, fix only what fails, rerun only the failing check, never rerun a passing one, and stop once they pass. Write no commentary: your final message is one line."
 reviewer = "Check the diff against the criteria, the spec and the vision. Hold direction calls. Be terse. Viewing with ov review <ticket-id> records nothing: always finish by recording your verdict with ov review <ticket-id> pass|fail|hold -m <note>. Your prompt already contains the diff, ticket, spec and changed files: do not re-read them unless the diff says truncated. Batch tool calls, run no builds, write no commentary: your final message is one line."
 
 [agent.overseer]
-args = ["-p", "--allowedTools", "Read Grep Glob Bash(ov:*)"]
+model = "haiku"
+max_turns = 30
+args = ["-p", "--tools", "Read,Grep,Glob,Bash", "--allowedTools", "Read Grep Glob Bash(ov:*)", "--exclude-dynamic-system-prompt-sections", "--disable-slash-commands", "--strict-mcp-config"]
+
+[agent.planner]
+model = "sonnet"
+max_turns = 30
+args = ["-p", "--allowedTools", "Read Grep Glob Bash(ov:*)", "--tools", "Bash,Read,Grep,Glob", "--exclude-dynamic-system-prompt-sections", "--disable-slash-commands", "--strict-mcp-config"]

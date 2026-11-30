@@ -1,0 +1,105 @@
+{
+ "build": "village_mesh",
+ "scene": "scene.json",
+ "style": {
+  "preset": "village",
+  "seed": 4,
+  "valley": {
+   "tilt": [
+    0,
+    -0.08
+   ]
+  },
+  "trees": {
+   "count": 396,
+   "inner": 3,
+   "outer": 52,
+   "margin": 3,
+   "max_height": 14
+  },
+  "shots": [
+   {
+    "name": "gate",
+    "eye": [
+     63.45,
+     97.6
+    ],
+    "target": [
+     68.4,
+     13.24
+    ],
+    "eye_h": 2.0,
+    "target_h": 6
+   },
+   {
+    "name": "overview",
+    "eye": [
+     63.0,
+     119.2
+    ],
+    "target": [
+     63.0,
+     47.2
+    ],
+    "eye_h": 70,
+    "target_h": 0
+   },
+   {
+    "name": "forge",
+    "eye": [
+     42.0,
+     58.0
+    ],
+    "target": [
+     27.0,
+     29.4
+    ],
+    "eye_h": 1.8,
+    "target_h": 2
+   },
+   {
+    "name": "cave",
+    "eye": [
+     68.4,
+     33.24
+    ],
+    "target": [
+     68.4,
+     11.24
+    ],
+    "eye_h": 1.8,
+    "target_h": 3
+   }
+  ],
+  "lights": [
+   {
+    "kind": "SUN",
+    "at": [
+     63.0,
+     49.0
+    ],
+    "height": 60,
+    "rotation_deg": [
+     50,
+     0,
+     30
+    ],
+    "energy": 8,
+    "color": [
+     0.75,
+     0.8,
+     0.85
+    ]
+   }
+  ],
+  "exposure": 1.2,
+  "collision": {
+   "max_feature": 4
+  }
+ },
+ "output": {
+  "fbx": "out/village.fbx",
+  "blend": "out/village.blend",
+  "previews_dir": "out/previews"
+ }
+}

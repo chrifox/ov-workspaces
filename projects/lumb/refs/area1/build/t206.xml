@@ -1,0 +1,1063 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="66" result="Failed(Child)" total="66" passed="43" failed="23" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-28 10:35:29Z" end-time="2026-11-28 10:35:35Z" duration="5.3035882">
+  <test-suite type="TestSuite" id="1000" name="T-002" fullname="T-002" runstate="Runnable" testcasecount="627" result="Failed" site="Child" start-time="2026-11-28 10:35:29Z" end-time="2026-11-28 10:35:35Z" duration="5.303588" total="66" passed="43" failed="23" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1665" name="Lumb.Regions.ShadeAquifer.Area1.Tests.dll" fullname="C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-206/Library/ScriptAssemblies/Lumb.Regions.ShadeAquifer.Area1.Tests.dll" runstate="Runnable" testcasecount="66" result="Failed" site="Child" start-time="2026-11-28 10:35:29Z" end-time="2026-11-28 10:35:35Z" duration="5.276152" total="66" passed="43" failed="23" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="13120" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1666" name="Lumb" fullname="Lumb" runstate="Runnable" testcasecount="66" result="Failed" site="Child" start-time="2026-11-28 10:35:29Z" end-time="2026-11-28 10:35:35Z" duration="5.275289" total="66" passed="43" failed="23" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1667" name="Regions" fullname="Lumb.Regions" runstate="Runnable" testcasecount="66" result="Failed" site="Child" start-time="2026-11-28 10:35:29Z" end-time="2026-11-28 10:35:35Z" duration="5.274602" total="66" passed="43" failed="23" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1668" name="ShadeAquifer" fullname="Lumb.Regions.ShadeAquifer" runstate="Runnable" testcasecount="66" result="Failed" site="Child" start-time="2026-11-28 10:35:29Z" end-time="2026-11-28 10:35:35Z" duration="5.274037" total="66" passed="43" failed="23" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestSuite" id="1669" name="Area1" fullname="Lumb.Regions.ShadeAquifer.Area1" runstate="Runnable" testcasecount="66" result="Failed" site="Child" start-time="2026-11-28 10:35:29Z" end-time="2026-11-28 10:35:35Z" duration="5.273411" total="66" passed="43" failed="23" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-suite type="TestSuite" id="1670" name="Tests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests" runstate="Runnable" testcasecount="66" result="Failed" site="Child" start-time="2026-11-28 10:35:29Z" end-time="2026-11-28 10:35:35Z" duration="5.272754" total="66" passed="43" failed="23" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <failure>
+                  <message><![CDATA[One or more child tests had errors]]></message>
+                </failure>
+                <test-suite type="TestFixture" id="1590" name="Area1SkinTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" testcasecount="9" result="Failed" site="Child" start-time="2026-11-28 10:35:29Z" end-time="2026-11-28 10:35:32Z" duration="2.753625" total="9" passed="0" failed="9" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <failure>
+                    <message><![CDATA[One or more child tests had errors]]></message>
+                  </failure>
+                  <test-case id="1597" name="CapsuleWalksEveryLinkAndZoneFloorOnTheProxies" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.CapsuleWalksEveryLinkAndZoneFloorOnTheProxies" methodname="CapsuleWalksEveryLinkAndZoneFloorOnTheProxies" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1785357206" result="Failed" start-time="2026-11-28 10:35:29Z" end-time="2026-11-28 10:35:31Z" duration="1.736193" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1591" name="EveryZoneFloorSitsOnItsZoneFootprint" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.EveryZoneFloorSitsOnItsZoneFootprint" methodname="EveryZoneFloorSitsOnItsZoneFootprint" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="935453966" result="Failed" start-time="2026-11-28 10:35:31Z" end-time="2026-11-28 10:35:31Z" duration="0.136998" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1594" name="GreyboxLosesRenderersAndLosesCollidersOnlyWhereAProxyExists" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.GreyboxLosesRenderersAndLosesCollidersOnlyWhereAProxyExists" methodname="GreyboxLosesRenderersAndLosesCollidersOnlyWhereAProxyExists" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="701052844" result="Failed" start-time="2026-11-28 10:35:31Z" end-time="2026-11-28 10:35:31Z" duration="0.108156" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1592" name="KitPiecesAreInstancedNotDuplicated" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.KitPiecesAreInstancedNotDuplicated" methodname="KitPiecesAreInstancedNotDuplicated" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1823446100" result="Failed" start-time="2026-11-28 10:35:31Z" end-time="2026-11-28 10:35:32Z" duration="0.127734" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1596" name="MissingProxyKeepsGreyboxAndWarns" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.MissingProxyKeepsGreyboxAndWarns" methodname="MissingProxyKeepsGreyboxAndWarns" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="217721839" result="Failed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.136992" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1595" name="ProxiesHaveMeshCollidersAndNoRenderers" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.ProxiesHaveMeshCollidersAndNoRenderers" methodname="ProxiesHaveMeshCollidersAndNoRenderers" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="951679473" result="Failed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.105489" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1593" name="SkinUsesTheCaveMaterialsAndTheLakeIsWater" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.SkinUsesTheCaveMaterialsAndTheLakeIsWater" methodname="SkinUsesTheCaveMaterialsAndTheLakeIsWater" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="2009592845" result="Failed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.138637" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1599" name="SlabGetsABoxAndSmallRocksAndWebsGetNone" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.SlabGetsABoxAndSmallRocksAndWebsGetNone" methodname="SlabGetsABoxAndSmallRocksAndWebsGetNone" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1856675059" result="Failed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.104702" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1598" name="SphereCastAgainstAProxyWallHits" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.SphereCastAgainstAProxyWallHits" methodname="SphereCastAgainstAProxyWallHits" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1805861886" result="Failed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.130953" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1600" name="Area1Tests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" testcasecount="27" result="Failed" site="Child" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.325787" total="27" passed="24" failed="3" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <failure>
+                    <message><![CDATA[One or more child tests had errors]]></message>
+                  </failure>
+                  <test-case id="1605" name="BossUsesSkeletonModelAsStandIn" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.BossUsesSkeletonModelAsStandIn" methodname="BossUsesSkeletonModelAsStandIn" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="302962725" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.015387" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1625" name="BuildParentsEverythingUnderArea1Root" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.BuildParentsEverythingUnderArea1Root" methodname="BuildParentsEverythingUnderArea1Root" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="332698683" result="Failed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.064950" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests:BuildParentsEverythingUnderArea1Root () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1Tests.cs:326)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.MethodWrapper:Invoke (object,object[])
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunNonAsyncTestMethod (NUnit.Framework.Internal.ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunTestMethod (NUnit.Framework.Internal.ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:Execute (NUnit.Framework.Internal.ITestExecutionContext)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteStep () (at ./Library/PackageCache/com.unity.test-framewo
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1626" name="CaveLightingMakesAmbientNearBlack" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.CaveLightingMakesAmbientNearBlack" methodname="CaveLightingMakesAmbientNearBlack" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="390746024" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.006061" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1615" name="CorpseStartAndChestAreOnTheLakeShoreBeforeTheSpiders" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.CorpseStartAndChestAreOnTheLakeShoreBeforeTheSpiders" methodname="CorpseStartAndChestAreOnTheLakeShoreBeforeTheSpiders" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="288261391" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.001018" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1608" name="ElevationsAreTheLabelledHeightsScaled" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.ElevationsAreTheLabelledHeightsScaled" methodname="ElevationsAreTheLabelledHeightsScaled" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="920243707" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.001091" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1603" name="EveryMainAreaButTheBossRoomHasSpiders" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.EveryMainAreaButTheBossRoomHasSpiders" methodname="EveryMainAreaButTheBossRoomHasSpiders" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="374110747" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.000652" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1609" name="EveryRampIsStraightShortAndWalkable" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.EveryRampIsStraightShortAndWalkable" methodname="EveryRampIsStraightShortAndWalkable" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1502673382" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.000919" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1617" name="EveryZoneHasFloorCeilingAndWallsWithColliders" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.EveryZoneHasFloorCeilingAndWallsWithColliders" methodname="EveryZoneHasFloorCeilingAndWallsWithColliders" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="456440756" result="Failed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.064998" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests:EveryZoneHasFloorCeilingAndWallsWithColliders () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1Tests.cs:187)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.MethodWrapper:Invoke (object,object[])
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunNonAsyncTestMethod (NUnit.Framework.Internal.ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunTestMethod (NUnit.Framework.Internal.ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:Execute (NUnit.Framework.Internal.ITestExecutionContext)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteStep () (at ./Library/PackageCache/com.unity.tes
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1613" name="EveryZoneIsReachableFromTheLakeAndTheExitFromTheGateCavern" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.EveryZoneIsReachableFromTheLakeAndTheExitFromTheGateCavern" methodname="EveryZoneIsReachableFromTheLakeAndTheExitFromTheGateCavern" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1401808438" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.000987" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1611" name="LinkEndsLieOnTheEdgesOfTheirZones" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.LinkEndsLieOnTheEdgesOfTheirZones" methodname="LinkEndsLieOnTheEdgesOfTheirZones" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="280407465" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.000904" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1619" name="LinkFloorColliderFollowsTheRampLine" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.LinkFloorColliderFollowsTheRampLine" methodname="LinkFloorColliderFollowsTheRampLine" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="400109725" result="Failed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.088114" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests:LinkFloorColliderFollowsTheRampLine () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1Tests.cs:227)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.MethodWrapper:Invoke (object,object[])
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunNonAsyncTestMethod (NUnit.Framework.Internal.ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunTestMethod (NUnit.Framework.Internal.ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:Execute (NUnit.Framework.Internal.ITestExecutionContext)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteStep () (at ./Library/PackageCache/com.unity.test-framewor
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1618" name="LinkProfileIsRoundWithFlatFloorAndFullHeadroom" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.LinkProfileIsRoundWithFlatFloorAndFullHeadroom" methodname="LinkProfileIsRoundWithFlatFloorAndFullHeadroom" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="93422294" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.005443" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1624" name="LiveSmithHealthFeedsRestoreAndRaisesMeter" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.LiveSmithHealthFeedsRestoreAndRaisesMeter" methodname="LiveSmithHealthFeedsRestoreAndRaisesMeter" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1822387409" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.029882" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1606" name="MapHasTwelveZonesAndTheFourMajorOnesComeFirst" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.MapHasTwelveZonesAndTheFourMajorOnesComeFirst" methodname="MapHasTwelveZonesAndTheFourMajorOnesComeFirst" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="748019750" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.001165" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1607" name="MapNorthIsUpThePageAndTheLakeIsFurthestNorth" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.MapNorthIsUpThePageAndTheLakeIsFurthestNorth" methodname="MapNorthIsUpThePageAndTheLakeIsFurthestNorth" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1675445200" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.001492" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1623" name="MeterClampsAndNotifies" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.MeterClampsAndNotifies" methodname="MeterClampsAndNotifies" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="174983298" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.000433" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1622" name="MeterThresholdAndRestoreRoundTrip" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.MeterThresholdAndRestoreRoundTrip" methodname="MeterThresholdAndRestoreRoundTrip" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1327253830" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.000356" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1602" name="NestHoldsThreeToFiveSpidersAndEveryMobIsASpider" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.NestHoldsThreeToFiveSpidersAndEveryMobIsASpider" methodname="NestHoldsThreeToFiveSpidersAndEveryMobIsASpider" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1425692956" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.003065" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1627" name="PlayerGlowIsSmallPointLightChildOfPlayer" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.PlayerGlowIsSmallPointLightChildOfPlayer" methodname="PlayerGlowIsSmallPointLightChildOfPlayer" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="18235528" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.009432" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1612" name="RampsStayClearOfEveryOtherZone" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.RampsStayClearOfEveryOtherZone" methodname="RampsStayClearOfEveryOtherZone" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1913925810" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.012606" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1620" name="SpawnsChestAndExitAreInsideTheCave" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.SpawnsChestAndExitAreInsideTheCave" methodname="SpawnsChestAndExitAreInsideTheCave" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1574909645" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.001677" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1601" name="SpawnsLieWithinEncounterBounds" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.SpawnsLieWithinEncounterBounds" methodname="SpawnsLieWithinEncounterBounds" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1262354534" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.000418" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1621" name="SpidersAndSmithStandOnTheirZoneFloors" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.SpidersAndSmithStandOnTheirZoneFloors" methodname="SpidersAndSmithStandOnTheirZoneFloors" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="2103589825" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.000305" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1604" name="TallyClearsOnceAfterEveryDeath" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.TallyClearsOnceAfterEveryDeath" methodname="TallyClearsOnceAfterEveryDeath" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1873604961" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.000623" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1610" name="TheLakeHasOneStraightWayOutToTheNest" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.TheLakeHasOneStraightWayOutToTheNest" methodname="TheLakeHasOneStraightWayOutToTheNest" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1043203032" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.001171" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1616" name="ThePlungePointIsLakeWaterBelowTheShoreAndTheWellIsAboveIt" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.ThePlungePointIsLakeWaterBelowTheShoreAndTheWellIsAboveIt" methodname="ThePlungePointIsLakeWaterBelowTheShoreAndTheWellIsAboveIt" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="626283442" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.000526" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1614" name="WayOnGateSitsOnTheRampBetweenTheNestAndTheCrossroads" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.WayOnGateSitsOnTheRampBetweenTheNestAndTheCrossroads" methodname="WayOnGateSitsOnTheRampBetweenTheNestAndTheCrossroads" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="2143075152" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.000623" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1628" name="Area1XpTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.010953" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1629" name="ClearingTheSpiderCavernGrantsSpiderKillXpOnceEach" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests.ClearingTheSpiderCavernGrantsSpiderKillXpOnceEach" methodname="ClearingTheSpiderCavernGrantsSpiderKillXpOnceEach" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests" runstate="Runnable" seed="1018946642" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.007456" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1630" name="EachMobTypeHasPositiveXp" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests.EachMobTypeHasPositiveXp" methodname="EachMobTypeHasPositiveXp" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests" runstate="Runnable" seed="1903065711" result="Passed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:32Z" duration="0.000704" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1631" name="AreaExitTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" testcasecount="5" result="Failed" site="Child" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:33Z" duration="0.248620" total="5" passed="0" failed="5" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <failure>
+                    <message><![CDATA[One or more child tests had errors]]></message>
+                  </failure>
+                  <test-case id="1632" name="ExitIsLockedWhileSmithUnresolved" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests.ExitIsLockedWhileSmithUnresolved" methodname="ExitIsLockedWhileSmithUnresolved" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" seed="959269984" result="Failed" start-time="2026-11-28 10:35:32Z" end-time="2026-11-28 10:35:33Z" duration="0.056818" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/AreaExitTests.cs:20)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1634" name="OpensWhenSmithIsRestored" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests.OpensWhenSmithIsRestored" methodname="OpensWhenSmithIsRestored" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" seed="1621985974" result="Failed" start-time="2026-11-28 10:35:33Z" end-time="2026-11-28 10:35:33Z" duration="0.069569" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/AreaExitTests.cs:20)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1636" name="UnboundStateStaysLocked" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests.UnboundStateStaysLocked" methodname="UnboundStateStaysLocked" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" seed="701742315" result="Failed" start-time="2026-11-28 10:35:33Z" end-time="2026-11-28 10:35:33Z" duration="0.036248" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/AreaExitTests.cs:20)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1635" name="UsingWhenOpenEndsAreaOnce" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests.UsingWhenOpenEndsAreaOnce" methodname="UsingWhenOpenEndsAreaOnce" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" seed="626677307" result="Failed" start-time="2026-11-28 10:35:33Z" end-time="2026-11-28 10:35:33Z" duration="0.034574" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/AreaExitTests.cs:20)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1633" name="UsingWhileLockedDoesNothing" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests.UsingWhileLockedDoesNothing" methodname="UsingWhileLockedDoesNothing" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" seed="537973391" result="Failed" start-time="2026-11-28 10:35:33Z" end-time="2026-11-28 10:35:33Z" duration="0.033899" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/AreaExitTests.cs:20)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1637" name="BossFightTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-28 10:35:33Z" end-time="2026-11-28 10:35:33Z" duration="0.009252" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1638" name="DamageStopsAtFirstFloorAndOpensWindow" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.DamageStopsAtFirstFloorAndOpensWindow" methodname="DamageStopsAtFirstFloorAndOpensWindow" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="460115125" result="Passed" start-time="2026-11-28 10:35:33Z" end-time="2026-11-28 10:35:33Z" duration="0.001005" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1644" name="DialogueLookupCoversEveryEventAndPhase" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.DialogueLookupCoversEveryEventAndPhase" methodname="DialogueLookupCoversEveryEventAndPhase" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="595685877" result="Passed" start-time="2026-11-28 10:35:33Z" end-time="2026-11-28 10:35:33Z" duration="0.001442" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1640" name="EachRestoreAdvancesAPhaseAndLastOneResolvesOnce" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.EachRestoreAdvancesAPhaseAndLastOneResolvesOnce" methodname="EachRestoreAdvancesAPhaseAndLastOneResolvesOnce" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="922964645" result="Passed" start-time="2026-11-28 10:35:33Z" end-time="2026-11-28 10:35:33Z" duration="0.000806" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1642" name="ExitStaysShutUntilRestoredThenOpensOnce" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.ExitStaysShutUntilRestoredThenOpensOnce" methodname="ExitStaysShutUntilRestoredThenOpensOnce" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="1607233654" result="Passed" start-time="2026-11-28 10:35:33Z" end-time="2026-11-28 10:35:33Z" duration="0.000913" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1645" name="FightIsData" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.FightIsData" methodname="FightIsData" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="1572863667" result="Passed" start-time="2026-11-28 10:35:33Z" end-time="2026-11-28 10:35:33Z" duration="0.000391" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1641" name="MissedWindowHealsEnragesAndNeverKills" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.MissedWindowHealsEnragesAndNeverKills" methodname="MissedWindowHealsEnragesAndNeverKills" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="1599203" result="Passed" start-time="2026-11-28 10:35:33Z" end-time="2026-11-28 10:35:33Z" duration="0.000649" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1643" name="SavedOutcomeLoadsGateOpen" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.SavedOutcomeLoadsGateOpen" methodname="SavedOutcomeLoadsGateOpen" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="2124447054" result="Passed" start-time="2026-11-28 10:35:33Z" end-time="2026-11-28 10:35:33Z" duration="0.000311" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1639" name="WindowsLastSevenSixAndFiveSeconds" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.WindowsLastSevenSixAndFiveSeconds" methodname="WindowsLastSevenSixAndFiveSeconds" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="433025408" result="Passed" start-time="2026-11-28 10:35:33Z" end-time="2026-11-28 10:35:33Z" duration="0.000190" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1646" name="CaveCorruptionTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" testcasecount="6" result="Failed" site="Child" start-time="2026-11-28 10:35:33Z" end-time="2026-11-28 10:35:35Z" duration="1.892825" total="6" passed="0" failed="6" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <failure>
+                    <message><![CDATA[One or more child tests had errors]]></message>
+                  </failure>
+                  <test-case id="1648" name="AttachedSystemsUseTheirCaps" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.AttachedSystemsUseTheirCaps" methodname="AttachedSystemsUseTheirCaps" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="1259110111" result="Failed" start-time="2026-11-28 10:35:33Z" end-time="2026-11-28 10:35:34Z" duration="1.292058" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/CaveCorruptionTests.cs:16)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1651" name="FilmOverlaysTheLakeRockWithoutShadows" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.FilmOverlaysTheLakeRockWithoutShadows" methodname="FilmOverlaysTheLakeRockWithoutShadows" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="714374980" result="Failed" start-time="2026-11-28 10:35:34Z" end-time="2026-11-28 10:35:34Z" duration="0.121245" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/CaveCorruptionTests.cs:16)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1649" name="FogIsBrighterThanBeforeAndAmbientStaysCapped" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.FogIsBrighterThanBeforeAndAmbientStaysCapped" methodname="FogIsBrighterThanBeforeAndAmbientStaysCapped" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="1403463804" result="Failed" start-time="2026-11-28 10:35:34Z" end-time="2026-11-28 10:35:34Z" duration="0.109582" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/CaveCorruptionTests.cs:16)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1650" name="MistIsALowLakeParticleSystemWithItsCap" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.MistIsALowLakeParticleSystemWithItsCap" methodname="MistIsALowLakeParticleSystemWithItsCap" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="745283509" result="Failed" start-time="2026-11-28 10:35:34Z" end-time="2026-11-28 10:35:34Z" duration="0.122118" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/CaveCorruptionTests.cs:16)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1647" name="ParticleCapsIncludingDustStayWithinTheTotal" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.ParticleCapsIncludingDustStayWithinTheTotal" methodname="ParticleCapsIncludingDustStayWithinTheTotal" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="744664678" result="Failed" start-time="2026-11-28 10:35:34Z" end-time="2026-11-28 10:35:35Z" duration="0.141456" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/CaveCorruptionTests.cs:16)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1652" name="RestoringHidesMistAndFilmAndDarkeningShowsThemAgain" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.RestoringHidesMistAndFilmAndDarkeningShowsThemAgain" methodname="RestoringHidesMistAndFilmAndDarkeningShowsThemAgain" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="2074368422" result="Failed" start-time="2026-11-28 10:35:35Z" end-time="2026-11-28 10:35:35Z" duration="0.103867" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/CaveCorruptionTests.cs:16)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1653" name="CaveLightingTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-28 10:35:35Z" end-time="2026-11-28 10:35:35Z" duration="0.014453" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1656" name="BuildCreatesOneLightPerTableEntry" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests.BuildCreatesOneLightPerTableEntry" methodname="BuildCreatesOneLightPerTableEntry" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" runstate="Runnable" seed="1129497127" result="Passed" start-time="2026-11-28 10:35:35Z" end-time="2026-11-28 10:35:35Z" duration="0.002244" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1654" name="EveryZoneHasAPlanAndOnlyTheLakeHasNoLights" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests.EveryZoneHasAPlanAndOnlyTheLakeHasNoLights" methodname="EveryZoneHasAPlanAndOnlyTheLakeHasNoLights" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" runstate="Runnable" seed="1889372641" result="Passed" start-time="2026-11-28 10:35:35Z" end-time="2026-11-28 10:35:35Z" duration="0.001174" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1657" name="ExceptionsAreListedWithReasons" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests.ExceptionsAreListedWithReasons" methodname="ExceptionsAreListedWithReasons" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" runstate="Runnable" seed="1070699018" result="Passed" start-time="2026-11-28 10:35:35Z" end-time="2026-11-28 10:35:35Z" duration="0.000287" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1655" name="NoWalkableFloorPointIsLitByMoreThanFourTableLights" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests.NoWalkableFloorPointIsLitByMoreThanFourTableLights" methodname="NoWalkableFloorPointIsLitByMoreThanFourTableLights" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" runstate="Runnable" seed="1729577340" result="Passed" start-time="2026-11-28 10:35:35Z" end-time="2026-11-28 10:35:35Z" duration="0.007810" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1658" name="SmithCampLineTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-28 10:35:35Z" end-time="2026-11-28 10:35:35Z" duration="0.002319" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1659" name="ThreeBandsGiveThreeDifferentLines" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests.ThreeBandsGiveThreeDifferentLines" methodname="ThreeBandsGiveThreeDifferentLines" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests" runstate="Runnable" seed="809354617" result="Passed" start-time="2026-11-28 10:35:35Z" end-time="2026-11-28 10:35:35Z" duration="0.000308" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1660" name="ThresholdValuesStayInTheMiddleBand" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests.ThresholdValuesStayInTheMiddleBand" methodname="ThresholdValuesStayInTheMiddleBand" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests" runstate="Runnable" seed="2087011699" result="Passed" start-time="2026-11-28 10:35:35Z" end-time="2026-11-28 10:35:35Z" duration="0.000189" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1661" name="WaterCalmTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-28 10:35:35Z" end-time="2026-11-28 10:35:35Z" duration="0.001917" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1664" name="OnlyPointsBelowTheSurfaceAndInsideItsFootprintAreUnderwater" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests.OnlyPointsBelowTheSurfaceAndInsideItsFootprintAreUnderwater" methodname="OnlyPointsBelowTheSurfaceAndInsideItsFootprintAreUnderwater" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests" runstate="Runnable" seed="1764031104" result="Passed" start-time="2026-11-28 10:35:35Z" end-time="2026-11-28 10:35:35Z" duration="0.000546" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1663" name="ScrollSpeedsStayBelowShimmerLevels" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests.ScrollSpeedsStayBelowShimmerLevels" methodname="ScrollSpeedsStayBelowShimmerLevels" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests" runstate="Runnable" seed="1528716070" result="Passed" start-time="2026-11-28 10:35:35Z" end-time="2026-11-28 10:35:35Z" duration="0.000183" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1662" name="SmoothnessAndNormalScaleStayBelowGlintingLevels" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests.SmoothnessAndNormalScaleStayBelowGlintingLevels" methodname="SmoothnessAndNormalScaleStayBelowGlintingLevels" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests" runstate="Runnable" seed="687147731" result="Passed" start-time="2026-11-28 10:35:35Z" end-time="2026-11-28 10:35:35Z" duration="0.000159" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[Saving results to: C:/Users/confo/AppData/LocalLow/DefaultCompany/T-002\TestResults.xml
+]]></output>
+                  </test-case>
+                </test-suite>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,31 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 27296)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 11112)
+VBCSCompiler prewarm took 16.32 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.9f1 (8c45277fb9c5) revision 9192743'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Channel LicenseClient-confo doesn't exist
+OS: 'Windows 10  (10.0.19045) 64bit Core' Language: 'en' Physical Memory: 16271 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-25T17:49:11Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 33732)
+Starting IPC server.
+Waiting for clients to connect on \\.\pipe\Unity-LicenseClient-confo, press Ctrl-C to exit.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-confo" at "2026-11-25T17:49:11.7208784Z"
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+.
+-executeMethod
+Lumb.Regions.Hollow.Area1.Editor.TempLinkShots.Render
+-shotDir
+Temp/T233Shots
+-logFile
+Temp/T233Shots.log
+Couldn't set project path to: C:/Users/confo/ov-workspace/projects/lumb
+Shut down.
+nchBugReporter] Exiting without the bug reporter. Application will exit with return code 1

@@ -1,0 +1,1045 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 20288)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 11840)
+VBCSCompiler prewarm took 16.30 ms
+Built from '6000.6/staging' branch; Version is '6000.6.9f1 (8c45277fb9c5) revision 9192743'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::Module] Trying to connect to existing licensing client channel...
+OS: 'Windows 10  (10.0.19045) 64bit Core' Language: 'en' Physical Memory: 16271 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-confo" at "2026-11-28T09:56:56.9973906Z"
+Date: 2026-11-28T09:56:56Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Unity.exe
+-batchmode
+-projectPath
+.
+-quit
+-executeMethod
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool.Render
+-shotDir
+C:/Users/confo/ov-workspace/projects/lumb/refs/area1/perf/before
+-logFile
+C:/Users/confo/ov-workspace/projects/lumb/refs/area1/perf/before.log
+Successfully changed project path to: C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-204
+C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-204
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [11276]  Target information:
+
+Player connection [11276]  * "[IP] 172.20.240.1 [Port] 55505 [Flags] 2 [Guid] 216617432 [EditorId] 216617432 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-IM3BL4I) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [11276]  * "[IP] 192.168.1.251 [Port] 55505 [Flags] 2 [Guid] 216617432 [EditorId] 216617432 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-IM3BL4I) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [11276] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [11276] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 25472, path: "C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              b167e17020914016a32ef03356b43e2a
+  Correlation Id:          466348771c85ffdb2cdb952821072639
+  External correlation Id: 5187287001123235603
+  Machine Id:              v0vDZfvCllqFa66I8/2rp8eteNQ=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-confo" (connect: 0.00s, validation: 0.00s, handshake: 0.16s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-confo-notifications" at "2026-11-28T09:56:57.1579696Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-BFN3-6SAE-B49S-EY3J-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 1475909-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.02
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-BFN3-6SAE-B49S-EY3J-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 1475909-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Module] Licensing Background thread has ended after 0.21s
+[Package Manager] Connected to IPC stream "Upm-8752" after 0.4 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-BFN3-6SAE-B49S-EY3J-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 1475909-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 0e24cb505e94dd6bfd34f6108e966131
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-204Unity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.9f1 (8c45277fb9c5)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-204/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        NVIDIA GeForce GTX 1050 Ti (ID=0x1c82)
+    Vendor:          NVIDIA
+    VRAM:            4004 MB
+    App VRAM Budget: 3403 MB
+    Driver:          32.0.15.8228
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56752
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003445 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.031 seconds
+Domain Reload Profiling: 1884ms
+	BeginReloadAssembly (209ms)
+		CreateAndSetChildDomain (15ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (26ms)
+	initialDomainReloadingComplete (103ms)
+	LoadAllAssembliesAndSetupDomain (506ms)
+		LoadAssemblies (191ms)
+		TypeCache.Refresh (334ms)
+			TypeCache.ScanAssembly (313ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (1032ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (164ms)
+			ProcessInitializeOnLoadAttributes (202ms)
+			ProcessInitializeOnLoadMethodAttributes (346ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-BFN3-6SAE-B49S-EY3J-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 1475909-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 30 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.inputsystem@1.19.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.inputsystem@21a28c3a6c83)
+    com.unity.splines@2.9.2 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.splines@c3dd4719f1ee)
+    com.unity.searcher@4.9.5 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.settings-manager@2.1.1 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.settings-manager@0b8638c5ce86)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.cinemachine@6.6.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.cinemachine@39083c3c55f9)
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.render-pipelines.universal@2a6014b851d8)
+    com.unity.ugui@2.6.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.ugui@ff4f88904a57)
+    com.unity.test-framework@1.8.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.test-framework@01a8b42f9cf6)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.render-pipelines.core@77e675a23c5f)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.shadergraph@807b608040c3)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.collections@c70d71c1212e)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.modules.animation)
+    com.unity.mathematics@1.4.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-204\Library\PackageCache\com.unity.test-framework.performance@816c370aad5b)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.02 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-204
+DisplayProgressbar: Compiling Scripts
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\DotNetSdk\dotnet.exe "C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-204
+ExitCode: 4 Duration: 0s736ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+[ 976/1361  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[ 977/1361  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Lumb.Regions.ShadeAquifer.Area1.dll (+2 others)
+*** Tundra requires additional run (0.67 seconds), 2 items updated, 974 evaluated
+ExitCode: 0 Duration: 2s25ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-204
+ExitCode: 0 Duration: 3s454ms
+Finished compiling graph: 1365 nodes, 29037 flattened edges (23047 ToBuild, 232 ToUse), maximum node priority 1961
+[ 414/1361  0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Lumb.Regions.ShadeAquifer.Area1.rsp
+[ 645/1361  0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Lumb.Regions.ShadeAquifer.Area1.Editor.rsp
+[1002/1361  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1309/1361  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Lumb.Regions.ShadeAquifer.Area1.dll (+2 others)
+[1310/1361  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Lumb.Opening.dll (+2 others)
+[1312/1361  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Lumb.Save.dll (+2 others)
+[1313/1361  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Lumb.Slice.Editor.dll (+2 others)
+[1314/1361  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Lumb.Regions.ShadeAquifer.Area1.Editor.dll (+2 others)
+[1316/1361  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Lumb.Regions.ShadeAquifer.Area1.Tests.dll (+2 others)
+[1317/1361  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Lumb.Sandbox.dll (+2 others)
+[1318/1361  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Lumb.Save.Tests.dll (+2 others)
+[1319/1361  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Save.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Save.dll, with 148 defines and 272 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1320/1361  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Lumb.Collectibles.dll (+2 others)
+[1321/1361  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Opening.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Opening.dll, with 148 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1322/1361  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Lumb.Collectibles.Tests.dll (+2 others)
+[1323/1361  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Lumb.Sandbox.Tests.dll (+2 others)
+[1324/1361  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Collectibles.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Collectibles.dll, with 148 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1325/1361  1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Sandbox.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Sandbox.dll, with 148 defines and 293 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1326/1361  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Regions.ShadeAquifer.Area1.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Regions.ShadeAquifer.Area1.dll, with 148 defines and 278 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1327/1361  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Sandbox.Tests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Sandbox.Tests.dll, with 146 defines and 313 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1328/1361  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Collectibles.Tests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Collectibles.Tests.dll, with 146 defines and 306 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1329/1361  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Save.Tests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Save.Tests.dll, with 146 defines and 305 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1330/1361  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Regions.ShadeAquifer.Area1.Tests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Regions.ShadeAquifer.Area1.Tests.dll, with 146 defines and 308 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1331/1361  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Progression.Tests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Progression.Tests.dll, with 146 defines and 302 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1332/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Regions.ShadeAquifer.Area1.dll
+[1333/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Sandbox.dll
+[1334/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Collectibles.dll
+[1335/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Opening.dll
+[1336/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Save.dll
+[1339/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Regions.ShadeAquifer.Area1.Tests.pdb
+[1340/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Regions.ShadeAquifer.Area1.Tests.dll
+[1341/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Save.Tests.pdb
+[1342/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Save.Tests.dll
+[1343/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Collectibles.Tests.pdb
+[1344/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Collectibles.Tests.dll
+[1345/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Sandbox.Tests.dll
+[1346/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Sandbox.Tests.pdb
+[1347/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Regions.ShadeAquifer.Area1.pdb
+[1348/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Sandbox.pdb
+[1349/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Collectibles.pdb
+[1350/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Opening.pdb
+[1351/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Save.pdb
+[1352/1361  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Regions.ShadeAquifer.Area1.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Regions.ShadeAquifer.Area1.Editor.dll, with 146 defines and 306 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1353/1361  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Slice.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Slice.Editor.dll, with 146 defines and 308 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1354/1361  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Lumb.Opening.Tests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Lumb.Opening.Tests.dll, with 146 defines and 302 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1355/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Regions.ShadeAquifer.Area1.Editor.pdb
+[1356/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Regions.ShadeAquifer.Area1.Editor.dll
+[1357/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Slice.Editor.pdb
+[1358/1361  0s] CopyFiles Library/ScriptAssemblies/Lumb.Slice.Editor.dll
+*** Tundra build success (3.42 seconds), 49 items updated, 1361 evaluated
+Total cache size 267227912
+AssetDatabase: script compilation time: 7.499900s
+Total cache size after purge 267227912, took 00:00:00.6353309
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.330 seconds
+Domain Reload Profiling: 2682ms
+	BeginReloadAssembly (407ms)
+		DisableScriptedObjects (32ms)
+		CreateAndSetChildDomain (95ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (29ms)
+	initialDomainReloadingComplete (90ms)
+	LoadAllAssembliesAndSetupDomain (808ms)
+		LoadAssemblies (484ms)
+		TypeCache.Refresh (178ms)
+			TypeCache.ScanAssembly (162ms)
+		AnalyzeDomain (93ms)
+			BuildScriptInfoCaches (77ms)
+			ResolveRequiredComponents (13ms)
+	FinalizeReload (1332ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (178ms)
+			ProcessInitializeOnLoadAttributes (316ms)
+			ProcessInitializeOnLoadMethodAttributes (142ms)
+			AfterProcessingInitializeOnLoad (12ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (40ms)
+Starting new worker id: 0 with log in C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-204/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=5131ef75372c5c5408f66ed6358032b1): Total: 11.217 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1906 ms
+		Asset DB Callback time: managed=245 ms, native=27 ms
+		Scripting: domain reloads=1, domain reload time=1436 ms, compile time=7503 ms, other=98 ms
+		Project Asset Count: scripts=1039, non-scripts=1806
+		Asset File Changes: new=2, changed=3, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 20.749ms
+	ApplyChangesToAssetFolders: 0.636ms
+	Scan: 97.406ms
+	Collect global state as custom dependencies: 29.251ms
+	OnSourceAssetsModified: 0.945ms
+	CategorizeScriptCompilationAssets: 26.795ms
+	ProcessAssetsWithTransientArtifactChanges: 84.761ms
+	CategorizeAssets: 68.788ms
+	CompileScripts: 7502.898ms
+	ImportOutOfDateAssets: 1352.974ms (1337.007ms without children)
+		UnloadImportedAssets: 3.128ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.027ms
+		ImportSchedulerStart: 11.768ms
+	PostProcessAllAssets: 245.304ms
+		VCAutoAddAssetPostprocess 1.070ms
+		VersionControlSettings.HiddenFilePostprocess 0.147ms
+		XRBuildSystem.XRAssetImported 0.140ms
+		MonoPostProcessAllAssets: 243.218ms
+			AssetPostprocessor.OnPostprocessAllAssets 144.478ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 23.685ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 19.692ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 9.401ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 3.427ms
+			AssetChangedListener.OnPostprocessAllAssets 2.943ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.755ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.635ms
+			SyncVS.PostprocessSyncProject 2.305ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.099ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.340ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.202ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.108ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.878ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.778ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.619ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.582ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.540ms
+			CinemachineSettings.OnPostprocessAllAssets 0.486ms
+			PostProcessor.OnPostprocessAllAssets 0.475ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.458ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.438ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.398ms
+			AssetEvents.OnPostprocessAllAssets 0.388ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.348ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.336ms
+			DomainReloadProcessor.OnPostprocessAllAssets 0.333ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.295ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.281ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.260ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.259ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.230ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.198ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.127ms
+	PostAssetChangesProfiler: 8.731ms
+	UnloadStreamsBegin: 3.129ms
+	PersistCurrentRevisions: 0.125ms
+	GenerateScriptTypeHashes: 2.032ms
+	GenerateScriptTypeSerializationHashes: 3.879ms
+	Untracked: 1741.116ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Scanning for USB devices : 8.307ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-T-002
+Unloading 29 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4384 unused Assets / (5.4 MB). Loaded Objects now: 5410.
+Memory consumption went from 362.8 MB to 357.4 MB.
+Total: 15.133000 ms (FindLiveObjects: 0.791300 ms CreateObjectMapping: 0.608400 ms MarkObjects: 8.341700 ms  DeleteObjects: 5.116200 ms)
+
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (Unknown). Loaded Objects now: 5412.
+Memory consumption went from 349.8 MB to 349.8 MB.
+Total: 9.436800 ms (FindLiveObjects: 0.511300 ms CreateObjectMapping: 0.247400 ms MarkObjects: 8.402900 ms  DeleteObjects: 0.015700 ms)
+
+portal_0_Dark: Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.Object:Destroy (UnityEngine.Object)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:162)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:27)
+
+[Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs line 27]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:27)
+
+[Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs line 27]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:42)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:27)
+
+[Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs line 27]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:43)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:27)
+
+[Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs line 27]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:44)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:27)
+
+[Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs line 27]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:45)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:27)
+
+[Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs line 27]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:46)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:27)
+
+[Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs line 27]
+
+ShotStats mirror renderers=14 drawsEstimate=14 setPassEstimate=10 trianglesEstimate=714958 memoryMB=583
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats mirror_restored renderers=10 drawsEstimate=10 setPassEstimate=8 trianglesEstimate=340371 memoryMB=583
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:41)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats lake renderers=8 drawsEstimate=8 setPassEstimate=6 trianglesEstimate=667698 memoryMB=583
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats shore renderers=12 drawsEstimate=12 setPassEstimate=9 trianglesEstimate=701064 memoryMB=583
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats wall renderers=147 drawsEstimate=147 setPassEstimate=16 trianglesEstimate=2378489 memoryMB=583
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+Worker ready: AssetImportWorkerHW0 0
+ShotStats spawn_wide renderers=12 drawsEstimate=12 setPassEstimate=9 trianglesEstimate=701064 memoryMB=583
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats shaft_view renderers=11 drawsEstimate=11 setPassEstimate=8 trianglesEstimate=694092 memoryMB=583
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats ceiling renderers=11 drawsEstimate=11 setPassEstimate=8 trianglesEstimate=701000 memoryMB=583
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z01_across renderers=135 drawsEstimate=135 setPassEstimate=18 trianglesEstimate=1858138 memoryMB=583
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z01_door renderers=93 drawsEstimate=93 setPassEstimate=10 trianglesEstimate=2727275 memoryMB=583
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z02_across renderers=52 drawsEstimate=52 setPassEstimate=6 trianglesEstimate=1430839 memoryMB=583
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z02_door renderers=38 drawsEstimate=38 setPassEstimate=10 trianglesEstimate=1236321 memoryMB=583
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z03_across renderers=57 drawsEstimate=57 setPassEstimate=9 trianglesEstimate=1820161 memoryMB=583
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z03_door renderers=58 drawsEstimate=58 setPassEstimate=10 trianglesEstimate=1828805 memoryMB=583
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z04_across renderers=50 drawsEstimate=50 setPassEstimate=6 trianglesEstimate=1688240 memoryMB=583
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z04_door renderers=57 drawsEstimate=57 setPassEstimate=6 trianglesEstimate=1921744 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z05_across renderers=6 drawsEstimate=6 setPassEstimate=3 trianglesEstimate=388026 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z05_door renderers=173 drawsEstimate=173 setPassEstimate=15 trianglesEstimate=2109245 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z06_across renderers=13 drawsEstimate=13 setPassEstimate=5 trianglesEstimate=424664 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z06_door renderers=167 drawsEstimate=167 setPassEstimate=18 trianglesEstimate=2349179 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z07_across renderers=20 drawsEstimate=20 setPassEstimate=6 trianglesEstimate=1018549 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z07_door renderers=61 drawsEstimate=61 setPassEstimate=10 trianglesEstimate=2201827 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z08_across renderers=7 drawsEstimate=7 setPassEstimate=4 trianglesEstimate=210463 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z08_door renderers=173 drawsEstimate=173 setPassEstimate=18 trianglesEstimate=2596643 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z09_across renderers=82 drawsEstimate=82 setPassEstimate=10 trianglesEstimate=2589689 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z09_door renderers=84 drawsEstimate=84 setPassEstimate=10 trianglesEstimate=2589697 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z10_across renderers=10 drawsEstimate=10 setPassEstimate=5 trianglesEstimate=672406 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z10_door renderers=85 drawsEstimate=85 setPassEstimate=10 trianglesEstimate=2597057 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z11_across renderers=45 drawsEstimate=45 setPassEstimate=6 trianglesEstimate=1308435 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z11_door renderers=127 drawsEstimate=127 setPassEstimate=13 trianglesEstimate=1354063 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z12_across renderers=74 drawsEstimate=74 setPassEstimate=10 trianglesEstimate=2302137 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+ShotStats Z12_door renderers=75 drawsEstimate=75 setPassEstimate=10 trianglesEstimate=2302381 memoryMB=584
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:RenderShot (Lumb.Rendering.Editor.Shot,string,UnityEngine.Transform,Lumb.Regions.ShadeAquifer.Area1.PlayerGlow) (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:56)
+Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool:Render () (at Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs:36)
+
+(Filename: Assets/Game/Regions/ShadeAquifer/Area1/Editor/Area1ShotTool.cs Line: 56)
+
+Batchmode quit successfully invoked - shutting down!
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '0d4a71897b2c592f33a4048435651b00') in 0.035 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=1337893cd5c44f25536a36e72de7f0bd StaticDependenciesID=11cabc76a98f04754e9aa9833b0085ce 
+Asset Pipeline Refresh (id=4125a549f7a3f3c40b94eaf0eaeaba39): Total: 0.114 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-confo-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-confo channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000005B58, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000002048, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000005B58, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000002048, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 4152
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

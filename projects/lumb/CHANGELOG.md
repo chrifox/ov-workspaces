@@ -1,0 +1,273 @@
+# Changelog
+
+## v0.4.0: Unity fellowship demo and showcase (2026-11-29)
+A polished 5-10 minute Area 1 demo, standalone build and 60-90 second showcase video for the Unity fellowship application due 2026-12-18.
+
+- T-364 Boss rework 5/8: Ground Pound and stalactites
+- T-365 Boss rework 6/8: roar and corrupted sparks
+- T-367 Boss rework 8/8: ground protrusions VFX
+- T-166 Tab target lock with flick swap and reticle
+- T-189 Monkey: choose or make the cave audio: ambience, fall, splash, swimming, spiders, smith boss music
+- T-193 Wire the chosen cave audio: ambience, fall, splash, swimming, spider and smith boss music
+- T-203 Replace geometry webs with alpha-card web sheets and add moss and rubble dressing
+- T-204 Measure and budget Area 1 rendering: LODs, culling, batching, frame cost
+- T-205 Deliver a sculpted cave rock kit or pick a free pack for Area 1
+- T-206 Integrate the delivered rock kit into the Area 1 generator and materials
+- T-207 Add a one-command Area 1 art build and importer config
+- T-209 Match Area 1 collision to the visual cave so players and mobs hit what they see
+- T-211 Decide and build the Area 1 climbables, ledges and blocked overlook from the map
+- T-212 Decide how M-004's authored-scene criterion applies to the code-built Area 1
+- T-213 Remove the stray grey shape in the Black Lake zone
+- T-214 Round the Area 1 ramps and doorways so they read as organic cave passages
+- T-215 Vary the Area 1 pillar thickness and shape so cover looks natural
+- T-229 Load Area 1 zones, links and features from scene.json instead of hardcoded Area1Map constants
+- T-249 Mobs alert and wake group mates in radius
+- T-253 Add Flee and Enrage enemy states: mob groups scatter on alpha death, creatures frenzy at low health
+- T-261 Graded alert channel: Hear event, Suspicious and Investigate, IsUnaware
+- T-262 Spider variants: seeded scale, age tint and moult
+- T-263 Spider roles and the Area 1 zone spawn table
+- T-264 Nest set dressing generator: husks, cocoons, egg sacs, shed skins, wrapped explorer
+- T-265 Web tripwires on nest curtains: shake, Hear, cut and persist
+- T-266 Condensation beads on silk catch the player glow
+- T-267 Roaming and guard behaviour for spiders: zone-bound roam, guard point and leash
+- T-268 Wrapped explorer prop and spiderling critters in the nest
+- T-269 Listening pauses and an outer-sense tell so spider senses are readable
+- T-271 Continue with cave gen realism Area1
+- T-299 Gate dev tools behind a development build
+- T-300 Frame pacing and one slice quality tier
+- T-301 Audio manager and missing sound hooks
+- T-302 Gate Cavern corrupted and restored states
+- T-303 Shaft light as a directional light with hole mask
+- T-309 Restoration tree nodes: hold time, HP threshold, boss window
+- T-312 Boss fight shaped by zone step and alignment
+- T-333 Cave cleanup 1/3: CorruptionSpot registry and per-spot corruption fade
+- T-338 Hit sparks on every hit, restoration burst on the large creature; parry flash reuses ParryFeedback
+- T-339 Title screen, short intro text and end card frame the Area 1 demo
+- T-340 Record the 60-90 second showcase video from the Area 1 standalone build
+- T-356 Cave cleanup 2/3: player light and restore clean spots, saved across load
+- T-357 Cave cleanup 3/3: smith sends player back to the cave and reacts when clean
+- T-360 Boss rework 1/8: slow walk, strip speed scaling
+- T-361 Boss rework 2/8: ground telegraph markers
+- T-362 Boss rework 3/8: player knockback and burn
+- T-363 Boss rework 4/8: Jumping Smash
+- T-366 Boss rework 7/8: corruption smoke VFX
+- T-368 Fix lock-on stuck and camera glitch when the target dies or restores too fast
+
+## v0.3.0: Internal demo and showcase (2026-11-28)
+A major-release playable demo for close friends: play Area 1 start to finish, fight with each weapon and shield, level up once to see the growth system, manage inventory, and send tester reports.
+
+- T-293 Clean menus
+- T-313 Save restoration state
+- T-328 Activity-driven prompts that vanish once done; stamina lesson without forced drain
+- T-332 bow control behaviour change
+- T-334 Lore items are picked up when found into inventory and glow gold instead of the normal loot glow
+- T-336 Chests glow while not empty; a chest exists per equipment slot (helmet, chest, legs, boots, hands)
+- T-337 Fix boss lock-on camera framing only his chest; QA scenarios must use the real boss model
+- T-051 Central structure
+- T-052 Pure-C# area restoration meter raised by restoring the area's large creature, drawn as HUD bar and world palette
+- T-053 Area unlock gate
+- T-054 Area 1 layout
+- T-055 Ordered teaching encounters: stamina, then parry, built from code
+- T-056 Save and load progress
+- T-057 Data-driven XP curve; kills grant XP; level-up gives 2 attribute and 1 skill point
+- T-058 Attributes and derived stats
+- T-059 Skill definitions with light/balance/shadow variants, path+weight prerequisites, JSON loader; demo catalog of a few skills
+- T-060 Skill tree UI
+- T-065 Character screen and save
+- T-066 Gear items and slot model; demo uses mainhand and offhand, equipping feeds stat modifiers
+- T-068 Inventory and equip UI
+- T-070 Demo starter loadout: one of each weapon type and a shield, code-defined, given at start, with tests
+- T-073 Tester feedback capture
+- T-140 Placeholder large creature in Area 1 restored by an in-fight mechanic, no cutscene
+- T-141 Area 1 boss: the large creature is weakened in stages and its balance restored, finale ends the fight
+- T-151 Fix CombatAnimations import warnings listed in Animation Import Settings > Import Messages
+- T-152 Move Area 1 Restoration bar clear of player bars (grey bar from FB-018)
+- T-153 Full-width XP bar fixed at top of screen; player bars sit below it
+- T-154 Placeholder XP values per mob type and XP granted on kill
+- T-155 Area 1 mob areas in order: foxes, spiders, skeletons, then boss arena
+- T-156 Gear chest before first mob area: opens on interact, auto-equips sword and shield
+- T-157 On-screen prompts for new behaviours: chest, level-up menus, boss recovery
+- T-158 F1 help lists every control including menus and debug keys
+- T-159 Demo fixes: Area 1 mobs, boss, menus, controls, tuning
+- T-160 Add the Lumb.QaScenarios assembly and the first QA scenario, sandbox-spawn
+- T-161 Add death-and-revive and enemy-hit QA scenarios with a fresh sandbox before each scenario
+- T-162 Boss camera pulls back and raises near large enemies
+- T-163 Wire the provided parry feedback art: telegraph cue, parry window and result feedback
+- T-164 Mob perception: field of vision, range and stealth modifiers
+- T-165 Mob aggro state
+- T-172 Attribute points update real player stats
+- T-173 Ember Touch skill: real description and heal for mana
+- T-174 Parry input: buffer RMB and stop panic-click whiff chains
+- T-175 Wire the provided enemy attack models and animations so wind-up is readable
+- T-176 Enemy attacks can miss based on dodge chance and enemy accuracy, with a MISS popup
+- T-178 Monkey: Area 1 map layout and concept art for the underground cave
+- T-179 Monkey: find a large well asset for the opening scene
+- T-180 Area 1 is an underground cave: very dark with a faint player glow
+- T-181 Opening: player is pushed down a well, falls and lands undamaged in an underground lake
+- T-182 Lake swimming and shore climb-out
+- T-183 Lootable corpse with sword and shield replaces the gear chest
+- T-184 Tunnel from the shore to the spider cavern
+- T-185 Spider infested cavern encounter
+- T-186 Smith NPC boss: fight and restore, replacing the large creature
+- T-187 Exit: climb out of the cave to the surface after the smith
+- T-188 Monkey: choose cave look: ambient colour, player glow colour and strength, rock and water materials
+- T-190 Monkey: provide the lootable corpse model
+- T-191 Monkey: design and provide the smith NPC boss: model, rig, animations, name and look
+- T-192 Monkey: direct the opening scene: who pushes, the shove animation and any title or splash text
+- T-194 Monkey: provide parry feedback art: telegraph cue and parry result effects and sounds
+- T-195 Monkey: provide enemy models and attack animations with a clear wind-up pose then strike
+- T-196 Greatblade and Dagger are equippable gear and usable in combat
+- T-197 Art: Bow and Staff models with hand sockets and pickup versions
+- T-198 Bow and Staff are equippable gear and usable in combat
+- T-216 Show the well model in the opening push scene
+- T-217 Keep the player grounded when leaving water
+- T-218 Screen crosshair becomes a 4px dot hidden while locked on
+- T-219 Make the combat target reticle brighter
+- T-220 Attack or block while sheathed unsheathes and acts
+- T-221 Boss wields the Double Hammer
+- T-222 Boss phase 2 below 60 percent HP
+- T-225 Play Freefall while the player falls in the opening
+- T-226 Auto lock-on and auto-target behaviour
+- T-227 Write game progress to the save file on level-up and smith outcome
+- T-228 Enable Continue on the main menu and restore saved progress from the save file
+- T-230 unity-tools scene_mesh: pillar diameters, link arches, Col_ proxies, alpha webs, kit LODs
+- T-231 Calm the dancing and flickering lights on the Black Lake water surface
+- T-232 Make lighting consistent across the lower-level cave zones
+- T-233 Round the square-looking slopes and tunnels in Area 1
+- T-235 Skills screen says Mend is already assigned to 1 before it is unlocked or assigned
+- T-236 Fix spiders disappearing or floating when they traverse slopes
+- T-239 Attack token pool caps simultaneous attackers at 2; the rest circle or hold guard
+- T-244 Scale spiders to 2.5x their current size so they read as threats, not something to step on
+- T-245 Swap telegraph, parry and block spheres for enemy body glow, readable in dark caves
+- T-247 Teach stamina then parry with ordered on-screen prompts, parry only after stamina lesson
+- T-248 Area 1 Balanced lighting state for the QA world shots
+- T-250 ZoneLights table gives all 12 zones tight coloured lights; 4-light floor test; zone shots
+- T-255 Decide ambient limit: criterion says 0.03, code and tests use 0.63/0.7
+- T-257 tutorial text
+- T-258 lock player in boss fight
+- T-259 source audio
+- T-260 Split EnemyController so alert, token and flee work do not collide
+- T-272 teleport for dev/debugging
+- T-274 Standalone build with a bootstrap scene
+- T-275 Rewrite Wanderer and shrine lore for the dark zone
+- T-276 Decide alignment numbers, rewards and kill vs restore feedback
+- T-277 Restoration core action and restore-or-kill prompt
+- T-278 Alignment value, save field and outcome shifts
+- T-280 SliceConfig asset and Slice scene
+- T-281 Rename OvergrownHollow to Shade Aquifer and retheme dark
+- T-282 Design the branching skill tree for one path
+- T-283 Design the smith boss: phases, mechanics and dialogue
+- T-284 Smith boss: restore-only, phases, dialogue and arena lock
+- T-285 Design and source the camp: layout and kit assets
+- T-286 Place chests, collectibles and lore in empty chambers
+- T-287 Collectible and lore system with hidden chests
+- T-288 Decide climb and crawl locations and rules
+- T-289 Climb and crawl traversal
+- T-290 Rebuild the skill tree as a branching tree
+- T-291 Exit walk and camp beat
+- T-292 UI foundation and HUD off IMGUI
+- T-296 Visible attunement on the player and the zone
+- T-297 Design attunement and zone-state visuals
+- T-298 Decide the menu and HUD visual direction
+- T-306 Zone balance steps with equal kill and restore shifts
+- T-307 Zone steps cut respawns and aggro
+- T-308 Restoration essence currency
+- T-310 Spider collectible after 7 restores
+- T-311 Boss restore windows: 3 phases, no kill
+- T-315 Verify and close the restoration code in Unity
+- T-316 Fix restore feedback from T-315 playtest
+- T-318 Rethink the orange forge light in the Gate Cavern boss arena
+- T-321 Author distinct restore vs kill audio and reaction (T-278 follow-up)
+- T-323 Climb/crawl clips, controller params, Area 1 placement
+- T-326 Run bootstrap scene creation and Windows build, then launch exe
+
+## v0.2.0: Testable demo: movement and combat (2026-11-22)
+A playable demo where a tester moves and fights enemies of each affinity and can judge how movement, parry and combat feel.
+
+- T-031 Remove the shadow command system
+- T-032 Remove Brand abilities and Attunement
+- T-033 Stamina
+- T-034 Hit detection and damage
+- T-035 Block
+- T-036 Parry and riposte
+- T-037 Enemy attack telegraphs
+- T-038 Enemy AI basics
+- T-039 Affinity damage table
+- T-040 Cure and kill resolution
+- T-041 Provide player model
+- T-042 Provide locomotion animations
+- T-043 Provide combat animations
+- T-044 Animation wiring
+- T-045 Provide weapon and shield models
+- T-046 Provide enemy animations
+- T-047 Movement tuning pass
+- T-048 Test arena
+- T-049 Weapon data
+- T-050 Demo creatures
+- T-074 Player visual setup builder
+- T-075 Generate player assets in Unity
+- T-085 Roll animation plays fully and correctly; crouch cancels on jump
+- T-086 Combat test wiring: player attack, block and parry work against demo enemies in sandbox
+- T-087 Interact key (E) picks up sword and shield from a sandbox table
+- T-088 HUD shows health, mana and stamina bars for the player
+- T-089 Sandbox buttons: reset enemies and toggle enemies active/inactive
+- T-090 Death locks player control, enemies go idle; reset fully restores player
+- T-091 Sandbox help in solid window toggled by F1; reset key is plain F5
+- T-092 Fix attack and block animations driving leg instead of arm/weapon
+- T-093 Roll animation plays in full and reads as a roll, not a dive
+- T-094 Sword and shield appear on player model when picked up/equipped
+- T-095 Centre crosshair ring; items targeted and pickable only when ring is over them
+- T-097 Sandbox: F2 toggles enemy AI, F5 only reset, remove on-screen reset/enemies buttons
+- T-098 Controls window: heading, player controls first then debug, RMB block without description
+- T-099 Player bars positioned top left with a gap below the help hint area
+- T-100 Floating health bars above creatures; killed creatures go idle
+- T-101 Use supplied Sword.fbx and Shield.fbx on player and pickups with correct socket placement
+- T-103 Player bars anchored top of screen; creature health bars always face the camera
+- T-104 Enemy AI starts off in sandbox; F2 still toggles it
+- T-105 Esc pauses the game: Paused window with Resume button
+- T-106 Sword and shield pickups are opaque in world and can be picked up with E
+- T-107 Crouch stays active through roll; LMB attack or RMB block cancels crouch
+- T-108 Player hits deal damage to creatures; fix hitbox/collision so swings connect
+- T-109 Investigate attack/block animations lifting the left leg; fix retarget or mask in the clips
+- T-110 Player bars left aligned on screen, top left
+- T-111 Creature health bars face the actual gameplay camera
+- T-112 Esc pause shows dim overlay behind Paused window and freezes all game input, camera and time
+- T-113 Fix hits on creatures not reducing health; floating health bars update
+- T-114 Death shows YOU DIED overlay with centred Revive button that does the F5 reset
+- T-115 Controls help uses 'input | action' format and 'Mouse | control camera'
+- T-116 Fix odd falling-like player animation on initial load and after Resume
+- T-117 Sprint drains stamina; empty stamina reverts sprint to walking
+- T-118 X sheathes/unsheathes equipped sword and shield by hiding/showing them
+- T-119 In-combat/out-of-combat state; health slowly regenerates out of combat
+- T-120 Player collides with enemies, creatures and NPCs
+- T-121 Camera can look straight up, moving close to player to stay above ground
+- T-122 Lock cursor on start; Esc releases it, click re-locks
+- T-123 Player and enemies block each other as solid bodies
+- T-124 Fix X sheathe: weapon and shield in hand sockets actually hide/show
+- T-125 Fix attacks (sword and fists) dealing no damage to monsters
+- T-126 Pure target selector: toggle, nearest in front, clear on death/range
+- T-127 YOU DIED stays red on hover; Resume and Revive buttons share one style
+- T-128 Implement Hybrid Target Lock-On System
+- T-129 Attacking while locked on turns player to face target first
+- T-130 Investigate why attacks/hits still do not damage monsters (do first)
+- T-131 Locked-on player keeps facing target while moving
+- T-132 Resume button matches Revive style, not faded by overlay
+- T-133 Target choice uses crosshair when several targets nearby
+- T-134 Monsters avoid or climb over world obstacles
+- T-135 Player cannot push monsters; monsters push the player
+- T-136 Dead player: camera locked, A/D turn, vertical angle fixed
+- T-137 Throwaway monkey ticket
+- T-138 Monsters cannot damage each other; only the player takes creature hits
+- T-139 Roll grants i-frames and is slower; jump back travels a shorter, realistic distance
+
+## v0.1.0: Early prototype (2026-11-20)
+Reach a playable demo with barebones behaviour and minimal assets.
+
+- T-021 Build simple humanoid body model for the player from code primitives
+- T-023 Design starting abilities and actions for the character
+- T-024 Design revised control scheme (keyboard and mouse)
+- T-025 Add simple scene shapes (cubes, pillars, ramps, steps) for judging movement
+- T-028 Hold-to-sprint on Shift, persisting until released
+- T-029 Fix crouch: crouch mode lowers capsule and slows movement
+- T-030 Rebind dodge/roll and make it visible
+

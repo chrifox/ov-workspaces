@@ -1,0 +1,45 @@
+{
+  "skills": [
+    {"id": "steady_hands", "name": "Steady Hands", "branch": "restoration", "type": "minor", "cost": 30, "currency": "essence", "requires": [], "spoke": "ring", "description": "Restoring takes less time. Hold time is 0.30 s.", "demo": "yes"},
+    {"id": "gentle_eye", "name": "Gentle Eye", "branch": "restoration", "type": "minor", "cost": 40, "currency": "essence", "requires": [], "spoke": "ring", "description": "Creatures can be restored sooner. The restore prompt appears below 30% health.", "demo": "yes"},
+    {"id": "patient_mender", "name": "Patient Mender", "branch": "restoration", "type": "major", "cost": 50, "currency": "essence", "requires": [], "spoke": "ring", "description": "Bosses give you longer to restore. Boss restore windows last 1 s longer.", "demo": "yes"},
+
+    {"id": "origin", "name": "Origin", "branch": "core", "type": "core", "cost": 0, "currency": "points", "requires": [], "description": "Free. Unlocked from the start and never bought. Every path begins here.", "demo": "yes"},
+
+    {"id": "melee_training", "name": "Melee Training", "branch": "melee", "type": "minor", "cost": 1, "currency": "points", "requires": ["origin"], "spoke": 0, "description": "+5% melee damage.", "demo": "yes"},
+    {"id": "honed_edge", "name": "Honed Edge", "branch": "melee", "type": "minor", "cost": 1, "currency": "points", "requires": ["melee_training"], "description": "+5% melee damage.", "demo": "yes"},
+    {"id": "answering_blow", "name": "Answering Blow", "branch": "melee", "type": "major", "cost": 2, "currency": "points", "requires": ["honed_edge"], "description": "Your riposte window lasts longer. Light: +0.7 s window. Shadow: +25% riposte damage.", "demo": "yes"},
+    {"id": "riposte", "name": "Riposte", "branch": "melee", "type": "minor", "cost": 1, "currency": "points", "requires": ["answering_blow"], "description": "+15% riposte damage.", "demo": "yes"},
+    {"id": "cleaving_arc", "name": "Cleaving Arc", "branch": "melee", "type": "major", "cost": 2, "currency": "points", "requires": ["honed_edge"], "description": "Heavy attack becomes a wide sweep. Light: everything the sweep hits is staggered. Shadow: the sweep deals +25% damage.", "demo": "later"},
+    {"id": "heavy_hand", "name": "Heavy Hand", "branch": "melee", "type": "minor", "cost": 1, "currency": "points", "requires": ["cleaving_arc"], "description": "+10% heavy attack damage.", "demo": "later"},
+    {"id": "final_measure", "name": "Final Measure", "branch": "melee", "type": "major", "cost": 3, "currency": "points", "requires": ["cleaving_arc"], "description": "A heavy attack on a foe below 20% health finishes it in one blow. Light: the foe is restored instantly with no hold. Shadow: the foe dies and you heal 10% of max health.", "demo": "later"},
+
+    {"id": "guard_training", "name": "Guard Training", "branch": "defense", "type": "minor", "cost": 1, "currency": "points", "requires": ["origin"], "spoke": 2, "description": "Blocked hits deal 5% less damage.", "demo": "yes"},
+    {"id": "keen_guard", "name": "Keen Guard", "branch": "defense", "type": "minor", "cost": 1, "currency": "points", "requires": ["guard_training"], "description": "Parry window +0.03 s.", "demo": "yes"},
+    {"id": "thick_skin", "name": "Thick Skin", "branch": "defense", "type": "minor", "cost": 1, "currency": "points", "requires": ["keen_guard"], "description": "Take 3% less damage from all sources.", "demo": "yes"},
+    {"id": "bulwark", "name": "Bulwark", "branch": "defense", "type": "major", "cost": 2, "currency": "points", "requires": ["thick_skin"], "description": "A perfect block staggers the attacker. Light: the stagger lasts longer. Shadow: reflects 20% of the blocked damage.", "demo": "yes"},
+    {"id": "steady_nerve", "name": "Steady Nerve", "branch": "defense", "type": "minor", "cost": 1, "currency": "points", "requires": ["bulwark"], "description": "Parry window +0.03 s.", "demo": "yes"},
+    {"id": "reprisal", "name": "Reprisal", "branch": "defense", "type": "minor", "cost": 1, "currency": "points", "requires": ["bulwark"], "description": "Blocked hits deal 10% of their damage back.", "demo": "yes"},
+    {"id": "last_stand", "name": "Last Stand", "branch": "defense", "type": "major", "cost": 3, "currency": "points", "requires": ["reprisal"], "description": "A hit that would kill you leaves 1 health instead, once per rest. Light: regain health for 3 s. Shadow: +20% damage for 5 s.", "demo": "later"},
+    {"id": "mend", "name": "Mend", "branch": "defense", "type": "major", "cost": 2, "currency": "points", "requires": ["thick_skin"], "description": "Heals you for 40 mana. Light: heals 20% of max health at once. Shadow: for 6 s you heal 25% of the damage you deal.", "demo": "yes"},
+    {"id": "potent_mend", "name": "Potent Mend", "branch": "defense", "type": "minor", "cost": 1, "currency": "points", "requires": ["mend"], "description": "Mend is 5% stronger.", "demo": "yes"},
+    {"id": "thrifty_mend", "name": "Thrifty Mend", "branch": "defense", "type": "minor", "cost": 1, "currency": "points", "requires": ["potent_mend"], "description": "Mend costs 10 less mana.", "demo": "yes"},
+
+    {"id": "fleet_foot", "name": "Fleet Foot", "branch": "utility", "type": "minor", "cost": 1, "currency": "points", "requires": ["origin"], "spoke": 3, "description": "Sprint speed +10%.", "demo": "yes"},
+    {"id": "spring", "name": "Spring", "branch": "utility", "type": "minor", "cost": 1, "currency": "points", "requires": ["fleet_foot"], "description": "Jump height +15%.", "demo": "yes"},
+    {"id": "quick_step", "name": "Quick Step", "branch": "utility", "type": "major", "cost": 2, "currency": "points", "requires": ["spring"], "description": "Light: dodge grants 0.2 s extra invulnerability. Shadow: dodge cooldown is 30% shorter.", "demo": "yes"},
+    {"id": "second_wind", "name": "Second Wind", "branch": "utility", "type": "major", "cost": 2, "currency": "points", "requires": ["spring"], "description": "Once per rest, running out of stamina refills some. Light: refills 50%. Shadow: refills 30% and +15% damage for 5 s.", "demo": "yes"},
+    {"id": "deep_breath", "name": "Deep Breath", "branch": "utility", "type": "minor", "cost": 1, "currency": "points", "requires": ["quick_step"], "description": "+10% max stamina.", "demo": "yes"},
+    {"id": "wellspring", "name": "Wellspring", "branch": "utility", "type": "minor", "cost": 1, "currency": "points", "requires": ["second_wind"], "description": "+10% max mana.", "demo": "yes"},
+
+    {"id": "ranged_training", "name": "Ranged Training", "branch": "ranged", "type": "minor", "cost": 1, "currency": "points", "requires": ["origin"], "spoke": 1, "description": "+5% ranged damage.", "demo": "tbd"},
+    {"id": "steady_aim", "name": "Steady Aim", "branch": "ranged", "type": "minor", "cost": 1, "currency": "points", "requires": ["ranged_training"], "description": "+5% ranged damage.", "demo": "tbd"},
+    {"id": "ranged_major_a", "name": "Ranged Major A", "branch": "ranged", "type": "major", "cost": 2, "currency": "points", "requires": ["steady_aim"], "description": "TBD. Light: TBD. Shadow: TBD.", "demo": "tbd"},
+    {"id": "ranged_major_b", "name": "Ranged Major B", "branch": "ranged", "type": "major", "cost": 2, "currency": "points", "requires": ["steady_aim"], "description": "TBD. Light: TBD. Shadow: TBD.", "demo": "tbd"},
+
+    {"id": "magic_training", "name": "Magic Training", "branch": "magic", "type": "minor", "cost": 1, "currency": "points", "requires": ["origin"], "spoke": 4, "description": "+5% magic damage.", "demo": "tbd"},
+    {"id": "attuned_mind", "name": "Attuned Mind", "branch": "magic", "type": "minor", "cost": 1, "currency": "points", "requires": ["magic_training"], "description": "+5% magic damage.", "demo": "tbd"},
+    {"id": "magic_major_a", "name": "Magic Major A", "branch": "magic", "type": "major", "cost": 2, "currency": "points", "requires": ["attuned_mind"], "description": "TBD. Light: TBD. Shadow: TBD.", "demo": "tbd"},
+    {"id": "magic_major_b", "name": "Magic Major B", "branch": "magic", "type": "major", "cost": 2, "currency": "points", "requires": ["attuned_mind"], "description": "TBD. Light: TBD. Shadow: TBD.", "demo": "tbd"}
+  ]
+}

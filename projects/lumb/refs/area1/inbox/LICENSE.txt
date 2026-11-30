@@ -1,0 +1,4 @@
+Source: generated in-house with tools/lumb-art (kit.py, kit_cave.py, build_kit.py, texgen_paint.py) in the ov workspace.
+Licence: original work of the project owner; no third-party assets or scans are included.
+Attribution: none required.
+Status: first-pass stylised kit; replace any piece or texture set with a purchased or free pack by keeping the same file names.

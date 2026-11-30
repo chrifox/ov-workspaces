@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Failed(Child)" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-28 12:41:31Z" end-time="2026-11-28 12:41:33Z" duration="1.7792106">
+  <test-suite type="TestSuite" id="1000" name="T-002" fullname="T-002" runstate="Runnable" testcasecount="654" result="Failed" site="Child" start-time="2026-11-28 12:41:31Z" end-time="2026-11-28 12:41:33Z" duration="1.779211" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1696" name="Lumb.Regions.ShadeAquifer.Area1.Tests.dll" fullname="C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-214/Library/ScriptAssemblies/Lumb.Regions.ShadeAquifer.Area1.Tests.dll" runstate="Runnable" testcasecount="76" result="Failed" site="Child" start-time="2026-11-28 12:41:31Z" end-time="2026-11-28 12:41:33Z" duration="1.750223" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="30220" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1697" name="Lumb" fullname="Lumb" runstate="Runnable" testcasecount="76" result="Failed" site="Child" start-time="2026-11-28 12:41:31Z" end-time="2026-11-28 12:41:33Z" duration="1.749544" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1698" name="Regions" fullname="Lumb.Regions" runstate="Runnable" testcasecount="76" result="Failed" site="Child" start-time="2026-11-28 12:41:31Z" end-time="2026-11-28 12:41:33Z" duration="1.749141" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1699" name="ShadeAquifer" fullname="Lumb.Regions.ShadeAquifer" runstate="Runnable" testcasecount="76" result="Failed" site="Child" start-time="2026-11-28 12:41:31Z" end-time="2026-11-28 12:41:33Z" duration="1.748783" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestSuite" id="1700" name="Area1" fullname="Lumb.Regions.ShadeAquifer.Area1" runstate="Runnable" testcasecount="76" result="Failed" site="Child" start-time="2026-11-28 12:41:31Z" end-time="2026-11-28 12:41:33Z" duration="1.747870" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-suite type="TestSuite" id="1701" name="Tests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests" runstate="Runnable" testcasecount="76" result="Failed" site="Child" start-time="2026-11-28 12:41:31Z" end-time="2026-11-28 12:41:33Z" duration="1.746627" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <failure>
+                  <message><![CDATA[One or more child tests had errors]]></message>
+                </failure>
+                <test-suite type="TestFixture" id="1610" name="Area1SkinTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" testcasecount="10" result="Failed" site="Child" start-time="2026-11-28 12:41:31Z" end-time="2026-11-28 12:41:33Z" duration="1.736440" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <failure>
+                    <message><![CDATA[One or more child tests had errors]]></message>
+                  </failure>
+                  <test-case id="1617" name="CapsuleWalksEveryLinkAndZoneFloorOnTheProxies" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.CapsuleWalksEveryLinkAndZoneFloorOnTheProxies" methodname="CapsuleWalksEveryLinkAndZoneFloorOnTheProxies" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1007243265" result="Failed" start-time="2026-11-28 12:41:31Z" end-time="2026-11-28 12:41:33Z" duration="1.715077" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[  link floor 4 hit nothing
+  Expected: True
+  But was:  False
+]]></message>
+                      <stack-trace><![CDATA[at Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.CapsuleWalksEveryLinkAndZoneFloorOnTheProxies () [0x00292] in C:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-214\Assets\Game\Regions\ShadeAquifer\Area1\Tests\Area1SkinTests.cs:132
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[DIAG4 b=(85.44, 2.85, 264.68) Col_Link_4@0.1138314 n=(0.41, 0.90, -0.16); 
+ s=0.5 q=(83.95, 1.50, 268.05) Col_Link_4@1.005367
+ s=0.55 q=(84.12, 1.65, 267.68) Col_Link_4@0.9994255
+ s=0.6 q=(84.28, 1.80, 267.30) Col_Link_4@1.001131
+ s=0.65 q=(84.45, 1.95, 266.93) Col_Link_4@1.002834
+ s=0.7 q=(84.61, 2.10, 266.55) Col_Link_4@0.9773205
+ s=0.7500001 q=(84.78, 2.25, 266.18) Col_Link_4@0.9358795
+ s=0.8000001 q=(84.94, 2.40, 265.80) Col_Link_4@0.9763291
+ s=0.8500001 q=(85.11, 2.55, 265.43) Col_Link_4@0.9900881
+ s=0.9000001 q=(85.27, 2.70, 265.05) Col_Link_4@0.9887534
+ s=0.9500001 q=(85.44, 2.85, 264.68)
+Saving results to: C:/Users/confo/AppData/LocalLow/DefaultCompany/T-002\TestResults.xml
+]]></output>
+                  </test-case>
+                </test-suite>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

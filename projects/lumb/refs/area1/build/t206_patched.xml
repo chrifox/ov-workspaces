@@ -1,0 +1,1235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="87" result="Failed(Child)" total="87" passed="64" failed="23" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:44Z" duration="5.07264">
+  <test-suite type="TestSuite" id="1000" name="T-002" fullname="T-002" runstate="Runnable" testcasecount="635" result="Failed" site="Child" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:44Z" duration="5.072640" total="87" passed="64" failed="23" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1583" name="Lumb.Regions.Gate.Tests.dll" fullname="C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-206/Library/ScriptAssemblies/Lumb.Regions.Gate.Tests.dll" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.058061" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="15288" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1584" name="Lumb" fullname="Lumb" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.057560" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1585" name="Regions" fullname="Lumb.Regions" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.057393" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1586" name="Gate" fullname="Lumb.Regions.Gate" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.054104" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestSuite" id="1587" name="Tests" fullname="Lumb.Regions.Gate.Tests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.053685" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="TestFixture" id="1575" name="AreaGateTests" fullname="Lumb.Regions.Gate.Tests.AreaGateTests" classname="Lumb.Regions.Gate.Tests.AreaGateTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.052227" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1576" name="ClosedUntilRestored" fullname="Lumb.Regions.Gate.Tests.AreaGateTests.ClosedUntilRestored" methodname="ClosedUntilRestored" classname="Lumb.Regions.Gate.Tests.AreaGateTests" runstate="Runnable" seed="157550896" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.023124" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1582" name="MonoBehaviourOpenDisablesColliderAndRaisesEvent" fullname="Lumb.Regions.Gate.Tests.AreaGateTests.MonoBehaviourOpenDisablesColliderAndRaisesEvent" methodname="MonoBehaviourOpenDisablesColliderAndRaisesEvent" classname="Lumb.Regions.Gate.Tests.AreaGateTests" runstate="Runnable" seed="1942898045" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.009207" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1578" name="OpenedFiresOnceAndStaysOpen" fullname="Lumb.Regions.Gate.Tests.AreaGateTests.OpenedFiresOnceAndStaysOpen" methodname="OpenedFiresOnceAndStaysOpen" classname="Lumb.Regions.Gate.Tests.AreaGateTests" runstate="Runnable" seed="1915799275" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.000472" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1577" name="OpensOnRestoration" fullname="Lumb.Regions.Gate.Tests.AreaGateTests.OpensOnRestoration" methodname="OpensOnRestoration" classname="Lumb.Regions.Gate.Tests.AreaGateTests" runstate="Runnable" seed="1561108382" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.000188" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1579" name="PermanentlyLockedRouteKeepsGateClosed" fullname="Lumb.Regions.Gate.Tests.AreaGateTests.PermanentlyLockedRouteKeepsGateClosed" methodname="PermanentlyLockedRouteKeepsGateClosed" classname="Lumb.Regions.Gate.Tests.AreaGateTests" runstate="Runnable" seed="2086577489" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.000170" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1581" name="SavedClosedStateIsRecomputedFromConditions" fullname="Lumb.Regions.Gate.Tests.AreaGateTests.SavedClosedStateIsRecomputedFromConditions" methodname="SavedClosedStateIsRecomputedFromConditions" classname="Lumb.Regions.Gate.Tests.AreaGateTests" runstate="Runnable" seed="1594305556" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.000167" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1580" name="SavedOpenStateIsRestoredWithoutEvent" fullname="Lumb.Regions.Gate.Tests.AreaGateTests.SavedOpenStateIsRestoredWithoutEvent" methodname="SavedOpenStateIsRestoredWithoutEvent" classname="Lumb.Regions.Gate.Tests.AreaGateTests" runstate="Runnable" seed="244853131" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.000218" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1594" name="Lumb.Regions.Palette.Tests.dll" fullname="C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-206/Library/ScriptAssemblies/Lumb.Regions.Palette.Tests.dll" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.022059" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="15288" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1595" name="Lumb" fullname="Lumb" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.011867" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1596" name="Regions" fullname="Lumb.Regions" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.011556" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1597" name="Palette" fullname="Lumb.Regions.Palette" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.011380" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestSuite" id="1598" name="Tests" fullname="Lumb.Regions.Palette.Tests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.011158" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="TestFixture" id="1588" name="ShadeAquiferPaletteTests" fullname="Lumb.Regions.Palette.Tests.ShadeAquiferPaletteTests" classname="Lumb.Regions.Palette.Tests.ShadeAquiferPaletteTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.010862" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1592" name="InterpolationIsMonotonic" fullname="Lumb.Regions.Palette.Tests.ShadeAquiferPaletteTests.InterpolationIsMonotonic" methodname="InterpolationIsMonotonic" classname="Lumb.Regions.Palette.Tests.ShadeAquiferPaletteTests" runstate="Runnable" seed="1877332672" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.005498" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1593" name="MidpointIsBetweenEndpoints" fullname="Lumb.Regions.Palette.Tests.ShadeAquiferPaletteTests.MidpointIsBetweenEndpoints" methodname="MidpointIsBetweenEndpoints" classname="Lumb.Regions.Palette.Tests.ShadeAquiferPaletteTests" runstate="Runnable" seed="1419309350" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.000595" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1590" name="OneIsBalanced" fullname="Lumb.Regions.Palette.Tests.ShadeAquiferPaletteTests.OneIsBalanced" methodname="OneIsBalanced" classname="Lumb.Regions.Palette.Tests.ShadeAquiferPaletteTests" runstate="Runnable" seed="695213241" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.001991" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1591" name="OutOfRangeIsClamped" fullname="Lumb.Regions.Palette.Tests.ShadeAquiferPaletteTests.OutOfRangeIsClamped" methodname="OutOfRangeIsClamped" classname="Lumb.Regions.Palette.Tests.ShadeAquiferPaletteTests" runstate="Runnable" seed="1689960459" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.000840" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1589" name="ZeroIsDark" fullname="Lumb.Regions.Palette.Tests.ShadeAquiferPaletteTests.ZeroIsDark" methodname="ZeroIsDark" classname="Lumb.Regions.Palette.Tests.ShadeAquiferPaletteTests" runstate="Runnable" seed="2031195615" result="Passed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:39Z" duration="0.000291" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1674" name="Lumb.Regions.ShadeAquifer.Area1.Tests.dll" fullname="C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-206/Library/ScriptAssemblies/Lumb.Regions.ShadeAquifer.Area1.Tests.dll" runstate="Runnable" testcasecount="66" result="Failed" site="Child" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:44Z" duration="4.961911" total="66" passed="43" failed="23" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="15288" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1675" name="Lumb" fullname="Lumb" runstate="Runnable" testcasecount="66" result="Failed" site="Child" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:44Z" duration="4.961556" total="66" passed="43" failed="23" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1676" name="Regions" fullname="Lumb.Regions" runstate="Runnable" testcasecount="66" result="Failed" site="Child" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:44Z" duration="4.961333" total="66" passed="43" failed="23" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1677" name="ShadeAquifer" fullname="Lumb.Regions.ShadeAquifer" runstate="Runnable" testcasecount="66" result="Failed" site="Child" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:44Z" duration="4.961128" total="66" passed="43" failed="23" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestSuite" id="1678" name="Area1" fullname="Lumb.Regions.ShadeAquifer.Area1" runstate="Runnable" testcasecount="66" result="Failed" site="Child" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:44Z" duration="4.960931" total="66" passed="43" failed="23" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-suite type="TestSuite" id="1679" name="Tests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests" runstate="Runnable" testcasecount="66" result="Failed" site="Child" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:44Z" duration="4.960589" total="66" passed="43" failed="23" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <failure>
+                  <message><![CDATA[One or more child tests had errors]]></message>
+                </failure>
+                <test-suite type="TestFixture" id="1599" name="Area1SkinTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" testcasecount="9" result="Failed" site="Child" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:41Z" duration="2.506416" total="9" passed="0" failed="9" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <failure>
+                    <message><![CDATA[One or more child tests had errors]]></message>
+                  </failure>
+                  <test-case id="1606" name="CapsuleWalksEveryLinkAndZoneFloorOnTheProxies" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.CapsuleWalksEveryLinkAndZoneFloorOnTheProxies" methodname="CapsuleWalksEveryLinkAndZoneFloorOnTheProxies" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="678273686" result="Failed" start-time="2026-11-28 10:39:39Z" end-time="2026-11-28 10:39:40Z" duration="1.519915" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1600" name="EveryZoneFloorSitsOnItsZoneFootprint" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.EveryZoneFloorSitsOnItsZoneFootprint" methodname="EveryZoneFloorSitsOnItsZoneFootprint" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1210695621" result="Failed" start-time="2026-11-28 10:39:40Z" end-time="2026-11-28 10:39:40Z" duration="0.130731" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1603" name="GreyboxLosesRenderersAndLosesCollidersOnlyWhereAProxyExists" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.GreyboxLosesRenderersAndLosesCollidersOnlyWhereAProxyExists" methodname="GreyboxLosesRenderersAndLosesCollidersOnlyWhereAProxyExists" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1173370374" result="Failed" start-time="2026-11-28 10:39:40Z" end-time="2026-11-28 10:39:40Z" duration="0.110245" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1601" name="KitPiecesAreInstancedNotDuplicated" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.KitPiecesAreInstancedNotDuplicated" methodname="KitPiecesAreInstancedNotDuplicated" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1922377436" result="Failed" start-time="2026-11-28 10:39:40Z" end-time="2026-11-28 10:39:41Z" duration="0.125433" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1605" name="MissingProxyKeepsGreyboxAndWarns" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.MissingProxyKeepsGreyboxAndWarns" methodname="MissingProxyKeepsGreyboxAndWarns" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1757114851" result="Failed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.145220" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1604" name="ProxiesHaveMeshCollidersAndNoRenderers" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.ProxiesHaveMeshCollidersAndNoRenderers" methodname="ProxiesHaveMeshCollidersAndNoRenderers" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="648141428" result="Failed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.104149" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1602" name="SkinUsesTheCaveMaterialsAndTheLakeIsWater" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.SkinUsesTheCaveMaterialsAndTheLakeIsWater" methodname="SkinUsesTheCaveMaterialsAndTheLakeIsWater" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="2077068198" result="Failed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.128673" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1608" name="SlabGetsABoxAndSmallRocksAndWebsGetNone" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.SlabGetsABoxAndSmallRocksAndWebsGetNone" methodname="SlabGetsABoxAndSmallRocksAndWebsGetNone" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="324601101" result="Failed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.107089" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1607" name="SphereCastAgainstAProxyWallHits" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests.SphereCastAgainstAProxyWallHits" methodname="SphereCastAgainstAProxyWallHits" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests" runstate="Runnable" seed="1461703749" result="Failed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.122661" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1SkinTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1SkinTests.cs:19)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1609" name="Area1Tests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" testcasecount="27" result="Failed" site="Child" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.295819" total="27" passed="24" failed="3" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <failure>
+                    <message><![CDATA[One or more child tests had errors]]></message>
+                  </failure>
+                  <test-case id="1614" name="BossUsesSkeletonModelAsStandIn" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.BossUsesSkeletonModelAsStandIn" methodname="BossUsesSkeletonModelAsStandIn" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1281150257" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.001750" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1634" name="BuildParentsEverythingUnderArea1Root" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.BuildParentsEverythingUnderArea1Root" methodname="BuildParentsEverythingUnderArea1Root" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="403761973" result="Failed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.106438" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests:BuildParentsEverythingUnderArea1Root () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1Tests.cs:326)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.MethodWrapper:Invoke (object,object[])
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunNonAsyncTestMethod (NUnit.Framework.Internal.ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunTestMethod (NUnit.Framework.Internal.ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:Execute (NUnit.Framework.Internal.ITestExecutionContext)
+UnityEditor.TestTools.TestRunner.EditModeRunner:TestConsumer (UnityEditor.TestTools.TestRunner.TestRunnerStateSerializer) (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRunner/EditModeRunn
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1635" name="CaveLightingMakesAmbientNearBlack" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.CaveLightingMakesAmbientNearBlack" methodname="CaveLightingMakesAmbientNearBlack" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="503091989" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.002820" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1624" name="CorpseStartAndChestAreOnTheLakeShoreBeforeTheSpiders" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.CorpseStartAndChestAreOnTheLakeShoreBeforeTheSpiders" methodname="CorpseStartAndChestAreOnTheLakeShoreBeforeTheSpiders" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="644509948" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.001385" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1617" name="ElevationsAreTheLabelledHeightsScaled" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.ElevationsAreTheLabelledHeightsScaled" methodname="ElevationsAreTheLabelledHeightsScaled" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1054348867" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.000405" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1612" name="EveryMainAreaButTheBossRoomHasSpiders" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.EveryMainAreaButTheBossRoomHasSpiders" methodname="EveryMainAreaButTheBossRoomHasSpiders" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="719752682" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.001193" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1618" name="EveryRampIsStraightShortAndWalkable" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.EveryRampIsStraightShortAndWalkable" methodname="EveryRampIsStraightShortAndWalkable" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1954400641" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.001315" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1626" name="EveryZoneHasFloorCeilingAndWallsWithColliders" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.EveryZoneHasFloorCeilingAndWallsWithColliders" methodname="EveryZoneHasFloorCeilingAndWallsWithColliders" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1006571530" result="Failed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.059212" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests:EveryZoneHasFloorCeilingAndWallsWithColliders () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1Tests.cs:187)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.MethodWrapper:Invoke (object,object[])
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunNonAsyncTestMethod (NUnit.Framework.Internal.ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunTestMethod (NUnit.Framework.Internal.ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:Execute (NUnit.Framework.Internal.ITestExecutionContext)
+UnityEditor.TestTools.TestRunner.EditModeRunner:TestConsumer (UnityEditor.TestTools.TestRunner.TestRunnerStateSerializer) (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRunner/Edi
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1622" name="EveryZoneIsReachableFromTheLakeAndTheExitFromTheGateCavern" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.EveryZoneIsReachableFromTheLakeAndTheExitFromTheGateCavern" methodname="EveryZoneIsReachableFromTheLakeAndTheExitFromTheGateCavern" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="712101507" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.000974" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1620" name="LinkEndsLieOnTheEdgesOfTheirZones" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.LinkEndsLieOnTheEdgesOfTheirZones" methodname="LinkEndsLieOnTheEdgesOfTheirZones" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1723658795" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.000868" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1628" name="LinkFloorColliderFollowsTheRampLine" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.LinkFloorColliderFollowsTheRampLine" methodname="LinkFloorColliderFollowsTheRampLine" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1256999244" result="Failed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.059161" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests:LinkFloorColliderFollowsTheRampLine () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/Area1Tests.cs:227)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.MethodWrapper:Invoke (object,object[])
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunNonAsyncTestMethod (NUnit.Framework.Internal.ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:RunTestMethod (NUnit.Framework.Internal.ITestExecutionContext)
+NUnit.Framework.Internal.Commands.TestMethodCommand:Execute (NUnit.Framework.Internal.ITestExecutionContext)
+UnityEditor.TestTools.TestRunner.EditModeRunner:TestConsumer (UnityEditor.TestTools.TestRunner.TestRunnerStateSerializer) (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRunner/EditModeRunne
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1627" name="LinkProfileIsRoundWithFlatFloorAndFullHeadroom" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.LinkProfileIsRoundWithFlatFloorAndFullHeadroom" methodname="LinkProfileIsRoundWithFlatFloorAndFullHeadroom" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1687590537" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.003710" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1633" name="LiveSmithHealthFeedsRestoreAndRaisesMeter" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.LiveSmithHealthFeedsRestoreAndRaisesMeter" methodname="LiveSmithHealthFeedsRestoreAndRaisesMeter" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1615350312" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.013283" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1615" name="MapHasTwelveZonesAndTheFourMajorOnesComeFirst" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.MapHasTwelveZonesAndTheFourMajorOnesComeFirst" methodname="MapHasTwelveZonesAndTheFourMajorOnesComeFirst" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1648977437" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.000684" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1616" name="MapNorthIsUpThePageAndTheLakeIsFurthestNorth" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.MapNorthIsUpThePageAndTheLakeIsFurthestNorth" methodname="MapNorthIsUpThePageAndTheLakeIsFurthestNorth" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="158845664" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.001459" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1632" name="MeterClampsAndNotifies" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.MeterClampsAndNotifies" methodname="MeterClampsAndNotifies" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1071267309" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.000409" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1631" name="MeterThresholdAndRestoreRoundTrip" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.MeterThresholdAndRestoreRoundTrip" methodname="MeterThresholdAndRestoreRoundTrip" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1064714330" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.000388" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1611" name="NestHoldsThreeToFiveSpidersAndEveryMobIsASpider" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.NestHoldsThreeToFiveSpidersAndEveryMobIsASpider" methodname="NestHoldsThreeToFiveSpidersAndEveryMobIsASpider" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1451203768" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.002748" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1636" name="PlayerGlowIsSmallPointLightChildOfPlayer" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.PlayerGlowIsSmallPointLightChildOfPlayer" methodname="PlayerGlowIsSmallPointLightChildOfPlayer" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1817186449" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.007874" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1621" name="RampsStayClearOfEveryOtherZone" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.RampsStayClearOfEveryOtherZone" methodname="RampsStayClearOfEveryOtherZone" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1654047371" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.016815" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1629" name="SpawnsChestAndExitAreInsideTheCave" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.SpawnsChestAndExitAreInsideTheCave" methodname="SpawnsChestAndExitAreInsideTheCave" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="443435407" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.001607" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1610" name="SpawnsLieWithinEncounterBounds" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.SpawnsLieWithinEncounterBounds" methodname="SpawnsLieWithinEncounterBounds" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1950800638" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.000356" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1630" name="SpidersAndSmithStandOnTheirZoneFloors" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.SpidersAndSmithStandOnTheirZoneFloors" methodname="SpidersAndSmithStandOnTheirZoneFloors" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="89566438" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.000324" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1613" name="TallyClearsOnceAfterEveryDeath" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.TallyClearsOnceAfterEveryDeath" methodname="TallyClearsOnceAfterEveryDeath" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="1434360908" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.000529" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1619" name="TheLakeHasOneStraightWayOutToTheNest" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.TheLakeHasOneStraightWayOutToTheNest" methodname="TheLakeHasOneStraightWayOutToTheNest" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="83748609" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.001142" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1625" name="ThePlungePointIsLakeWaterBelowTheShoreAndTheWellIsAboveIt" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.ThePlungePointIsLakeWaterBelowTheShoreAndTheWellIsAboveIt" methodname="ThePlungePointIsLakeWaterBelowTheShoreAndTheWellIsAboveIt" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="617034357" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.000459" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1623" name="WayOnGateSitsOnTheRampBetweenTheNestAndTheCrossroads" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests.WayOnGateSitsOnTheRampBetweenTheNestAndTheCrossroads" methodname="WayOnGateSitsOnTheRampBetweenTheNestAndTheCrossroads" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1Tests" runstate="Runnable" seed="650265030" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:41Z" duration="0.000526" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1637" name="Area1XpTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-28 10:39:41Z" end-time="2026-11-28 10:39:42Z" duration="0.025152" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1638" name="ClearingTheSpiderCavernGrantsSpiderKillXpOnceEach" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests.ClearingTheSpiderCavernGrantsSpiderKillXpOnceEach" methodname="ClearingTheSpiderCavernGrantsSpiderKillXpOnceEach" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests" runstate="Runnable" seed="1352039201" result="Passed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.006537" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1639" name="EachMobTypeHasPositiveXp" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests.EachMobTypeHasPositiveXp" methodname="EachMobTypeHasPositiveXp" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.Area1XpTests" runstate="Runnable" seed="1257114512" result="Passed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.000660" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1640" name="AreaExitTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" testcasecount="5" result="Failed" site="Child" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.195566" total="5" passed="0" failed="5" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <failure>
+                    <message><![CDATA[One or more child tests had errors]]></message>
+                  </failure>
+                  <test-case id="1641" name="ExitIsLockedWhileSmithUnresolved" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests.ExitIsLockedWhileSmithUnresolved" methodname="ExitIsLockedWhileSmithUnresolved" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" seed="2026280244" result="Failed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.059784" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/AreaExitTests.cs:20)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1643" name="OpensWhenSmithIsRestored" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests.OpensWhenSmithIsRestored" methodname="OpensWhenSmithIsRestored" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" seed="1331583472" result="Failed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.026078" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/AreaExitTests.cs:20)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1645" name="UnboundStateStaysLocked" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests.UnboundStateStaysLocked" methodname="UnboundStateStaysLocked" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" seed="1530199318" result="Failed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.039053" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/AreaExitTests.cs:20)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1644" name="UsingWhenOpenEndsAreaOnce" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests.UsingWhenOpenEndsAreaOnce" methodname="UsingWhenOpenEndsAreaOnce" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" seed="1819609508" result="Failed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.034300" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/AreaExitTests.cs:20)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1642" name="UsingWhileLockedDoesNothing" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests.UsingWhileLockedDoesNothing" methodname="UsingWhileLockedDoesNothing" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests" runstate="Runnable" seed="1262383576" result="Failed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.034284" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Tests.AreaExitTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/AreaExitTests.cs:20)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1646" name="BossFightTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.007916" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1647" name="DamageStopsAtFirstFloorAndOpensWindow" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.DamageStopsAtFirstFloorAndOpensWindow" methodname="DamageStopsAtFirstFloorAndOpensWindow" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="413902974" result="Passed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.000741" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1653" name="DialogueLookupCoversEveryEventAndPhase" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.DialogueLookupCoversEveryEventAndPhase" methodname="DialogueLookupCoversEveryEventAndPhase" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="273971321" result="Passed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.001473" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1649" name="EachRestoreAdvancesAPhaseAndLastOneResolvesOnce" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.EachRestoreAdvancesAPhaseAndLastOneResolvesOnce" methodname="EachRestoreAdvancesAPhaseAndLastOneResolvesOnce" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="1105985140" result="Passed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.000713" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1651" name="ExitStaysShutUntilRestoredThenOpensOnce" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.ExitStaysShutUntilRestoredThenOpensOnce" methodname="ExitStaysShutUntilRestoredThenOpensOnce" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="745423797" result="Passed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.000471" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1654" name="FightIsData" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.FightIsData" methodname="FightIsData" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="2014731231" result="Passed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.000314" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1650" name="MissedWindowHealsEnragesAndNeverKills" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.MissedWindowHealsEnragesAndNeverKills" methodname="MissedWindowHealsEnragesAndNeverKills" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="1852804670" result="Passed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.000606" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1652" name="SavedOutcomeLoadsGateOpen" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.SavedOutcomeLoadsGateOpen" methodname="SavedOutcomeLoadsGateOpen" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="1029205743" result="Passed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.000281" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1648" name="WindowsLastSevenSixAndFiveSeconds" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests.WindowsLastSevenSixAndFiveSeconds" methodname="WindowsLastSevenSixAndFiveSeconds" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.BossFightTests" runstate="Runnable" seed="1709318042" result="Passed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:42Z" duration="0.000202" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1655" name="CaveCorruptionTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" testcasecount="6" result="Failed" site="Child" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:44Z" duration="1.903510" total="6" passed="0" failed="6" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <failure>
+                    <message><![CDATA[One or more child tests had errors]]></message>
+                  </failure>
+                  <test-case id="1657" name="AttachedSystemsUseTheirCaps" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.AttachedSystemsUseTheirCaps" methodname="AttachedSystemsUseTheirCaps" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="1407008624" result="Failed" start-time="2026-11-28 10:39:42Z" end-time="2026-11-28 10:39:43Z" duration="1.288746" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/CaveCorruptionTests.cs:16)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1660" name="FilmOverlaysTheLakeRockWithoutShadows" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.FilmOverlaysTheLakeRockWithoutShadows" methodname="FilmOverlaysTheLakeRockWithoutShadows" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="187822413" result="Failed" start-time="2026-11-28 10:39:43Z" end-time="2026-11-28 10:39:43Z" duration="0.125472" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/CaveCorruptionTests.cs:16)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1658" name="FogIsBrighterThanBeforeAndAmbientStaysCapped" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.FogIsBrighterThanBeforeAndAmbientStaysCapped" methodname="FogIsBrighterThanBeforeAndAmbientStaysCapped" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="1866420000" result="Failed" start-time="2026-11-28 10:39:43Z" end-time="2026-11-28 10:39:43Z" duration="0.106235" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/CaveCorruptionTests.cs:16)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1659" name="MistIsALowLakeParticleSystemWithItsCap" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.MistIsALowLakeParticleSystemWithItsCap" methodname="MistIsALowLakeParticleSystemWithItsCap" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="180832264" result="Failed" start-time="2026-11-28 10:39:43Z" end-time="2026-11-28 10:39:43Z" duration="0.136119" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/CaveCorruptionTests.cs:16)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1656" name="ParticleCapsIncludingDustStayWithinTheTotal" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.ParticleCapsIncludingDustStayWithinTheTotal" methodname="ParticleCapsIncludingDustStayWithinTheTotal" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="1642916913" result="Failed" start-time="2026-11-28 10:39:43Z" end-time="2026-11-28 10:39:43Z" duration="0.103102" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/CaveCorruptionTests.cs:16)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                  <test-case id="1661" name="RestoringHidesMistAndFilmAndDarkeningShowsThemAgain" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests.RestoringHidesMistAndFilmAndDarkeningShowsThemAgain" methodname="RestoringHidesMistAndFilmAndDarkeningShowsThemAgain" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests" runstate="Runnable" seed="1859476712" result="Failed" start-time="2026-11-28 10:39:43Z" end-time="2026-11-28 10:39:44Z" duration="0.140084" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <failure>
+                      <message><![CDATA[SetUp : Unhandled log message: '[Error] Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                      <stack-trace><![CDATA[UnityEngine.Renderer:get_material ()
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Piece (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:154)
+Lumb.Regions.ShadeAquifer.Area1.SmithCamp:Build (UnityEngine.Transform,UnityEngine.Vector3,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/SmithCamp.cs:41)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:BuildSurface (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:169)
+Lumb.Regions.ShadeAquifer.Area1.AreaExit:Build (UnityEngine.Transform,UnityEngine.Vector3) (at Assets/Game/Regions/ShadeAquifer/Area1/AreaExit.cs:52)
+Lumb.Regions.ShadeAquifer.Area1.Area1Builder:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:62)
+Lumb.Regions.ShadeAquifer.Area1.Area1Layout:Build (UnityEngine.Transform) (at Assets/Game/Regions/ShadeAquifer/Area1/Area1Builder.cs:211)
+Lumb.Regions.ShadeAquifer.Area1.Tests.CaveCorruptionTests:SetUp () (at Assets/Game/Regions/ShadeAquifer/Area1/Tests/CaveCorruptionTests.cs:16)
+System.Reflection.MethodBase:Invoke (object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object,object[])
+NUnit.Framework.Internal.Reflect:InvokeMethod (System.Reflection.MethodInfo,object)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+]]></stack-trace>
+                    </failure>
+                    <output><![CDATA[Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+]]></output>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1662" name="CaveLightingTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.014231" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1665" name="BuildCreatesOneLightPerTableEntry" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests.BuildCreatesOneLightPerTableEntry" methodname="BuildCreatesOneLightPerTableEntry" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" runstate="Runnable" seed="507748086" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.001808" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1663" name="EveryZoneHasAPlanAndOnlyTheLakeHasNoLights" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests.EveryZoneHasAPlanAndOnlyTheLakeHasNoLights" methodname="EveryZoneHasAPlanAndOnlyTheLakeHasNoLights" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" runstate="Runnable" seed="1631138510" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.001088" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1666" name="ExceptionsAreListedWithReasons" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests.ExceptionsAreListedWithReasons" methodname="ExceptionsAreListedWithReasons" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" runstate="Runnable" seed="960495825" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.000285" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1664" name="NoWalkableFloorPointIsLitByMoreThanFourTableLights" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests.NoWalkableFloorPointIsLitByMoreThanFourTableLights" methodname="NoWalkableFloorPointIsLitByMoreThanFourTableLights" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.CaveLightingTests" runstate="Runnable" seed="1978314257" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.007791" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1667" name="SmithCampLineTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.002272" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1668" name="ThreeBandsGiveThreeDifferentLines" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests.ThreeBandsGiveThreeDifferentLines" methodname="ThreeBandsGiveThreeDifferentLines" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests" runstate="Runnable" seed="1344927397" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.000311" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1669" name="ThresholdValuesStayInTheMiddleBand" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests.ThresholdValuesStayInTheMiddleBand" methodname="ThresholdValuesStayInTheMiddleBand" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.SmithCampLineTests" runstate="Runnable" seed="1158663112" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.000145" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="TestFixture" id="1670" name="WaterCalmTests" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.001888" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1673" name="OnlyPointsBelowTheSurfaceAndInsideItsFootprintAreUnderwater" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests.OnlyPointsBelowTheSurfaceAndInsideItsFootprintAreUnderwater" methodname="OnlyPointsBelowTheSurfaceAndInsideItsFootprintAreUnderwater" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests" runstate="Runnable" seed="316417890" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.000504" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1672" name="ScrollSpeedsStayBelowShimmerLevels" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests.ScrollSpeedsStayBelowShimmerLevels" methodname="ScrollSpeedsStayBelowShimmerLevels" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests" runstate="Runnable" seed="987011618" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.000205" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1671" name="SmoothnessAndNormalScaleStayBelowGlintingLevels" fullname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests.SmoothnessAndNormalScaleStayBelowGlintingLevels" methodname="SmoothnessAndNormalScaleStayBelowGlintingLevels" classname="Lumb.Regions.ShadeAquifer.Area1.Tests.WaterCalmTests" runstate="Runnable" seed="1443950018" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.000139" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1691" name="Lumb.Regions.Tests.dll" fullname="C:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-206/Library/ScriptAssemblies/Lumb.Regions.Tests.dll" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.009649" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="15288" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1692" name="Lumb" fullname="Lumb" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.009431" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1693" name="Regions" fullname="Lumb.Regions" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.009227" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1694" name="Tests" fullname="Lumb.Regions.Tests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.009029" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1680" name="RegionRestorationTests" fullname="Lumb.Regions.Tests.RegionRestorationTests" classname="Lumb.Regions.Tests.RegionRestorationTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.003273" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1681" name="Collect_TracksBySource_AndRejectsDuplicatesAndUnknown" fullname="Lumb.Regions.Tests.RegionRestorationTests.Collect_TracksBySource_AndRejectsDuplicatesAndUnknown" methodname="Collect_TracksBySource_AndRejectsDuplicatesAndUnknown" classname="Lumb.Regions.Tests.RegionRestorationTests" runstate="Runnable" seed="72274330" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.001018" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1685" name="LockedDoorChoice_IsPermanent_EvenAfterRestoration" fullname="Lumb.Regions.Tests.RegionRestorationTests.LockedDoorChoice_IsPermanent_EvenAfterRestoration" methodname="LockedDoorChoice_IsPermanent_EvenAfterRestoration" classname="Lumb.Regions.Tests.RegionRestorationTests" runstate="Runnable" seed="911097851" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.000294" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1684" name="Route_OpensOnlyWhenRestored" fullname="Lumb.Regions.Tests.RegionRestorationTests.Route_OpensOnlyWhenRestored" methodname="Route_OpensOnlyWhenRestored" classname="Lumb.Regions.Tests.RegionRestorationTests" runstate="Runnable" seed="1414579688" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.000194" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1682" name="Shrine_RefusesPartialSet" fullname="Lumb.Regions.Tests.RegionRestorationTests.Shrine_RefusesPartialSet" methodname="Shrine_RefusesPartialSet" classname="Lumb.Regions.Tests.RegionRestorationTests" runstate="Runnable" seed="1158811505" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.000192" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1683" name="Shrine_RestoresOnFullSet_Once" fullname="Lumb.Regions.Tests.RegionRestorationTests.Shrine_RestoresOnFullSet_Once" methodname="Shrine_RestoresOnFullSet_Once" classname="Lumb.Regions.Tests.RegionRestorationTests" runstate="Runnable" seed="133793837" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.000187" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1686" name="ShadeAquiferRegionTests" fullname="Lumb.Regions.Tests.ShadeAquiferRegionTests" classname="Lumb.Regions.Tests.ShadeAquiferRegionTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.005389" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1688" name="Creatures_AreShadowWarped" fullname="Lumb.Regions.Tests.ShadeAquiferRegionTests.Creatures_AreShadowWarped" methodname="Creatures_AreShadowWarped" classname="Lumb.Regions.Tests.ShadeAquiferRegionTests" runstate="Runnable" seed="1721878704" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.001929" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1689" name="PerceivedVsReal_ReadsAsSymptom" fullname="Lumb.Regions.Tests.ShadeAquiferRegionTests.PerceivedVsReal_ReadsAsSymptom" methodname="PerceivedVsReal_ReadsAsSymptom" classname="Lumb.Regions.Tests.ShadeAquiferRegionTests" runstate="Runnable" seed="43163400" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.001083" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1690" name="Restoration_UsesAllFragments" fullname="Lumb.Regions.Tests.ShadeAquiferRegionTests.Restoration_UsesAllFragments" methodname="Restoration_UsesAllFragments" classname="Lumb.Regions.Tests.ShadeAquiferRegionTests" runstate="Runnable" seed="228018005" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.000223" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1687" name="TwoFragments_WithExpectedSources" fullname="Lumb.Regions.Tests.ShadeAquiferRegionTests.TwoFragments_WithExpectedSources" methodname="TwoFragments_WithExpectedSources" classname="Lumb.Regions.Tests.ShadeAquiferRegionTests" runstate="Runnable" seed="1863907019" result="Passed" start-time="2026-11-28 10:39:44Z" end-time="2026-11-28 10:39:44Z" duration="0.001195" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/confo/AppData/LocalLow/DefaultCompany/T-002\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

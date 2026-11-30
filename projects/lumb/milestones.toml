@@ -1,8 +1,40 @@
 [M-001]
 title    = "Early prototype"
 goal     = "Reach a playable demo with barebones behaviour and minimal assets."
+status   = "shipped"
+version  = "v0.1.0"
+shipped  = "2026-11-20"
+criteria = ["Character movement with WASD, sprinting (shift), crouching (ctrl), jumping (space), and dodging (c)", "Simple character model with basic animations for walk, run, jump, crouch, dodge", "Basic environment with terrain/obstacles. Flora, fauna, rocks, buildings etc. (placeholder assets are fine)", "Character collisions with terrain and obstacles.", "Sprinting or Jumping whilst crouching should remove player from crouch mode.", "Visible change for crouch on/off", "Visible movement for dodge/roll"]
+
+[M-002]
+title    = "Testable demo: movement and combat"
+goal     = "A playable demo where a tester moves and fights enemies of each affinity and can judge how movement, parry and combat feel."
+status   = "shipped"
+version  = "v0.2.0"
+shipped  = "2026-11-22"
+criteria = ["Shadow command queue, Brand abilities and dependent creature rules and save fields are removed", "Movement (walk, sprint, crouch, jump, dodge) feels solid and is tuned alongside combat", "Stamina, weapons, block, and timed parry with riposte work", "Affinity damage table applies, including the balance resistance and cure bonus", "Enemy attacks are telegraphed and some are unparryable", "Cure and kill resolve with equal rewards", "Proper rigged player model with locomotion and combat animations, plus placeholder enemy models"]
+
+[M-003]
+title    = "Internal demo and showcase"
+goal     = "A major-release playable demo for close friends: play Area 1 start to finish, fight with each weapon and shield, level up once to see the growth system, manage inventory, and send tester reports."
+status   = "shipped"
+version  = "v0.3.0"
+shipped  = "2026-11-28"
+criteria = ["Area 1 can be played from the opening well fall to the surface exit, and the exit unlocks after the smith is restored", "Stamina and parry are taught in order", "The sword and the shield can be used in combat", "Creatures can be killed or restored (both grant XP, restore less), alignment and zone balance respond, and one level-up shows attributes and the branching skill tree with the restoration branch", "The starter loadout can be changed in the inventory menu", "Progress saves and loads", "F8 writes a tester report with its path shown and copyable", "A standalone Windows build runs the demo outside the editor"]
+
+[M-004]
+title    = "Unity fellowship demo and showcase"
+goal     = "A polished 5-10 minute Area 1 demo, standalone build and 60-90 second showcase video for the Unity fellowship application due 2026-12-18."
+status   = "shipped"
+version  = "v0.4.0"
+shipped  = "2026-11-29"
+criteria = ["Area 1 plays start to finish in a standalone build outside the editor", "A title or start screen, short text intro and end card frame the demo", "Minimal audio: ambient bed, footsteps, hit, parry and block SFX, UI sounds and 1-2 music tracks with a crossfade", "Hit sparks, parry flash and a restoration burst on the large creature", "Area 1 is hybrid (D-028): code-built layout and collision with an authored look: lighting, fog, a skybox, post-processing and a licensed-asset environment pass", "Dev menu, cheats and debug panels are hidden behind a build flag", "A 60-90 second showcase video is recorded from the build"]
+
+[M-005]
+title    = "M-004 carry-over"
+goal     = "Tickets not finished when M-004 shipped."
 status   = "active"
 version  = ""
 shipped  = ""
-criteria = ["Character movement with WASD, sprinting (shift), crouching (ctrl), jumping (space), and dodging (c)", "Simple character model with basic animations for walk, run, jump, crouch, dodge", "Basic environment with terrain/obstacles. Flora, fauna, rocks, buildings etc. (placeholder assets are fine)", "Character collisions with terrain and obstacles.", "Sprinting or Jumping whilst crouching should remove player from crouch mode.", "Visible change for crouch on/off", "Visible movement for dodge/roll"]
+criteria = []
 

@@ -10,7 +10,7 @@ Non-goals: No lantern or dying-light premise, no hidden protagonist past, no voi
 
 Success measure: engaging and challenging while played, with strong replay value; players want to come back and start a new character to try something different, not play non-stop.
 - Build depth: a deep passive and skill tree where every node changes a decision, not just a number; a visible power curve; builds with a recognisable identity; no loot treadmill.
-- Roleplay: written choices with consequences, a player-defined character, NPCs that react to origin, attunement and alignment.
+- Roleplay: written choices with consequences, NPCs that react to attunement and alignment.
 - Combat: clean, readable, short fights; challenging bosses that are fair and learnable through telegraphs; timing and stamina rhythm.
 - Exploration: curiosity is rewarded; dense hand-made regions; puzzles that use the player's powers; sightlines that invite going somewhere; hidden places.
 - Home: a base the player builds up and returns to, which visibly changes after each core boss.
@@ -39,7 +39,7 @@ Lore: Campaign lore is told through core bosses, NPCs and place; further lore is
 
 Hidden truth: the player's first read of the world is deliberately wrong and is corrected in layers. Fair-play rule: every early assumption is supported by what is shown, and the truth fits every earlier scene. Each region reveal overturns one assumption. Write each region twice, as perceived and as it really is. The source of the first region's dark imbalance lies beyond it and is learned much later; the whole world is out of balance.
 
-Protagonist: fully player-defined. 3 (to start with, more possibly added later) authored origins, emergent temperament, moderate appearance plus a customisable Brand, player-chosen name, written dialogue choices only. NPCs must remember origin, temperament and Brand. The number of origins is the main writing-cost lever.
+Protagonist: no character creation in the slice or v1 scope; origins, temperament, Brand customisation, player-chosen name and NPC memory of them were removed on 2026-11-27 to narrow scope and may return later.
 
 Visuals: semi-realistic stylised materials, URP with post-processing and faked volumetric light (fog cards, light shafts). Light-tipped growth is crystalline and rigid; shadow-tipped growth is soft and smothering. Dark imbalance looks like black film, drifting tendrils and black smoke. Balanced is clear water, normal but muted in palette. Light imbalance is high contrast, saturated and surreal. Modular environment pieces with imbalance overlays. Assets and palette is undecided.
 
