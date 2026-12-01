@@ -35,7 +35,7 @@
         {
           "label": "Pilgrim road - dark, balanced and light states",
           "status": "needed",
-          "brief": "Triptych, left to right: dark, balanced, light. Same place, same composition, only colour and light change.\nSubject: a pilgrim road at dusk. Cairn in the left foreground, leaning tree on the left, stacked-stone waymark shrine on the right, shallow stream crossing the road on the right, the Bastion glowing on the horizon at the road's end.\nCamera: identical in all three panels, eye level (1.7 m), wide lens, road centred and receding to the horizon, no figures.\nDark: pale cold horizon, teal mid-tones, darker shapes with a thin cold rim light, black film and tendrils across the road, one small warm point of life. Silhouettes stay readable.\nBalanced: overcast grey sky, olive-grey land, mud road, grey stone, hazy distance, low saturation. Plain and gritty.\nLight: deep violet shadows, magenta and rose sky, golden haze, pearl road, crystalline growth, hanging dust. Beautiful, wrong on second look.\nAvoid: black-out, monster lair, sepia balanced, acid green, pastel low contrast.",
+          "brief": "Triptych: three panels side by side, left to right: DARK, BALANCED, LIGHT. The same place and the same camera in all three panels; only colour and light change.\nSubject: an empty pilgrim road at dusk, no people. A waist-high cairn of stacked stones in the left foreground, a leaning tree on the right, a shallow stream crossing the road, and a distant walled city of concentric rings on high ground, lit warm amber and perfectly still on the horizon at the road's end.\nCamera: eye level, wide lens, road centred and receding to the horizon.\nDARK palette: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film and tendrils creeping across surfaces. Silhouettes stay readable.\nBALANCED palette: overcast grey sky, olive-grey land, mud and grey stone, hazy distance, low saturation. Plain and gritty.\nLIGHT palette: deep violet shadows, magenta and rose sky, golden haze, pearl-coloured ground, crystalline growth, dust hanging motionless in the air. Beautiful but wrong on second look.\nAvoid: black-out, monster lair, sepia, acid green, pastel low contrast.",
           "palette": [
             "#0d2a35",
             "#1b4a5a",
@@ -69,7 +69,7 @@
         {
           "label": "Hero image - pilgrims walking toward the Bastion",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, close.\nSubject: a line of ragged pilgrims walking a long road at dusk toward the Bastion, small against a wrecked landscape. The Bastion's warm glow is the only warm thing on the horizon.\nCamera: wide - low horizon, high-angle three-quarter from behind and above the line, road leading the eye, quiet space on the right. Mid - side-on at walking pace, pilgrims in profile. Close - low angle on bandaged feet and boots in mud, the glow soft in the background.\nLook: heavy, lonely, faintly uneasy hope.\nAvoid: hero silhouette, golden-hour glory."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, close. Same moment, three framings.\nSubject: a line of pilgrims walking a long road at dusk toward a distant walled city of concentric rings on high ground, lit warm amber and perfectly still, small against a wrecked landscape. Pilgrims are ragged travellers on foot: hooded patched cloaks, wrapped hands, walking staffs, no armour. The city's glow is the only warm thing in the scene.\nCamera: wide - low horizon, high three-quarter view from behind the line, road leading the eye, empty space on the right. Medium - side-on at walking pace, pilgrims in profile. Close - low angle on bandaged feet and boots in mud, the glow soft behind.\nPalette: BALANCED (grey sky, olive-grey land, mud, desaturated), one warm amber accent from the city.\nMood: heavy, lonely, faintly uneasy hope.\nAvoid: heroic silhouette, golden-hour glory."
         }
       ],
       "chapter": "low-road"
@@ -83,12 +83,12 @@
         {
           "label": "Waystation - exterior arena overtaken by dark",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, detail.\nSubject: a stone rest-house, well and lantern posts swallowed by black growth, a clear central space for combat.\nCamera: wide - slightly high three-quarter showing the whole arena. Mid - eye level at the doorway. Detail - low angle on the well, black film climbing the stones.\nLook: dark silhouettes against a pale horizon, teal mid-tones. Sad first, threatening second."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, detail.\nSubject: a stone rest-house with a well and hanging lamps beside a road, swallowed by black growth. A clear open space in front of the building. Smoke-like black tendrils drift off the roof.\nCamera: wide - slightly high three-quarter view of the whole space. Medium - eye level at the doorway. Detail - low angle on the well with black film climbing the stones.\nDARK palette: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film and tendrils creeping across surfaces. Silhouettes stay readable.\nMood: sad first, threatening second."
         },
         {
           "label": "Waystation - interior left in a hurry",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, detail.\nSubject: the rest-house interior, left in a hurry. Bedrolls half packed, a neat row of boots, scratched dates and \"Keep going. It is not far.\" scratched into the wall.\nCamera: wide - eye level from the doorway. Mid - three-quarter on the bedrolls and boots. Detail - close on the wall scratches.\nLook: quiet and sad, cold window light."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, detail.\nSubject: the interior of a small stone rest-house, abandoned in a hurry: bedrolls half packed, a neat row of boots by the wall, and tally marks and dates scratched into the wall, with the words \"Keep going. It is not far.\" scratched among them.\nCamera: wide - eye level from the doorway. Medium - three-quarter on the bedrolls and boots. Detail - close on the scratches in the wall.\nLight: cold window light, dust in the air, a few black tendrils at the edges. DARK palette: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film and tendrils creeping across surfaces. Silhouettes stay readable.\nMood: quiet and sad."
         }
       ],
       "chapter": "low-road"
@@ -102,22 +102,22 @@
         {
           "label": "Guide - lantern trail and the dead",
           "status": "needed",
-          "brief": "Triptych, left to right: far, mid, close.\nSubject: cairns with lit lanterns that get messier along the road, ending in a neat ring of dead pilgrims, each with a lantern, around a hollow.\nCamera: far - high angle looking down the trail. Mid - eye level on the last cairns. Close - low angle on the ring of lanterns.\nLook: someone cared."
+          "brief": "Triptych: three panels side by side, left to right: far, medium, close.\nSubject: a trail through a dark forest marked by small cairns of stacked stones, each with a lit lantern. The cairns get messier along the trail and end at a hollow where a ring of dead pilgrims lie neatly, each beside a lantern. Pilgrims are ragged travellers on foot: hooded patched cloaks, wrapped hands, walking staffs, no armour.\nCamera: far - high angle looking down the trail. Medium - eye level on the last cairns. Close - low angle on the ring of lanterns and bodies.\nDARK palette: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film and tendrils creeping across surfaces. Silhouettes stay readable. Lanterns are the only warm points.\nMood: someone cared for these people."
         },
         {
           "label": "Guide - fighting, face half lost to black growth",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, face.\nSubject: a tall, bent person carrying a lantern pole, face half lost to soft black growth, eyes still searching for someone to lead. The fight space is a muddy road.\nCamera: wide - three-quarter, slightly low, figure against a pale horizon. Mid - waist-up, eye level. Face - close on the half-lost face and eyes.\nLook: pitiful and dangerous.\nAvoid: generic monster."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, face.\nSubject: a tall, bent person carrying a long lantern pole, in pilgrim clothes, the face half lost to soft black growth, eyes still searching for someone to lead. Standing on a muddy trail beside a cliff edge.\nCamera: wide - three-quarter view, slightly low angle, figure against a pale horizon. Medium - waist-up, eye level. Face - close on the half-lost face and eyes.\nDARK palette: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film and tendrils creeping across surfaces. Silhouettes stay readable.\nMood: pitiful and dangerous.\nAvoid: generic monster, horns, claws."
         },
         {
           "label": "Guide - restored",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, detail.\nSubject: the same guide kneeling as the black drains into the ground, the ground nearby slightly lighter, lantern still in hand.\nCamera: wide - three-quarter from the player's position. Mid - eye level. Detail - close on the hand and lantern.\nLook: quiet relief, not triumph."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, detail. The same tall person from the previous image, now restored.\nSubject: the person kneeling on a trail as black film drains out of their face and body into the ground; the ground nearby is slightly lighter. Lantern pole still in hand.\nCamera: wide - three-quarter view from the viewer's position. Medium - eye level. Detail - close on the hand gripping the lantern pole.\nPalette: DARK fading toward BALANCED around the figure.\nMood: quiet relief, not triumph."
         },
         {
           "label": "Guide - fallen, player takes the lantern",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, detail.\nSubject: the same guide fallen on the road, the player's hand taking the lantern. The land stays dark.\nCamera: wide - high angle looking down. Mid - eye level over the player's shoulder. Detail - close on the hand lifting the lantern.\nLook: quiet, no triumph."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, detail. The same tall person from the previous images, now dead.\nSubject: the person lying fallen on the trail, and the player's gloved hand taking the lantern pole. The ground stays dark.\nCamera: wide - high angle looking down. Medium - eye level over the traveller's shoulder. Detail - close on the hand lifting the lantern.\nDARK palette: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film and tendrils creeping across surfaces. Silhouettes stay readable.\nMood: quiet, no triumph."
         }
       ],
       "chapter": "low-road"
@@ -132,7 +132,7 @@
         {
           "label": "Waymark shrine - dark, balanced and light states",
           "status": "needed",
-          "brief": "Triptych, left to right: dark, balanced, light.\nSubject: a waist-high cairn of stacked stones at the roadside with small keepsakes pushed between them: a boot sole, a bent spoon, a knotted cord, a carved wooden bird.\nCamera: identical in all panels, low angle three-quarter, road behind.\nDark: black film creeping over the stones. Balanced: dry, worn, a little moss. Light: stones fused and crystalline, keepsakes held in place.\nAvoid: lanterns, altar, religious symbols."
+          "brief": "Triptych: three panels side by side, left to right: DARK, BALANCED, LIGHT. The same cairn and camera in all three panels.\nSubject: a waist-high cairn of stacked stones at a roadside with small personal objects pushed between the stones: a boot sole, a bent spoon, a knotted cord, a carved wooden bird. It is a memorial left by travellers.\nCamera: low angle, three-quarter view, road behind.\nDARK: black film creeping over the stones, cold teal light. BALANCED: dry, worn, a little moss, overcast light. LIGHT: stones fused and crystalline, objects held in place, violet and gold light.\nAvoid: lanterns, altar, religious symbols."
         }
       ]
     },
@@ -145,7 +145,7 @@
         {
           "label": "Settlement - life inside the dark",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, close.\nSubject: a settlement under black canopies: warm lamplight, food growing in the black film, children playing, tools made of soft changing material. A home that depends on the dark.\nCamera: wide - high angle over the rooftops. Mid - eye level on a lit street. Close - low angle on a child's hands and a lamp.\nLook: warm and uncomfortable.\nAvoid: camp of victims."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, close.\nSubject: a small settlement on a ledge under a canopy of black growth. Warm lamplight, children playing, food growing in the black film, tools made from soft, changing material. People live here comfortably.\nCamera: wide - high angle over the rooftops. Medium - eye level on a lit street. Close - low angle on a child's hands and a lamp.\nDARK palette: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film and tendrils creeping across surfaces. Silhouettes stay readable. Warm amber lamplight inside the dark.\nMood: warm and uncomfortable.\nAvoid: camp of victims, despair."
         }
       ],
       "chapter": "climb"
@@ -160,7 +160,7 @@
         {
           "label": "Cliff trail - switchbacks above the forest",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, close.\nSubject: a narrow trail snaking up a sheer cliff face above a thick forest and a river, at dusk.\nCamera: wide - high angle looking down the trail to the forest and river. Mid - eye level on a switchback with a sheer drop. Close - low angle on boots on a narrow ledge.\nLook: pale cold horizon, teal mid-tones, silhouettes readable. The rocky arch visible far above.\nAvoid: black-out."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, close.\nSubject: a narrow trail zigzagging up a sheer cliff face above a thick dark forest and a river, at dusk. A natural rock arch stands high above against the sky.\nCamera: wide - high angle looking down the trail to the forest and river. Medium - eye level on a switchback with a sheer drop. Close - low angle on boots on a narrow ledge.\nDARK palette: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film and tendrils creeping across surfaces. Silhouettes stay readable.\nAvoid: black-out."
         }
       ]
     },
@@ -173,12 +173,12 @@
         {
           "label": "First light - ridge reveal over the valley",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, detail.\nSubject: a valley seen from a ridge in perfect light: still water, hanging dust, frozen birds, white flowers that never bend.\nCamera: wide - high ridge view, very wide lens. Mid - eye level at the ridge edge. Detail - low angle on a flower and a droplet held in the air.\nLook: awe first, dread second. Violet shadows, magenta sky, gold haze, pearl ground."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, detail.\nSubject: a valley seen from a ridge in perfect, still light: motionless water, dust hanging in the air, birds frozen mid-flight, a field of white flowers that never bend.\nCamera: wide - high ridge view, very wide lens. Medium - eye level at the ridge edge. Detail - low angle on a single flower and a water droplet held in the air.\nLIGHT palette: deep violet shadows, magenta and rose sky, golden haze, pearl-coloured ground, crystalline growth, dust hanging motionless in the air. Beautiful but wrong on second look.\nMood: awe first, dread second."
         },
         {
           "label": "First light - the wrong detail",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, detail.\nSubject: a person standing very still among the white flowers, eyes open, one hand that has not decayed. Nothing moves, nothing ends.\nCamera: wide - eye level from the ridge path. Mid - three-quarter on the person. Detail - close on the hand and eyes.\nLook: quiet and beautiful, wrong on second look.\nAvoid: gore, obvious monster."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, detail.\nSubject: a person standing completely still among white flowers, eyes open, one hand that shows no age or decay. Nothing moves around them.\nCamera: wide - eye level from a path. Medium - three-quarter view of the person. Detail - close on the hand and eyes.\nLIGHT palette: deep violet shadows, magenta and rose sky, golden haze, pearl-coloured ground, crystalline growth, dust hanging motionless in the air. Beautiful but wrong on second look.\nMood: quiet and beautiful, wrong on second look.\nAvoid: gore, obvious monster."
         }
       ],
       "chapter": "arches"
@@ -193,7 +193,7 @@
         {
           "label": "Aquifer - flooded caves under the arches",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, detail.\nSubject: a vast flooded cave: still black water, stone ledges forming parallel routes, shafts of pale light falling through holes in the roof.\nCamera: wide - eye level from a ledge. Mid - three-quarter along a ledge route. Detail - low angle at the waterline.\nLook: teal mid-tones, one pale shaft of light, cold and quiet."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, detail.\nSubject: a vast flooded cave: still black water, stone ledges forming several parallel routes, shafts of pale light falling through holes in the roof.\nCamera: wide - eye level from a ledge. Medium - three-quarter view along a ledge route. Detail - low angle at the waterline.\nDARK palette: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film and tendrils creeping across surfaces. Silhouettes stay readable. One pale shaft of light.\nMood: cold and quiet."
         }
       ]
     },
@@ -207,7 +207,7 @@
         {
           "label": "Escape - rising water and a view of the queue",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, close.\nSubject: a cave climbing upward as water rises and a ledge collapses; through a crack above, the tithing queue and warm glow.\nCamera: wide - high angle looking up the shaft. Mid - eye level on the collapsing ledge. Close - low angle on handholds with water rising.\nLook: cold dark cave, one warm line of light from the crack."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, close.\nSubject: a cave tunnel climbing upward as flood water rises and a stone ledge collapses; through a crack high above, a faint warm glow and the shapes of a long queue of people.\nCamera: wide - high angle looking up the shaft. Medium - eye level on the collapsing ledge. Close - low angle on handholds with water rising.\nDARK palette: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film and tendrils creeping across surfaces. Silhouettes stay readable. One warm line of light from the crack.\nMood: tense, urgent."
         }
       ]
     },
@@ -221,12 +221,12 @@
         {
           "label": "Tithing queue - pilgrims winding up the terraces",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, close.\nSubject: a long queue of pilgrims winding up terraced ground toward a gate, a table where each gives up a keepsake or a deed.\nCamera: wide - high angle over the queue. Mid - eye level at the tithe table. Close - low angle on a hand giving a keepsake.\nLook: warm, still glow, patient hush, wrong on second look.\nAvoid: guards in black armour, menace."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, close.\nSubject: a long queue of pilgrims winding up a terraced hillside toward a great gate, with a table where each person gives up a small keepsake. Pilgrims are ragged travellers on foot: hooded patched cloaks, wrapped hands, walking staffs, no armour.\nCamera: wide - high angle over the queue. Medium - eye level at the table. Close - low angle on a hand placing a keepsake.\nPalette: BALANCED with a warm still glow from the gate.\nMood: patient hush, slightly wrong.\nAvoid: guards in black armour, menace."
         },
         {
           "label": "Terraces - outer settlement and the smith's forge",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, close.\nSubject: a crowded outer settlement on a terrace with the smith's forge at its centre, tents and stone huts packed against a wall.\nCamera: wide - three-quarter high angle. Mid - eye level at the forge. Close - low angle on the anvil and hands.\nLook: warm lamplight, tired people, weathered."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, close.\nSubject: a crowded settlement on a terrace pressed against a high wall, with a blacksmith's forge at its centre: tents, stone huts, tired people and warm firelight.\nCamera: wide - three-quarter high angle. Medium - eye level at the forge. Close - low angle on an anvil and a smith's hands.\nPalette: BALANCED with warm lamplight.\nMood: weathered, crowded, tired."
         }
       ]
     },
@@ -239,12 +239,12 @@
         {
           "label": "Bastion - distant glow across the wasteland",
           "status": "needed",
-          "brief": "Triptych, left to right: far, mid, near.\nSubject: the Bastion, a ringed city lit warm and still, rings brighter and stiller toward the centre. Seen across a wasteland.\nCamera: far - eye level, very wide, city tiny on the horizon. Mid - slightly low angle, outer wall and gate filling the frame. Near - low angle at the gate, a pilgrim queue small in the foreground.\nLook: calm, beautiful, tempting. Wrong only on second look: no movement, smoke or birds.\nAvoid: spikes, dark towers, menace."
+          "brief": "Triptych: three panels side by side, left to right: far, medium, near.\nSubject: a distant walled city of concentric rings on high ground, lit warm amber and perfectly still, seen across a wasteland. The rings get brighter and stiller toward the centre; there is no movement, smoke or birds.\nCamera: far - eye level, very wide, city tiny on the horizon. Medium - slightly low angle, outer wall and gate filling the frame. Near - low angle at the gate, a queue of pilgrims small in the foreground.\nPalette: BALANCED land, warm amber city.\nMood: calm, beautiful, tempting. Wrong only on second look.\nAvoid: spikes, dark towers, menace."
         },
         {
           "label": "Bastion - ring structure diagram",
           "status": "needed",
-          "brief": "Single cutaway diagram of the rings, side-on orthographic, labelled sketch style. Outer ring: pilgrims admitted at the gate. Middle ring: preserved citizens standing still. Core: the ruler's seat. Light mild at the gate, total at the centre. Internal reference, not a mood piece."
+          "brief": "Single image, not a triptych. A labelled cutaway diagram of the city, side-on, drawn as a technical sketch. Outer ring: pilgrims admitted at the gate. Middle ring: citizens standing perfectly still. Centre: a seat of rule. Light is mild at the gate and total at the centre. Internal reference."
         }
       ],
       "chapter": "bastion"
@@ -259,7 +259,7 @@
         {
           "label": "Bastion gate - district and the view beyond",
           "status": "needed",
-          "brief": "Triptych, left to right: approach, gate, beyond.\nSubject: the gate district of a still, warm-lit city, then the view through the gate to a far larger place with the road continuing on.\nCamera: approach - wide, eye level, pilgrims queued. Gate - low angle at the gate arch. Beyond - high angle from the gate over the horizon, the road still going.\nLook: calm, beautiful, tempting; the \"oh\" moment is the third panel.\nAvoid: spikes, dark towers, menace."
+          "brief": "Triptych: three panels side by side, left to right: approach, gate, beyond.\nSubject: the gate district of a still, warm-lit walled city, then the view through the gate to a far larger place with a road continuing on across the land.\nCamera: approach - wide, eye level, pilgrims queued at the gate. Gate - low angle at the gate arch. Beyond - high angle from the gate looking over the horizon, the road still going. Pilgrims are ragged travellers on foot: hooded patched cloaks, wrapped hands, walking staffs, no armour.\nPalette: BALANCED with a warm amber glow.\nMood: calm, beautiful, tempting. The third panel should make the viewer say \"oh\".\nAvoid: spikes, dark towers, menace."
         }
       ]
     },
