@@ -1,0 +1,691 @@
+{
+ "version": 1,
+ "name": "ch1-low-road",
+ "map": {
+  "height": 360,
+  "z_origin": 360,
+  "units": "metres",
+  "origin_in_world_map_v1": [
+   80,
+   580
+  ],
+  "world_map_m_per_px": 2
+ },
+ "defaults": {
+  "door_width": 5,
+  "corridor_height": 5,
+  "max_ramp_grade": 0.4,
+  "max_ramp_length": 60
+ },
+ "zones": [
+  {
+   "id": "Z01",
+   "name": "Road start",
+   "major": false,
+   "elevation": 0,
+   "ceiling": 0,
+   "tags": [
+    "shrine",
+    "teach-move"
+   ],
+   "outline": [
+    [
+     163,
+     220
+    ],
+    [
+     161,
+     258
+    ],
+    [
+     109,
+     273
+    ],
+    [
+     54,
+     285
+    ],
+    [
+     20,
+     252
+    ],
+    [
+     2,
+     220
+    ],
+    [
+     6,
+     181
+    ],
+    [
+     53,
+     155
+    ],
+    [
+     113,
+     160
+    ],
+    [
+     154,
+     185
+    ]
+   ]
+  },
+  {
+   "id": "Z02",
+   "name": "Riverbend",
+   "major": false,
+   "elevation": 1,
+   "ceiling": 0,
+   "tags": [
+    "shrine",
+    "first-fight"
+   ],
+   "outline": [
+    [
+     437,
+     208
+    ],
+    [
+     435,
+     250
+    ],
+    [
+     374,
+     270
+    ],
+    [
+     309,
+     265
+    ],
+    [
+     251,
+     247
+    ],
+    [
+     219,
+     208
+    ],
+    [
+     256,
+     172
+    ],
+    [
+     302,
+     138
+    ],
+    [
+     375,
+     143
+    ],
+    [
+     425,
+     171
+    ]
+   ]
+  },
+  {
+   "id": "Z03",
+   "name": "Waystation yard",
+   "major": true,
+   "elevation": 3,
+   "ceiling": 0,
+   "tags": [
+    "shrine",
+    "combat-space",
+    "dark-overtaken"
+   ],
+   "outline": [
+    [
+     751,
+     168
+    ],
+    [
+     751,
+     218
+    ],
+    [
+     680,
+     249
+    ],
+    [
+     597,
+     239
+    ],
+    [
+     543,
+     209
+    ],
+    [
+     500,
+     168
+    ],
+    [
+     526,
+     120
+    ],
+    [
+     600,
+     102
+    ],
+    [
+     678,
+     90
+    ],
+    [
+     736,
+     124
+    ]
+   ]
+  },
+  {
+   "id": "Z04",
+   "name": "Hollow and lantern trail",
+   "major": true,
+   "elevation": 6,
+   "ceiling": 0,
+   "tags": [
+    "guide-traces",
+    "dead-ring"
+   ],
+   "outline": [
+    [
+     889,
+     100
+    ],
+    [
+     891,
+     146
+    ],
+    [
+     825,
+     164
+    ],
+    [
+     758,
+     167
+    ],
+    [
+     702,
+     142
+    ],
+    [
+     682,
+     100
+    ],
+    [
+     710,
+     62
+    ],
+    [
+     761,
+     40
+    ],
+    [
+     828,
+     29
+    ],
+    [
+     876,
+     61
+    ]
+   ]
+  },
+  {
+   "id": "Z05",
+   "name": "Cliff edge (guide boss)",
+   "major": true,
+   "elevation": 9,
+   "ceiling": 0,
+   "tags": [
+    "boss",
+    "shrine",
+    "restore-or-kill"
+   ],
+   "outline": [
+    [
+     1021,
+     72
+    ],
+    [
+     1005,
+     106
+    ],
+    [
+     967,
+     139
+    ],
+    [
+     904,
+     139
+    ],
+    [
+     866,
+     107
+    ],
+    [
+     845,
+     72
+    ],
+    [
+     856,
+     32
+    ],
+    [
+     909,
+     15
+    ],
+    [
+     968,
+     4
+    ],
+    [
+     1009,
+     36
+    ]
+   ]
+  },
+  {
+   "id": "Z06",
+   "name": "Arch knoll (optional)",
+   "major": false,
+   "elevation": 5,
+   "ceiling": 0,
+   "tags": [
+    "optional",
+    "lookout",
+    "sees-arches"
+   ],
+   "outline": [
+    [
+     571,
+     88
+    ],
+    [
+     559,
+     116
+    ],
+    [
+     523,
+     134
+    ],
+    [
+     472,
+     143
+    ],
+    [
+     434,
+     119
+    ],
+    [
+     428,
+     88
+    ],
+    [
+     442,
+     61
+    ],
+    [
+     477,
+     42
+    ],
+    [
+     527,
+     34
+    ],
+    [
+     560,
+     59
+    ]
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Z01",
+   "to": "Z02",
+   "a": [
+    184,
+    208
+   ],
+   "b": [
+    232,
+    208
+   ],
+   "width": 6
+  },
+  {
+   "from": "Z02",
+   "to": "Z03",
+   "a": [
+    440,
+    196
+   ],
+   "b": [
+    520,
+    180
+   ],
+   "width": 6
+  },
+  {
+   "from": "Z03",
+   "to": "Z04",
+   "a": [
+    740,
+    140
+   ],
+   "b": [
+    760,
+    120
+   ],
+   "width": 6
+  },
+  {
+   "from": "Z04",
+   "to": "Z05",
+   "a": [
+    860,
+    100
+   ],
+   "b": [
+    880,
+    92
+   ],
+   "width": 6
+  },
+  {
+   "from": "Z02",
+   "to": "Z06",
+   "a": [
+    420,
+    168
+   ],
+   "b": [
+    440,
+    132
+   ],
+   "width": 4,
+   "kind": "optional"
+  },
+  {
+   "from": "Z06",
+   "to": "Z03",
+   "a": [
+    560,
+    120
+   ],
+   "b": [
+    600,
+    140
+   ],
+   "width": 4,
+   "kind": "optional"
+  }
+ ],
+ "exits": [
+  {
+   "from": "Z05",
+   "a": [
+    1020,
+    32
+   ],
+   "b": [
+    1020,
+    64
+   ],
+   "width": 8,
+   "elevation": 9,
+   "label": "Ch 2 The Climb"
+  }
+ ],
+ "features": [
+  {
+   "type": "stream",
+   "path": [
+    [
+     936,
+     304
+    ],
+    [
+     840,
+     296
+    ],
+    [
+     680,
+     324
+    ],
+    [
+     500,
+     300
+    ],
+    [
+     280,
+     288
+    ],
+    [
+     80,
+     308
+    ],
+    [
+     -40,
+     300
+    ]
+   ],
+   "width": 22,
+   "label": "river, flows west from the aquifer spring"
+  },
+  {
+   "type": "cliff",
+   "path": [
+    [
+     952,
+     20
+    ],
+    [
+     964,
+     100
+    ],
+    [
+     952,
+     200
+    ],
+    [
+     936,
+     310
+    ]
+   ]
+  },
+  {
+   "type": "path",
+   "role": "main",
+   "path": [
+    [
+     84,
+     220
+    ],
+    [
+     220,
+     184
+    ],
+    [
+     340,
+     208
+    ],
+    [
+     480,
+     192
+    ],
+    [
+     636,
+     168
+    ],
+    [
+     780,
+     124
+    ],
+    [
+     894,
+     92
+    ],
+    [
+     1024,
+     52
+    ]
+   ],
+   "width": 4
+  },
+  {
+   "type": "path",
+   "role": "alt",
+   "path": [
+    [
+     340,
+     208
+    ],
+    [
+     420,
+     140
+    ],
+    [
+     500,
+     88
+    ],
+    [
+     584,
+     104
+    ],
+    [
+     636,
+     168
+    ]
+   ],
+   "width": 2.5
+  },
+  {
+   "type": "path",
+   "role": "shortcut",
+   "path": [
+    [
+     894,
+     92
+    ],
+    [
+     850,
+     204
+    ],
+    [
+     740,
+     240
+    ],
+    [
+     636,
+     168
+    ]
+   ],
+   "width": 2
+  },
+  {
+   "type": "building",
+   "kind": "house",
+   "centre": [
+    638,
+    152
+   ],
+   "size": [
+    60,
+    40,
+    5
+   ],
+   "yaw": 0,
+   "label": "Waystation"
+  },
+  {
+   "type": "well",
+   "centre": [
+    688,
+    192
+   ],
+   "radius": 3,
+   "label": "well"
+  },
+  {
+   "type": "hollow",
+   "centre": [
+    792,
+    78
+   ],
+   "radius": 44,
+   "label": "Hollow, dead ring"
+  },
+  {
+   "type": "shrine",
+   "id": "S1",
+   "n": 1,
+   "zone": "Z01",
+   "at": [
+    84,
+    220
+   ]
+  },
+  {
+   "type": "shrine",
+   "id": "S2",
+   "n": 2,
+   "zone": "Z02",
+   "at": [
+    340,
+    208
+   ]
+  },
+  {
+   "type": "shrine",
+   "id": "S3",
+   "n": 3,
+   "zone": "Z03",
+   "at": [
+    636,
+    168
+   ]
+  },
+  {
+   "type": "shrine",
+   "id": "S4",
+   "n": 4,
+   "zone": "Z06",
+   "at": [
+    584,
+    104
+   ]
+  },
+  {
+   "type": "shrine",
+   "id": "S5",
+   "n": 5,
+   "zone": "Z05",
+   "at": [
+    894,
+    92
+   ]
+  },
+  {
+   "type": "lookout",
+   "id": "L-arches",
+   "zone": "Z06",
+   "at": [
+    500,
+    88
+   ],
+   "sees": "Ch 3 arches, 520 m north-north-west"
+  },
+  {
+   "type": "boss",
+   "id": "B-guide",
+   "zone": "Z05",
+   "at": [
+    972,
+    60
+   ],
+   "label": "Guide (boss, restore or kill)"
+  }
+ ]
+}

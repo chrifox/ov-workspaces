@@ -76,25 +76,29 @@
       "id": "climb",
       "title": "Ch 2: The Climb",
       "group": "story",
-      "summary": "The trail snakes up a sheer cliff. The adapted settlement and the first lookout."
+      "summary": "The trail snakes up a sheer cliff. The adapted settlement and the first lookout.",
+      "cover": "image_83fc471.jpg"
     },
     {
       "id": "arches",
       "title": "Ch 3: The Arches",
       "group": "story",
-      "summary": "Rocky overlooks and the first light zone. The apprentice. Ends in a fall into the aquifer."
+      "summary": "Rocky overlooks and the first light zone. The apprentice. Ends in a fall into the aquifer.",
+      "cover": "image_b87d28c4.jpg"
     },
     {
       "id": "aquifer",
       "title": "Ch 4: The Aquifer",
       "group": "story",
-      "summary": "Flooded caves below the trail. Parallel routes that rejoin."
+      "summary": "Flooded caves below the trail. Parallel routes that rejoin.",
+      "cover": "image_ea590b79.jpg"
     },
     {
       "id": "escape",
       "title": "Ch 5: The Escape",
       "group": "story",
-      "summary": "The climb out of the cave toward the tithing queue."
+      "summary": "The climb out of the cave toward the tithing queue.",
+      "cover": "image_c0f46faa.jpg"
     },
     {
       "id": "tithe",
@@ -125,6 +129,19 @@
       "title": "UI and HUD",
       "group": "other",
       "summary": "Menus, HUD, prompts and icons."
+    },
+    {
+      "id": "world",
+      "title": "World map",
+      "group": "world",
+      "summary": "Layout of game 1: seven chapters on one landmass, with the caves under the road. Maps are generated from design/maps (see D-049).",
+      "cover": "world_map_v1.svg"
+    },
+    {
+      "id": "objects",
+      "title": "Objects and props",
+      "group": "objects",
+      "summary": "Waymark shrines, keepsakes, lookouts and other things the player meets repeatedly. Each needs concept art, with state variants where it changes with the zone."
     }
   ],
   "scenes": [
@@ -257,8 +274,9 @@
       "shots": [
         {
           "label": "Balanced",
-          "status": "needed",
+          "status": "draft",
           "brief": "Foreground: a waist-high cairn of stacked stones with small personal objects pushed between them: a boot sole, a bent spoon, a knotted cord, a carved wooden bird.\nMidground: the road behind it.\nBackground: the surrounding landscape.\nLight: dusk.",
+          "image": "image.png",
           "profile": "scene"
         },
         {
@@ -272,6 +290,24 @@
           "status": "needed",
           "brief": "Light version of the balanced image. Stones fused and crystalline, keepsakes held in place.",
           "profile": "light-state"
+        },
+        {
+          "label": "New art",
+          "status": "draft",
+          "brief": "",
+          "image": "image (1).png"
+        },
+        {
+          "label": "New art",
+          "status": "draft",
+          "brief": "",
+          "image": "image (2).png"
+        },
+        {
+          "label": "New art",
+          "status": "draft",
+          "brief": "",
+          "image": "image (4).png"
         }
       ]
     },
@@ -284,8 +320,9 @@
       "shots": [
         {
           "label": "Settlement under the dark",
-          "status": "needed",
+          "status": "approved",
           "brief": "Foreground: one child by lamplight, tools made of soft changing material.\nMidground: a handful of small dwellings on a ledge with only a few people, food growing in the black film.\nBackground: a canopy of black growth overhead.\nLight: warm amber lamplight inside the dark.",
+          "image": "image_83fc471.jpg",
           "profile": "scene"
         }
       ]
@@ -326,8 +363,9 @@
       "shots": [
         {
           "label": "Balanced",
-          "status": "needed",
+          "status": "approved",
           "brief": "Foreground: wildflowers bending in the wind.\nMidground: a valley with a flowing stream.\nBackground: birds in flight over distant hills.\nLight: ordinary overcast daylight.",
+          "image": "image_b87d28c4.jpg",
           "profile": "scene"
         },
         {
@@ -344,8 +382,9 @@
         },
         {
           "label": "Person among the flowers",
-          "status": "needed",
+          "status": "approved",
           "brief": "Foreground: white flowers.\nMidground: a person standing completely still, eyes open, one hand that shows no age or decay.\nBackground: a field of white flowers, nothing moving.\nLight: still, perfect light.",
+          "image": "image_d4e6807d.jpg",
           "profile": "scene"
         }
       ]
@@ -359,8 +398,9 @@
       "shots": [
         {
           "label": "Balanced",
-          "status": "needed",
+          "status": "approved",
           "brief": "Foreground: a stone ledge at the water's edge.\nMidground: still black water and stone ledges forming several parallel routes across a vast flooded cave.\nBackground: the far dark wall of the cave.\nLight: shafts of pale light falling through holes in the roof.",
+          "image": "image_ea590b79.jpg",
           "profile": "scene"
         },
         {
@@ -386,8 +426,9 @@
       "shots": [
         {
           "label": "Balanced",
-          "status": "needed",
+          "status": "approved",
           "brief": "Foreground: handholds on a stone ledge that is collapsing, flood water rising.\nMidground: a cave tunnel climbing upward.\nBackground: a crack high above showing a few distant figures.\nLight: a faint warm glow through the crack.",
+          "image": "image_c0f46faa.jpg",
           "profile": "scene"
         },
         {
@@ -660,6 +701,122 @@
       "purpose": "Not started. Upload art here to track menus, HUD and icons.",
       "chapter": "ui",
       "shots": []
+    },
+    {
+      "id": "world-map",
+      "title": "World map v1",
+      "purpose": "The accepted layout for game 1 (D-049). Regenerate with node genmap.mjs and genchap.mjs in design/maps; the chapter maps share one key, scale bar and title block.",
+      "round": "Reference",
+      "chapter": "world",
+      "shots": [
+        {
+          "label": "Overview, all seven chapters",
+          "status": "draft",
+          "brief": "Plan view at 1 px = 2 m. Aquifer under the Low Road, Escape under the Climb, a fall of about 150 m, five shrines per chapter, in-chapter shortcuts, mid-chapter lookouts and sightlines, elevation strip.",
+          "image": "world_map_v1.svg",
+          "note": "Source: design/maps/world_map_v1.svg, built by genmap.mjs from world.mjs."
+        },
+        {
+          "label": "Chapter 1: The Low Road",
+          "status": "draft",
+          "brief": "Six zones from ch1-low-road.scene.json at 1 px = 1 m. Next: Ch 2 to 7 at the same detail.",
+          "image": "world_map_v1_ch1.svg",
+          "note": "Source: design/maps/world_map_v1_ch1.svg, built by genchap.mjs."
+        }
+      ]
+    },
+    {
+      "id": "shrine-family",
+      "title": "Waymark shrines across the chapters",
+      "purpose": "About 35 shrines in total. Pilgrims built them from stones and keepsakes, so each chapter's shrines read as a family with local materials. The state of the pile tells the zone state at a glance.",
+      "round": "Round 2",
+      "chapter": "objects",
+      "shots": [
+        {
+          "label": "Shrine family, five chapters",
+          "status": "needed",
+          "brief": "Foreground: five waymark shrines side by side, one per chapter style: roadside cairn, cliff ledge cairn, arch-stone pile, cave-wall niche, terrace wall stack. All stacked stones with small personal objects pushed between them. No lanterns.\nMidground: a neutral grey backdrop.\nBackground: none.\nLight: even, flat.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Balanced",
+          "status": "needed",
+          "brief": "A waymark shrine on a cliff trail: stacked stones, small personal objects (a boot sole, a bent spoon, a knotted cord), dry and worn.",
+          "profile": "scene"
+        },
+        {
+          "label": "Dark",
+          "status": "needed",
+          "brief": "Dark version of the balanced image. Black film creeps over the stones.",
+          "profile": "dark-state"
+        },
+        {
+          "label": "Light",
+          "status": "needed",
+          "brief": "Light version of the balanced image. Stones fused and crystalline, keepsakes held in place.",
+          "profile": "light-state"
+        }
+      ]
+    },
+    {
+      "id": "keepsakes",
+      "title": "Keepsakes",
+      "purpose": "The small objects pilgrims leave at shrines and carry. They carry the story of the people who walked before the player.",
+      "round": "Round 2",
+      "chapter": "objects",
+      "shots": [
+        {
+          "label": "Keepsake sheet",
+          "status": "needed",
+          "brief": "Foreground: twelve small personal objects laid out in a grid: a boot sole, a bent spoon, a knotted cord, a carved wooden bird, a child's shoe, a broken comb, a tin cup, a tally stick, a ring of keys, a pressed flower, a cracked bowl, a scrap of embroidered cloth.\nBackground: neutral grey.\nLight: even, flat.",
+          "profile": "sheet"
+        }
+      ]
+    },
+    {
+      "id": "lookouts",
+      "title": "Lookouts",
+      "purpose": "Mid-chapter viewpoints that tease later places. They must read as a place to stop without a UI marker.",
+      "round": "Round 2",
+      "chapter": "objects",
+      "shots": [
+        {
+          "label": "Lookout markers",
+          "status": "needed",
+          "brief": "Foreground: a worn flat rock ledge with a cairn and a bench of stacked stone.\nMidground: a long view over the land below.\nBackground: a distant rock arch.\nLight: dusk, pale horizon.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "shortcut-gates",
+      "title": "Shortcut gates",
+      "purpose": "Shortcuts open from the far side of a shrine and link back to an earlier shrine in the same chapter. They need a clear locked and opened read.",
+      "round": "Round 2",
+      "chapter": "objects",
+      "shots": [
+        {
+          "label": "Closed and opened",
+          "status": "needed",
+          "brief": "Foreground: a rope-and-plank gate barring a narrow trail, closed.\nMidground: the same gate opened, a rope ladder dropped down the cliff.\nBackground: the trail continuing.\nLight: dusk.",
+          "profile": "sheet"
+        }
+      ]
+    },
+    {
+      "id": "tithe-table",
+      "title": "The tithe table",
+      "purpose": "Where a pilgrim gives up a keepsake. It sets the cost of the journey.",
+      "round": "Round 2",
+      "chapter": "objects",
+      "shots": [
+        {
+          "label": "Tithe table and tokens",
+          "status": "needed",
+          "brief": "Foreground: a plain stone table with a bowl of surrendered keepsakes.\nMidground: a gatekeeper's hands taking a small object.\nBackground: the thin queue of pilgrims.\nLight: warm still glow from the gate.",
+          "profile": "scene"
+        }
+      ]
     }
   ]
 }
