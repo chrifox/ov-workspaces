@@ -488,7 +488,7 @@
     }
   ],
   "style": {
-    "preprompt": "Style: Gritty grimdark gothic fantasy oil painting, heavy impasto brushwork, visible palette-knife texture, strong dark silhouettes, clear gameplay readability.\nTriptych, three panels side by side, identical framing in all three.\nScene: [Foreground left/right silhouettes] + [Midground path/action] + [Background landmark] + [Light source].",
+    "preprompt": "Style: Gritty grimdark fantasy oil painting, heavy impasto brushwork, visible palette-knife texture, strong dark silhouettes, clear gameplay readability.\nTriptych, three tall portrait panels side by side (about 16:9 overall), identical framing in all three.\nUnless the scene says otherwise, include a lone hooded pilgrim seen from behind in the foreground for scale.\nScene: [Foreground left/right silhouettes] + [Midground path/action] + [Background landmark] + [Light source].",
     "camera": "Wide lens, eye-level 3rd-person perspective.\nException, character turnarounds: front, side (left profile) and back in three portrait panels, orthographic, full body, A-pose, neutral grey backdrop.\nException, side-by-side lineups: single image, medium-wide, about 4 m away, neutral grey backdrop.\nException, creature sheets: three different creatures, one per panel, side-on, same scale, solid black silhouettes on a pale backdrop.",
     "expectations": "- Left (Dark): Dark teal and near-black silhouettes, cold mist, sharp teal/amber light pops.\n- Centre (Balanced): Plain overcast tan, weathered earthy stone, muted olive, calm and natural.\n- Right (Light): Uncanny rose, gold, and violet palette, warm golden mist, deep violet shadows."
   }
