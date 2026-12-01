@@ -323,37 +323,37 @@
         {
           "label": "Pilgrim - starting design turnaround",
           "status": "needed",
-          "brief": "Triptych, left to right: front, side, back.\nSubject: the same ragged pilgrim with a staff, plain outfit with room to grow. Neutral grey backdrop, even lighting.\nCamera: orthographic turnaround, full body, A-pose, eye level.\nAvoid: hero silhouette, glowing armour, plate."
+          "brief": "Triptych: three panels side by side, left to right: front, side, back.\nSubject: the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, a walking staff, plain outfit, no armour. Full body, A-pose, neutral grey backdrop, even lighting.\nCamera: orthographic turnaround at eye level, no perspective.\nNo special effects: this is the plain starting design with room to grow.\nAvoid: hero silhouette, glowing armour, plate."
         },
         {
           "label": "Pilgrim - balanced, marked (scars and wear)",
           "status": "needed",
-          "brief": "Triptych, left to right: front, side, back.\nSubject: the same ragged pilgrim with a staff, plain outfit with room to grow. Neutral grey backdrop, even lighting.\nCamera: orthographic turnaround, full body, A-pose, eye level.\nBalanced lean: scars and wear only, no glow, no particles."
+          "brief": "Triptych: three panels side by side, left to right: front, side, back.\nSubject: the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, a walking staff, plain outfit, no armour. Full body, A-pose, neutral grey backdrop, even lighting.\nCamera: orthographic turnaround at eye level, no perspective.\nThis pilgrim has been through things: scars, wear, patched and stained cloth. No glow, no particles."
         },
         {
           "label": "Pilgrim - light, early (pale patches)",
           "status": "needed",
-          "brief": "Triptych, left to right: front, side, back.\nSubject: the same ragged pilgrim with a staff, plain outfit with room to grow. Neutral grey backdrop, even lighting.\nCamera: orthographic turnaround, full body, A-pose, eye level.\nLight lean, early: pale patches on skin and cloth, thin warm rim light, fabric that holds its shape too well."
+          "brief": "Triptych: three panels side by side, left to right: front, side, back.\nSubject: the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, a walking staff, plain outfit, no armour. Full body, A-pose, neutral grey backdrop, even lighting.\nCamera: orthographic turnaround at eye level, no perspective.\nThis pilgrim is touched by stillness: pale patches on skin and cloth, a thin warm rim light, fabric that holds its shape too well, as if starched."
         },
         {
           "label": "Pilgrim - light, deep (rigid and crystalline)",
           "status": "needed",
-          "brief": "Triptych, left to right: front, side, back.\nSubject: the same ragged pilgrim with a staff, plain outfit with room to grow. Neutral grey backdrop, even lighting.\nCamera: orthographic turnaround, full body, A-pose, eye level.\nLight lean, deep: pale, rigid, crystalline skin and cloth, held eyes, wounds that do not close, warm pale rim and motes.\nAvoid: angelic."
+          "brief": "Triptych: three panels side by side, left to right: front, side, back.\nSubject: the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, a walking staff, plain outfit, no armour. Full body, A-pose, neutral grey backdrop, even lighting.\nCamera: orthographic turnaround at eye level, no perspective.\nThis pilgrim is deeply touched by stillness: pale, rigid, crystalline skin and cloth, fixed unblinking eyes, wounds that never close, a warm pale rim light and a few floating motes.\nAvoid: angelic, halo, wings."
         },
         {
           "label": "Pilgrim - shadow, early (soft dark marks)",
           "status": "needed",
-          "brief": "Triptych, left to right: front, side, back.\nSubject: the same ragged pilgrim with a staff, plain outfit with room to grow. Neutral grey backdrop, even lighting.\nCamera: orthographic turnaround, full body, A-pose, eye level.\nShadow lean, early: soft dark marks spreading, loosened posture, cold dark rim."
+          "brief": "Triptych: three panels side by side, left to right: front, side, back.\nSubject: the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, a walking staff, plain outfit, no armour. Full body, A-pose, neutral grey backdrop, even lighting.\nCamera: orthographic turnaround at eye level, no perspective.\nThis pilgrim is touched by dark change: soft dark marks spreading across skin and cloth, loosened slouching posture, a thin cold dark rim light."
         },
         {
           "label": "Pilgrim - shadow, deep (drifting and hungry)",
           "status": "needed",
-          "brief": "Triptych, left to right: front, side, back.\nSubject: the same ragged pilgrim with a staff, plain outfit with room to grow. Neutral grey backdrop, even lighting.\nCamera: orthographic turnaround, full body, A-pose, eye level.\nShadow lean, deep: soft spreading dark, hungry face, drifting cloth and hair, cold violet rim, smoke at the hem.\nAvoid: demon."
+          "brief": "Triptych: three panels side by side, left to right: front, side, back.\nSubject: the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, a walking staff, plain outfit, no armour. Full body, A-pose, neutral grey backdrop, even lighting.\nCamera: orthographic turnaround at eye level, no perspective.\nThis pilgrim is deeply touched by dark change: soft spreading dark across the body, a hungry face, cloth and hair drifting as if underwater, a cold violet rim light, smoke at the hem.\nAvoid: demon, horns, claws."
         },
         {
           "label": "Pilgrims - two leans side by side (co-op)",
           "status": "needed",
-          "brief": "Triptych, left to right: shadow lean, balanced, light lean.\nSubject: three pilgrims standing side by side, one per lean, same height, same plain outfit.\nCamera: eye level, mid-wide, game camera distance (about 4 m), neutral backdrop. All three must read clearly at this distance."
+          "brief": "Single image, not a triptych. Three ragged pilgrims standing side by side, same height, same plain hooded cloak and staff, differing only in effect: left, soft dark marks and drifting cloth with a cold violet rim; centre, plain scarred and worn; right, pale rigid crystalline cloth with a warm pale rim.\nCamera: eye level, medium-wide, about 4 m away, neutral grey backdrop. All three must read clearly at this distance."
         }
       ],
       "chapter": "characters"
@@ -367,27 +367,27 @@
         {
           "label": "Light-leaning pilgrim in a dark zone (priority)",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, rear.\nSubject: a light-leaning pilgrim standing in a dark zone.\nCamera: wide - game camera, behind and above, 4 m back. Mid - three-quarter, eye level. Rear - low angle behind the shoulder.\nLook: the pilgrim glows against the dark, warm pale rim and motes, the aura lights the nearby ground."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, rear.\nSubject: a pilgrim touched by stillness (pale crystalline cloth, warm pale rim light, floating motes) in a dark landscape. The pilgrim is a ragged traveller: hooded patched cloak, wrapped hands, a walking staff, no armour.\nCamera: wide - behind and above, 4 m back, as a game camera. Medium - three-quarter view at eye level. Rear - low angle behind the shoulder.\nDARK palette: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film creeping across surfaces. Silhouettes stay readable.\nThe pilgrim glows softly against the dark, and the glow lights the nearby ground."
         },
         {
           "label": "Shadow-leaning pilgrim in a light zone (priority)",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, rear.\nSubject: a shadow-leaning pilgrim standing in a light zone.\nCamera: wide - game camera, behind and above, 4 m back. Mid - three-quarter, eye level. Rear - low angle behind the shoulder.\nLook: a soft dark smear in a bright violet and gold field, outline still readable."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, rear.\nSubject: a pilgrim touched by dark change (soft dark marks, drifting cloth, cold violet rim) in a bright landscape. The pilgrim is a ragged traveller: hooded patched cloak, wrapped hands, a walking staff, no armour.\nCamera: wide - behind and above, 4 m back, as a game camera. Medium - three-quarter view at eye level. Rear - low angle behind the shoulder.\nLIGHT palette: deep violet shadows, magenta and rose sky, golden haze, pearl-coloured ground, crystalline growth, dust hanging motionless in the air.\nThe pilgrim is a soft dark smear in a bright field, outline still readable."
         },
         {
           "label": "Light-leaning pilgrim in a light zone (matched)",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, rear.\nSubject: a light-leaning pilgrim standing in a light zone.\nCamera: wide - game camera, behind and above, 4 m back. Mid - three-quarter, eye level. Rear - low angle behind the shoulder.\nLook: a darker outline step and shadow side so the figure separates from the bright field."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, rear.\nSubject: a pilgrim touched by stillness (pale crystalline cloth, warm pale rim light) in a bright landscape. The pilgrim is a ragged traveller: hooded patched cloak, wrapped hands, a walking staff, no armour.\nCamera: wide - behind and above, 4 m back, as a game camera. Medium - three-quarter view at eye level. Rear - low angle behind the shoulder.\nLIGHT palette: deep violet shadows, magenta and rose sky, golden haze, pearl-coloured ground, crystalline growth, dust hanging motionless in the air.\nA slightly darker outline and a shadowed side keep the pale figure separate from the pale field."
         },
         {
           "label": "Shadow-leaning pilgrim in a dark zone (matched)",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, rear.\nSubject: a shadow-leaning pilgrim standing in a dark zone.\nCamera: wide - game camera, behind and above, 4 m back. Mid - three-quarter, eye level. Rear - low angle behind the shoulder.\nLook: pale horizon outline and cold rim keep the silhouette readable."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, rear.\nSubject: a pilgrim touched by dark change (soft dark marks, cold violet rim) in a dark landscape. The pilgrim is a ragged traveller: hooded patched cloak, wrapped hands, a walking staff, no armour.\nCamera: wide - behind and above, 4 m back, as a game camera. Medium - three-quarter view at eye level. Rear - low angle behind the shoulder.\nDARK palette: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film creeping across surfaces. Silhouettes stay readable.\nA pale horizon behind and a thin cold rim keep the dark figure readable."
         },
         {
           "label": "Balanced pilgrim in a light zone",
           "status": "needed",
-          "brief": "Triptych, left to right: wide, mid, rear.\nSubject: a balanced pilgrim standing in a light zone.\nCamera: wide - game camera, behind and above, 4 m back. Mid - three-quarter, eye level. Rear - low angle behind the shoulder.\nLook: plain and ordinary next to the glow."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, rear.\nSubject: a plain, scarred pilgrim with no glow in a bright landscape. The pilgrim is a ragged traveller: hooded patched cloak, wrapped hands, a walking staff, no armour.\nCamera: wide - behind and above, 4 m back, as a game camera. Medium - three-quarter view at eye level. Rear - low angle behind the shoulder.\nLIGHT palette: deep violet shadows, magenta and rose sky, golden haze, pearl-coloured ground, crystalline growth, dust hanging motionless in the air.\nThe pilgrim looks ordinary next to the glow."
         }
       ],
       "chapter": "characters"
@@ -401,17 +401,17 @@
         {
           "label": "Light creatures - rigid guardian silhouettes",
           "status": "needed",
-          "brief": "Triptych, left to right: three creatures, one per panel, black silhouette on a pale backdrop.\nSubject: light-family creatures. Animals and land-life, not people.\nCamera: side-on, eye level, full body, same scale in all panels, game camera distance.\nLook: rigid, symmetrical, angular, crystalline guardians."
+          "brief": "Triptych: three panels side by side, left to right: three creatures, one per panel.\nSubject: silhouette sheet of stillness-aligned creatures. Animals and land creatures only, no humans or humanoids. Solid black shapes on a pale backdrop.\nCamera: side-on, eye level, full body, same scale in every panel, as seen from a game camera.\nLook: rigid, symmetrical, angular, crystalline guardians."
         },
         {
           "label": "Dark creatures - soft changing silhouettes",
           "status": "needed",
-          "brief": "Triptych, left to right: three creatures, one per panel, black silhouette on a pale backdrop.\nSubject: dark-family creatures. Animals and land-life, not people.\nCamera: side-on, eye level, full body, same scale in all panels, game camera distance.\nLook: soft, asymmetric, swarming, mutating."
+          "brief": "Triptych: three panels side by side, left to right: three creatures, one per panel.\nSubject: silhouette sheet of dark-change creatures. Animals and land creatures only, no humans or humanoids. Solid black shapes on a pale backdrop.\nCamera: side-on, eye level, full body, same scale in every panel, as seen from a game camera.\nLook: soft, asymmetric, swarming, mutating forms."
         },
         {
           "label": "Balanced creatures - ordinary animals",
           "status": "needed",
-          "brief": "Triptych, left to right: three creatures, one per panel, black silhouette on a pale backdrop.\nSubject: balanced-family creatures. Animals and land-life, not people.\nCamera: side-on, eye level, full body, same scale in all panels, game camera distance.\nLook: ordinary animals and land-life that tire, heal and die."
+          "brief": "Triptych: three panels side by side, left to right: three creatures, one per panel.\nSubject: silhouette sheet of ordinary creatures. Animals and land creatures only, no humans or humanoids. Solid black shapes on a pale backdrop.\nCamera: side-on, eye level, full body, same scale in every panel, as seen from a game camera.\nLook: plain animals that look like they tire, heal and die."
         }
       ],
       "chapter": "characters"
