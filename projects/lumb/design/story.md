@@ -15,6 +15,7 @@ Status: working draft. Builds on `concept.md` (premise, attunement, co-op) and `
 - Areas are visible from other areas. Something seen in one chapter is reached in a later one.
 - Every zone exists in three states: dark, balanced, light. The balance drifts on its own to maintain order (the bargain) and reacts to deeds. This is why the concept art is triptychs.
 - No path splits the party. Co-op needs players together, so routes can run in parallel but must rejoin.
+- The Bastion is not visible in chapters 1 to 5. Pilgrims talk about it, but the player first sees it at the tithing queue in chapter 6.
 - Each chapter has a lookout where the player sees what they crossed and what their deeds did to it.
 
 ## 3. Chapters (working titles)
@@ -85,7 +86,7 @@ A landmark is only promised if the player reaches it later. Each one must serve 
 | Candidate | Seen from | Reached in | Purpose |
 |---|---|---|---|
 | The rocky arches | Chapter 1 | Chapter 3 | A promise the player can plan toward |
-| The Bastion glow | Every chapter | Chapter 7 | Constant orientation; keep it constant across all three states |
+| The Bastion | Not visible early. First seen at the tithing queue in chapter 6 | Chapter 7 | Held back so that arriving lands as "oh". Pilgrims know of it but the player does not see it |
 | Light shafts from the aquifer | Chapter 3 | Chapter 4 | Foreshadow the fall and the route below |
 | The tithing queue | Chapter 4 or 5 | Chapter 6 | Show the goal before the player can enter it |
 
