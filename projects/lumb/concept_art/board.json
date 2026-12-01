@@ -1,0 +1,388 @@
+{
+  "rules": [
+    {
+      "title": "Heavy first",
+      "text": "Weighty, weathered, serious. Wonder is rare and always costs something."
+    },
+    {
+      "title": "Readability beats mood",
+      "text": "Layered value, shadow shape and silhouette keep scenes playable. Never a blanket darkening."
+    },
+    {
+      "title": "Both wrong, both beautiful",
+      "text": "Light tempts before it disturbs. Dark disturbs before the player sees it is alive. Neither is the good side."
+    },
+    {
+      "title": "One world, three states",
+      "text": "Road, cairn, lantern post, tree, Bastion and pilgrims keep their silhouettes in every state. Only colour and light change."
+    },
+    {
+      "title": "Balanced is the plain reference",
+      "text": "Overcast, gritty, ordinary. Dark and light are departures from it."
+    },
+    {
+      "title": "Character and zone are separate channels",
+      "text": "Rim light, marks, particles and aura belong to the character. The zone tints shading and mid-tones."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "three-states",
+      "title": "One place, three states",
+      "purpose": "Proves the light, dark and balance rules in a single location. Same camera, same composition, only the state changes. This is the first piece to commission.",
+      "round": "Round 1",
+      "shots": [
+        {
+          "label": "Pilgrim road - dark, balanced and light states",
+          "status": "needed",
+          "brief": "Triptych, left to right: dark, balanced, light. Same place, same composition, only colour and light change.\nSubject: a pilgrim road at dusk. Cairn in the left foreground, leaning tree on the left, lantern post on the right, shallow stream crossing the road on the right, the Bastion glowing on the horizon at the road's end.\nCamera: identical in all three panels, eye level (1.7 m), wide lens, road centred and receding to the horizon, no figures.\nDark: pale cold horizon, teal mid-tones, darker shapes with a thin cold rim light, black film and tendrils across the road, one small warm point of life. Silhouettes stay readable.\nBalanced: overcast grey sky, olive-grey land, mud road, grey stone, hazy distance, low saturation. Plain and gritty.\nLight: deep violet shadows, magenta and rose sky, golden haze, pearl road, crystalline growth, hanging dust. Beautiful, wrong on second look.\nAvoid: black-out, monster lair, sepia balanced, acid green, pastel low contrast.",
+          "palette": [
+            "#0d2a35",
+            "#1b4a5a",
+            "#4c9ab0",
+            "#d8f2f7",
+            "#153742",
+            "#5a8d9e",
+            "#5d6468",
+            "#7a8083",
+            "#b2a68e",
+            "#d3c19b",
+            "#4a4f3c",
+            "#7a6a52",
+            "#4a3590",
+            "#9a6ad8",
+            "#ffb0c8",
+            "#ffe27a",
+            "#2c2260",
+            "#f4e6c8"
+          ]
+        }
+      ],
+      "chapter": "road"
+    },
+    {
+      "id": "road",
+      "title": "The road to the Bastion",
+      "purpose": "The hero image that says what the game is. Also the safe zone for UI and a character silhouette.",
+      "round": "Round 1",
+      "shots": [
+        {
+          "label": "Hero image - pilgrims walking toward the Bastion",
+          "status": "needed",
+          "brief": "Triptych, left to right: wide, mid, close.\nSubject: a line of ragged pilgrims walking a long road at dusk toward the Bastion, small against a wrecked landscape. The Bastion's warm glow is the only warm thing on the horizon.\nCamera: wide - low horizon, high-angle three-quarter from behind and above the line, road leading the eye, quiet space on the right. Mid - side-on at walking pace, pilgrims in profile. Close - low angle on bandaged feet and boots in mud, the glow soft in the background.\nLook: heavy, lonely, faintly uneasy hope.\nAvoid: hero silhouette, golden-hour glory."
+        }
+      ],
+      "chapter": "road"
+    },
+    {
+      "id": "bastion",
+      "title": "The Bastion from afar",
+      "purpose": "The promise. It must look like salvation, not a villain's fortress.",
+      "round": "Round 1",
+      "shots": [
+        {
+          "label": "Bastion - distant glow across the wasteland",
+          "status": "needed",
+          "brief": "Triptych, left to right: far, mid, near.\nSubject: the Bastion, a ringed city lit warm and still, rings brighter and stiller toward the centre. Seen across a wasteland.\nCamera: far - eye level, very wide, city tiny on the horizon. Mid - slightly low angle, outer wall and gate filling the frame. Near - low angle at the gate, a pilgrim queue small in the foreground.\nLook: calm, beautiful, tempting. Wrong only on second look: no movement, smoke or birds.\nAvoid: spikes, dark towers, menace."
+        },
+        {
+          "label": "Bastion - ring structure diagram",
+          "status": "needed",
+          "brief": "Single cutaway diagram of the rings, side-on orthographic, labelled sketch style. Outer ring: pilgrims admitted at the gate. Middle ring: preserved citizens standing still. Core: the ruler's seat. Light mild at the gate, total at the centre. Internal reference, not a mood piece."
+        }
+      ],
+      "chapter": "road"
+    },
+    {
+      "id": "waystation",
+      "title": "The waystation",
+      "purpose": "First real combat space and first sense of loss. Overtaken by dark imbalance.",
+      "round": "Round 2",
+      "shots": [
+        {
+          "label": "Waystation - exterior arena overtaken by dark",
+          "status": "needed",
+          "brief": "Triptych, left to right: wide, mid, detail.\nSubject: a stone rest-house, well and lantern posts swallowed by black growth, a clear central space for combat.\nCamera: wide - slightly high three-quarter showing the whole arena. Mid - eye level at the doorway. Detail - low angle on the well, black film climbing the stones.\nLook: dark silhouettes against a pale horizon, teal mid-tones. Sad first, threatening second."
+        },
+        {
+          "label": "Waystation - interior left in a hurry",
+          "status": "needed",
+          "brief": "Triptych, left to right: wide, mid, detail.\nSubject: the rest-house interior, left in a hurry. Bedrolls half packed, a neat row of boots, scratched dates and \"Keep going. It is not far.\" scratched into the wall.\nCamera: wide - eye level from the doorway. Mid - three-quarter on the bedrolls and boots. Detail - close on the wall scratches.\nLook: quiet and sad, cold window light."
+        }
+      ],
+      "chapter": "waystation"
+    },
+    {
+      "id": "guide",
+      "title": "The pilgrim guide",
+      "purpose": "The first restore-or-kill choice, a person the player has already met through their traces.",
+      "round": "Round 2",
+      "shots": [
+        {
+          "label": "Guide - lantern trail and the dead",
+          "status": "needed",
+          "brief": "Triptych, left to right: far, mid, close.\nSubject: cairns with lit lanterns that get messier along the road, ending in a neat ring of dead pilgrims, each with a lantern, around a hollow.\nCamera: far - high angle looking down the trail. Mid - eye level on the last cairns. Close - low angle on the ring of lanterns.\nLook: someone cared."
+        },
+        {
+          "label": "Guide - fighting, face half lost to black growth",
+          "status": "needed",
+          "brief": "Triptych, left to right: wide, mid, face.\nSubject: a tall, bent person carrying a lantern pole, face half lost to soft black growth, eyes still searching for someone to lead. The fight space is a muddy road.\nCamera: wide - three-quarter, slightly low, figure against a pale horizon. Mid - waist-up, eye level. Face - close on the half-lost face and eyes.\nLook: pitiful and dangerous.\nAvoid: generic monster."
+        },
+        {
+          "label": "Guide - restored",
+          "status": "needed",
+          "brief": "Triptych, left to right: wide, mid, detail.\nSubject: the same guide kneeling as the black drains into the ground, the ground nearby slightly lighter, lantern still in hand.\nCamera: wide - three-quarter from the player's position. Mid - eye level. Detail - close on the hand and lantern.\nLook: quiet relief, not triumph."
+        },
+        {
+          "label": "Guide - fallen, player takes the lantern",
+          "status": "needed",
+          "brief": "Triptych, left to right: wide, mid, detail.\nSubject: the same guide fallen on the road, the player's hand taking the lantern. The land stays dark.\nCamera: wide - high angle looking down. Mid - eye level over the player's shoulder. Detail - close on the hand lifting the lantern.\nLook: quiet, no triumph."
+        }
+      ],
+      "chapter": "guide"
+    },
+    {
+      "id": "settlement",
+      "title": "The adapted settlement",
+      "purpose": "The first grey. People living well inside dark imbalance, whose life restoration would end.",
+      "round": "Round 2",
+      "shots": [
+        {
+          "label": "Settlement - life inside the dark",
+          "status": "needed",
+          "brief": "Triptych, left to right: wide, mid, close.\nSubject: a settlement under black canopies: warm lamplight, food growing in the black film, children playing, tools made of soft changing material. A home that depends on the dark.\nCamera: wide - high angle over the rooftops. Mid - eye level on a lit street. Close - low angle on a child's hands and a lamp.\nLook: warm and uncomfortable.\nAvoid: camp of victims."
+        }
+      ],
+      "chapter": "settlement"
+    },
+    {
+      "id": "turn",
+      "title": "The first true light",
+      "purpose": "The wonder moment and the reveal that ends Episode 1. Awe first, dread second.",
+      "round": "Round 2",
+      "shots": [
+        {
+          "label": "First light - ridge reveal over the valley",
+          "status": "needed",
+          "brief": "Triptych, left to right: wide, mid, detail.\nSubject: a valley seen from a ridge in perfect light: still water, hanging dust, frozen birds, white flowers that never bend.\nCamera: wide - high ridge view, very wide lens. Mid - eye level at the ridge edge. Detail - low angle on a flower and a droplet held in the air.\nLook: awe first, dread second. Violet shadows, magenta sky, gold haze, pearl ground."
+        },
+        {
+          "label": "First light - the wrong detail",
+          "status": "needed",
+          "brief": "Triptych, left to right: wide, mid, detail.\nSubject: a person standing very still among the white flowers, eyes open, one hand that has not decayed. Nothing moves, nothing ends.\nCamera: wide - eye level from the ridge path. Mid - three-quarter on the person. Detail - close on the hand and eyes.\nLook: quiet and beautiful, wrong on second look.\nAvoid: gore, obvious monster."
+        }
+      ],
+      "chapter": "turn"
+    },
+    {
+      "id": "reference",
+      "title": "Existing reference",
+      "purpose": "Early three-state studies that set the colour direction. Left to right: dark, balanced, light. Use them for mood and colour, not character design: the figures are armoured fighters, not ragged pilgrims.",
+      "round": "Reference",
+      "shots": [
+        {
+          "label": "Ruined skyline - dark, balanced, violet and gold light",
+          "status": "approved",
+          "brief": "Ruined skyline in dark, balanced and violet-and-gold light. Colour reference only.",
+          "image": "image_80e5be7e.jpg",
+          "note": "Chosen light reference. Deep violet shadows, saturated magenta sky and golden haze keep the weight of the other two states. Borrow the paler, creamier haze from the pastel version for the mist and horizon."
+        },
+        {
+          "label": "Ruined skyline - pastel lilac light",
+          "status": "rejected",
+          "brief": "Same skyline with pastel lilac light. Rejected.",
+          "image": "image_544b186e.jpg",
+          "note": "Tempting but the contrast is low and the shadows are gone, so it feels soft and dreamy, not heavy."
+        },
+        {
+          "label": "Ruined skyline - magenta and lime light",
+          "status": "rejected",
+          "brief": "Same skyline with magenta and lime light. Rejected light panel.",
+          "image": "image_12a20d7c.jpg",
+          "note": "Light panel rejected: lime reads toxic, not tempting. Dark and balanced panels are kept."
+        },
+        {
+          "label": "Cave and spider - agreed palettes (dark, balanced, light)",
+          "status": "draft",
+          "brief": "Cave with falling figure and spider in dark, balanced and light. Balanced needs more colour; no tentacles in balanced or light.",
+          "image": "image_7fcfa615.jpg",
+          "note": "Dark and light match the rulebook. Balanced is nearly single-hue sepia and needs grey, olive and mud. Tentacles persist in the balanced and light panels, which conflicts with ordinary balanced creatures and rigid light."
+        },
+        {
+          "label": "Cave and spider - acid green light",
+          "status": "rejected",
+          "brief": "Earlier cave triptych with acid green light. Superseded.",
+          "image": "image_12a6495c.jpg",
+          "note": "Superseded by the version with the agreed palettes. Light panel is acid green."
+        },
+        {
+          "label": "Iridescent cathedral - both imbalances collide",
+          "status": "draft",
+          "brief": "Ruined cathedral with rainbow-lit tentacles. Possible look for where both imbalances collide, not a light-zone reference.",
+          "image": "image_7ed16bf2.jpg",
+          "note": "Mixes light colour with dark shapes (soft tentacles), which breaks the rule that light is rigid and crystalline. Candidate for where both imbalances collide, such as the ruler's core. Not a light-zone reference."
+        }
+      ],
+      "chapter": "colour-studies"
+    },
+    {
+      "id": "pilgrim",
+      "title": "The pilgrim and the lean stages",
+      "purpose": "The starting character and how deeds show on the body. Three leans at three stages. Two pilgrims side by side must still read clearly for co-op.",
+      "round": "Round 2",
+      "shots": [
+        {
+          "label": "Pilgrim - starting design turnaround",
+          "status": "needed",
+          "brief": "Triptych, left to right: front, side, back.\nSubject: the same ragged pilgrim with a staff, plain outfit with room to grow. Neutral grey backdrop, even lighting.\nCamera: orthographic turnaround, full body, A-pose, eye level.\nAvoid: hero silhouette, glowing armour, plate."
+        },
+        {
+          "label": "Pilgrim - balanced, marked (scars and wear)",
+          "status": "needed",
+          "brief": "Triptych, left to right: front, side, back.\nSubject: the same ragged pilgrim with a staff, plain outfit with room to grow. Neutral grey backdrop, even lighting.\nCamera: orthographic turnaround, full body, A-pose, eye level.\nBalanced lean: scars and wear only, no glow, no particles."
+        },
+        {
+          "label": "Pilgrim - light, early (pale patches)",
+          "status": "needed",
+          "brief": "Triptych, left to right: front, side, back.\nSubject: the same ragged pilgrim with a staff, plain outfit with room to grow. Neutral grey backdrop, even lighting.\nCamera: orthographic turnaround, full body, A-pose, eye level.\nLight lean, early: pale patches on skin and cloth, thin warm rim light, fabric that holds its shape too well."
+        },
+        {
+          "label": "Pilgrim - light, deep (rigid and crystalline)",
+          "status": "needed",
+          "brief": "Triptych, left to right: front, side, back.\nSubject: the same ragged pilgrim with a staff, plain outfit with room to grow. Neutral grey backdrop, even lighting.\nCamera: orthographic turnaround, full body, A-pose, eye level.\nLight lean, deep: pale, rigid, crystalline skin and cloth, held eyes, wounds that do not close, warm pale rim and motes.\nAvoid: angelic."
+        },
+        {
+          "label": "Pilgrim - shadow, early (soft dark marks)",
+          "status": "needed",
+          "brief": "Triptych, left to right: front, side, back.\nSubject: the same ragged pilgrim with a staff, plain outfit with room to grow. Neutral grey backdrop, even lighting.\nCamera: orthographic turnaround, full body, A-pose, eye level.\nShadow lean, early: soft dark marks spreading, loosened posture, cold dark rim."
+        },
+        {
+          "label": "Pilgrim - shadow, deep (drifting and hungry)",
+          "status": "needed",
+          "brief": "Triptych, left to right: front, side, back.\nSubject: the same ragged pilgrim with a staff, plain outfit with room to grow. Neutral grey backdrop, even lighting.\nCamera: orthographic turnaround, full body, A-pose, eye level.\nShadow lean, deep: soft spreading dark, hungry face, drifting cloth and hair, cold violet rim, smoke at the hem.\nAvoid: demon."
+        },
+        {
+          "label": "Pilgrims - two leans side by side (co-op)",
+          "status": "needed",
+          "brief": "Triptych, left to right: shadow lean, balanced, light lean.\nSubject: three pilgrims standing side by side, one per lean, same height, same plain outfit.\nCamera: eye level, mid-wide, game camera distance (about 4 m), neutral backdrop. All three must read clearly at this distance."
+        }
+      ],
+      "chapter": "characters"
+    },
+    {
+      "id": "character-zone",
+      "title": "Character in the zone",
+      "purpose": "The lean and the zone are separate channels that blend. The two mismatched cases are the most important to paint; the matched cases must still separate from the background.",
+      "round": "Round 2",
+      "shots": [
+        {
+          "label": "Light-leaning pilgrim in a dark zone (priority)",
+          "status": "needed",
+          "brief": "Triptych, left to right: wide, mid, rear.\nSubject: a light-leaning pilgrim standing in a dark zone.\nCamera: wide - game camera, behind and above, 4 m back. Mid - three-quarter, eye level. Rear - low angle behind the shoulder.\nLook: the pilgrim glows against the dark, warm pale rim and motes, the aura lights the nearby ground."
+        },
+        {
+          "label": "Shadow-leaning pilgrim in a light zone (priority)",
+          "status": "needed",
+          "brief": "Triptych, left to right: wide, mid, rear.\nSubject: a shadow-leaning pilgrim standing in a light zone.\nCamera: wide - game camera, behind and above, 4 m back. Mid - three-quarter, eye level. Rear - low angle behind the shoulder.\nLook: a soft dark smear in a bright violet and gold field, outline still readable."
+        },
+        {
+          "label": "Light-leaning pilgrim in a light zone (matched)",
+          "status": "needed",
+          "brief": "Triptych, left to right: wide, mid, rear.\nSubject: a light-leaning pilgrim standing in a light zone.\nCamera: wide - game camera, behind and above, 4 m back. Mid - three-quarter, eye level. Rear - low angle behind the shoulder.\nLook: a darker outline step and shadow side so the figure separates from the bright field."
+        },
+        {
+          "label": "Shadow-leaning pilgrim in a dark zone (matched)",
+          "status": "needed",
+          "brief": "Triptych, left to right: wide, mid, rear.\nSubject: a shadow-leaning pilgrim standing in a dark zone.\nCamera: wide - game camera, behind and above, 4 m back. Mid - three-quarter, eye level. Rear - low angle behind the shoulder.\nLook: pale horizon outline and cold rim keep the silhouette readable."
+        },
+        {
+          "label": "Balanced pilgrim in a light zone",
+          "status": "needed",
+          "brief": "Triptych, left to right: wide, mid, rear.\nSubject: a balanced pilgrim standing in a light zone.\nCamera: wide - game camera, behind and above, 4 m back. Mid - three-quarter, eye level. Rear - low angle behind the shoulder.\nLook: plain and ordinary next to the glow."
+        }
+      ],
+      "chapter": "characters"
+    },
+    {
+      "id": "creatures",
+      "title": "Creature families",
+      "purpose": "How creatures read at a glance in silhouette at game camera distance. Creatures are animals and land-life; named bosses are people.",
+      "round": "Round 2",
+      "shots": [
+        {
+          "label": "Light creatures - rigid guardian silhouettes",
+          "status": "needed",
+          "brief": "Triptych, left to right: three creatures, one per panel, black silhouette on a pale backdrop.\nSubject: light-family creatures. Animals and land-life, not people.\nCamera: side-on, eye level, full body, same scale in all panels, game camera distance.\nLook: rigid, symmetrical, angular, crystalline guardians."
+        },
+        {
+          "label": "Dark creatures - soft changing silhouettes",
+          "status": "needed",
+          "brief": "Triptych, left to right: three creatures, one per panel, black silhouette on a pale backdrop.\nSubject: dark-family creatures. Animals and land-life, not people.\nCamera: side-on, eye level, full body, same scale in all panels, game camera distance.\nLook: soft, asymmetric, swarming, mutating."
+        },
+        {
+          "label": "Balanced creatures - ordinary animals",
+          "status": "needed",
+          "brief": "Triptych, left to right: three creatures, one per panel, black silhouette on a pale backdrop.\nSubject: balanced-family creatures. Animals and land-life, not people.\nCamera: side-on, eye level, full body, same scale in all panels, game camera distance.\nLook: ordinary animals and land-life that tire, heal and die."
+        }
+      ],
+      "chapter": "characters"
+    },
+    {
+      "id": "ui-hud",
+      "title": "UI and HUD",
+      "chapter": "ui",
+      "purpose": "Not started. Upload art here to track menus, HUD and icons.",
+      "shots": []
+    }
+  ],
+  "chapters": [
+    {
+      "id": "road",
+      "title": "The road",
+      "group": "story",
+      "summary": "Episode 1 opens: the pilgrim road, the waymarks and the Bastion on the horizon."
+    },
+    {
+      "id": "waystation",
+      "title": "The waystation",
+      "group": "story",
+      "summary": "First combat space and first sense of loss."
+    },
+    {
+      "id": "guide",
+      "title": "The guide",
+      "group": "story",
+      "summary": "The guide's traces and the first restore-or-kill choice."
+    },
+    {
+      "id": "settlement",
+      "title": "The settlement",
+      "group": "story",
+      "summary": "The first grey: people living well inside the dark."
+    },
+    {
+      "id": "turn",
+      "title": "The turn",
+      "group": "story",
+      "summary": "The first true light and the end of Episode 1."
+    },
+    {
+      "id": "colour-studies",
+      "title": "Colour studies",
+      "group": "existing",
+      "summary": "Early three-state studies that set the colour direction."
+    },
+    {
+      "id": "characters",
+      "title": "Characters and creatures",
+      "group": "other",
+      "summary": "The pilgrim, its lean stages, the zone blend and creature families."
+    },
+    {
+      "id": "ui",
+      "title": "UI and HUD",
+      "group": "other",
+      "summary": "Menus, HUD, prompts and icons."
+    }
+  ]
+}
