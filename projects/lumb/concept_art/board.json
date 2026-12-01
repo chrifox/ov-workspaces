@@ -112,12 +112,12 @@
         {
           "label": "Guide - restored",
           "status": "needed",
-          "brief": "Triptych: three panels side by side, left to right: wide, medium, detail. The same tall person from the previous image, now restored.\nSubject: the person kneeling on a trail as black film drains out of their face and body into the ground; the ground nearby is slightly lighter. Lantern pole still in hand.\nCamera: wide - three-quarter view from the viewer's position. Medium - eye level. Detail - close on the hand gripping the lantern pole.\nPalette: DARK fading toward BALANCED around the figure.\nMood: quiet relief, not triumph."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, detail. Subject: a tall, bent pilgrim carrying a long lantern pole, now restored, kneeling on a trail as black film drains out of their face and body into the ground; the ground nearby is slightly lighter. Lantern pole still in hand.\nCamera: wide - three-quarter view from the viewer's position. Medium - eye level. Detail - close on the hand gripping the lantern pole.\nPalette: DARK fading toward BALANCED around the figure.\nMood: quiet relief, not triumph."
         },
         {
           "label": "Guide - fallen, player takes the lantern",
           "status": "needed",
-          "brief": "Triptych: three panels side by side, left to right: wide, medium, detail. The same tall person from the previous images, now dead.\nSubject: the person lying fallen on the trail, and the player's gloved hand taking the lantern pole. The ground stays dark.\nCamera: wide - high angle looking down. Medium - eye level over the traveller's shoulder. Detail - close on the hand lifting the lantern.\nDARK palette: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film and tendrils creeping across surfaces. Silhouettes stay readable.\nMood: quiet, no triumph."
+          "brief": "Triptych: three panels side by side, left to right: wide, medium, detail. Subject: a tall, bent pilgrim with a long lantern pole lying dead on a trail, and a traveller's gloved hand taking the lantern pole. The ground stays dark.\nCamera: wide - high angle looking down. Medium - eye level over the traveller's shoulder. Detail - close on the hand lifting the lantern.\nDARK palette: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film and tendrils creeping across surfaces. Silhouettes stay readable.\nMood: quiet, no triumph."
         }
       ],
       "chapter": "low-road"
