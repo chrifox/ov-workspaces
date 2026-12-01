@@ -2,7 +2,7 @@
 
 Status: working draft, 2026-12-01. Follows `design/concept.md` and VISION.md. No code is touched until the gates in section 1 are passed.
 
-Contents: 1. Roadmap, 2. Storyboard (Episode 1), 3. Rough script, 4. Concept art briefs.
+Contents: 1. Roadmap, 2. Storyboard (game 1), 3. Rough script, 4. Concept art briefs.
 
 ---
 
@@ -30,74 +30,62 @@ Risks to watch:
 
 ---
 
-## 2. Storyboard: Episode 1 (the wilds)
+## 2. Storyboard: game 1 (the ascent)
 
-Each sequence lists beats and shots to draw. Shots are suggestions for thumbnail passes. "P1 and P2" are the two players' pilgrims.
+Follows `design/story.md`: seven chapters, a twisting climb toward the Bastion. Each chapter lists purpose, beats and shots to thumbnail. Chapter 1 is detailed; the rest are outlines to be filled in as each chapter is designed. "P1 and P2" are the two players' pilgrims. Pilgrims mark their journey by leaving stones and small keepsakes at waymark shrines, never lanterns.
 
-### Sequence 1: The road (opening)
-Purpose: establish tone, the Bastion as a promise, and that the player is one of many.
-1. **Wide:** a long, empty pilgrim road across ash-coloured land at dusk. Far off, a warm glow on the horizon: the Bastion. It is the only warm thing in frame.
-2. **Medium:** a line of other pilgrims walking toward it, heads down, carrying little. One looks back at the camera.
-3. **Close:** the pilgrim's hands: wrapped, cracked, holding a worn token. (Prompt line appears: why do you walk?)
-4. **Choice card** (no art needed): one line chosen from a short list.
-5. **Wide:** P1 and P2 step onto the road. Title.
+### Chapter 1: The Low Road
+Purpose: establish tone, the Bastion as a promise, the player as one of many, and the first deed.
+1. **Wide:** a long road at dusk, a few days into the journey. Low dark ground, thick forest following a river. Far above, a warm glow: the Bastion. Further off, a rocky arch against the sky that the player will reach in chapter 3.
+2. **Medium:** a line of pilgrims walking, heads down. One looks back at the camera.
+3. **Close:** the pilgrim's hands, wrapped and cracked, holding a worn keepsake. Prompt: why do you walk?
+4. **Choice card** (no art): one line chosen from a short list.
+5. **Waymark shrine:** a cairn of stacked stones and small keepsakes at the roadside. First rest. Black film creeping over the stones.
+6. **The waystation:** a stone rest-house and well swallowed by black growth. Interior: bedrolls left in a hurry, a neat row of boots, scratched dates and "Keep going. It is not far."
+7. **The guide's traces:** cairns with lit lanterns that get messier along the trail, ending in a ring of dead pilgrims, each with a lantern, around a hollow.
+8. **Boss, the guide:** a tall, bent person carrying a lantern pole, face half lost to black growth, eyes still searching for someone to lead. Fought where the trail meets the cliff edge.
+9. **The choice (restore or kill):** restore, the black drains into the ground and the nearby land lightens; kill, the land stays dark. Each leaves a small visible change on the player.
+10. **Lookout:** the cliff edge looks back at the road, the waystation and the forest. Their state shows the deed. The trail turns up the cliff.
 
-### Sequence 2: Waymarks and the first dark
-Purpose: teach movement and the first signs of dark imbalance, with the road as the spine.
-1. **Low angle:** a cairn of stacked stones with a hanging lantern, unlit. Each cairn is closer than the last.
-2. **Detail:** black film creeping across the stones, soft and slow. Pull focus to a fresh handprint in it.
-3. **Wide:** the road narrows; the sky lowers; the Bastion's glow is dimmer here.
-4. **First creature:** a hunched shape in the film, small, soft-edged, always changing. A readable silhouette against the dusk.
+### Chapter 2: The Climb
+Purpose: the ascent begins; the world is revealed in layers.
+- The trail snakes up a sheer cliff face. Each switchback shows more of the forest and river below, and the arches above.
+- The adapted settlement: people living well under black canopies on a ledge. The first grey. An elder asks the player to think before restoring.
+- Person: not assigned.
+- Lookout: the whole low road from above.
 
-### Sequence 3: The waystation
-Purpose: first real combat space and the first sense of loss.
-1. **Wide:** a waystation (stone rest-house, lantern posts, a well) swallowed by black growth. Smoke-like tendrils drift from the roof.
-2. **Interior:** bedrolls and belongings left in a hurry. A neat row of boots: people who stayed.
-3. **Detail:** a waymark scratched into the wall: "Keep going. It is not far." Dated, then more dates, then scratches.
-4. **Encounter:** creatures of the land, warped, defending the well.
+### Chapter 3: The Arches
+Purpose: the first light zone and the smith's apprentice. Awe first, dread second.
+- Rocky overlooks, gorges and arches. A valley in perfect light: still water, hanging dust, frozen birds, white flowers that never bend.
+- The wrong detail: a person standing very still, eyes open, a hand that has not decayed. "Stay. It is safe here."
+- The apprentice: a person the player restores, kills or skips. The smith in chapter 6 will speak of them.
+- Ends with a fall through the rock into the aquifer.
 
-### Sequence 4: The guide's traces
-Purpose: make the player meet the first boss through what they left behind.
-1. **Series of cairns** with lanterns, each carefully lit, getting messier.
-2. **Dead pilgrims** laid out neatly in a ring, each with a lantern. Someone cared.
-3. **Wide:** the last lantern line leads into a hollow. A tall, bent figure stands there, still carrying a lantern pole, still guiding no one.
-4. **Close:** the guide turns. Face partly gone to soft black growth. Eyes still searching for someone to lead.
+### Chapter 4: The Aquifer
+Purpose: a change of register, below the trail.
+- Flooded caves with shafts of light from above and still black water. Parallel routes that rejoin; no party split.
+- Person: not assigned.
 
-### Sequence 5: The choice (first restore or kill)
-Purpose: the first moment the player's deeds visibly matter.
-1. **Fight:** readable, telegraphed. The guide repeats the pilgrim phrase of leading.
-2. **The moment:** guide kneels. Lantern flickers. Prompt appears.
-3. **Restore path:** the black draws out of the guide into the ground. The guide speaks. The land near them lightens slightly. The player's body shows one small change.
-4. **Kill path:** the guide falls. The player draws the power. The land stays dark. The player's body shows a different small change.
-5. **Aftermath, wide:** pilgrims on the road react differently depending on the choice.
+### Chapter 5: The Escape
+Purpose: the climb out, as set pieces, not a corridor.
+- A rising-water chase, a collapsing section, a view of the tithing queue overhead through a crack.
+- Person: not assigned.
 
-### Sequence 6: The adapted settlement
-Purpose: first grey. People living well inside the dark.
-1. **Wide:** a settlement in dark growth. Warm lamplight under black canopies. Children play. Food grows in the film.
-2. **Close:** an elder's hands feeding something that changes in front of them.
-3. **Conversation:** the elder explains: "This is how we live. Don't take it from us."
-4. **Option beat:** the player can later restore this region, ending that life.
+### Chapter 6: The Tithe and the Terraces
+Purpose: the goal becomes concrete; the first real cost.
+- The tithing queue winds up the terraces. Pay, sneak or fight through.
+- The outer settlement is a hub. The smith lives here and talks about the apprentice: four states (restored, killed, never met, the two players chose differently).
 
-### Sequence 7: The cave branch (existing Area 1)
-Purpose: reuse what exists. The cave is a place the road runs below, a place people hid.
-1. Entry beats from the existing cave concept art, reframed as a detour off the road.
-
-### Sequence 8: Deeper dark and the boss
-Purpose: raise stakes, show the cost of Act 1's leaning.
-1. Darker region, larger creatures, heavier lighting.
-2. A boss that is a person: a warped pilgrim who made it halfway. Defeat or restore.
-
-### Sequence 9: The turn (end of Episode 1)
-Purpose: the first true light. This is the wonder moment, and the reveal.
-1. **Wide:** the road tops a ridge. Below, a valley in perfect light: still water, hanging dust, frozen birds, a field of white flowers that never bend.
-2. **Awe beat:** quiet. Everything is beautiful. P1 and P2 walk in.
-3. **Detail:** a hand that has not decayed. A person standing very still among the flowers, eyes open.
-4. **Wrongness:** nothing makes a sound. Nothing ends. Nothing decays. A voice: "Stay. It is safe here."
-5. **Last shot:** the player's own body, light-leaning now, still. Cut to black.
+### Chapter 7: The Bastion
+Purpose: arrive and say "oh".
+- The gate district only: one dense level and one last person to face, the ruler's agent.
+- The view beyond the gate: the Bastion is a gate, not the city. The road continues.
 
 ---
 
 ## 3. Rough script (Episode 1 key scenes)
+
+Note: written before `design/story.md`. The scenes still fit chapters 1 to 3; rework the lines when each chapter is designed.
 
 Tone: terse, plain, heavy. People speak like they are tired. Nobody explains the world. Dialogue options are not labelled; the player picks lines and sees consequences.
 
@@ -110,7 +98,7 @@ Tone: terse, plain, heavy. People speak like they are tired. Nobody explains the
 
 ### 3.2 A pilgrim on the road
 > **Pilgrim:** You are going to the Bastion.
-> **Pilgrim:** So am I. Everyone is. Keep to the lantern line and you will be fine.
+> **Pilgrim:** So am I. Everyone is. Keep to the cairns and you will be fine.
 > **Pilgrim:** The dark is thinner there. They say you can breathe.
 
 Player options:
@@ -163,6 +151,8 @@ Seed lines to be paid off: "Keep going. It is not far." scratched in every wayst
 ---
 
 ## 4. Concept art briefs
+
+Note: the briefs that go to the artist now live in `concept_art/board.json`. The text below is the earlier draft and is kept for history.
 
 Shared technical requirements (apply to every brief): 4K minimum with a 10 percent bleed margin for ultrawide, layered PSD (16-bit) plus a flattened PNG, with separate groups for foreground, midground, background and atmosphere. Attach the existing concept art (cave, village, character t-poses) for continuity. No real-world brand or game imagery as reference in the brief itself; use mood words and material descriptions.
 
