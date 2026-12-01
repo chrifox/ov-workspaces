@@ -1,4 +1,4 @@
-repo = 'C:/Users/confo/repos/CommunityAPI'
+repo = '../repos/CommunityAPI'
 branch = 'dev'
 setup_skipped = ["vision", "goal"]
 

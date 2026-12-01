@@ -1,4 +1,4 @@
-repo = 'C:/Users/confo/repos/unity-tools'
+repo = '../repos/unity-tools'
 branch = 'main'
 setup_skipped = ["vision", "goal"]
 group = "Go Board & AI project tooling"

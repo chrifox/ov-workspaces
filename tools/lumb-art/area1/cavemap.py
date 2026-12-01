@@ -1,7 +1,7 @@
 import math
 import re
 
-REPO = "C:/Users/confo/repos/lumb"
+REPO = "B:/Users/confo/repos/lumb"
 MAP_CS = REPO + "/Assets/Game/Regions/Hollow/Area1/Area1Map.cs"
 DATA_CS = REPO + "/Assets/Game/Regions/Hollow/Area1/Area1Data.cs"
 

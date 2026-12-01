@@ -1,4 +1,4 @@
-repo = 'C:/Users/confo/repos/go-board'
+repo = '../repos/go-board'
 branch = 'main'
 
 setup_skipped = ["goal"]
