@@ -97,28 +97,9 @@
       "shots": [
         {
           "label": "Pilgrim road - dark, balanced and light states",
-          "status": "needed",
+          "status": "approved",
           "brief": "an empty pilgrim road at dusk, no people. A waist-high cairn of stacked stones in the left foreground, a leaning tree on the right, a wide river beside the road, thick forest on both banks, and sheer cliffs in the distance at the road's end.\nLeft: dark state.\nCentre: balanced state.\nRight: light state.\nCamera: eye level, wide lens, road centred and receding to the horizon. Same framing in all three panels.",
-          "palette": [
-            "#0d2a35",
-            "#1b4a5a",
-            "#4c9ab0",
-            "#d8f2f7",
-            "#153742",
-            "#5a8d9e",
-            "#5d6468",
-            "#7a8083",
-            "#b2a68e",
-            "#d3c19b",
-            "#4a4f3c",
-            "#7a6a52",
-            "#4a3590",
-            "#9a6ad8",
-            "#ffb0c8",
-            "#ffe27a",
-            "#2c2260",
-            "#f4e6c8"
-          ]
+          "image": "image_b7db3b5d.jpg"
         },
         {
           "label": "River gorge with two pilgrims - dark, balanced, light",
