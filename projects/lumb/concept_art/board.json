@@ -69,7 +69,8 @@
       "id": "low-road",
       "title": "Ch 1: The Low Road",
       "group": "story",
-      "summary": "Dusk, a few days in. Dark forest along a river, waymark shrines, the waystation and the guide, ending at the cliff edge."
+      "summary": "Dusk, a few days in. Dark forest along a river, waymark shrines, the waystation and the guide, ending at the cliff edge.",
+      "cover": "image_cd36942d.jpg"
     },
     {
       "id": "climb",
@@ -165,14 +166,14 @@
           "profile": "scene"
         },
         {
-          "label": "image_b68d0a45",
+          "label": "New art",
           "status": "draft",
           "brief": "",
           "image": "image_b68d0a45.jpg",
           "profile": "scene"
         },
         {
-          "label": "image_8785b61c",
+          "label": "New art",
           "status": "draft",
           "brief": "",
           "image": "image_8785b61c.jpg",
@@ -255,10 +256,22 @@
       "chapter": "low-road",
       "shots": [
         {
-          "label": "Shrine in three states",
+          "label": "Balanced",
           "status": "needed",
-          "brief": "Foreground: a waist-high cairn of stacked stones with small personal objects pushed between them: a boot sole, a bent spoon, a knotted cord, a carved wooden bird.\nMidground: the road behind it.\nBackground: the surrounding landscape.\nLight: dusk.\nDifferences between panels: left, black film creeps over the stones; centre, dry and worn with a little moss; right, stones fused and crystalline, objects held in place.",
-          "profile": "states"
+          "brief": "Foreground: a waist-high cairn of stacked stones with small personal objects pushed between them: a boot sole, a bent spoon, a knotted cord, a carved wooden bird.\nMidground: the road behind it.\nBackground: the surrounding landscape.\nLight: dusk.",
+          "profile": "scene"
+        },
+        {
+          "label": "Dark",
+          "status": "needed",
+          "brief": "Dark version of the balanced image. Black film creeps over the stones.",
+          "profile": "dark-state"
+        },
+        {
+          "label": "Light",
+          "status": "needed",
+          "brief": "Light version of the balanced image. Stones fused and crystalline, keepsakes held in place.",
+          "profile": "light-state"
         }
       ]
     },
@@ -285,10 +298,22 @@
       "chapter": "climb",
       "shots": [
         {
-          "label": "Cliff switchbacks",
+          "label": "Balanced",
           "status": "needed",
           "brief": "Foreground: a narrow ledge with a sheer drop, a ragged hooded pilgrim with wrapped hands and a staff seen from behind.\nMidground: a trail zigzagging up a sheer cliff face above thick dark forest and a river.\nBackground: a natural rock arch high above against the sky.\nLight: dusk, pale horizon.",
-          "profile": "states"
+          "profile": "scene"
+        },
+        {
+          "label": "Dark",
+          "status": "needed",
+          "brief": "Dark version of the balanced image. Black film running down the cliff face and trail, the forest below smothered.",
+          "profile": "dark-state"
+        },
+        {
+          "label": "Light",
+          "status": "needed",
+          "brief": "Light version of the balanced image. Crystalline growth along the ledges, the river below perfectly still, the arch glowing.",
+          "profile": "light-state"
         }
       ]
     },
@@ -300,10 +325,22 @@
       "chapter": "arches",
       "shots": [
         {
-          "label": "Valley in perfect light",
+          "label": "Balanced",
           "status": "needed",
-          "brief": "Foreground: white flowers that never bend, a water droplet held in the air.\nMidground: a valley with motionless water and dust hanging in the air.\nBackground: birds frozen mid-flight against a still sky.\nLight: perfect, still light.",
-          "profile": "states"
+          "brief": "Foreground: wildflowers bending in the wind.\nMidground: a valley with a flowing stream.\nBackground: birds in flight over distant hills.\nLight: ordinary overcast daylight.",
+          "profile": "scene"
+        },
+        {
+          "label": "Dark",
+          "status": "needed",
+          "brief": "Dark version of the balanced image. Black film and tendrils spreading across the valley floor, the flowers rotting and swollen.",
+          "profile": "dark-state"
+        },
+        {
+          "label": "Light",
+          "status": "needed",
+          "brief": "Light version of the balanced image. Perfect still light: motionless water, dust hanging in the air, birds frozen mid-flight, white flowers that never bend.",
+          "profile": "light-state"
         },
         {
           "label": "Person among the flowers",
@@ -321,10 +358,22 @@
       "chapter": "aquifer",
       "shots": [
         {
-          "label": "Flooded caves",
+          "label": "Balanced",
           "status": "needed",
           "brief": "Foreground: a stone ledge at the water's edge.\nMidground: still black water and stone ledges forming several parallel routes across a vast flooded cave.\nBackground: the far dark wall of the cave.\nLight: shafts of pale light falling through holes in the roof.",
-          "profile": "states"
+          "profile": "scene"
+        },
+        {
+          "label": "Dark",
+          "status": "needed",
+          "brief": "Dark version of the balanced image. Black film on the water and ledges, tendrils hanging from the roof.",
+          "profile": "dark-state"
+        },
+        {
+          "label": "Light",
+          "status": "needed",
+          "brief": "Light version of the balanced image. Crystalline growth on the ledges, the water perfectly still and clear, droplets hanging in the air.",
+          "profile": "light-state"
         }
       ]
     },
@@ -336,10 +385,22 @@
       "chapter": "escape",
       "shots": [
         {
-          "label": "Rising water",
+          "label": "Balanced",
           "status": "needed",
           "brief": "Foreground: handholds on a stone ledge that is collapsing, flood water rising.\nMidground: a cave tunnel climbing upward.\nBackground: a crack high above showing a few distant figures.\nLight: a faint warm glow through the crack.",
-          "profile": "states"
+          "profile": "scene"
+        },
+        {
+          "label": "Dark",
+          "status": "needed",
+          "brief": "Dark version of the balanced image. Black film streaming down the tunnel with the flood water, tendrils across the ledge.",
+          "profile": "dark-state"
+        },
+        {
+          "label": "Light",
+          "status": "needed",
+          "brief": "Light version of the balanced image. The flood water frozen mid-rise, crystalline growth on the ledge, dust hanging in the air.",
+          "profile": "light-state"
         }
       ]
     },
@@ -351,10 +412,22 @@
       "chapter": "tithe",
       "shots": [
         {
-          "label": "Tithing queue",
+          "label": "Balanced",
           "status": "needed",
           "brief": "Foreground: a table where a ragged pilgrim gives up a small keepsake.\nMidground: a thin, slow line of a dozen pilgrims, spaced out, winding up a bare terraced hillside, dwarfed by the land.\nBackground: a great gate at the top.\nLight: a warm, still glow from the gate.",
-          "profile": "states"
+          "profile": "scene"
+        },
+        {
+          "label": "Dark",
+          "status": "needed",
+          "brief": "Dark version of the balanced image. Black film creeping up the terraces, the line of pilgrims thinner and slower.",
+          "profile": "dark-state"
+        },
+        {
+          "label": "Light",
+          "status": "needed",
+          "brief": "Light version of the balanced image. Everyone standing perfectly still, the terraces crystalline, a golden glow from the gate.",
+          "profile": "light-state"
         },
         {
           "label": "Terraces and forge",
@@ -393,10 +466,22 @@
       "chapter": "bastion",
       "shots": [
         {
-          "label": "Gate and the view beyond",
+          "label": "Balanced",
           "status": "needed",
           "brief": "Foreground: a few ragged pilgrims waiting at a gate arch, small against it, seen from behind.\nMidground: the gate district of a still, warm-lit walled city.\nBackground: through the gate, a far larger place with a road continuing across the land.\nLight: warm amber glow.",
-          "profile": "states"
+          "profile": "scene"
+        },
+        {
+          "label": "Dark",
+          "status": "needed",
+          "brief": "Dark version of the balanced image. Black film creeping across the approach and gate arch, the city glow pale and cold.",
+          "profile": "dark-state"
+        },
+        {
+          "label": "Light",
+          "status": "needed",
+          "brief": "Light version of the balanced image. The approach and gate crystalline and still, the city glow golden.",
+          "profile": "light-state"
         }
       ]
     },

@@ -13,6 +13,7 @@ Status: working draft. Builds on `concept.md` (premise, attunement, co-op) and `
 
 - Each chapter is a twisting zone: a main path, loops, shortcuts that connect back to earlier lookouts, and one or two optional branches.
 - Areas are visible from other areas. Something seen in one chapter is reached in a later one.
+- Concept art follows one rule: scene shots are drawn in the balanced state, focusing on style and composition. Each chapter has at least one state study: the balanced concept plus a dark and a light version redrawn from it.
 - Every zone exists in three states: dark, balanced, light. The balance drifts on its own to maintain order (the bargain) and reacts to deeds. This is why the concept art is triptychs.
 - The world is lonely and sparse: mostly nature and empty land, a few people at a time, never crowds. Even the tithing queue is a thin line.
 - No path splits the party. Co-op needs players together, so routes can run in parallel but must rejoin.
