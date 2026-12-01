@@ -14,6 +14,7 @@ Status: working draft. Builds on `concept.md` (premise, attunement, co-op) and `
 - Each chapter is a twisting zone: a main path, loops, shortcuts that connect back to earlier lookouts, and one or two optional branches.
 - Areas are visible from other areas. Something seen in one chapter is reached in a later one.
 - Every zone exists in three states: dark, balanced, light. The balance drifts on its own to maintain order (the bargain) and reacts to deeds. This is why the concept art is triptychs.
+- The world is lonely and sparse: mostly nature and empty land, a few people at a time, never crowds. Even the tithing queue is a thin line.
 - No path splits the party. Co-op needs players together, so routes can run in parallel but must rejoin.
 - The Bastion is not visible in chapters 1 to 5. Pilgrims talk about it, but the player first sees it at the tithing queue in chapter 6.
 - Each chapter has a lookout where the player sees what they crossed and what their deeds did to it.

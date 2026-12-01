@@ -119,7 +119,7 @@
         {
           "label": "Pilgrims walking",
           "status": "draft",
-          "brief": "Foreground: a line of ragged hooded pilgrims with wrapped hands and staffs, seen from behind, small against the land.\nMidground: a long road through thick forest beside a river.\nBackground: sheer cliffs ahead.\nLight: dusk, low horizon.",
+          "brief": "Foreground: three ragged hooded pilgrims with wrapped hands and staffs, spread far apart, seen from behind, tiny against the land.\nMidground: a long road through thick forest beside a river.\nBackground: sheer cliffs ahead.\nLight: dusk, low horizon.",
           "image": "image_29a48ccf.jpg"
         },
         {
@@ -165,7 +165,7 @@
         {
           "label": "Lantern trail and the dead",
           "status": "needed",
-          "brief": "Foreground: a small cairn of stacked stones with a lit lantern, a ragged hooded pilgrim with wrapped hands and a staff seen from behind.\nMidground: a trail through dark forest with more cairns and lanterns, getting messier along the trail.\nBackground: a hollow where a ring of dead pilgrims lie neatly, each beside a lantern.\nLight: the lanterns, the only warm points."
+          "brief": "Foreground: a small cairn of stacked stones with a lit lantern, a ragged hooded pilgrim with wrapped hands and a staff seen from behind.\nMidground: a trail through dark forest with more cairns and lanterns, getting messier along the trail.\nBackground: a hollow where a small ring of dead pilgrims lie neatly, each beside a lantern.\nLight: the lanterns, the only warm points."
         },
         {
           "label": "Fighting",
@@ -208,7 +208,7 @@
         {
           "label": "Settlement under the dark",
           "status": "needed",
-          "brief": "Foreground: children playing by lamplight, tools made of soft changing material.\nMidground: a small settlement on a ledge, food growing in the black film.\nBackground: a canopy of black growth overhead.\nLight: warm amber lamplight inside the dark."
+          "brief": "Foreground: one child by lamplight, tools made of soft changing material.\nMidground: a handful of small dwellings on a ledge with only a few people, food growing in the black film.\nBackground: a canopy of black growth overhead.\nLight: warm amber lamplight inside the dark."
         }
       ]
     },
@@ -269,7 +269,7 @@
         {
           "label": "Rising water",
           "status": "needed",
-          "brief": "Foreground: handholds on a stone ledge that is collapsing, flood water rising.\nMidground: a cave tunnel climbing upward.\nBackground: a crack high above showing the shapes of a long queue of people.\nLight: a faint warm glow through the crack."
+          "brief": "Foreground: handholds on a stone ledge that is collapsing, flood water rising.\nMidground: a cave tunnel climbing upward.\nBackground: a crack high above showing a few distant figures.\nLight: a faint warm glow through the crack."
         }
       ]
     },
@@ -283,12 +283,12 @@
         {
           "label": "Tithing queue",
           "status": "needed",
-          "brief": "Foreground: a table where a ragged pilgrim gives up a small keepsake.\nMidground: a long queue of pilgrims winding up a terraced hillside.\nBackground: a great gate at the top.\nLight: a warm, still glow from the gate."
+          "brief": "Foreground: a table where a ragged pilgrim gives up a small keepsake.\nMidground: a thin, slow line of a dozen pilgrims, spaced out, winding up a bare terraced hillside, dwarfed by the land.\nBackground: a great gate at the top.\nLight: a warm, still glow from the gate."
         },
         {
           "label": "Terraces and forge",
           "status": "needed",
-          "brief": "Foreground: an anvil and a blacksmith's hands.\nMidground: a crowded settlement on a terrace, tents and stone huts, tired people, a forge at its centre.\nBackground: a high wall.\nLight: warm firelight and lamplight."
+          "brief": "Foreground: an anvil and a blacksmith's hands.\nMidground: a small settlement on a terrace, a few tents and stone huts, a few tired people, a forge at its centre, mostly empty ground.\nBackground: a high wall.\nLight: warm firelight and lamplight."
         }
       ]
     },
@@ -302,7 +302,7 @@
         {
           "label": "City from afar",
           "status": "needed",
-          "brief": "Foreground: a queue of ragged pilgrims, small, seen from behind.\nMidground: a wasteland.\nBackground: a walled city of concentric rings on high ground, lit warm amber and perfectly still; the rings get brighter and stiller toward the centre; no movement, smoke or birds.\nLight: warm amber glow from the city."
+          "brief": "Foreground: one or two tiny ragged pilgrims, seen from behind.\nMidground: a wasteland.\nBackground: a walled city of concentric rings on high ground, lit warm amber and perfectly still; the rings get brighter and stiller toward the centre; no movement, smoke or birds.\nLight: warm amber glow from the city."
         },
         {
           "label": "Ring diagram",
@@ -321,7 +321,7 @@
         {
           "label": "Gate and the view beyond",
           "status": "needed",
-          "brief": "Foreground: ragged pilgrims queued at a gate arch, seen from behind.\nMidground: the gate district of a still, warm-lit walled city.\nBackground: through the gate, a far larger place with a road continuing across the land.\nLight: warm amber glow."
+          "brief": "Foreground: a few ragged pilgrims waiting at a gate arch, small against it, seen from behind.\nMidground: the gate district of a still, warm-lit walled city.\nBackground: through the gate, a far larger place with a road continuing across the land.\nLight: warm amber glow."
         }
       ]
     },
@@ -488,7 +488,7 @@
     }
   ],
   "style": {
-    "preprompt": "Style: Gritty grimdark fantasy oil painting, a loose rough painterly concept piece. Heavy impasto, thick visible brush strokes and palette-knife marks, rough canvas texture, painterly edges. Dramatic chiaroscuro, strong near-black silhouettes, epic scale and depth, atmospheric mist. Clear gameplay readability.\nNot a clean or smooth digital illustration, not flat, not vector, not cartoon, not storybook.\nTriptych: three tall portrait panels side by side, filling the whole frame edge to edge (about 16:9 overall), separated only by thin dark dividers. No cream or white borders, margins or frames. Identical framing in all three.\nUnless the scene says otherwise, a hooded pilgrim seen from behind stands large in the foreground as a dark silhouette, about a third of the panel height.\nScene: [Foreground left/right silhouettes] + [Midground path/action] + [Background landmark] + [Light source].",
+    "preprompt": "Style: Gritty grimdark fantasy oil painting, a loose rough painterly concept piece. Heavy impasto, thick visible brush strokes and palette-knife marks, rough canvas texture, painterly edges. Dramatic chiaroscuro, strong near-black silhouettes, epic scale and depth, atmospheric mist. Clear gameplay readability.\nThe world is lonely and sparse: mostly nature and empty land, few people, never crowds.\nNot a clean or smooth digital illustration, not flat, not vector, not cartoon, not storybook.\nTriptych: three tall portrait panels side by side, filling the whole frame edge to edge (about 16:9 overall), separated only by thin dark dividers. No cream or white borders, margins or frames. Identical framing in all three.\nUnless the scene says otherwise, a hooded pilgrim seen from behind stands large in the foreground as a dark silhouette, about a third of the panel height.\nScene: [Foreground left/right silhouettes] + [Midground path/action] + [Background landmark] + [Light source].",
     "camera": "Wide lens, eye-level 3rd-person perspective.\nException, character turnarounds: front, side (left profile) and back in three portrait panels, orthographic, full body, A-pose, neutral grey backdrop.\nException, side-by-side lineups: single image, medium-wide, about 4 m away, neutral grey backdrop.\nException, creature sheets: three different creatures, one per panel, side-on, same scale, solid black silhouettes on a pale backdrop.",
     "expectations": "- Left (Dark): near-black foreground silhouettes against cold teal mist and sky, high contrast, sharp teal and amber light pops.\n- Centre (Balanced): plain overcast tan, weathered earthy stone, muted olive, calm and natural.\n- Right (Light): saturated and high contrast, not pastel: deep violet shadows, magenta and rose sky, warm golden-yellow haze."
   }
