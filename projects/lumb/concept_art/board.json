@@ -98,7 +98,7 @@
         {
           "label": "Road in three states",
           "status": "approved",
-          "brief": "an empty pilgrim road at dusk, no people. A waist-high cairn of stacked stones in the left foreground, a leaning tree on the right, a wide river beside the road, thick forest on both banks, and sheer cliffs in the distance at the road's end.\nLeft: dark state.\nCentre: balanced state.\nRight: light state.\nCamera: eye level, wide lens, road centred and receding to the horizon. Same framing in all three panels.",
+          "brief": "an empty pilgrim road at dusk, no people. A waist-high cairn of stacked stones in the left foreground, a leaning tree on the right, a wide river beside the road, thick forest on both banks, and sheer cliffs in the distance at the road's end.\nShown in the dark, balanced and light states.",
           "image": "image_b7db3b5d.jpg"
         },
         {
@@ -118,8 +118,21 @@
       "shots": [
         {
           "label": "Pilgrims walking",
-          "status": "needed",
-          "brief": "a line of ragged pilgrims walking a long road at dusk through thick forest beside a river, small against sheer cliffs ahead. Pilgrims: a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour. State: balanced.\nLeft: Wide: high three-quarter view from behind the line, low horizon, road leading the eye, empty space on the right.\nCentre: Medium: side-on at walking pace, pilgrims in profile.\nRight: Close: low angle on bandaged feet and boots in mud, the river soft in the background."
+          "status": "draft",
+          "brief": "a line of ragged pilgrims walking a long road at dusk through thick forest beside a river, small against sheer cliffs ahead. Pilgrims: a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour. State: balanced.",
+          "image": "image_29a48ccf.jpg"
+        },
+        {
+          "label": "image_b68d0a45",
+          "status": "draft",
+          "brief": "",
+          "image": "image_b68d0a45.jpg"
+        },
+        {
+          "label": "image_8785b61c",
+          "status": "draft",
+          "brief": "",
+          "image": "image_8785b61c.jpg"
         }
       ]
     },
@@ -133,12 +146,12 @@
         {
           "label": "Outside",
           "status": "needed",
-          "brief": "a stone rest-house with a well and hanging lamps beside a road, swallowed by black growth. A clear open space in front of the building. Smoke-like black tendrils drift off the roof. State: dark.\nLeft: Wide: slightly high three-quarter view of the whole space.\nCentre: Medium: eye level at the doorway.\nRight: Detail: low angle on the well with black film climbing the stones."
+          "brief": "a stone rest-house with a well and hanging lamps beside a road, swallowed by black growth. A clear open space in front of the building. Smoke-like black tendrils drift off the roof. State: dark."
         },
         {
           "label": "Inside",
           "status": "needed",
-          "brief": "the interior of a small stone rest-house, abandoned in a hurry: bedrolls half packed, a neat row of boots by the wall, tally marks and dates scratched into the wall with the words \"Keep going. It is not far.\" among them. State: dark.\nLeft: Wide: eye level from the doorway.\nCentre: Medium: three-quarter view on the bedrolls and boots.\nRight: Detail: close on the scratches in the wall (the words are the only text allowed in this image)."
+          "brief": "the interior of a small stone rest-house, abandoned in a hurry: bedrolls half packed, a neat row of boots by the wall, tally marks and dates scratched into the wall with the words \"Keep going. It is not far.\" among them. State: dark."
         }
       ]
     },
@@ -152,22 +165,22 @@
         {
           "label": "Lantern trail and the dead",
           "status": "needed",
-          "brief": "a trail through a dark forest marked by small cairns of stacked stones, each with a lit lantern. The cairns get messier along the trail and end at a hollow where a ring of dead pilgrims lie neatly, each beside a lantern. Pilgrims: a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour. State: dark.\nLeft: Far: high angle looking down the trail.\nCentre: Medium: eye level on the last cairns.\nRight: Close: low angle on the ring of lanterns and bodies."
+          "brief": "a trail through a dark forest marked by small cairns of stacked stones, each with a lit lantern. The cairns get messier along the trail and end at a hollow where a ring of dead pilgrims lie neatly, each beside a lantern. Pilgrims: a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour. State: dark."
         },
         {
           "label": "Fighting",
           "status": "needed",
-          "brief": "a tall, bent pilgrim carrying a long lantern pole, face half lost to soft black growth, eyes still searching for someone to lead. Standing on a muddy trail beside a cliff edge. State: dark.\nLeft: Wide: three-quarter view, slightly low angle, figure against a pale horizon.\nCentre: Medium: waist-up at eye level.\nRight: Face: close on the half-lost face and eyes."
+          "brief": "a tall, bent pilgrim carrying a long lantern pole, face half lost to soft black growth, eyes still searching for someone to lead. Standing on a muddy trail beside a cliff edge. State: dark."
         },
         {
           "label": "Restored",
           "status": "needed",
-          "brief": "a tall, bent pilgrim with a long lantern pole, now restored, kneeling on a trail as black film drains out of their face and body into the ground; the ground nearby is slightly lighter. State: dark.\nLeft: Wide: three-quarter view from the viewer's position.\nCentre: Medium: eye level.\nRight: Detail: close on the hand gripping the lantern pole."
+          "brief": "a tall, bent pilgrim with a long lantern pole, now restored, kneeling on a trail as black film drains out of their face and body into the ground; the ground nearby is slightly lighter. State: dark."
         },
         {
           "label": "Fallen",
           "status": "needed",
-          "brief": "a tall, bent pilgrim with a long lantern pole lying dead on a trail, and a traveller's gloved hand taking the lantern pole. The ground stays dark. State: dark.\nLeft: Wide: high angle looking down.\nCentre: Medium: eye level over the traveller's shoulder.\nRight: Detail: close on the hand lifting the lantern."
+          "brief": "a tall, bent pilgrim with a long lantern pole lying dead on a trail, and a traveller's gloved hand taking the lantern pole. The ground stays dark. State: dark."
         }
       ]
     },
@@ -181,7 +194,7 @@
         {
           "label": "Shrine in three states",
           "status": "needed",
-          "brief": "a waist-high cairn of stacked stones at a roadside with small personal objects pushed between the stones: a boot sole, a bent spoon, a knotted cord, a carved wooden bird. A memorial left by travellers. Road behind.\nLeft: dark state. Black film creeps over the stones.\nCentre: balanced state. Dry, worn, a little moss.\nRight: light state. Stones fused and crystalline, objects held in place.\nCamera: low angle, three-quarter view. Same framing in all three panels."
+          "brief": "a waist-high cairn of stacked stones at a roadside with small personal objects pushed between the stones: a boot sole, a bent spoon, a knotted cord, a carved wooden bird. A memorial left by travellers. Road behind.\nShown in the dark, balanced and light states. Dark: Black film creeps over the stones. Balanced: Dry, worn, a little moss. Light: Stones fused and crystalline, objects held in place."
         }
       ]
     },
@@ -195,7 +208,7 @@
         {
           "label": "Settlement under the dark",
           "status": "needed",
-          "brief": "a small settlement on a ledge under a canopy of black growth. Warm lamplight, children playing, food growing in the black film, tools made from soft changing material. People live here comfortably. State: dark.\nLeft: Wide: high angle over the rooftops.\nCentre: Medium: eye level on a lit street.\nRight: Close: low angle on a child's hands and a lamp."
+          "brief": "a small settlement on a ledge under a canopy of black growth. Warm lamplight, children playing, food growing in the black film, tools made from soft changing material. People live here comfortably. State: dark."
         }
       ]
     },
@@ -209,7 +222,7 @@
         {
           "label": "Cliff switchbacks",
           "status": "needed",
-          "brief": "a narrow trail zigzagging up a sheer cliff face above a thick dark forest and a river, at dusk. A natural rock arch stands high above against the sky. State: dark.\nLeft: Wide: high angle looking down the trail to the forest and river.\nCentre: Medium: eye level on a switchback with a sheer drop.\nRight: Close: low angle on boots on a narrow ledge."
+          "brief": "a narrow trail zigzagging up a sheer cliff face above a thick dark forest and a river, at dusk. A natural rock arch stands high above against the sky. State: dark."
         }
       ]
     },
@@ -223,12 +236,12 @@
         {
           "label": "Valley in perfect light",
           "status": "needed",
-          "brief": "a valley seen from a ridge in perfect, still light: motionless water, dust hanging in the air, birds frozen mid-flight, a field of white flowers that never bend. State: light.\nLeft: Wide: high ridge view, very wide lens.\nCentre: Medium: eye level at the ridge edge.\nRight: Detail: low angle on a single flower and a water droplet held in the air."
+          "brief": "a valley seen from a ridge in perfect, still light: motionless water, dust hanging in the air, birds frozen mid-flight, a field of white flowers that never bend. State: light."
         },
         {
           "label": "Person among the flowers",
           "status": "needed",
-          "brief": "a person standing completely still among white flowers, eyes open, one hand that shows no age or decay. Nothing moves around them. State: light.\nLeft: Wide: eye level from a path.\nCentre: Medium: three-quarter view of the person.\nRight: Detail: close on the hand and eyes."
+          "brief": "a person standing completely still among white flowers, eyes open, one hand that shows no age or decay. Nothing moves around them. State: light."
         }
       ]
     },
@@ -242,7 +255,7 @@
         {
           "label": "Flooded caves",
           "status": "needed",
-          "brief": "a vast flooded cave: still black water, stone ledges forming several parallel routes, shafts of pale light falling through holes in the roof. State: dark.\nLeft: Wide: eye level from a ledge.\nCentre: Medium: three-quarter view along a ledge route.\nRight: Detail: low angle at the waterline."
+          "brief": "a vast flooded cave: still black water, stone ledges forming several parallel routes, shafts of pale light falling through holes in the roof. State: dark."
         }
       ]
     },
@@ -256,7 +269,7 @@
         {
           "label": "Rising water",
           "status": "needed",
-          "brief": "a cave tunnel climbing upward as flood water rises and a stone ledge collapses; through a crack high above, a faint warm glow and the shapes of a long queue of people. State: dark.\nLeft: Wide: high angle looking up the shaft.\nCentre: Medium: eye level on the collapsing ledge.\nRight: Close: low angle on handholds with water rising."
+          "brief": "a cave tunnel climbing upward as flood water rises and a stone ledge collapses; through a crack high above, a faint warm glow and the shapes of a long queue of people. State: dark."
         }
       ]
     },
@@ -270,12 +283,12 @@
         {
           "label": "Tithing queue",
           "status": "needed",
-          "brief": "a long queue of pilgrims winding up a terraced hillside toward a great gate, with a table where each person gives up a small keepsake. Pilgrims: a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour. State: balanced.\nLeft: Wide: high angle over the queue.\nCentre: Medium: eye level at the table.\nRight: Close: low angle on a hand placing a keepsake."
+          "brief": "a long queue of pilgrims winding up a terraced hillside toward a great gate, with a table where each person gives up a small keepsake. Pilgrims: a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour. State: balanced."
         },
         {
           "label": "Terraces and forge",
           "status": "needed",
-          "brief": "a crowded settlement on a terrace pressed against a high wall, with a blacksmith's forge at its centre: tents, stone huts, tired people and warm firelight. State: balanced.\nLeft: Wide: three-quarter high angle.\nCentre: Medium: eye level at the forge.\nRight: Close: low angle on an anvil and a smith's hands."
+          "brief": "a crowded settlement on a terrace pressed against a high wall, with a blacksmith's forge at its centre: tents, stone huts, tired people and warm firelight. State: balanced."
         }
       ]
     },
@@ -289,7 +302,7 @@
         {
           "label": "City from afar",
           "status": "needed",
-          "brief": "a distant walled city of concentric rings on high ground, lit warm amber and perfectly still, seen across a wasteland. The rings get brighter and stiller toward the centre; no movement, smoke or birds. State: balanced.\nLeft: Far: eye level, very wide, city tiny on the horizon.\nCentre: Medium: slightly low angle, outer wall and gate filling the frame.\nRight: Near: low angle at the gate, a queue of pilgrims small in the foreground. Pilgrims: a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour."
+          "brief": "a distant walled city of concentric rings on high ground, lit warm amber and perfectly still, seen across a wasteland. The rings get brighter and stiller toward the centre; no movement, smoke or birds. State: balanced."
         },
         {
           "label": "Ring diagram",
@@ -308,7 +321,7 @@
         {
           "label": "Gate and the view beyond",
           "status": "needed",
-          "brief": "the gate district of a still, warm-lit walled city, then the view through the gate to a far larger place with a road continuing across the land. State: balanced.\nLeft: Approach: wide, eye level, pilgrims queued at the gate. Pilgrims: a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour.\nCentre: Gate: low angle at the gate arch.\nRight: Beyond: high angle from the gate looking over the horizon, the road still going."
+          "brief": "the gate district of a still, warm-lit walled city, then the view through the gate to a far larger place with a road continuing across the land. State: balanced."
         }
       ]
     },
@@ -372,38 +385,39 @@
       "shots": [
         {
           "label": "Starting design",
-          "status": "needed",
-          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. Full body, A-pose, neutral grey backdrop, even lighting. Plain starting design with room to grow. No special effects.\nLeft: Front view.\nCentre: Side view (left profile).\nRight: Back view."
+          "status": "draft",
+          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. Plain starting design with room to grow. No special effects.",
+          "image": "image_8e327801.jpg"
         },
         {
           "label": "Balanced",
           "status": "needed",
-          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. Full body, A-pose, neutral grey backdrop, even lighting. This pilgrim has been through things: scars, wear, patched and stained cloth. No glow, no particles.\nLeft: Front view.\nCentre: Side view (left profile).\nRight: Back view."
+          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. This pilgrim has been through things: scars, wear, patched and stained cloth. No glow, no particles."
         },
         {
           "label": "Light, early",
           "status": "needed",
-          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. Full body, A-pose, neutral grey backdrop, even lighting. This pilgrim is touched by stillness: pale patches on skin and cloth, a thin warm rim light, fabric that holds its shape too well, as if starched.\nLeft: Front view.\nCentre: Side view (left profile).\nRight: Back view."
+          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. This pilgrim is touched by stillness: pale patches on skin and cloth, a thin warm rim light, fabric that holds its shape too well, as if starched."
         },
         {
           "label": "Light, deep",
           "status": "needed",
-          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. Full body, A-pose, neutral grey backdrop, even lighting. This pilgrim is deeply touched by stillness: pale, rigid, crystalline skin and cloth, fixed unblinking eyes, wounds that never close, a warm pale rim light and a few floating motes.\nLeft: Front view.\nCentre: Side view (left profile).\nRight: Back view."
+          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. This pilgrim is deeply touched by stillness: pale, rigid, crystalline skin and cloth, fixed unblinking eyes, wounds that never close, a warm pale rim light and a few floating motes."
         },
         {
           "label": "Dark, early",
           "status": "needed",
-          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. Full body, A-pose, neutral grey backdrop, even lighting. This pilgrim is touched by dark change: soft dark marks spreading across skin and cloth, loosened slouching posture, a thin cold dark rim light.\nLeft: Front view.\nCentre: Side view (left profile).\nRight: Back view."
+          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. This pilgrim is touched by dark change: soft dark marks spreading across skin and cloth, loosened slouching posture, a thin cold dark rim light."
         },
         {
           "label": "Dark, deep",
           "status": "needed",
-          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. Full body, A-pose, neutral grey backdrop, even lighting. This pilgrim is deeply touched by dark change: soft spreading dark across the body, a hungry face, cloth and hair drifting as if underwater, a cold violet rim light, smoke at the hem.\nLeft: Front view.\nCentre: Side view (left profile).\nRight: Back view."
+          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. This pilgrim is deeply touched by dark change: soft spreading dark across the body, a hungry face, cloth and hair drifting as if underwater, a cold violet rim light, smoke at the hem."
         },
         {
           "label": "Side by side",
           "status": "needed",
-          "brief": "Three ragged pilgrims standing side by side on a neutral grey backdrop, same height, same hooded cloak and staff, differing only in effect. Left: soft dark marks, drifting cloth, cold violet rim light. Centre: plain, scarred, worn, no effects. Right: pale rigid crystalline cloth, warm pale rim light.\nCamera: eye level, medium-wide, about 4 m away, so all three read clearly at game camera distance."
+          "brief": "Three ragged pilgrims standing side by side on a neutral grey backdrop, same height, same hooded cloak and staff, differing only in effect. Left: soft dark marks, drifting cloth, cold violet rim light. Centre: plain, scarred, worn, no effects. Right: pale rigid crystalline cloth, warm pale rim light."
         }
       ]
     },
@@ -417,27 +431,27 @@
         {
           "label": "Light in dark zone",
           "status": "needed",
-          "brief": "a pilgrim (a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour) touched by stillness (pale crystalline cloth, warm pale rim light, floating motes), standing in a dark landscape. State: dark.\nLeft: Wide: behind and above, 4 m back, like a game camera.\nCentre: Medium: three-quarter view at eye level.\nRight: Rear: low angle behind the shoulder."
+          "brief": "a pilgrim (a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour) touched by stillness (pale crystalline cloth, warm pale rim light, floating motes), standing in a dark landscape. State: dark."
         },
         {
           "label": "Dark in light zone",
           "status": "needed",
-          "brief": "a pilgrim (a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour) touched by dark change (soft dark marks, drifting cloth, cold violet rim), standing in a bright landscape. State: light.\nLeft: Wide: behind and above, 4 m back, like a game camera.\nCentre: Medium: three-quarter view at eye level.\nRight: Rear: low angle behind the shoulder."
+          "brief": "a pilgrim (a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour) touched by dark change (soft dark marks, drifting cloth, cold violet rim), standing in a bright landscape. State: light."
         },
         {
           "label": "Light in light zone",
           "status": "needed",
-          "brief": "a pilgrim (a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour) touched by stillness (pale crystalline cloth, warm pale rim light), standing in a bright landscape. State: light.\nLeft: Wide: behind and above, 4 m back, like a game camera.\nCentre: Medium: three-quarter view at eye level.\nRight: Rear: low angle behind the shoulder."
+          "brief": "a pilgrim (a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour) touched by stillness (pale crystalline cloth, warm pale rim light), standing in a bright landscape. State: light."
         },
         {
           "label": "Dark in dark zone",
           "status": "needed",
-          "brief": "a pilgrim (a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour) touched by dark change (soft dark marks, cold violet rim), standing in a dark landscape. State: dark.\nLeft: Wide: behind and above, 4 m back, like a game camera.\nCentre: Medium: three-quarter view at eye level.\nRight: Rear: low angle behind the shoulder."
+          "brief": "a pilgrim (a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour) touched by dark change (soft dark marks, cold violet rim), standing in a dark landscape. State: dark."
         },
         {
           "label": "Balanced in light zone",
           "status": "needed",
-          "brief": "a pilgrim (a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour) plain and scarred, no glow, standing in a bright landscape. State: light.\nLeft: Wide: behind and above, 4 m back, like a game camera.\nCentre: Medium: three-quarter view at eye level.\nRight: Rear: low angle behind the shoulder."
+          "brief": "a pilgrim (a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour) plain and scarred, no glow, standing in a bright landscape. State: light."
         }
       ]
     },
@@ -451,17 +465,17 @@
         {
           "label": "Light creatures",
           "status": "needed",
-          "brief": "a silhouette sheet of stillness-aligned creatures: animals and land creatures only, no humans or humanoids. Solid black shapes on a pale backdrop.\nLeft: Creature one, full body, side-on.\nCentre: Creature two, full body, side-on.\nRight: Creature three, full body, side-on."
+          "brief": "a silhouette sheet of stillness-aligned creatures: animals and land creatures only, no humans or humanoids. Solid black shapes on a pale backdrop."
         },
         {
           "label": "Dark creatures",
           "status": "needed",
-          "brief": "a silhouette sheet of dark-change creatures: animals and land creatures only, no humans or humanoids. Solid black shapes on a pale backdrop.\nLeft: Creature one, full body, side-on.\nCentre: Creature two, full body, side-on.\nRight: Creature three, full body, side-on."
+          "brief": "a silhouette sheet of dark-change creatures: animals and land creatures only, no humans or humanoids. Solid black shapes on a pale backdrop."
         },
         {
           "label": "Balanced creatures",
           "status": "needed",
-          "brief": "a silhouette sheet of ordinary creatures: animals and land creatures only, no humans or humanoids. Solid black shapes on a pale backdrop.\nLeft: Creature one, full body, side-on.\nCentre: Creature two, full body, side-on.\nRight: Creature three, full body, side-on."
+          "brief": "a silhouette sheet of ordinary creatures: animals and land creatures only, no humans or humanoids. Solid black shapes on a pale backdrop."
         }
       ]
     },
@@ -472,5 +486,10 @@
       "chapter": "ui",
       "shots": []
     }
-  ]
+  ],
+  "style": {
+    "preprompt": "You are producing concept art for a heavy, grimdark third-person action RPG. Each brief describes one scene. Output one image per brief: a triptych of three equal panels side by side with thin black dividers, each panel 4:3 landscape (whole image 4:1, at least 6144 x 1536 px). Character turnarounds use three 2:3 portrait panels instead (whole image 2:1, at least 4096 x 2048 px). Painted concept art. No text, captions, labels, borders or watermark.",
+    "camera": "Default panels, left to right: wide (high three-quarter view), medium (eye level), close (low angle detail).\nThree-state scenes (dark, balanced, light): one identical camera in all three panels, eye level, wide lens, same framing and objects. Only colour and light change.\nCharacter turnarounds: front, side (left profile), back. Orthographic, eye level, full body, A-pose, neutral grey backdrop, even lighting.\nCharacter in a landscape: wide game camera (behind and above, 4 m back), medium three-quarter at eye level, rear low angle behind the shoulder.\nSide-by-side lineups: single image, eye level, medium-wide, about 4 m away, neutral grey backdrop.\nCreature sheets: three different creatures, one per panel, side-on, eye level, full body, same scale, solid black silhouettes on a pale backdrop.",
+    "expectations": "Pilgrims are ragged travellers on foot: hooded patched cloak, wrapped hands, walking staff, no armour.\nDARK state: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film creeping across surfaces. Silhouettes stay readable, never a black-out.\nBALANCED state: overcast grey sky, olive-grey land, mud and grey stone, hazy distance, low saturation. Plain and gritty.\nLIGHT state: deep violet shadows, magenta and rose sky, golden haze, pearl-coloured ground, crystalline growth, dust hanging motionless in the air. Beautiful but wrong on second look.\nLight and dark are both beautiful and both wrong; neither is the good side. Heavy first, wonder is rare. Silhouettes must read at game camera distance."
+  }
 }
