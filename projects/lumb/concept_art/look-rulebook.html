@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumb: Look Rulebook</title>
+<style>
+  :root { --bg:#111214; --panel:#1a1b1e; --ink:#e7e4dc; --mute:#9a978f; --line:#2c2d31; --accent:#d8b36a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  main { max-width:1100px; margin:0 auto; padding:32px 16px 72px; }
+  h1 { font-size:1.7rem; margin:0 0 4px; }
+  h2 { font-size:1.2rem; margin:44px 0 12px; padding-top:20px; border-top:1px solid var(--line); }
+  h3 { font-size:1rem; margin:20px 0 6px; }
+  p, li { color:var(--mute); max-width:78ch; }
+  p { margin:0 0 12px; }
+  ul { padding-left:1.2rem; margin:0 0 12px; }
+  li { margin-bottom:5px; }
+  strong { color:var(--ink); }
+  .status { background:var(--panel); border:1px solid var(--line); border-left:3px solid var(--accent); border-radius:6px; padding:10px 14px; margin:16px 0; color:var(--mute); }
+  .rule { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:14px 16px; margin:12px 0; }
+  .rule p { margin:0; color:var(--ink); }
+  .states { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; margin-top:8px; }
+  .state { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:14px 16px 16px; }
+  .state h3 { margin-top:0; font-size:1.05rem; }
+  .state dt { color:var(--ink); font-weight:600; margin-top:10px; font-size:.9rem; }
+  .state dd { margin:2px 0 0; color:var(--mute); font-size:.92rem; }
+  .chips { display:grid; grid-template-columns:repeat(auto-fill,minmax(78px,1fr)); gap:5px; margin:8px 0 4px; }
+  .chip { border:1px solid var(--line); border-radius:4px; overflow:hidden; font-size:.7rem; }
+  .chip i { display:block; height:26px; }
+  .chip b { display:block; padding:2px 5px 0; font-weight:600; color:var(--ink); }
+  .chip code { display:block; padding:0 5px 3px; color:var(--mute); font-family:ui-monospace,Consolas,monospace; }
+  table { border-collapse:collapse; width:100%; font-size:.92rem; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; color:var(--mute); }
+  th { color:var(--ink); font-weight:600; }
+  td:first-child { color:var(--ink); white-space:nowrap; }
+  .scroll { overflow-x:auto; }
+  .never { border-left:3px solid #b5535a; padding-left:12px; }
+  .examples { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin:10px 0 16px; }
+  .examples figure { margin:0; background:var(--panel); border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  .examples figcaption { padding:8px 12px 12px; font-size:.85rem; color:var(--mute); }
+  .examples figcaption b { display:block; color:var(--ink); font-size:.9rem; }
+  svg.ex { display:block; width:100%; height:auto; }
+  .ex.s-dark { --sky1:#0d2a35; --sky2:#1b4a5a; --sky3:#4c9ab0; --glow:#d8f2f7; --far:#123540; --mid:#1a4552; --ground:#153742; --road:#5a8d9e; --shade:#05141a; }
+  .ex.s-bal { --sky1:#5d6468; --sky2:#7a8083; --sky3:#b2a68e; --glow:#d3c19b; --far:#7e7a6e; --mid:#5f6657; --ground:#4a4f3c; --road:#7a6a52; --shade:#2a2822; }
+  .ex.s-light { --sky1:#4a3590; --sky2:#9a6ad8; --sky3:#ffb0c8; --glow:#ffe27a; --far:#2a1d5c; --mid:#4a3a8c; --ground:#2c2260; --road:#f4e6c8; --shade:#1d1546; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Look rulebook</h1>
+  <p>How Lumb looks, derived from the three-state road palette study. Use it to brief artists, judge concept art and set up lighting in the engine.</p>
+  <div class="status"><strong>Status:</strong> working draft, 2026-12-01. Hex values are approximate starting points taken from a flat-colour study and must be validated in engine on real geometry and post-processing. Text in the "must never" boxes is firm; hex values are not.</div>
+
+  <h2>1. The core rules</h2>
+  <div class="rule"><p><strong>1. Heavy first.</strong> The world is weighty, weathered and serious. Wonder is rare and always costs something.</p></div>
+  <div class="rule"><p><strong>2. Readability beats mood.</strong> A scene can be grim and still must be playable. Use layered value, shadow shape and silhouette to keep things readable, never a blanket darkening.</p></div>
+  <div class="rule"><p><strong>3. Light and dark are both beautiful and both wrong.</strong> Neither is the good side. Light tempts before it disturbs; dark disturbs before the player sees it is alive.</p></div>
+  <div class="rule"><p><strong>4. One world, three states.</strong> The same shapes (road, cairn, lantern post, tree, the Bastion, pilgrims) keep their silhouettes in every state. Colour and light change; geometry does not.</p></div>
+  <div class="rule"><p><strong>5. Balanced is the plain reference.</strong> It looks like an ordinary, gritty place. Dark and light are departures from it.</p></div>
+
+  <h2>2. The three environment states</h2>
+  <div class="states" id="states"></div>
+
+  <h2>3. Character and environment</h2>
+  <p>The palettes above describe <strong>environments</strong>. The player's lean has its own look, carried on the body. The two are separate channels and they blend, so a light-leaning character can stand in a dark zone and the reverse. The palettes read most strongly on and around the characters.</p>
+
+  <h3>Blend rules</h3>
+  <ul>
+    <li><strong>Two channels.</strong> The character channel is the rim light, body marks, particles and a small personal aura. The environment channel is the sky, ambient light, fog, grade and surface overlays.</li>
+    <li><strong>The character keeps its own colour in the thin layers</strong> (rim, marks, particles). The environment tints the shading, mid-tones and shadows on the character, so the character always sits in the world.</li>
+    <li><strong>The personal aura</strong> is a small radius that shifts nearby ground and props toward the character's lean. Strength scales with lean depth and it fades with distance, never popping. A balanced character has no aura.</li>
+    <li><strong>Matched and mismatched zones.</strong> In a zone that matches the character's lean, both intensify. In an opposite zone the aura fights the zone's grade and shows as a visible pocket of the character's palette inside the environment.</li>
+    <li><strong>Readability guarantee.</strong> In every combination the character's outline must separate from the background. Where the lean matches the zone (the case most at risk of blending), add a value step between the body and the scene.</li>
+    <li><strong>Two players</strong> each carry their own aura. When two characters stand close, their auras blend, and different leans can be read at a glance.</li>
+  </ul>
+
+  <h3>Character by zone</h3>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Character</th><th>Dark zone</th><th>Balanced zone</th><th>Light zone</th></tr></thead>
+    <tbody>
+      <tr><td>Light-leaning</td><td>Glows against the dark. Warm pale rim and motes pop. The most readable pairing.</td><td>Warm rim in plain daylight. Looks unnaturally clean and still among ordinary things.</td><td>Matched. Risk of blending into the bright scene. Add a value step and keep a darker shadow side.</td></tr>
+      <tr><td>Shadow-leaning</td><td>Matched. Risk of merging with the black film. Rely on the pale horizon and a cold rim to keep the silhouette.</td><td>Dark marks and drifting smoke stand out against ordinary surroundings.</td><td>A dark, soft smear in a bright field. Highly readable and visibly out of place.</td></tr>
+      <tr><td>Balanced</td><td>A plain scarred figure against the film. Takes the environment's colour fully.</td><td>The cleanest, most ordinary read. No aura.</td><td>Looks ordinary next to the glow. This is the visual cost of balance and should feel like one.</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Examples</h3>
+  <p>Flat-colour sketches, one row per character lean and one column per zone: dark, balanced, light. The environment tints the body's shading, while the rim light, marks, particles and aura belong to the character. Matched pairs (light in light, shadow in dark) add an outline value step so the figure still separates. These are illustrations of the rules, not final art.</p>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="ex-scene" viewBox="0 0 400 260">
+        <rect width="400" height="165" style="fill:var(--sky1)"/>
+        <path d="M0 30Q60 10 120 30T240 25T400 35L400 0L0 0Z" style="fill:var(--sky2)"/>
+        <path d="M0 70Q75 50 150 75T300 62T400 78L400 100L0 100Z" style="fill:var(--sky2)"/>
+        <path d="M0 118Q100 100 200 118T400 112L400 165L0 165Z" style="fill:var(--sky3)"/>
+        <ellipse cx="305" cy="165" rx="110" ry="34" style="fill:var(--glow)"/>
+        <g style="fill:var(--far)">
+          <rect x="262" y="156" width="86" height="9"/>
+          <rect x="274" y="148" width="62" height="8"/>
+          <rect x="286" y="140" width="38" height="8"/>
+          <rect x="297" y="130" width="16" height="10"/>
+          <polygon points="301,130 305,108 309,130"/>
+        </g>
+        <polygon points="0,165 0,148 40,140 85,152 130,142 180,158 225,165" style="fill:var(--mid)"/>
+        <rect y="165" width="400" height="95" style="fill:var(--ground)"/>
+        <polygon points="298,165 312,165 350,260 90,260" style="fill:var(--road)"/>
+      </symbol>
+      <g id="char-light">
+        <ellipse cx="0" cy="0" rx="72" ry="13" fill="#ffe9a0" fill-opacity="0.4"/>
+        <g style="fill:var(--shade);stroke:var(--sep,none);stroke-width:var(--sepw,0)">
+          <circle cx="0" cy="-82" r="9"/>
+          <polygon points="-16,-72 16,-72 24,-4 -24,-4"/>
+          <rect x="28" y="-100" width="3" height="100"/>
+        </g>
+        <path d="M9,-88 L16,-72 L24,-4" fill="none" stroke="#fff3b0" stroke-width="2"/>
+        <polygon points="-9,-70 -3,-78 2,-68" fill="#eaf6ff"/>
+        <polygon points="4,-60 10,-66 12,-54" fill="#eaf6ff"/>
+        <g fill="#fff3b0"><circle cx="-14" cy="-100" r="1.8"/><circle cx="10" cy="-112" r="1.8"/><circle cx="-4" cy="-124" r="1.8"/><circle cx="18" cy="-98" r="1.8"/></g>
+      </g>
+      <g id="char-shadow">
+        <ellipse cx="0" cy="0" rx="72" ry="13" fill="#2a1a5a" fill-opacity="0.5"/>
+        <g style="fill:var(--shade);stroke:var(--sep,none);stroke-width:var(--sepw,0)">
+          <circle cx="0" cy="-82" r="9"/>
+          <polygon points="-16,-72 16,-72 24,-4 -24,-4"/>
+          <polygon points="-16,-72 -34,-58 -26,-44 -24,-4"/>
+          <rect x="28" y="-100" width="3" height="100"/>
+        </g>
+        <path d="M9,-88 L16,-72 L24,-4" fill="none" stroke="#7a6af0" stroke-width="2"/>
+        <ellipse cx="0" cy="-4" rx="28" ry="6" fill="#2a1a5a" fill-opacity="0.8"/>
+        <g fill="none" stroke="#3a2a7a" stroke-width="3" stroke-linecap="round">
+          <path d="M-16 -10Q-28 -30 -14 -46"/>
+          <path d="M14 -8Q30 -26 18 -44"/>
+        </g>
+      </g>
+      <g id="char-balanced">
+        <g style="fill:var(--shade);stroke:var(--sep,none);stroke-width:var(--sepw,0)">
+          <circle cx="0" cy="-82" r="9"/>
+          <polygon points="-16,-72 16,-72 24,-4 -24,-4"/>
+          <rect x="28" y="-100" width="3" height="100"/>
+        </g>
+        <g stroke="#6a6256" stroke-width="1.2" fill="none"><path d="M-6 -62L4 -42"/><path d="M8 -30L14 -14"/></g>
+      </g>
+    </defs>
+  </svg>
+  <div class="examples" id="examples"></div>
+
+  <h2>4. Shared rules</h2>
+
+  <h3>Value structure</h3>
+  <ul>
+    <li>Every scene has three value layers: <strong>background</strong> (sky, distance), <strong>midground</strong> (ground, ridges), <strong>foreground shapes</strong> (figures, props, enemies).</li>
+    <li>Foreground shapes sit one clear value step away from what is behind them, either darker or lighter, and often carry a thin rim light.</li>
+    <li>The ground the player stands on must stay distinguishable from objects and enemies in every state.</li>
+    <li>Do not solve a mood problem by making everything darker or by crushing blacks. Add contrast through shadow shape and light direction.</li>
+  </ul>
+
+  <h3>Silhouettes</h3>
+  <ul>
+    <li>Player, enemies and interactables must read by outline at game camera distance in all three states.</li>
+    <li>Light creatures: symmetrical, rigid, angular, crystalline. Dark creatures: asymmetric, soft, swarming, mutating. Balanced creatures: ordinary animals and land-life that tire, heal and die.</li>
+    <li>Creatures are animals and land-life. Named bosses are people and carry the human weight.</li>
+  </ul>
+
+  <h3>The Bastion</h3>
+  <ul>
+    <li>Always a ringed silhouette on the horizon, brighter and stiller toward the centre.</li>
+    <li>Its glow is the brightest or warmest point in any outdoor frame where it is visible. Decide per state whether the glow shifts hue (study: pale cold in dark, dusty warm in balanced, gold in light) and keep it consistent within a state.</li>
+    <li>It must look like salvation. No spikes, no dark towers, no obvious menace.</li>
+  </ul>
+
+  <h3>Atmosphere and transitions</h3>
+  <ul>
+    <li>Fog, mist, black film and light shafts carry depth. Faked volumetric light over real volumetrics.</li>
+    <li>State changes in a zone blend continuously over a few seconds. Never pop.</li>
+    <li>Distance is hazier and lighter in balanced, a lighter pale horizon in dark, and glowing in light.</li>
+  </ul>
+
+  <h3>The player's lean on the body</h3>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Lean</th><th>Look</th></tr></thead>
+    <tbody>
+      <tr><td>Light</td><td>Pale, rigid, crystalline skin and fabric that does not move. Stillness, held eyes, wounds that do not close. Warm pale rim light.</td></tr>
+      <tr><td>Shadow</td><td>Soft, spreading dark marks, loosening posture, hunger in the face, fabric and hair that drift. Cold dark rim light.</td></tr>
+      <tr><td>Balance</td><td>Scars and wear. No glow, no particles. The cleanest read.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul>
+    <li>Lean stages (early, marked, deep) are distinct steps on a few thresholds, not a smooth meter.</li>
+    <li>Two players on screen with different leans must still read clearly side by side.</li>
+  </ul>
+
+  <h3>Materials</h3>
+  <ul>
+    <li>Semi-realistic stylised materials. Not photoreal.</li>
+    <li>Modular environment pieces with imbalance overlays: black film for dark, crystalline growth and frozen detail for light.</li>
+    <li>Dark growth is soft and smothering. Light growth is rigid and crystalline.</li>
+  </ul>
+
+  <h3>Gameplay readability</h3>
+  <ul>
+    <li>Attack telegraphs, interact prompts, restore prompts and pickups must be visible against each state's palette. <strong>Check the red windup telegraph against the light state's rose and pink first;</strong> it is the most likely clash.</li>
+    <li>UI uses its own colours and never reuses the palette of a state.</li>
+    <li>Test at a mid-brightness monitor and at a lower gamma than the one used for authoring.</li>
+  </ul>
+
+  <h2>5. Must never</h2>
+  <div class="rule never"><p><strong>Dark</strong> must never look like a generic monster lair, pure black-out, or simply evil. It looks hungry, changing and alive, with signs of adapted life.</p></div>
+  <div class="rule never"><p><strong>Light</strong> must never look like a heavenly glow or a holy cure. It looks beautiful, still and slightly too perfect: nothing moves, nothing decays. It must also never be sickly or toxic in colour (no acid green) because it has to tempt first.</p></div>
+  <div class="rule never"><p><strong>Balanced</strong> must never look like a reward state, a clean paradise, or a bland placeholder. It looks worn, mortal and plain.</p></div>
+  <div class="rule never"><p><strong>The Bastion</strong> must never look like a villain's fortress.</p></div>
+  <div class="rule never"><p><strong>Any state</strong> must never lose silhouette readability for mood, or use real-world brand or game imagery as a reference in a brief.</p></div>
+
+  <h2>6. Checklist for judging a piece of concept art</h2>
+  <ul>
+    <li>Is it heavy and serious first?</li>
+    <li>Do the foreground shapes read by outline at game camera distance?</li>
+    <li>Is the state clearly dark, balanced or light without a caption?</li>
+    <li>Does the light state tempt before it disturbs?</li>
+    <li>Is there a warm or bright focal point (the Bastion or a lantern) that guides the eye?</li>
+    <li>Does it keep the same silhouettes as the other two states of the same place?</li>
+    <li>If a character is shown, do their lean and the zone read as two separate channels, and does the outline still separate?</li>
+    <li>Could a player play in it?</li>
+  </ul>
+
+  <h2>7. Open items</h2>
+  <ul>
+    <li>Validate hex values in engine with real geometry, fog and post-processing.</li>
+    <li>Decide whether the Bastion's glow hue shifts per state or stays constant.</li>
+    <li>Decide how the transitional zone steps (between states) mix the palettes.</li>
+    <li>Tune the personal aura: radius, strength by lean depth, and how two players' auras overlap.</li>
+    <li>Paint real concept art for each character-by-zone pairing in section 3, starting with light-leaning in a dark zone and shadow-leaning in a light zone.</li>
+    <li>Confirm the telegraph colour against all three palettes.</li>
+    <li>Final names: the last city and the game title.</li>
+  </ul>
+</main>
+
+<script>
+  const PALETTES = {
+    dark: { sky1:"#0d2a35", sky2:"#1b4a5a", sky3:"#4c9ab0", glow:"#d8f2f7", far:"#123540", mid:"#1a4552", ground:"#153742", road:"#5a8d9e", water:"#9fcfdc", shape:"#071a21", rim:"#8fc0cd" },
+    balanced: { sky1:"#5d6468", sky2:"#7a8083", sky3:"#b2a68e", glow:"#d3c19b", far:"#7e7a6e", mid:"#5f6657", ground:"#4a4f3c", road:"#7a6a52", water:"#6f7e82", shape:"#2c2a22", rim:"#b0aa9a" },
+    light: { sky1:"#4a3590", sky2:"#9a6ad8", sky3:"#ffb0c8", glow:"#ffe27a", far:"#2a1d5c", mid:"#4a3a8c", ground:"#2c2260", road:"#f4e6c8", water:"#7fd6ff", shape:"#1d1546", rim:"#fff3b0" }
+  };
+  const LABELS = { sky1:"Sky", sky2:"Band", sky3:"Horizon", glow:"Glow", far:"Bastion", mid:"Ridge", ground:"Ground", road:"Road", water:"Water", shape:"Shapes", rim:"Rim" };
+  const STATES = [
+    { key:"dark", title:"Dark", feel:"Pressure, hunger, creeping wrongness.",
+      structure:"Pale cold horizon over teal mid-tones. Dark shapes in front, separated by a value step and a thin cold rim. Never black-out.",
+      light:"Cold, low, from the horizon behind the subject. Shafts and pale patches. One small warm point of adapted life per scene.",
+      materials:"Black film, drifting tendrils, soft smothering growth, wet surfaces. Fine detail is lost to silhouette.",
+      accent:"Black film sits on lighter ground (the road), so it reads." },
+    { key:"balanced", title:"Balanced", feel:"Ordinary, worn, mortal. A place that can end.",
+      structure:"Overcast grey sky, dusty horizon, olive-grey land, mud road, grey stone. Low saturation with a clear value range. Hazy, lighter distance.",
+      light:"Flat overcast daylight with a warm break near the horizon. Soft shadows. Lantern light is the warm accent.",
+      materials:"Weathered stone, mud, scrub, wood. Wear and scars. No glow, no particles.",
+      accent:"Puddles and scuffs are subtle cool-grey marks." },
+    { key:"light", title:"Light", feel:"Beauty, silence, safety, a held breath.",
+      structure:"Deep violet shadows against rose, gold and pearl. Saturated but controlled. Soft halo rings around the Bastion. Pearl road, icy cyan water.",
+      light:"High contrast, warm gold from the horizon with cool violet shadow. Hanging dust points. Everything is lit and nothing moves.",
+      materials:"Crystalline, rigid growth, frozen detail, still water, hanging motes. A figure standing very still.",
+      accent:"Crystals in cyan, rose and gold. It must look gorgeous first and wrong on second look. Chosen reference: the ruined skyline with violet and magenta sky and golden haze (image_80e5be7e), with a paler, creamier haze at the horizon." }
+  ];
+  const root = document.getElementById("states");
+  STATES.forEach(state => {
+    const chips = Object.entries(PALETTES[state.key]).map(([key, hex]) =>
+      `<div class="chip"><i style="background:${hex}"></i><b>${LABELS[key]}</b><code>${hex}</code></div>`).join("");
+    const card = document.createElement("div");
+    card.className = "state";
+    card.innerHTML = `<h3>${state.title}</h3><p>${state.feel}</p><div class="chips">${chips}</div>
+      <dl><dt>Value and colour structure</dt><dd>${state.structure}</dd>
+      <dt>Lighting</dt><dd>${state.light}</dd>
+      <dt>Materials and shapes</dt><dd>${state.materials}</dd>
+      <dt>Accents</dt><dd>${state.accent}</dd></dl>`;
+    root.appendChild(card);
+  });
+
+  const SEPARATION = {
+    "light-light": "--sep:#1d1546;--sepw:2.5",
+    "shadow-dark": "--sep:#8fc0cd;--sepw:2"
+  };
+  const EXAMPLES = [
+    { char:"light", env:"dark", title:"Light-leaning in a dark zone", note:"Glows against the dark. Warm pale rim and motes pop; the most readable pairing." },
+    { char:"light", env:"bal", title:"Light-leaning in a balanced zone", note:"Warm rim in plain daylight. Looks unnaturally clean and still among ordinary things." },
+    { char:"light", env:"light", title:"Light-leaning in a light zone", note:"Matched. Risk of blending into the bright scene, so the body gets a darker outline step." },
+    { char:"shadow", env:"dark", title:"Shadow-leaning in a dark zone", note:"Matched. Risk of merging with the film; a pale outline from the horizon keeps the silhouette." },
+    { char:"shadow", env:"bal", title:"Shadow-leaning in a balanced zone", note:"Dark marks and drifting smoke stand out against ordinary surroundings." },
+    { char:"shadow", env:"light", title:"Shadow-leaning in a light zone", note:"A dark, soft smear in a bright field. Highly readable and visibly out of place." },
+    { char:"balanced", env:"dark", title:"Balanced in a dark zone", note:"A plain scarred figure. Takes the environment's colour fully." },
+    { char:"balanced", env:"bal", title:"Balanced in a balanced zone", note:"The cleanest, most ordinary read. No aura." },
+    { char:"balanced", env:"light", title:"Balanced in a light zone", note:"Looks ordinary next to the glow: the visual cost of balance." }
+  ];
+  const examplesRoot = document.getElementById("examples");
+  EXAMPLES.forEach(example => {
+    const figure = document.createElement("figure");
+    const separation = SEPARATION[example.char + "-" + example.env] ?? "";
+    figure.innerHTML = `<svg class="ex s-${example.env}" style="${separation}" viewBox="0 0 400 260" role="img" aria-label="${example.title}"><use href="#ex-scene"/><use href="#char-${example.char}" x="170" y="236"/></svg><figcaption><b>${example.title}</b>${example.note}</figcaption>`;
+    examplesRoot.appendChild(figure);
+  });
+</script>
+</body>
+</html>

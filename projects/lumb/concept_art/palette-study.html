@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumb: Road Palette Study</title>
+<style>
+  :root { --bg:#111214; --panel:#1a1b1e; --ink:#e7e4dc; --mute:#9a978f; --line:#2c2d31; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  main { max-width:1280px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  h2 { font-size:1.1rem; margin:40px 0 12px; }
+  p { color:var(--mute); max-width:70ch; margin:0 0 12px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:16px; }
+  figure { margin:0; background:var(--panel); border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  figcaption { padding:12px 14px 4px; font-weight:600; }
+  figcaption span { display:block; font-weight:400; color:var(--mute); font-size:.85rem; }
+  svg.scene { display:block; width:100%; height:auto; }
+  .chips { display:grid; grid-template-columns:repeat(auto-fill,minmax(88px,1fr)); gap:6px; padding:10px 14px 14px; }
+  .chip { border:1px solid var(--line); border-radius:4px; overflow:hidden; font-size:.72rem; }
+  .chip i { display:block; height:28px; }
+  .chip b { display:block; padding:2px 5px 0; font-weight:600; }
+  .chip code { display:block; padding:0 5px 3px; color:var(--mute); font-family:ui-monospace,Consolas,monospace; }
+  ul { color:var(--mute); padding-left:1.2rem; max-width:75ch; }
+  li { margin-bottom:6px; }
+  li strong { color:var(--ink); }
+
+  .s-dark { --sky1:#0d2a35; --sky2:#1b4a5a; --sky3:#4c9ab0; --cloud:#2f6a7c; --glow:#d8f2f7; --ring1:#000; --ring2:#000; --ring3:#000; --ringop:0; --far:#123540; --mid:#1a4552; --ground:#153742; --road:#5a8d9e; --water:#9fcfdc; --tree:#071a21; --stone:#123038; --rim:#8fc0cd; --lamp:#8fc4d1; --figure:#04121a; --accent:#030d10; --accent2:#030d10; --accent3:#030d10; }
+  .s-bal  { --sky1:#5d6468; --sky2:#7a8083; --sky3:#b2a68e; --cloud:#929790; --glow:#d3c19b; --ring1:#000; --ring2:#000; --ring3:#000; --ringop:0; --far:#7e7a6e; --mid:#5f6657; --ground:#4a4f3c; --road:#7a6a52; --water:#6f7e82; --tree:#2c2a22; --stone:#8a8579; --rim:#b0aa9a; --lamp:#d89a45; --figure:#262218; --accent:#3f4a4e; --accent2:#3f4a4e; --accent3:#3f4a4e; }
+  .s-light{ --sky1:#4a3590; --sky2:#9a6ad8; --sky3:#ffb0c8; --cloud:#bff2ff; --glow:#ffe27a; --ring1:#ffc8a0; --ring2:#ffe0a0; --ring3:#fff4c8; --ringop:0.45; --far:#2a1d5c; --mid:#4a3a8c; --ground:#2c2260; --road:#f4e6c8; --water:#7fd6ff; --tree:#1d1546; --stone:#a898e0; --rim:#fff3b0; --lamp:#fff3b0; --figure:#1a1238; --accent:#7fefff; --accent2:#ffa6d0; --accent3:#ffe27a; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Road palette study</h1>
+  <p>One location, one camera, three states, flat colour only. Hex values are starting points, not final.</p>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="road-scene" viewBox="0 0 800 480">
+        <clipPath id="above-horizon"><rect width="800" height="300"/></clipPath>
+        <rect width="800" height="300" style="fill:var(--sky1)"/>
+        <path d="M0 60Q120 20 240 60T480 50T800 70L800 0L0 0Z" style="fill:var(--sky2)"/>
+        <path d="M0 130Q150 90 300 140T600 120T800 150L800 195L0 195Z" style="fill:var(--sky2)"/>
+        <path d="M0 215Q200 190 400 215T800 205L800 300L0 300Z" style="fill:var(--sky3)"/>
+        <g clip-path="url(#above-horizon)" style="fill-opacity:var(--ringop)">
+          <circle cx="610" cy="300" r="330" style="fill:var(--ring1)"/>
+          <circle cx="610" cy="300" r="250" style="fill:var(--ring2)"/>
+          <circle cx="610" cy="300" r="170" style="fill:var(--ring3)"/>
+        </g>
+        <ellipse cx="180" cy="110" rx="90" ry="14" style="fill:var(--cloud)"/>
+        <ellipse cx="560" cy="88" rx="110" ry="12" style="fill:var(--cloud)"/>
+        <ellipse cx="610" cy="300" rx="230" ry="70" style="fill:var(--glow)"/>
+        <g style="fill:var(--far)">
+          <rect x="520" y="285" width="180" height="15"/>
+          <rect x="545" y="268" width="130" height="17"/>
+          <rect x="570" y="252" width="80" height="16"/>
+          <rect x="595" y="232" width="30" height="20"/>
+          <polygon points="604,232 610,194 616,232"/>
+          <polygon points="548,268 553,244 558,268"/>
+          <polygon points="662,268 667,246 672,268"/>
+          <polygon points="574,252 578,234 582,252"/>
+          <polygon points="638,252 642,236 646,252"/>
+        </g>
+        <polygon points="0,300 0,262 80,248 170,270 260,252 360,278 450,300" style="fill:var(--mid)"/>
+        <polygon points="700,300 760,270 800,262 800,300" style="fill:var(--mid)"/>
+        <rect y="300" width="800" height="180" style="fill:var(--ground)"/>
+        <polygon points="652,300 668,300 800,400 800,480 742,480" style="fill:var(--water)"/>
+        <polygon points="596,300 624,300 700,480 180,480" style="fill:var(--road)"/>
+        <g style="fill:var(--tree)">
+          <polygon points="100,350 116,350 160,250 148,246"/>
+          <polygon points="150,250 110,215 114,210 156,244"/>
+          <polygon points="154,248 205,222 207,228 158,256"/>
+          <polygon points="132,290 90,270 92,265 136,282"/>
+        </g>
+        <g style="fill:var(--stone);stroke:var(--rim);stroke-width:1.5">
+          <ellipse cx="300" cy="450" rx="46" ry="18"/>
+          <ellipse cx="300" cy="425" rx="36" ry="15"/>
+          <ellipse cx="300" cy="404" rx="26" ry="13"/>
+          <ellipse cx="300" cy="386" rx="17" ry="10"/>
+        </g>
+        <g style="fill:var(--tree)">
+          <rect x="358" y="330" width="6" height="120"/>
+          <rect x="358" y="330" width="32" height="5"/>
+        </g>
+        <rect x="383" y="336" width="14" height="20" style="fill:var(--lamp)"/>
+        <g style="fill:var(--figure)">
+          <circle cx="590" cy="318" r="4"/>
+          <polygon points="584,322 596,322 600,340 580,340"/>
+          <circle cx="620" cy="306" r="3"/>
+          <polygon points="616,309 624,309 626,320 614,320"/>
+          <circle cx="545" cy="342" r="5"/>
+          <polygon points="538,348 552,348 558,372 532,372"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <h2>The three states</h2>
+  <div class="grid">
+    <figure>
+      <svg class="scene s-dark" viewBox="0 0 800 480" role="img" aria-label="The road in the dark state">
+        <use href="#road-scene"/>
+        <g style="fill:var(--accent)">
+          <ellipse cx="470" cy="442" rx="120" ry="9"/>
+          <ellipse cx="560" cy="466" rx="110" ry="9"/>
+          <ellipse cx="300" cy="458" rx="60" ry="8"/>
+        </g>
+        <g style="fill:none;stroke:var(--accent);stroke-width:3">
+          <path d="M430 460Q450 420 430 390T455 340"/>
+          <path d="M520 455Q500 415 525 385T505 345"/>
+          <path d="M250 470Q240 430 262 400T250 350"/>
+        </g>
+        <ellipse cx="62" cy="440" rx="30" ry="6" style="fill:#3a2a14"/>
+        <circle cx="62" cy="432" r="4" style="fill:#e0a24a"/>
+      </svg>
+      <figcaption>Dark<span>Cold teal with a pale horizon. Dark shapes are layered over lighter mid-tones, so silhouettes read without black-out. One warm point of adapted life.</span></figcaption>
+      <div class="chips" data-state="dark"></div>
+    </figure>
+
+    <figure>
+      <svg class="scene s-bal" viewBox="0 0 800 480" role="img" aria-label="The road in the balanced state">
+        <use href="#road-scene"/>
+        <g style="fill:var(--accent)">
+          <ellipse cx="470" cy="440" rx="14" ry="4"/>
+          <ellipse cx="520" cy="452" rx="9" ry="3"/>
+          <ellipse cx="640" cy="430" rx="10" ry="3"/>
+        </g>
+      </svg>
+      <figcaption>Balanced<span>Overcast grey sky, olive-grey land, mud road, hazy distance. Plain, gritty, natural.</span></figcaption>
+      <div class="chips" data-state="bal"></div>
+    </figure>
+
+    <figure>
+      <svg class="scene s-light" viewBox="0 0 800 480" role="img" aria-label="The road in the light state">
+        <use href="#road-scene"/>
+        <g>
+          <polygon points="380,470 392,430 404,470" style="fill:var(--accent)"/>
+          <polygon points="400,470 412,445 424,470" style="fill:var(--accent2)"/>
+          <polygon points="700,470 716,420 732,470" style="fill:var(--accent3)"/>
+          <polygon points="60,470 72,440 84,470" style="fill:var(--accent2)"/>
+          <polygon points="470,470 484,448 498,470" style="fill:var(--accent3)"/>
+          <polygon points="250,470 260,452 270,470" style="fill:var(--accent)"/>
+          <circle cx="90" cy="150" r="3" style="fill:var(--accent3)"/>
+          <circle cx="210" cy="190" r="3" style="fill:var(--accent)"/>
+          <circle cx="330" cy="120" r="3" style="fill:var(--accent2)"/>
+          <circle cx="430" cy="210" r="3" style="fill:var(--accent3)"/>
+          <circle cx="520" cy="150" r="3" style="fill:var(--accent)"/>
+          <circle cx="700" cy="170" r="3" style="fill:var(--accent2)"/>
+          <circle cx="760" cy="230" r="3" style="fill:var(--accent3)"/>
+          <circle cx="260" cy="250" r="3" style="fill:var(--accent)"/>
+        </g>
+        <g style="fill:var(--figure)">
+          <circle cx="470" cy="326" r="5"/>
+          <polygon points="462,332 478,332 484,358 456,358"/>
+        </g>
+      </svg>
+      <figcaption>Light<span>Violet, rose and gold with pearl road and icy crystal. Saturated but controlled, soft halo rings. Beautiful first.</span></figcaption>
+      <div class="chips" data-state="light"></div>
+    </figure>
+  </div>
+
+  <h2>Intent</h2>
+  <ul>
+    <li><strong>Dark relies on layered value, not blackness.</strong> A pale horizon, mid-tone ridges and ground, and darker shapes in front. Silhouettes separate by value step and rim light, and the ground stays readable underfoot.</li>
+    <li><strong>Balanced is the plain, natural reference.</strong> Overcast grey, olive and mud, with hazy distance and low saturation. It is the state that looks most like a real place.</li>
+    <li><strong>Light is saturated but controlled.</strong> Deep violet shadows against rose, gold and pearl, with a soft halo around the Bastion. It should tempt before it disturbs.</li>
+    <li><strong>The same silhouettes persist in all three states.</strong> Tree, cairn, lantern post, Bastion and pilgrims keep their shapes, which makes the change in colour the point.</li>
+  </ul>
+</main>
+
+<script>
+  const ROLES = [["sky1","Sky"],["sky2","Band"],["sky3","Horizon"],["cloud","Cloud"],["glow","Glow"],["far","Bastion"],["mid","Ridge"],["ground","Ground"],["road","Road"],["water","Water"],["stone","Stone"],["lamp","Lantern"],["accent","Accent"],["accent2","Accent 2"],["accent3","Accent 3"]];
+  const CLASS_BY_STATE = { dark:"s-dark", bal:"s-bal", light:"s-light" };
+  document.querySelectorAll(".chips").forEach(box => {
+    const probe = document.querySelector("." + CLASS_BY_STATE[box.dataset.state]);
+    const styles = getComputedStyle(probe);
+    ROLES.forEach(([key, label]) => {
+      const hex = styles.getPropertyValue("--" + key).trim();
+      const chip = document.createElement("div");
+      chip.className = "chip";
+      chip.innerHTML = `<i style="background:${hex}"></i><b>${label}</b><code>${hex}</code>`;
+      box.appendChild(chip);
+    });
+  });
+</script>
+</body>
+</html>
