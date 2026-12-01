@@ -98,13 +98,13 @@
         {
           "label": "Road in three states",
           "status": "approved",
-          "brief": "an empty pilgrim road at dusk, no people. A waist-high cairn of stacked stones in the left foreground, a leaning tree on the right, a wide river beside the road, thick forest on both banks, and sheer cliffs in the distance at the road's end.\nShown in the dark, balanced and light states.",
+          "brief": "an empty pilgrim road at dusk, no people. A waist-high cairn of stacked stones in the left foreground, a leaning tree on the right, a wide river beside the road, thick forest on both banks, and sheer cliffs in the distance at the road's end.\nShown in the dark, balanced and light states. Pilgrims are ragged travellers on foot: hooded patched cloak, wrapped hands, walking staff, no armour.",
           "image": "image_b7db3b5d.jpg"
         },
         {
           "label": "Generated river gorge",
           "status": "approved",
-          "brief": "Generated triptych: two pilgrims at a shrine beside a river gorge, in dark, balanced and light.",
+          "brief": "Generated triptych: two pilgrims at a shrine beside a river gorge, in dark, balanced and light. Pilgrims are ragged travellers on foot: hooded patched cloak, wrapped hands, walking staff, no armour.",
           "image": "image_cd36942d.jpg"
         }
       ]
@@ -170,17 +170,17 @@
         {
           "label": "Fighting",
           "status": "needed",
-          "brief": "a tall, bent pilgrim carrying a long lantern pole, face half lost to soft black growth, eyes still searching for someone to lead. Standing on a muddy trail beside a cliff edge. State: dark."
+          "brief": "a tall, bent pilgrim carrying a long lantern pole, face half lost to soft black growth, eyes still searching for someone to lead. Standing on a muddy trail beside a cliff edge. State: dark. Pilgrims are ragged travellers on foot: hooded patched cloak, wrapped hands, walking staff, no armour."
         },
         {
           "label": "Restored",
           "status": "needed",
-          "brief": "a tall, bent pilgrim with a long lantern pole, now restored, kneeling on a trail as black film drains out of their face and body into the ground; the ground nearby is slightly lighter. State: dark."
+          "brief": "a tall, bent pilgrim with a long lantern pole, now restored, kneeling on a trail as black film drains out of their face and body into the ground; the ground nearby is slightly lighter. State: dark. Pilgrims are ragged travellers on foot: hooded patched cloak, wrapped hands, walking staff, no armour."
         },
         {
           "label": "Fallen",
           "status": "needed",
-          "brief": "a tall, bent pilgrim with a long lantern pole lying dead on a trail, and a traveller's gloved hand taking the lantern pole. The ground stays dark. State: dark."
+          "brief": "a tall, bent pilgrim with a long lantern pole lying dead on a trail, and a traveller's gloved hand taking the lantern pole. The ground stays dark. State: dark. Pilgrims are ragged travellers on foot: hooded patched cloak, wrapped hands, walking staff, no armour."
         }
       ]
     },
@@ -307,7 +307,7 @@
         {
           "label": "Ring diagram",
           "status": "needed",
-          "brief": "A labelled cutaway diagram of a distant walled city of concentric rings on high ground, lit warm amber and perfectly still, side-on, drawn as a technical sketch on a plain pale background. Outer ring: pilgrims admitted at the gate. Middle ring: citizens standing perfectly still. Centre: a seat of rule. Light is mild at the gate and total at the centre. Labels are allowed in this image only."
+          "brief": "A labelled cutaway diagram of a distant walled city of concentric rings on high ground, lit warm amber and perfectly still, side-on, drawn as a technical sketch on a plain pale background. Outer ring: pilgrims admitted at the gate. Middle ring: citizens standing perfectly still. Centre: a seat of rule. Light is mild at the gate and total at the centre. Labels are allowed in this image only. Pilgrims are ragged travellers on foot: hooded patched cloak, wrapped hands, walking staff, no armour."
         }
       ]
     },
@@ -417,7 +417,7 @@
         {
           "label": "Side by side",
           "status": "needed",
-          "brief": "Three ragged pilgrims standing side by side on a neutral grey backdrop, same height, same hooded cloak and staff, differing only in effect. Left: soft dark marks, drifting cloth, cold violet rim light. Centre: plain, scarred, worn, no effects. Right: pale rigid crystalline cloth, warm pale rim light."
+          "brief": "Three ragged pilgrims standing side by side on a neutral grey backdrop, same height, same hooded cloak and staff, differing only in effect. Left: soft dark marks, drifting cloth, cold violet rim light. Centre: plain, scarred, worn, no effects. Right: pale rigid crystalline cloth, warm pale rim light. Pilgrims are ragged travellers on foot: hooded patched cloak, wrapped hands, walking staff, no armour."
         }
       ]
     },
@@ -490,6 +490,6 @@
   "style": {
     "preprompt": "You are producing concept art for a heavy, grimdark third-person action RPG. Each brief describes one scene. Output one image per brief: a triptych of three equal panels side by side with thin black dividers, each panel 4:3 landscape (whole image 4:1, at least 6144 x 1536 px). Character turnarounds use three 2:3 portrait panels instead (whole image 2:1, at least 4096 x 2048 px). Painted concept art. No text, captions, labels, borders or watermark.",
     "camera": "Default panels, left to right: wide (high three-quarter view), medium (eye level), close (low angle detail).\nThree-state scenes (dark, balanced, light): one identical camera in all three panels, eye level, wide lens, same framing and objects. Only colour and light change.\nCharacter turnarounds: front, side (left profile), back. Orthographic, eye level, full body, A-pose, neutral grey backdrop, even lighting.\nCharacter in a landscape: wide game camera (behind and above, 4 m back), medium three-quarter at eye level, rear low angle behind the shoulder.\nSide-by-side lineups: single image, eye level, medium-wide, about 4 m away, neutral grey backdrop.\nCreature sheets: three different creatures, one per panel, side-on, eye level, full body, same scale, solid black silhouettes on a pale backdrop.",
-    "expectations": "Pilgrims are ragged travellers on foot: hooded patched cloak, wrapped hands, walking staff, no armour.\nDARK state: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film creeping across surfaces. Silhouettes stay readable, never a black-out.\nBALANCED state: overcast grey sky, olive-grey land, mud and grey stone, hazy distance, low saturation. Plain and gritty.\nLIGHT state: deep violet shadows, magenta and rose sky, golden haze, pearl-coloured ground, crystalline growth, dust hanging motionless in the air. Beautiful but wrong on second look.\nLight and dark are both beautiful and both wrong; neither is the good side. Heavy first, wonder is rare. Silhouettes must read at game camera distance."
+    "expectations": "DARK state: pale cold horizon, teal mid-tones, near-black silhouettes with a thin cold rim light, glossy black film creeping across surfaces. Silhouettes stay readable, never a black-out.\nBALANCED state: overcast grey sky, olive-grey land, mud and grey stone, hazy distance, low saturation. Plain and gritty.\nLIGHT state: deep violet shadows, magenta and rose sky, golden haze, pearl-coloured ground, crystalline growth, dust hanging motionless in the air. Beautiful but wrong on second look.\nLight and dark are both beautiful and both wrong; neither is the good side. Heavy first, wonder is rare. Silhouettes must read at game camera distance."
   }
 }
