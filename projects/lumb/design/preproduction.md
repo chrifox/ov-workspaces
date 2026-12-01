@@ -18,7 +18,7 @@ Each phase ends in a gate. Do not start the next phase until the gate is met.
 | 3. Concept art round 2 | Characters, lean stages, creature families, the Roadside and settlement, the first light region (briefs C to H). | Visual bible: palette, silhouettes, material language, lean stages, light versus dark rules. |
 | 4. Design spec | One-page spec for the Roadside (beats, encounters, teaching order, the guide fight, the choice and its consequences), plus a list of what existing systems must change. | Spec reviewed. Code rework list agreed. |
 | 5. Greybox and rework | Code changes (attunement from deeds, remove alignment meter, deed log, two-player skeleton), Roadside greybox. | Playable greybox where the first choice visibly changes the player and the next scene. |
-| 6. Vertical slice | Art pass on the Roadside, guide fight, settlement, first glow of the Bastion. | A 20 to 30 minute slice that shows the core question. |
+| 6. Vertical slice | Art pass on the Roadside, guide fight, settlement, the first waymark shrine and lookout. | A 20 to 30 minute slice that shows the core question. |
 
 Concept art order within phase 1: **I (three states of one place)**, then **A (the road)**, then **B (the Bastion)**. I proves the light/dark rule, A sets the tone, B sets the promise.
 
@@ -35,8 +35,8 @@ Risks to watch:
 Follows `design/story.md`: seven chapters, a twisting climb toward the Bastion. Each chapter lists purpose, beats and shots to thumbnail. Chapter 1 is detailed; the rest are outlines to be filled in as each chapter is designed. "P1 and P2" are the two players' pilgrims. Pilgrims mark their journey by leaving stones and small keepsakes at waymark shrines, never lanterns.
 
 ### Chapter 1: The Low Road
-Purpose: establish tone, the Bastion as a promise, the player as one of many, and the first deed.
-1. **Wide:** a long road at dusk, a few days into the journey. Low dark ground, thick forest following a river. Far above, a warm glow: the Bastion. Further off, a rocky arch against the sky that the player will reach in chapter 3.
+Purpose: establish tone, the Bastion as a rumour the player never sees, the player as one of many, and the first deed.
+1. **Wide:** a long road at dusk, a few days into the journey. Low dark ground, thick forest following a river. Further off, a rocky arch against the sky that the player will reach in chapter 3.
 2. **Medium:** a line of pilgrims walking, heads down. One looks back at the camera.
 3. **Close:** the pilgrim's hands, wrapped and cracked, holding a worn keepsake. Prompt: why do you walk?
 4. **Choice card** (no art): one line chosen from a short list.

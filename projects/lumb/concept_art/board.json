@@ -14,7 +14,7 @@
     },
     {
       "title": "One world, three states",
-      "text": "Road, cairn, shrine, tree, Bastion and pilgrims keep their silhouettes in every state. Only colour and light change."
+      "text": "Road, cairn, shrine, tree, cliffs and pilgrims keep their silhouettes in every state. Only colour and light change."
     },
     {
       "title": "Balanced is the plain reference",
@@ -98,7 +98,7 @@
         {
           "label": "Pilgrim road - dark, balanced and light states",
           "status": "needed",
-          "brief": "an empty pilgrim road at dusk, no people. A waist-high cairn of stacked stones in the left foreground, a leaning tree on the right, a shallow stream crossing the road, and a distant walled city of concentric rings on high ground, lit warm amber and perfectly still on the horizon at the end of the road.\nLeft: dark state.\nCentre: balanced state.\nRight: light state.\nCamera: eye level, wide lens, road centred and receding to the horizon. Same framing in all three panels.",
+          "brief": "an empty pilgrim road at dusk, no people. A waist-high cairn of stacked stones in the left foreground, a leaning tree on the right, a wide river beside the road, thick forest on both banks, and sheer cliffs in the distance at the road's end.\nLeft: dark state.\nCentre: balanced state.\nRight: light state.\nCamera: eye level, wide lens, road centred and receding to the horizon. Same framing in all three panels.",
           "palette": [
             "#0d2a35",
             "#1b4a5a",
@@ -130,15 +130,15 @@
     },
     {
       "id": "road",
-      "title": "The road to the Bastion",
+      "title": "The low road",
       "purpose": "The hero image that says what the game is. Also the safe zone for UI and a character silhouette.",
       "round": "Round 1",
       "chapter": "low-road",
       "shots": [
         {
-          "label": "Hero image - pilgrims walking toward the Bastion",
+          "label": "Hero image - pilgrims on the low road",
           "status": "needed",
-          "brief": "a line of ragged pilgrims walking a long road at dusk toward a distant walled city of concentric rings on high ground, lit warm amber and perfectly still, small against a wrecked landscape. Pilgrims: a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour. State: balanced.\nLeft: Wide: high three-quarter view from behind the line, low horizon, road leading the eye, empty space on the right.\nCentre: Medium: side-on at walking pace, pilgrims in profile.\nRight: Close: low angle on bandaged feet and boots in mud, the city's glow soft in the background."
+          "brief": "a line of ragged pilgrims walking a long road at dusk through thick forest beside a river, small against sheer cliffs ahead. Pilgrims: a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour. State: balanced.\nLeft: Wide: high three-quarter view from behind the line, low horizon, road leading the eye, empty space on the right.\nCentre: Medium: side-on at walking pace, pilgrims in profile.\nRight: Close: low angle on bandaged feet and boots in mud, the river soft in the background."
         }
       ]
     },
