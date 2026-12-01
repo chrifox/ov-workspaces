@@ -98,13 +98,13 @@
         {
           "label": "Road in three states",
           "status": "approved",
-          "brief": "an empty pilgrim road at dusk, no people. A waist-high cairn of stacked stones in the left foreground, a leaning tree on the right, a wide river beside the road, thick forest on both banks, and sheer cliffs in the distance at the road's end. Pilgrims are ragged travellers on foot: hooded patched cloak, wrapped hands, walking staff, no armour.",
+          "brief": "Foreground: a waist-high cairn of stacked stones on the left, a leaning tree on the right. No people.\nMidground: the road winding beside a wide river, thick forest on both banks.\nBackground: sheer cliffs at the road's end.\nLight: dusk, low light behind the cliffs.",
           "image": "image_b7db3b5d.jpg"
         },
         {
           "label": "Generated river gorge",
           "status": "approved",
-          "brief": "Generated triptych: two pilgrims at a shrine beside a river gorge, in dark, balanced and light. Pilgrims are ragged travellers on foot: hooded patched cloak, wrapped hands, walking staff, no armour.",
+          "brief": "Foreground: two ragged hooded pilgrims with wrapped hands and a staff at a shrine.\nMidground: a river gorge.\nBackground: sheer cliffs.\nLight: dusk.",
           "image": "image_cd36942d.jpg"
         }
       ]
@@ -119,7 +119,7 @@
         {
           "label": "Pilgrims walking",
           "status": "draft",
-          "brief": "a line of ragged pilgrims walking a long road at dusk through thick forest beside a river, small against sheer cliffs ahead. Pilgrims: a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour.",
+          "brief": "Foreground: a line of ragged hooded pilgrims with wrapped hands and staffs, seen from behind, small against the land.\nMidground: a long road through thick forest beside a river.\nBackground: sheer cliffs ahead.\nLight: dusk, low horizon.",
           "image": "image_29a48ccf.jpg"
         },
         {
@@ -146,12 +146,12 @@
         {
           "label": "Outside",
           "status": "needed",
-          "brief": "a stone rest-house with a well and hanging lamps beside a road, swallowed by black growth. A clear open space in front of the building. Smoke-like black tendrils drift off the roof."
+          "brief": "Foreground: black growth creeping over a stone well and hanging lamps.\nMidground: a stone rest-house beside the road with a clear open space in front; smoke-like black tendrils drift off the roof.\nBackground: forest and a pale horizon.\nLight: cold pale dusk light behind the building."
         },
         {
           "label": "Inside",
           "status": "needed",
-          "brief": "the interior of a small stone rest-house, abandoned in a hurry: bedrolls half packed, a neat row of boots by the wall, tally marks and dates scratched into the wall with the words \"Keep going. It is not far.\" among them."
+          "brief": "Foreground: a neat row of boots by the wall.\nMidground: half-packed bedrolls on the floor of a small abandoned stone rest-house.\nBackground: the wall, with tally marks and dates scratched into it and the words \"Keep going. It is not far.\"\nLight: cold window light, dust in the air."
         }
       ]
     },
@@ -165,22 +165,22 @@
         {
           "label": "Lantern trail and the dead",
           "status": "needed",
-          "brief": "a trail through a dark forest marked by small cairns of stacked stones, each with a lit lantern. The cairns get messier along the trail and end at a hollow where a ring of dead pilgrims lie neatly, each beside a lantern. Pilgrims: a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour."
+          "brief": "Foreground: a small cairn of stacked stones with a lit lantern, a ragged hooded pilgrim with wrapped hands and a staff seen from behind.\nMidground: a trail through dark forest with more cairns and lanterns, getting messier along the trail.\nBackground: a hollow where a ring of dead pilgrims lie neatly, each beside a lantern.\nLight: the lanterns, the only warm points."
         },
         {
           "label": "Fighting",
           "status": "needed",
-          "brief": "a tall, bent pilgrim carrying a long lantern pole, face half lost to soft black growth, eyes still searching for someone to lead. Standing on a muddy trail beside a cliff edge. Pilgrims are ragged travellers on foot: hooded patched cloak, wrapped hands, walking staff, no armour."
+          "brief": "Foreground: a muddy trail beside a cliff edge, black growth at the edges.\nMidground: a tall, bent pilgrim carrying a long lantern pole, face half lost to soft black growth, eyes still searching for someone to lead.\nBackground: a pale horizon beyond the cliff.\nLight: cold horizon light and one lantern."
         },
         {
           "label": "Restored",
           "status": "needed",
-          "brief": "a tall, bent pilgrim with a long lantern pole, now restored, kneeling on a trail as black film drains out of their face and body into the ground; the ground nearby is slightly lighter. Pilgrims are ragged travellers on foot: hooded patched cloak, wrapped hands, walking staff, no armour."
+          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff seen from behind, watching.\nMidground: the tall, bent pilgrim with the lantern pole, now restored and kneeling on the trail as black film drains out of their face and body into the ground.\nBackground: the trail and cliff, the ground nearby slightly lighter.\nLight: the lantern and a paler horizon."
         },
         {
           "label": "Fallen",
           "status": "needed",
-          "brief": "a tall, bent pilgrim with a long lantern pole lying dead on a trail, and a traveller's gloved hand taking the lantern pole. The ground stays dark. Pilgrims are ragged travellers on foot: hooded patched cloak, wrapped hands, walking staff, no armour."
+          "brief": "Foreground: a traveller's gloved hand taking a long lantern pole.\nMidground: the tall, bent pilgrim lying dead on the trail.\nBackground: the trail and cliff, the ground still dark.\nLight: cold and dim, only the lantern."
         }
       ]
     },
@@ -194,7 +194,7 @@
         {
           "label": "Shrine in three states",
           "status": "needed",
-          "brief": "a waist-high cairn of stacked stones at a roadside with small personal objects pushed between the stones: a boot sole, a bent spoon, a knotted cord, a carved wooden bird. A memorial left by travellers. Road behind. Dark: Black film creeps over the stones. Balanced: Dry, worn, a little moss. Light: Stones fused and crystalline, objects held in place."
+          "brief": "Foreground: a waist-high cairn of stacked stones with small personal objects pushed between them: a boot sole, a bent spoon, a knotted cord, a carved wooden bird.\nMidground: the road behind it.\nBackground: the surrounding landscape.\nLight: dusk.\nDifferences between panels: left, black film creeps over the stones; centre, dry and worn with a little moss; right, stones fused and crystalline, objects held in place."
         }
       ]
     },
@@ -208,7 +208,7 @@
         {
           "label": "Settlement under the dark",
           "status": "needed",
-          "brief": "a small settlement on a ledge under a canopy of black growth. Warm lamplight, children playing, food growing in the black film, tools made from soft changing material. People live here comfortably."
+          "brief": "Foreground: children playing by lamplight, tools made of soft changing material.\nMidground: a small settlement on a ledge, food growing in the black film.\nBackground: a canopy of black growth overhead.\nLight: warm amber lamplight inside the dark."
         }
       ]
     },
@@ -222,7 +222,7 @@
         {
           "label": "Cliff switchbacks",
           "status": "needed",
-          "brief": "a narrow trail zigzagging up a sheer cliff face above a thick dark forest and a river, at dusk. A natural rock arch stands high above against the sky."
+          "brief": "Foreground: a narrow ledge with a sheer drop, a ragged hooded pilgrim with wrapped hands and a staff seen from behind.\nMidground: a trail zigzagging up a sheer cliff face above thick dark forest and a river.\nBackground: a natural rock arch high above against the sky.\nLight: dusk, pale horizon."
         }
       ]
     },
@@ -236,12 +236,12 @@
         {
           "label": "Valley in perfect light",
           "status": "needed",
-          "brief": "a valley seen from a ridge in perfect, still light: motionless water, dust hanging in the air, birds frozen mid-flight, a field of white flowers that never bend."
+          "brief": "Foreground: white flowers that never bend, a water droplet held in the air.\nMidground: a valley with motionless water and dust hanging in the air.\nBackground: birds frozen mid-flight against a still sky.\nLight: perfect, still light."
         },
         {
           "label": "Person among the flowers",
           "status": "needed",
-          "brief": "a person standing completely still among white flowers, eyes open, one hand that shows no age or decay. Nothing moves around them."
+          "brief": "Foreground: white flowers.\nMidground: a person standing completely still, eyes open, one hand that shows no age or decay.\nBackground: a field of white flowers, nothing moving.\nLight: still, perfect light."
         }
       ]
     },
@@ -255,7 +255,7 @@
         {
           "label": "Flooded caves",
           "status": "needed",
-          "brief": "a vast flooded cave: still black water, stone ledges forming several parallel routes, shafts of pale light falling through holes in the roof."
+          "brief": "Foreground: a stone ledge at the water's edge.\nMidground: still black water and stone ledges forming several parallel routes across a vast flooded cave.\nBackground: the far dark wall of the cave.\nLight: shafts of pale light falling through holes in the roof."
         }
       ]
     },
@@ -269,7 +269,7 @@
         {
           "label": "Rising water",
           "status": "needed",
-          "brief": "a cave tunnel climbing upward as flood water rises and a stone ledge collapses; through a crack high above, a faint warm glow and the shapes of a long queue of people."
+          "brief": "Foreground: handholds on a stone ledge that is collapsing, flood water rising.\nMidground: a cave tunnel climbing upward.\nBackground: a crack high above showing the shapes of a long queue of people.\nLight: a faint warm glow through the crack."
         }
       ]
     },
@@ -283,12 +283,12 @@
         {
           "label": "Tithing queue",
           "status": "needed",
-          "brief": "a long queue of pilgrims winding up a terraced hillside toward a great gate, with a table where each person gives up a small keepsake. Pilgrims: a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour."
+          "brief": "Foreground: a table where a ragged pilgrim gives up a small keepsake.\nMidground: a long queue of pilgrims winding up a terraced hillside.\nBackground: a great gate at the top.\nLight: a warm, still glow from the gate."
         },
         {
           "label": "Terraces and forge",
           "status": "needed",
-          "brief": "a crowded settlement on a terrace pressed against a high wall, with a blacksmith's forge at its centre: tents, stone huts, tired people and warm firelight."
+          "brief": "Foreground: an anvil and a blacksmith's hands.\nMidground: a crowded settlement on a terrace, tents and stone huts, tired people, a forge at its centre.\nBackground: a high wall.\nLight: warm firelight and lamplight."
         }
       ]
     },
@@ -302,12 +302,12 @@
         {
           "label": "City from afar",
           "status": "needed",
-          "brief": "a distant walled city of concentric rings on high ground, lit warm amber and perfectly still, seen across a wasteland. The rings get brighter and stiller toward the centre; no movement, smoke or birds."
+          "brief": "Foreground: a queue of ragged pilgrims, small, seen from behind.\nMidground: a wasteland.\nBackground: a walled city of concentric rings on high ground, lit warm amber and perfectly still; the rings get brighter and stiller toward the centre; no movement, smoke or birds.\nLight: warm amber glow from the city."
         },
         {
           "label": "Ring diagram",
           "status": "needed",
-          "brief": "A labelled cutaway diagram of a distant walled city of concentric rings on high ground, lit warm amber and perfectly still, side-on, drawn as a technical sketch on a plain pale background. Outer ring: pilgrims admitted at the gate. Middle ring: citizens standing perfectly still. Centre: a seat of rule. Light is mild at the gate and total at the centre. Labels are allowed in this image only. Pilgrims are ragged travellers on foot: hooded patched cloak, wrapped hands, walking staff, no armour."
+          "brief": "A labelled cutaway diagram of a distant walled city of concentric rings on high ground, lit warm amber and perfectly still, side-on, drawn as a technical sketch on a plain pale background. Outer ring: pilgrims admitted at the gate. Middle ring: citizens standing perfectly still. Centre: a seat of rule. Light is mild at the gate and total at the centre. Labels are allowed in this image only."
         }
       ]
     },
@@ -321,7 +321,7 @@
         {
           "label": "Gate and the view beyond",
           "status": "needed",
-          "brief": "the gate district of a still, warm-lit walled city, then the view through the gate to a far larger place with a road continuing across the land."
+          "brief": "Foreground: ragged pilgrims queued at a gate arch, seen from behind.\nMidground: the gate district of a still, warm-lit walled city.\nBackground: through the gate, a far larger place with a road continuing across the land.\nLight: warm amber glow."
         }
       ]
     },
@@ -417,7 +417,7 @@
         {
           "label": "Side by side",
           "status": "needed",
-          "brief": "Three ragged pilgrims standing side by side on a neutral grey backdrop, same height, same hooded cloak and staff, differing only in effect. Left: soft dark marks, drifting cloth, cold violet rim light. Centre: plain, scarred, worn, no effects. Right: pale rigid crystalline cloth, warm pale rim light. Pilgrims are ragged travellers on foot: hooded patched cloak, wrapped hands, walking staff, no armour."
+          "brief": "Three ragged pilgrims standing side by side on a neutral grey backdrop, same height, same hooded cloak and staff, differing only in effect. Left: soft dark marks, drifting cloth, cold violet rim light. Centre: plain, scarred, worn, no effects. Right: pale rigid crystalline cloth, warm pale rim light."
         }
       ]
     },
@@ -431,27 +431,27 @@
         {
           "label": "Light in dark zone",
           "status": "needed",
-          "brief": "a pilgrim (a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour) touched by stillness (pale crystalline cloth, warm pale rim light, floating motes), standing in a dark landscape."
+          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff, seen from behind, touched by stillness (pale crystalline cloth, warm pale rim light, floating motes), glowing against the dark.\nMidground: a dark landscape.\nBackground: a pale cold horizon.\nLight: the pilgrim's glow lights the nearby ground."
         },
         {
           "label": "Dark in light zone",
           "status": "needed",
-          "brief": "a pilgrim (a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour) touched by dark change (soft dark marks, drifting cloth, cold violet rim), standing in a bright landscape."
+          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff, seen from behind, touched by dark change (soft dark marks, drifting cloth, cold violet rim), a soft dark smear in a bright field with the outline still readable.\nMidground: a bright landscape of rose, gold and violet.\nBackground: golden haze.\nLight: warm golden light."
         },
         {
           "label": "Light in light zone",
           "status": "needed",
-          "brief": "a pilgrim (a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour) touched by stillness (pale crystalline cloth, warm pale rim light), standing in a bright landscape."
+          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff, seen from behind, touched by stillness (pale crystalline cloth, warm pale rim light), with a slightly darker outline and shadowed side so the pale figure separates from the pale field.\nMidground: a bright landscape of rose, gold and violet.\nBackground: golden haze.\nLight: warm golden light."
         },
         {
           "label": "Dark in dark zone",
           "status": "needed",
-          "brief": "a pilgrim (a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour) touched by dark change (soft dark marks, cold violet rim), standing in a dark landscape."
+          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff, seen from behind, touched by dark change (soft dark marks, cold violet rim), a thin cold rim keeping the dark figure readable.\nMidground: a dark landscape.\nBackground: a pale horizon behind the figure.\nLight: cold light from the horizon."
         },
         {
           "label": "Balanced in light zone",
           "status": "needed",
-          "brief": "a pilgrim (a ragged traveller on foot: hooded patched cloak, wrapped hands, walking staff, no armour) plain and scarred, no glow, standing in a bright landscape."
+          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff, seen from behind, plain and scarred, no glow, looking ordinary next to the glow.\nMidground: a bright landscape of rose, gold and violet.\nBackground: golden haze.\nLight: warm golden light."
         }
       ]
     },
