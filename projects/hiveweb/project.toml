@@ -1,4 +1,4 @@
-repo = 'C:/Users/confo/repos/HiveWeb'
+repo = '../repos/HiveWeb'
 branch = 'dev'
 
 setup_skipped = ["goal"]

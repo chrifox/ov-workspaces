@@ -1,4 +1,4 @@
-repo = 'C:/Users/confo/repos/kitchen-assistant-nito'
+repo = '../repos/kitchen-assistant-nito'
 branch = 'dev'
 
 setup_skipped = ["vision", "goal"]
