@@ -44,3 +44,7 @@ Not a tyrant; believes they help. Fight phases test the lean the player carries.
 ## Wildlife round 1 decisions (2026-12-02)
 
 - Everything is stilled and the court is silent. The warden hound pair is the final rhythm test. One living dog at the gate is the 'oh' animal. Garden with no leaf litter: topiary, rose beds, orchard rows.
+
+## Zone map (2026-12-02)
+
+- Terrain-first chapter map (`maps/ch7-bastion-gate.scene.json`): 1.04 km, gate district only. Uses garden, topiary and stair features (terrain build support not yet checked).

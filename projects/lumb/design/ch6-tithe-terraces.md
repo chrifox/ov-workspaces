@@ -62,3 +62,7 @@ Person-boss in four states: apprentice restored, killed, never met, split by two
 ## Map v2 revision (2026-12-02)
 
 - Measured 1.7-1.8 km, 7 shrines spaced about 250 m (the first is shared with Ch5). S4 is the rejoin shrine where the four tithe routes meet. Shortcut S6 (forge) to S4 (260 m against 510 m). The old road from the south and east reaches the queue foot.
+
+## Zone map (2026-12-02)
+
+- Terrain-first chapter map (`maps/ch6-tithe-terraces.scene.json`): 1.72 km over seven northward terraces. Time target unchanged (2-3 h).
