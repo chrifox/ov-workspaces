@@ -54,7 +54,7 @@ Light and dark are not factions at war. They are two ends of one ledger: perfect
 
 ### 4.2 The bargain
 
-Long ago a plague (or war) was killing everyone. The people of the last great city could only survive if someone else carried the decay for a fixed term, about a generation. The people of the wilds agreed, because the alternative was everyone dying, and because the city promised to take the debt back when the term ended. Both sides believed they would survive.
+Long ago a plague (or war) was killing everyone. The people of the last great city could only survive if someone else carried the decay for a fixed term, about a generation. The people of the wilds agreed, because the alternative was everyone dying, and because the city promised to take the debt back when the term ended. Both sides believed they would survive. A generation on, only the promise survives in the wilds ("the city takes it back when the term ends"), not the extensions, so pilgrims walk to the Bastion to collect what was promised (D-062).
 
 The term ended and the city did not return the debt. Its ruler extended the bargain, and keeps extending it. Each extension pushes more decay onto the land and strengthens the preserving hold on the city, so the world is getting worse, everywhere, over time.
 
@@ -77,7 +77,7 @@ Monsters are warped animals and the life of the land, so combat stays readable. 
 The player is a pilgrim, one of many, who sets out toward the bastion because they believe in it. Their past is left open for the player to project.
 
 **Act 1: The wilds (dark first).**
-The player sees only dark imbalance and it looks like the enemy. Light appears only as hope: rumours of the bastion, a shaft of warm light, pilgrims' faith. Leaning toward light feels like the right choice. Fair-play seeds are planted: early preserved things (a hand that never decayed, a stream that never gets dirty, unchanging statues) read as blessed. Pilgrims who "made it" look rigid and still, and nobody questions it. The first major choice is a character the player has met through traces before meeting them, who can be restored or killed with immediate, visible, different consequences.
+The player sees only dark imbalance and it looks like the enemy. Light appears only as hope: rumours of the bastion, a shaft of warm light, pilgrims' faith. Leaning toward light feels like the right choice. Fair-play seeds are planted: early preserved things (a hand that never decayed, a stream that never gets dirty, unchanging statues) read as blessed. Pilgrims who "made it" look rigid and still, and nobody questions it. The first major choice is the pilgrim guide, who travels with the player through Ch1, corrupts in real time, and can be restored, killed or left kneeling, with immediate, visible, different consequences (D-057, D-062).
 
 **Act 2: The turn (light revealed).**
 The first true light region is beautiful, a wonder moment, and then it is wrong: nothing ends, nobody can leave, a held breath that was once a person. The player realises both imbalances are equally terrible in their own ways. The player's own lean becomes a mirror: a light-leaning body is also a form of stasis, a shadow-leaning body is also a form of hunger.
@@ -205,7 +205,7 @@ Co-op is a core consideration, not an add-on. The structure suits shared play be
 
 ## 14. Resolved decisions
 
-1. **The Bastion's layout.** A ringed city. The outer ring is where pilgrims are admitted and kept, the middle holds the preserved citizens, the core is the ruler's seat. The further in, the stiller it gets: mild light at the gate, total at the centre. Final name to be chosen.
+1. **The Bastion's layout.** A ringed city. The outer ring is where pilgrims are admitted and kept, the middle holds the preserved citizens, the core is the ruler's seat. The further in, the stiller it gets: mild light at the gate, total at the centre. Game 1 stops in the gate district of the outer ring; the "oh" is the view through the arch of how vast the kept land is, with the road running on to the centre (D-062). Final name to be chosen.
 2. **Episodes.** Game 1 is seven chapters (story.md) and ends at the Bastion's gate with the "oh". Later games carry the Bastion interior and the final choice. Only a faint sky-glow of the Bastion is visible before chapter 6 (D-050).
 3. **The first killable-or-restorable character.** A pilgrim guide who travels with the player through Ch1 as a scripted escort and corrupts in real time (D-057). The guide knows the road, keeps their distance in fights and never deals damage. They led others past the point they should have stopped, and the player sees it happen again: the corruption grows through the chapter, peaks in the dead ring among the pilgrims they left behind (stone waymarks and small objects), and the guide becomes the boss at the cliff foot. Restore-or-kill comes only at the end, when the boss drops to one knee. Restoring lets them tell the truth about the road; killing takes their power and loses that truth. Either way, pilgrims met afterwards treat the player differently.
 4. **What the ruler protects.** Their child, kept in stasis at the moment before death. Ending the bargain would end the child.

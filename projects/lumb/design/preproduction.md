@@ -1,6 +1,6 @@
 # Lumb: Pre-production Pack
 
-> Status 2026-12-02: the roadmap and concept art briefs still apply. The Episode 1 storyboard and script are superseded by `story.md` (seven chapters, D-050) and by D-057 (the guide travels with the player). Concept art briefs that mention lanterns or a three-episode structure are stale.
+> Status 2026-12-02: the roadmap still applies. The Chapter 1 storyboard and the guide script were rewritten under D-057 and D-062 (the guide travels with the player, no lanterns, the guide is fought at the cliff foot). Chapters 2 to 7 follow `story.md`. The section 4 briefs are history; the live briefs are in `concept_art/board.json`.
 
 Status: working draft, 2026-12-01. Follows `design/concept.md` and VISION.md. No code is touched until the gates in section 1 are passed.
 
@@ -37,24 +37,24 @@ Risks to watch:
 Follows `design/story.md`: seven chapters, a twisting climb toward the Bastion. Each chapter lists purpose, beats and shots to thumbnail. Chapter 1 is detailed; the rest are outlines to be filled in as each chapter is designed. "P1 and P2" are the two players' pilgrims. Pilgrims mark their journey by leaving stones and small keepsakes at waymark shrines, never lanterns.
 
 ### Chapter 1: The Low Road
-Purpose: establish tone, the Bastion as a rumour the player never sees, the player as one of many, and the first deed.
+Purpose: establish tone, the Bastion as a rumour (only a faint sky-glow), the player as one of many, and the first deed.
 1. **Wide:** a long road at dusk, a few days into the journey. Low dark ground, thick forest following a river. Further off, a rocky arch against the sky that the player will reach in chapter 3.
 2. **Medium:** a line of pilgrims walking, heads down. One looks back at the camera.
 3. **Close:** the pilgrim's hands, wrapped and cracked, holding a worn keepsake. Prompt: why do you walk?
 4. **Choice card** (no art): one line chosen from a short list.
 5. **Waymark shrine:** a cairn of stacked stones and small keepsakes at the roadside. First rest. Black film creeping over the stones.
 6. **The waystation:** a stone rest-house and well swallowed by black growth. Interior: bedrolls left in a hurry, a neat row of boots, scratched dates and "Keep going. It is not far."
-7. **The guide's traces:** cairns with lit lanterns that get messier along the trail, ending in a ring of dead pilgrims, each with a lantern, around a hollow.
-8. **Boss, the guide:** a tall, bent person carrying a lantern pole, face half lost to black growth, eyes still searching for someone to lead. Fought where the trail meets the cliff edge.
-9. **The choice (restore or kill):** restore, the black drains into the ground and the nearby land lightens; kill, the land stays dark. Each leaves a small visible change on the player.
-10. **Lookout:** the cliff edge looks back at the road, the waystation and the forest. Their state shows the deed. The trail turns up the cliff.
+7. **The guide travels with you:** the guide waits at the first shrine and walks beside the player. Tells grow with the road: a tremor and a dark vein on the wrist at the riverbend, faster in the waystation yard, peaking in the hollow, where the dead the guide led before lie among stone waymarks and small objects. One of them shows an unaged hand. Early seeds: a spring beside the dark river that never clouds.
+8. **Boss, the guide:** a tall, bent person, face half lost to black growth, eyes still searching for someone to lead. Fought at the cliff foot, where the valley closes. Three phases, one body at three stages.
+9. **The choice (restore, kill or skip):** when the boss drops to one knee. Restore: the black drains into the ground toward the aquifer and the nearby land lightens. Kill: the land stays dark. Skip: the guide is left kneeling. Each leaves a small visible change on the player.
+10. **The climb:** the trail turns up the cliff. The first switchback of Ch2 is the lookout: the whole low road from above, in the state the player's deed left it.
 
 ### Chapter 2: The Climb
 Purpose: the ascent begins; the world is revealed in layers.
 - The trail snakes up a sheer cliff face. Each switchback shows more of the forest and river below, and the arches above.
 - The adapted settlement: people living well under black canopies on a ledge. The first grey. An elder asks the player to think before restoring.
-- Person: not assigned.
-- Lookout: the whole low road from above.
+- Person: not assigned (creature guardian).
+- Lookout: the first switchback shows the whole low road from above, changed by the guide deed. A pilgrim sits very still beside its shrine and answers only "rest here".
 
 ### Chapter 3: The Arches
 Purpose: the first light zone and the smith's apprentice. Awe first, dread second.
@@ -76,12 +76,13 @@ Purpose: the climb out, as set pieces, not a corridor.
 ### Chapter 6: The Tithe and the Terraces
 Purpose: the goal becomes concrete; the first real cost.
 - The tithing queue winds up the terraces. Pay, sneak or fight through.
-- The outer settlement is a hub. The smith lives here and talks about the apprentice: four states (restored, killed, never met, the two players chose differently).
+- The outer settlement is a hub. The smith lives here and talks about the apprentice, who left the terraces on foot to look for home: four states (restored, killed, never met, the two players chose differently). He offers a duel as a test, or forces it if the apprentice was killed (D-062).
+- The tithe: pay, fight, speak or sneak. The city keeps a keepsake and the memory tied to it.
 
 ### Chapter 7: The Bastion
 Purpose: arrive and say "oh".
 - The gate district only: one dense level and one last person to face, the ruler's agent.
-- The view beyond the gate: the Bastion is a gate, not the city. The road continues.
+- The view beyond the gate: rings of kept streets and standing citizens, and a road that runs on across the land toward the centre. The gate district is only ring 1 of the Bastion (D-062).
 
 ---
 
@@ -113,24 +114,32 @@ Player options:
 > Day 9. The well is wrong. We stay.
 > Day 11. Someone should go on. I will not be the one.
 
-### 3.4 The guide (in-fight lines)
-> **Intro:** "You are late. The others are waiting. Keep to the light."
-> **Phase 1:** "Not that way. I know the way."
-> **Phase 2:** "Stay behind me. I have never lost anyone." (A lie. He has lost everyone.)
-> **Window open:** "I lit every lantern. Did you see them?"
-> **Lapse:** "No. I must keep going."
+### 3.4 The guide (road and fight lines)
+> **First shrine:** "Keep to the stones. They were put there by people who made it."
+> **Riverbend (first tremor):** "It is not far."
+> **Waystation yard:** "Not the well. It was clean when I came through last time."
+> **Hollow:** "I put them down gently. Every one of them said they could go on."
+> **Boss phase 1:** "Not that way. I know the way."
+> **Boss phase 2:** "Stay behind me. I have never lost anyone." (A lie. He has lost everyone.)
+> **Boss phase 3:** "I have to get you there."
+> **Kneeling:** "Please. Say it is not far."
 
 ### 3.5 The guide, restored
-> **Guide:** I stopped at the cairns. I was supposed to turn back at the third. I couldn't.
-> **Guide:** The road does not end where they say it does. The lanterns thin. The ones who go on are not the same when they arrive.
+> **Guide:** I stopped at the stones. I was supposed to turn back at the third. I couldn't.
+> **Guide:** The road does not end where they say it does. The stones thin. The ones who go on are not the same when they arrive.
 > **Guide:** I do not know what is at the end of it. I only know what it does to people.
 
-Consequence: the player gains a hint (a trail the restored guide marks). Pilgrims met later say: "A guide stopped for you? They don't usually."
+Consequence: the guide marks a way the player can follow. Pilgrims met later say: "A guide stopped for you? They don't usually."
 
 ### 3.6 The guide, killed
-Silence. The player takes something (a lantern, a power). No explanation.
+Silence. The player takes something (the guide's staff, a power). No explanation.
 
-Consequence: pilgrims later say: "Someone put out the guide's lantern." The player's body shows a small mark.
+Consequence: pilgrims later say: "Someone cut the guide down on the low road." The player's body shows a small mark.
+
+### 3.6b The guide, left kneeling
+The player turns and climbs. The guide says nothing more.
+
+Consequence: pilgrims later say: "There is someone kneeling at the cliff foot. They say they are waiting for you."
 
 ### 3.7 The elder of the settlement
 > **Elder:** You are a long way off the road.
@@ -148,7 +157,7 @@ No dialogue until the end. One voice, from the stillness:
 > "Stay. It is safe here. Nothing will ever happen to you again."
 
 ### 3.9 Memory notes (for later episodes)
-Seed lines to be paid off: "Keep going. It is not far." scratched in every waystation; the preserved hand; the lantern line; the child's name carved somewhere unexplained.
+Seed lines to be paid off: "Keep going. It is not far." scratched in every waystation; the preserved hand; the guide's "Keep to the stones"; the child's name carved somewhere unexplained.
 
 ---
 
