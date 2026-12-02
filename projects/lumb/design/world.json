@@ -1,0 +1,213 @@
+{
+ "version": 1,
+ "name": "lumb",
+ "tolerance": {
+  "distance": 25,
+  "elevation": 6,
+  "length": 0.15
+ },
+ "chapters": [
+  {
+   "id": "ch1",
+   "scene": "maps/ch1-low-road.scene.json",
+   "offset": [
+    160,
+    1160
+   ],
+   "shipped": "../../../../repos/lumb/Assets/Resources/Ch1/ch1.scene.json",
+   "sidecar": "../../../../repos/lumb/Assets/Resources/Ch1/ch1.modules.json",
+   "title": "Ch1 The Low Road"
+  },
+  {
+   "id": "ch2",
+   "scene": "maps/ch2-climb.scene.json",
+   "offset": [
+    1159.6,
+    880.0
+   ],
+   "title": "Ch2 The Climb"
+  },
+  {
+   "id": "ch3",
+   "scene": "maps/ch3-arches.scene.json",
+   "offset": [
+    506.1,
+    524.8
+   ],
+   "title": "Ch3 The Arches"
+  },
+  {
+   "id": "ch4",
+   "scene": "maps/ch4-aquifer.scene.json",
+   "offset": [
+    509.8,
+    778.1
+   ],
+   "title": "Ch4 The Aquifer"
+  },
+  {
+   "id": "ch5",
+   "scene": "maps/ch5-escape.scene.json",
+   "offset": [
+    701.6,
+    585.6
+   ],
+   "target_length": 990,
+   "title": "Ch5 The Escape"
+  },
+  {
+   "id": "ch6",
+   "scene": "maps/ch6-tithe-terraces.scene.json",
+   "offset": [
+    1127.1,
+    -343.8
+   ],
+   "title": "Ch6 The Tithe and the Terraces"
+  },
+  {
+   "id": "ch7",
+   "scene": "maps/ch7-bastion-gate.scene.json",
+   "offset": [
+    752.5,
+    -956.9
+   ],
+   "title": "Ch7 The Bastion Gate"
+  }
+ ],
+ "joins": [
+  {
+   "from": "ch1",
+   "to": "ch2",
+   "exit": 0,
+   "entry": "spawn"
+  },
+  {
+   "from": "ch2",
+   "to": "ch3",
+   "exit": 0,
+   "entry": "spawn"
+  },
+  {
+   "from": "ch3",
+   "to": "ch4",
+   "exit": 0,
+   "entry": "spawn",
+   "drop": 60
+  },
+  {
+   "from": "ch4",
+   "to": "ch5",
+   "exit": 0,
+   "entry": "spawn"
+  },
+  {
+   "from": "ch5",
+   "to": "ch6",
+   "exit": 0,
+   "entry": "spawn"
+  },
+  {
+   "from": "ch6",
+   "to": "ch7",
+   "exit": 0,
+   "entry": "spawn"
+  }
+ ],
+ "title": "Lumb world, game 1",
+ "notes": [
+  "Chapters sit at their world offsets, joined exit to spawn."
+ ],
+ "overlays": [
+  {
+   "kind": "sight",
+   "from": "ch1:L-arches",
+   "to": "ch3:arches-view",
+   "label": "forward: the arches, seen from Ch 1"
+  },
+  {
+   "kind": "sight",
+   "from": "ch2:L-switchback",
+   "to": "ch1:spawn",
+   "label": "back: the low road"
+  },
+  {
+   "kind": "sight",
+   "from": "ch4:L-cathedral",
+   "to": "ch3:overlook-head",
+   "label": "up: shafts of light to the Arches"
+  },
+  {
+   "kind": "sight",
+   "from": "ch5:L-crack",
+   "to": "ch6:spawn",
+   "label": "the queue overhead"
+  },
+  {
+   "kind": "sight",
+   "from": "ch6:L-high-terrace",
+   "to": "ch7:bastion-wall",
+   "label": "forward: the Bastion wall and glow"
+  },
+  {
+   "kind": "sight",
+   "from": "ch6:L-high-terrace",
+   "to": "ch3:arches-view",
+   "label": "back: the arches, now from above"
+  },
+  {
+   "kind": "sight",
+   "from": "ch7:L-arch",
+   "to": "ch7:bastion-wall",
+   "label": "beyond the gate"
+  },
+  {
+   "kind": "point",
+   "at": "ch7:bastion-wall",
+   "label": "Bastion wall (far north)"
+  },
+  {
+   "kind": "road",
+   "points": [
+    "ch2:spawn",
+    [
+     1110,
+     1376
+    ],
+    [
+     1191,
+     1486
+    ],
+    [
+     1352,
+     1477
+    ],
+    [
+     1533,
+     1397
+    ],
+    [
+     1693,
+     1277
+    ],
+    [
+     1744,
+     1077
+    ],
+    [
+     1705,
+     858
+    ],
+    [
+     1586,
+     708
+    ],
+    [
+     1406,
+     628
+    ],
+    "ch6:spawn"
+   ],
+   "label": "Old road: branches near the Ch2 foot, round the south and east to the queue foot (about 1.9 km), closed to the player"
+  }
+ ]
+}
