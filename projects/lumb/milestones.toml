@@ -47,10 +47,74 @@ shipped  = "2026-12-02"
 criteria = ["The terrain is built from ch1-low-road.scene.json (river, cliff, knoll, hollow, forest, rocks) and imported into Unity", "Shrines S1 to S5, the lookout, the boss arena and the exit work and the player cannot leave the valley", "A dusk look with fog, sky and the Bastion glow matches the concept art", "About 8 to 9 enemies in small spread groups, at most 3 to 4 attacking at once, defined as data (D-058)", "The guide waits at S1, travels with the player, corrupts in real time and reacts to the dying pilgrim deed (D-057)", "The guide boss has three phases and ends with restore, kill or skip, a body mark change and an end card", "A standalone build runs Ch1 and a Ch1 world QA scenario exists", "Start launches Ch1 with an intro, controls screen, objective prompts and a clean quit", "The body mark, a themed boss ability and a look-back at the valley in its changed state follow the guide ending (D-063)", "NPCs use the player rig (female or male) as placeholders", "A dev command shows the same place in dark, balanced and light for the video"]
 
 [M-007]
-title    = "M-006"
+title    = "QA scenario overhaul"
 goal     = ""
 status   = "active"
 version  = ""
 shipped  = ""
 criteria = []
+
+[M-008]
+title    = "Ch1 quality bar and gap audit"
+goal     = "Release 1 of 7, ships 2026-12-03. Define what uniform AA means for Chapter 1 and find every gap against it without needing a human playthrough. Milestones ship in order; anything that does not block development stays unassigned."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["design/ch1-quality-bar.md defines the AA bar per pillar (look, feel, sound, readability, beat) with a 1 to 5 scorecard and a named reference for each score of 4 and 5", "Every Ch1 zone (Z01 to Z06) is audited from the scene, lighting, prefabs, audio and animation setup against the bar, and each gap is listed with a zone, a pillar and a severity", "Visible placeholders are listed: NPCs on the player rig, default materials, missing animations, missing sounds, untextured props", "The punch list is ranked and mapped to M-009 to M-013, with tickets drafted for the top items", "Hard blockers (crash, softlock, cannot finish) found by static checks or batchmode runs are fixed here, not deferred"]
+
+[M-009]
+title    = "Ch1 look: lighting, fog, sky, state looks and dressing"
+goal     = "Release 2 of 7, ships 2026-12-06. Every Ch1 zone reads as art-directed and matches the approved concept art in dark, balanced and light."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Each zone Z01 to Z06 has its own lighting profile: dusk sky, fog, ambient, key light, post-processing, baked light probes and the Bastion glow on the horizon", "The dark state is readable (ambient high enough to see, FB-022) and the light state is clearly its own look, from one level using overlay props, materials and lighting profiles (D-050, D-056)", "Environment dressing is hand-placed per zone with no empty default-looking terrain: rocks, alder and willow, deadwood, waymark shrines, the waystation, the dead ring, the cliff foot and the arch knoll, with LODs and occlusion", "No default Unity materials, skybox or UI remain in any shipped Ch1 view", "Every approved Ch1 concept shot can be matched by a camera position in the build (side by side capture list)", "Ch1 holds 60 fps on the target spec in every zone"]
+
+[M-010]
+title    = "Ch1 characters, creatures and animation"
+goal     = "Release 3 of 7, ships 2026-12-08. No placeholder rigs or default animations are visible in Ch1."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["The guide has her own model and rig (woman, mid-to-late 30s) with the parametric corruption stages from one rig and the body mark and eye change (D-057, D-063)", "The dying pilgrim, the dead ring figures and the settlement-style NPCs use their own models or clearly varied outfits, not the player rig", "The Ch1 roster (crow, cur, river lamprey, dark stag) has finished models and animations in balanced, dark and light variants as material and blend-shape changes (creatures.md)", "The player has complete locomotion, combat, parry, dodge, hit, death, revive, rest and interact animations with blending and no foot sliding", "Camera, character and creature silhouettes match the character sheets approved on the board"]
+
+[M-011]
+title    = "Ch1 combat feel and encounters"
+goal     = "Release 4 of 7, ships 2026-12-10. Fights are weighted, fair and readable from the first hit."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Hit-stop, camera shake, impact sparks, parry flash, stamina feedback and damage numbers or cues are tuned and consistent across every weapon and enemy", "Every Ch1 enemy has a readable windup with a full ground marker, a sound cue, a minimum gap between moves and no chaining without recovery (creatures.md, boss-mechanics-rework.md)", "Ch1 encounters follow D-058: about 8 to 9 enemies in small spread groups, at most 3 to 4 attacking at once, defined as data", "The guide boss has three phases that show the same body at visible corruption stages, ends on the kneel and a restore, kill or skip prompt, and awards the themed ability", "Difficulty is tuned so a first-time player can finish Ch1 in 20 to 30 minutes and a skilled player is still challenged"]
+
+[M-012]
+title    = "Ch1 audio and music"
+goal     = "Release 5 of 7, ships 2026-12-11. Sound leads the read in every zone and the mix feels finished."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Each zone has an ambient bed per state: birdsong (balanced), wet low murmur (dark), a held tone (light), and silence in the dead ring (D-066)", "Footsteps by surface, combat, parry, block, hit, death, shrine and UI sounds are all present with no gaps or repeats that stand out", "Music: an ambient track, a tension layer and a boss track with crossfades, and the end card sting", "The guide has corruption cues and voiceless vocal sounds that change with the corruption value", "The mix is balanced: dialogue and cues above ambience, no clipping, and the same loudness across zones"]
+
+[M-013]
+title    = "Ch1 story beats, showpieces and UI"
+goal     = "Release 6 of 7, ships 2026-12-13. The four showpieces and every zone beat land, with title, intro, HUD and end card at the same finish."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Opening two minutes: the road at dusk and the dying pilgrim deed (stay, take the token, leave) with the guide reacting", "The guide's corruption arc works end to end: the Z02 tremor, the Z03 faster change, the Z04 dead ring with the unaged hand seed and the clean spring seed", "The cliff-foot boss ending: the kneel, the choice, the body mark change and the themed ability", "The look-back shows the whole valley in its changed state, and a dev command shows dark, balanced and light of the same place", "Title screen, intro text, controls screen, objective prompts, HUD, pause, shrine rest, deed feedback and the end card 'Chapter 2: The Climb' with the Bastion glow all share one art style with no placeholder UI", "Every zone has at least one memorable beat as set in the board's key and beat shots"]
+
+[M-014]
+title    = "Ch1 release candidate"
+goal     = "Release 7 of 7, ships 2026-12-15. A clean standalone build of the finished chapter. Tester sessions, the scorecard re-run and the submission work are backlog tickets, not part of this milestone, so they never hold up a release."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["A standalone build runs Ch1 from title to end card on a clean machine with no editor", "Hard blockers (crash, softlock, unfinishable run, save corruption) reported at any time are fixed within a day", "Feature freeze: after M-013 ships on 2026-12-13 only bug fixes land"]
+
+[M-015]
+title    = "Chapter streaming"
+goal     = "Chapters stream into each other at run time using world.json offsets and sidecar tiles"
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["No visible seam at a chapter join"]
 
