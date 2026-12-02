@@ -81,20 +81,21 @@
       "title": "Ch 2: The Climb",
       "group": "story",
       "summary": "The trail snakes up a sheer cliff. The adapted settlement and the first lookout.",
-      "cover": "climb_cliff_001.png"
+      "cover": "climb_climb_card_001.png"
     },
     {
       "id": "arches",
       "title": "Ch 3: The Arches",
       "group": "story",
-      "summary": "Rocky overlooks and the first light zone. The apprentice. Ends in a fall into the aquifer."
+      "summary": "Rocky overlooks and the first light zone. The apprentice. Ends in a fall into the aquifer.",
+      "cover": "arches_arches_area_001.png"
     },
     {
       "id": "aquifer",
       "title": "Ch 4: The Aquifer",
       "group": "story",
       "summary": "Flooded caves below the trail. Parallel routes that rejoin.",
-      "cover": "aquifer_aquifer_001.jpg"
+      "cover": "aquifer_aquifer_card_001.png"
     },
     {
       "id": "escape",
@@ -108,11 +109,11 @@
       "title": "Ch 6: The Tithe and the Terraces",
       "group": "story",
       "summary": "The queue, the tithe and the outer settlement where the smith lives.",
-      "cover": "tithe_tithe_002.png"
+      "cover": "tithe_tithe_card_001.png"
     },
     {
       "id": "bastion",
-      "title": "Ch 7: The Bastion",
+      "title": "Ch 7: The Bastion Gate",
       "group": "story",
       "summary": "The gate district and the view beyond. Arrive and say \"oh\".",
       "cover": "bastion_bastion_001.png"
@@ -151,10 +152,16 @@
     },
     {
       "id": "world",
-      "title": "World map",
+      "title": "World",
       "group": "world",
-      "summary": "Layout of game 1: seven chapters on one landmass, with the caves under the road. Maps are generated from design/maps (see D-049).",
-      "cover": "world_map_v1.svg"
+      "summary": "Maps of game 1 and the Bastion. The overview and the seven chapter maps are generated from design/maps (D-049, D-065).",
+      "cover": "world_map_v2.svg"
+    },
+    {
+      "id": "bastion-city",
+      "title": "The Bastion",
+      "group": "world",
+      "summary": "The walled city of the Bastion: ring layout and reference diagrams. Far north and off the game 1 map; only its glow and gate district are visited."
     },
     {
       "id": "objects",
@@ -166,9 +173,9 @@
   "scenes": [
     {
       "id": "area",
-      "title": "The Low Road",
+      "title": "Chapter card",
       "purpose": "The chapter card and the first look at the whole area: dark forest, river and road under dusk, the cliff ahead.",
-      "round": "Round 2",
+      "round": "Round 3",
       "chapter": "low-road",
       "shots": [
         {
@@ -176,6 +183,206 @@
           "status": "approved",
           "brief": "Foreground: a few tiny ragged hooded pilgrims seen from behind on the road, spread far apart.\nMidground: a road winding through dark forest beside a river, a waymark shrine and a stone rest-house small in the distance.\nBackground: sheer cliffs closing the valley.\nLight: dusk, low horizon, cold pale light in the mist.",
           "image": "image (3).png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "road-start",
+      "title": "Z01 Road Start",
+      "purpose": "Z01. Where the player arrives: the first waymark shrine and a wide, safe stretch of road that teaches movement.",
+      "round": "Round 3",
+      "chapter": "low-road",
+      "shots": [
+        {
+          "label": "Z01 key: Road start",
+          "status": "approved",
+          "brief": "Foreground: a waist-high waymark cairn beside a wide, empty stretch of road, a ragged hooded pilgrim seen from behind.\nMidground: the road running straight and open between dark trees, the river a pale line off to the left.\nBackground: the valley narrowing into mist, no cliffs yet.\nLight: dusk, low horizon, cold pale light in the mist.",
+          "image": "low_road_road_start_001.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z01 beat 1: Pilgrims walking",
+          "status": "approved",
+          "brief": "Foreground: three ragged hooded pilgrims with wrapped hands and staffs, spread far apart, seen from behind, tiny against the land.\nMidground: a long road through thick forest beside a river.\nBackground: sheer cliffs ahead.\nLight: dusk, low horizon.",
+          "image": "low_road_road_001.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z01 beat 2: Waymark shrine",
+          "status": "approved",
+          "brief": "Foreground: a waist-high cairn of stacked stones no larger than a fist with small personal objects pushed between them: a torn piece of cloth, a bent spoon, a knotted cord, a carved wooden bird. A simple stone plaque shows a roughly carved arrow pointing the way.\nMidground: the road behind it.\nBackground: the surrounding landscape.\nLight: dusk.",
+          "image": "low_road_shrine_002.webp",
+          "profile": "scene"
+        },
+        {
+          "label": "Z01 Waymark shrine 003",
+          "status": "rejected",
+          "brief": "",
+          "image": "low_road_shrine_001.png"
+        },
+        {
+          "label": "Z01 Waymark shrine 002",
+          "status": "rejected",
+          "brief": "",
+          "image": "low_road_shrine_001.webp"
+        },
+        {
+          "label": "Z01 beat 3: the dying pilgrim (deed)",
+          "status": "approved",
+          "brief": "Foreground: the dying pilgrim lying against the first waymark, a token in an open hand.\nMidground: the player seen from behind, the guide waiting a step back.\nBackground: the dusk road running into dark forest.\nLight: dusk, cold and dim.\nDeed in the first two minutes: stay (return), take the token (change), leave (skip). Sound: slow breathing, one crow.",
+          "image": "low_road_road_start_002.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "riverbend",
+      "title": "Z02 Riverbend",
+      "purpose": "Z02. The river bends beside the road and the forest closes in. First quiet stretch after the road start.",
+      "round": "Round 3",
+      "chapter": "low-road",
+      "shots": [
+        {
+          "label": "Z02 key: Riverbend",
+          "status": "approved",
+          "brief": "Foreground: wet stones and reeds at the river's edge on the left, a leaning dead tree on the right.\nMidground: the river curving away beside the road, a ragged hooded pilgrim seen from behind.\nBackground: dark forest on the far bank and mist.\nLight: dusk, cold pale light on the water.",
+          "image": "low_road_riverbend_001.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z02 beat 1: Clean spring (Ch1 Z02)",
+          "status": "approved",
+          "brief": "Foreground: a small clear spring of untouched water beside a dark river, black film stopping short of its edge.\nMidground: the river and a stacked-stone waymark.\nBackground: dark forest and mist.\nLight: dusk, a pale gleam on the spring.",
+          "image": "low_road_riverbend_002.png"
+        },
+        {
+          "label": "Z02 beat 2: the guide's first tell",
+          "status": "approved",
+          "brief": "Foreground: the guide seen from behind with a dark vein trembling on one wrist.\nMidground: the river bending beside the road, alder and willow.\nBackground: the forest closing in.\nLight: dusk.\nFirst corruption tell (D-057): a tremor and a dark vein. Sound: a faint wet murmur from the river.",
+          "image": "low_road_riverbend_003.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "waystation",
+      "title": "Z03 Waystation Yard",
+      "purpose": "First real combat space and first sense of loss. Overtaken by dark imbalance.",
+      "round": "Round 3",
+      "chapter": "low-road",
+      "shots": [
+        {
+          "label": "Z03 key: Outside",
+          "status": "approved",
+          "brief": "Foreground: black growth creeping over a stone well and hanging cords of keepsakes.\nMidground: a stone rest-house beside the road with a clear open space in front; smoke-like black tendrils drift off the roof.\nBackground: forest and a pale horizon.\nLight: cold pale dusk light behind the building.",
+          "image": "low_road_waystation_001.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z03 beat 1: Inside",
+          "status": "approved",
+          "brief": "Foreground: a neat row of boots by the wall.\nMidground: half-packed bedrolls on the floor of a small abandoned stone rest-house.\nBackground: the wall, with tally marks and dates scratched into it and the words \"Keep going. It is not far.\"\nLight: cold window light, dust in the air.",
+          "image": "low_road_waystation_002.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "hollow",
+      "title": "Z04 The Hollow",
+      "purpose": "Z04. The hollow, dead ring where the pilgrims the guide led before lie among stone waymarks and small objects, and where the guide's corruption peaks (D-057).",
+      "round": "Round 3",
+      "chapter": "low-road",
+      "shots": [
+        {
+          "label": "Z04 key: Hollow, dead ring",
+          "status": "approved",
+          "brief": "Foreground: black growth over fallen stones at the edge of a circular clearing.\nMidground: a ring of dead pilgrims lying neatly among stone waymarks and small keepsakes around an empty hollow in the clearing; one lies with a hand showing no age or decay, as if asleep. Bare dead trees stand behind them.\nBackground: the cliff faces beyond the trees.\nLight: dusk, cold pale light, no lanterns or torches.",
+          "image": "low_road_hollow_002.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z04 Hollow, dead ring 002",
+          "status": "rejected",
+          "brief": "",
+          "image": "low_road_hollow_001.png"
+        },
+        {
+          "label": "Z04 beat 1: The unaged hand (Ch1 Z04)",
+          "status": "approved",
+          "brief": "Foreground: a close view of one of the dead lying among stacked-stone waymarks, weathered cloth and bone, one hand showing no age or decay, as if asleep.\nMidground: other dead pilgrims lying neatly in a ring.\nBackground: bare dead trees and mist.\nLight: dusk, cold and dim.",
+          "image": "low_road_hollow_003.png"
+        }
+      ]
+    },
+    {
+      "id": "guide",
+      "title": "Z05 Cliff Foot (the guide)",
+      "purpose": "The guide is a woman in her mid-to-late 30s who travels with the player through Ch1 and corrupts in real time, then becomes the Z05 boss; restore, kill or skip comes at the end (D-057). No lanterns, no crosses.",
+      "round": "Round 3",
+      "chapter": "low-road",
+      "shots": [
+        {
+          "label": "Z05 key: Guide travelling, three corruption stages",
+          "status": "approved",
+          "brief": "Foreground: a woman in her mid-to-late 30s, tall and weary, slightly stooped from years of walking, in a ragged hooded travelling cloak with wrapped hands and a long wooden staff, walking beside the player's ragged hooded pilgrim with wrapped hands, seen from behind, shown at three stages left to right. She is kind and weary, never menacing. Stage one: wrists wrapped and clean, but a faint dark vein already shows at the wrist so the corruption is visible from the first minute. Stage two: the vein climbs the forearm and neck, one eye clouded, her glancing at her own hand with worry. Stage three: black growth across half her face, the eyes still searching for someone to lead, a hand held out toward the player as if asking not to be left.\nMidground: a worn road with stacked-stone waymarks and small keepsakes pushed between the stones, no lanterns.\nBackground: dark forest and mist along a river.\nLight: dusk, low horizon, cold pale light in the mist.",
+          "image": "low_road_guide_014.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z05 beat 1: Fight at the cliff foot",
+          "status": "approved",
+          "brief": "Foreground: a muddy trail at the foot of a sheer cliff face, black growth creeping at the edges.\nMidground: a wide, flat, open arena set into the rock, at least 30 metres across, with clear floor, a few low stones and growth patches at the rim and no clutter, so there is room to circle and dodge. An overhang covers one side. In it a woman in her mid-to-late 30s, tall and weary, slightly stooped from years of walking, in a ragged hooded travelling cloak with wrapped hands and a long wooden staff, face half lost to soft black growth, stands sorrowful and not monstrous: the corruption is plainly taking her, the eyes still searching for someone to lead, a hand half raised in a plea. She faces a ragged hooded pilgrim seen from behind.\nBackground: the cliff wall rising, a narrow trail climbing it. No sea, no clifftop, no distant castle, no lanterns.\nLight: cold pale dusk light.",
+          "image": "low_road_guide_015.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z05 beat 2: Restored",
+          "status": "approved",
+          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff seen from behind, watching.\nMidground: a woman in her mid-to-late 30s, tall and weary, slightly stooped from years of walking, in a ragged hooded travelling cloak with wrapped hands and a long wooden staff, now restored and kneeling at the cliff foot as black film drains out of her face and body into the ground, her face tired and human again.\nBackground: the cliff wall and the trail climbing it, the ground nearby slightly lighter.\nLight: a paler dusk horizon, no lanterns.",
+          "image": "low_road_guide_016.png",
+          "profile": "scene",
+          "branch": "Guide ending"
+        },
+        {
+          "label": "Z05 beat 3: Fallen",
+          "status": "approved",
+          "brief": "Foreground: a traveller's gloved hand taking a long wooden staff.\nMidground: a woman in her mid-to-late 30s, tall and weary, slightly stooped from years of walking, in a ragged hooded travelling cloak with wrapped hands and a long wooden staff, lying dead at the cliff foot, black growth still across half her face.\nBackground: the cliff wall and the trail climbing it, the ground still dark.\nLight: cold and dim, no lanterns.",
+          "image": "low_road_guide_017.png",
+          "profile": "scene",
+          "branch": "Guide ending"
+        },
+        {
+          "label": "Z05 beat 4: Left kneeling (skip)",
+          "status": "approved",
+          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff, seen from behind, turning away toward a climbing trail.\nMidground: a woman in her mid-to-late 30s, tall and weary, slightly stooped from years of walking, in a ragged hooded travelling cloak with wrapped hands and a long wooden staff, kneeling and still at the cliff foot, black growth half-spent, head bowed.\nBackground: the cliff wall and the trail climbing it.\nLight: cold pale dusk light, no lanterns.",
+          "image": "low_road_guide_018.png",
+          "profile": "scene",
+          "branch": "Guide ending"
+        }
+      ]
+    },
+    {
+      "id": "arch-knoll",
+      "title": "Z06 Arch Knoll",
+      "purpose": "Z06, optional. A knoll with a stone arch off the main path, a sightline forward to the arches of Ch 3.",
+      "round": "Round 3",
+      "chapter": "low-road",
+      "branch": "Optional detour",
+      "shots": [
+        {
+          "label": "Z06 key: Arch knoll",
+          "status": "approved",
+          "brief": "Foreground: a worn side path climbing a grassy knoll, a ragged hooded pilgrim seen from behind.\nMidground: a lone weathered stone arch at the top of the knoll.\nBackground: far rocky overlooks hinting at Ch 3.\nLight: low dusk light through the arch.",
+          "image": "low_road_arch_knoll_001.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z06 beat 1: Lookout: the arches ahead",
+          "status": "approved",
+          "brief": "Foreground: a worn flat rock ledge with a waymark cairn and a bench of stacked stone, a ragged hooded pilgrim seen from behind. Midground: a long view over the plain and river. Background: a far rock arch (the Ch3 arches). Light: dusk, low horizon. The deed-reactive view of the low road is the first Ch2 switchback, not this lookout.",
+          "image": "low_road_arch_knoll_002.png",
           "profile": "scene"
         }
       ]
@@ -250,7 +457,7 @@
         {
           "label": "Outside",
           "status": "approved",
-          "brief": "Foreground: black growth creeping over a stone well and hanging lamps.\nMidground: a stone rest-house beside the road with a clear open space in front; smoke-like black tendrils drift off the roof.\nBackground: forest and a pale horizon.\nLight: cold pale dusk light behind the building.",
+          "brief": "Foreground: black growth creeping over a stone well and hanging cords of keepsakes.\nMidground: a stone rest-house beside the road with a clear open space in front; smoke-like black tendrils drift off the roof.\nBackground: forest and a pale horizon.\nLight: cold pale dusk light behind the building.",
           "image": "colour_studies_states_waystation_001.jpg",
           "profile": "states"
         },
@@ -264,7 +471,7 @@
         {
           "label": "Outside, balanced",
           "status": "needed",
-          "brief": "Foreground: a plain stone well and unlit hanging lamps, no black growth.\nMidground: a stone rest-house beside the road with a clear open space in front, same camera and layout as the dark exterior.\nBackground: forest and a pale horizon.\nLight: cold pale dusk light behind the building; palette plain overcast tan, weathered stone, muted olive."
+          "brief": "Foreground: a plain stone well and unlit hanging cords of keepsakes, no black growth.\nMidground: a stone rest-house beside the road with a clear open space in front, same camera and layout as the dark exterior.\nBackground: forest and a pale horizon.\nLight: cold pale dusk light behind the building; palette plain overcast tan, weathered stone, muted olive."
         }
       ]
     },
@@ -315,7 +522,7 @@
         {
           "label": "Settlement under the dark",
           "status": "approved",
-          "brief": "Foreground: one child by lamplight, tools made of soft changing material.\nMidground: a handful of small dwellings on a ledge with only a few people, food growing in the black film.\nBackground: a canopy of black growth overhead.\nLight: warm amber lamplight inside the dark.",
+          "brief": "Foreground: one child by window glow, tools made of soft changing material.\nMidground: a handful of small dwellings on a ledge with only a few people, food growing in the black film.\nBackground: a canopy of black growth overhead.\nLight: warm amber window glow inside the dark.",
           "image": "colour_studies_states_settlement_001.jpg",
           "profile": "states"
         },
@@ -340,568 +547,6 @@
           "brief": "Foreground: white flowers.\nMidground: a person standing completely still, eyes open, one hand that shows no age or decay.\nBackground: a field of white flowers, nothing moving.\nLight: still, perfect light.",
           "image": "colour_studies_states_turn_001.jpg",
           "profile": "states"
-        }
-      ]
-    },
-    {
-      "id": "road-start",
-      "title": "The road start",
-      "purpose": "Z01. Where the player arrives: the first waymark shrine and a wide, safe stretch of road that teaches movement.",
-      "round": "Round 2",
-      "chapter": "low-road",
-      "shots": [
-        {
-          "label": "Road start",
-          "status": "approved",
-          "brief": "Foreground: a waist-high waymark cairn beside a wide, empty stretch of road, a ragged hooded pilgrim seen from behind.\nMidground: the road running straight and open between dark trees, the river a pale line off to the left.\nBackground: the valley narrowing into mist, no cliffs yet.\nLight: dusk, low horizon, cold pale light in the mist.",
-          "image": "low_road_road_start_001.png",
-          "profile": "scene"
-        }
-      ]
-    },
-    {
-      "id": "road",
-      "title": "The low road",
-      "purpose": "The hero image that says what the game is. Also the safe zone for UI and a character silhouette.",
-      "round": "Round 1",
-      "chapter": "low-road",
-      "shots": [
-        {
-          "label": "Pilgrims walking",
-          "status": "approved",
-          "brief": "Foreground: three ragged hooded pilgrims with wrapped hands and staffs, spread far apart, seen from behind, tiny against the land.\nMidground: a long road through thick forest beside a river.\nBackground: sheer cliffs ahead.\nLight: dusk, low horizon.",
-          "image": "low_road_road_001.png",
-          "profile": "scene"
-        }
-      ]
-    },
-    {
-      "id": "shrine",
-      "title": "The first waymark shrine",
-      "purpose": "Waypoint and rest point. Pilgrims left stones and keepsakes themselves. Its state tells the zone state at a glance.",
-      "round": "Round 2",
-      "chapter": "low-road",
-      "shots": [
-        {
-          "label": "Waymark shrine",
-          "status": "approved",
-          "brief": "Foreground: a waist-high cairn of stacked stones no larger than a fist with small personal objects pushed between them: a torn piece of cloth, a bent spoon, a knotted cord, a carved wooden bird. A simple stone plaque shows a roughly carved arrow pointing the way.\nMidground: the road behind it.\nBackground: the surrounding landscape.\nLight: dusk.",
-          "image": "low_road_shrine_002.webp",
-          "profile": "scene"
-        },
-        {
-          "label": "Waymark shrine 003",
-          "status": "rejected",
-          "brief": "",
-          "image": "low_road_shrine_001.png"
-        },
-        {
-          "label": "Waymark shrine 002",
-          "status": "rejected",
-          "brief": "",
-          "image": "low_road_shrine_001.webp"
-        }
-      ]
-    },
-    {
-      "id": "riverbend",
-      "title": "The riverbend",
-      "purpose": "Z02. The river bends beside the road and the forest closes in. First quiet stretch after the road start.",
-      "round": "Round 2",
-      "chapter": "low-road",
-      "shots": [
-        {
-          "label": "Riverbend",
-          "status": "approved",
-          "brief": "Foreground: wet stones and reeds at the river's edge on the left, a leaning dead tree on the right.\nMidground: the river curving away beside the road, a ragged hooded pilgrim seen from behind.\nBackground: dark forest on the far bank and mist.\nLight: dusk, cold pale light on the water.",
-          "image": "low_road_riverbend_001.png",
-          "profile": "scene"
-        }
-      ]
-    },
-    {
-      "id": "arch-knoll",
-      "title": "The arch knoll",
-      "purpose": "Z06, optional. A knoll with a stone arch off the main path, a sightline forward to the arches of Ch 3.",
-      "round": "Round 2",
-      "chapter": "low-road",
-      "branch": "Optional detour",
-      "shots": [
-        {
-          "label": "Arch knoll",
-          "status": "approved",
-          "brief": "Foreground: a worn side path climbing a grassy knoll, a ragged hooded pilgrim seen from behind.\nMidground: a lone weathered stone arch at the top of the knoll.\nBackground: far rocky overlooks hinting at Ch 3.\nLight: low dusk light through the arch.",
-          "image": "low_road_arch_knoll_001.png",
-          "profile": "scene"
-        },
-        {
-          "label": "Lookout: the arches ahead",
-          "status": "approved",
-          "brief": "Foreground: a worn flat rock ledge with a waymark cairn and a bench of stacked stone, a ragged hooded pilgrim seen from behind. Midground: a long view over the plain and river. Background: a far rock arch (the Ch3 arches). Light: dusk, low horizon. The deed-reactive view of the low road is the first Ch2 switchback, not this lookout.",
-          "image": "low_road_arch_knoll_002.png",
-          "profile": "scene"
-        }
-      ]
-    },
-    {
-      "id": "waystation",
-      "title": "The waystation",
-      "purpose": "First real combat space and first sense of loss. Overtaken by dark imbalance.",
-      "round": "Round 2",
-      "chapter": "low-road",
-      "shots": [
-        {
-          "label": "Outside",
-          "status": "approved",
-          "brief": "Foreground: black growth creeping over a stone well and hanging lamps.\nMidground: a stone rest-house beside the road with a clear open space in front; smoke-like black tendrils drift off the roof.\nBackground: forest and a pale horizon.\nLight: cold pale dusk light behind the building.",
-          "image": "low_road_waystation_001.png",
-          "profile": "scene"
-        },
-        {
-          "label": "Inside",
-          "status": "approved",
-          "brief": "Foreground: a neat row of boots by the wall.\nMidground: half-packed bedrolls on the floor of a small abandoned stone rest-house.\nBackground: the wall, with tally marks and dates scratched into it and the words \"Keep going. It is not far.\"\nLight: cold window light, dust in the air.",
-          "image": "low_road_waystation_002.png",
-          "profile": "scene"
-        }
-      ]
-    },
-    {
-      "id": "hollow",
-      "title": "The hollow",
-      "purpose": "Z04. The hollow, dead ring where the pilgrims the guide led before lie among stone waymarks and small objects, and where the guide's corruption peaks (D-057).",
-      "round": "Round 2",
-      "chapter": "low-road",
-      "shots": [
-        {
-          "label": "Hollow, dead ring",
-          "status": "approved",
-          "brief": "Foreground: black growth over fallen stones at the edge of a circular clearing.\nMidground: a ring of dead pilgrims lying neatly among stone waymarks and small keepsakes around an empty hollow in the clearing; one lies with a hand showing no age or decay, as if asleep. Bare dead trees stand behind them.\nBackground: the cliff faces beyond the trees.\nLight: dusk, cold pale light, no lanterns or torches.",
-          "image": "low_road_hollow_002.png",
-          "profile": "scene"
-        },
-        {
-          "label": "Hollow, dead ring 002",
-          "status": "rejected",
-          "brief": "",
-          "image": "low_road_hollow_001.png"
-        }
-      ]
-    },
-    {
-      "id": "guide",
-      "title": "The pilgrim guide",
-      "purpose": "The guide is a woman in her mid-to-late 30s who travels with the player through Ch1 and corrupts in real time, then becomes the Z05 boss; restore, kill or skip comes at the end (D-057). No lanterns, no crosses.",
-      "round": "Round 2",
-      "chapter": "low-road",
-      "shots": [
-        {
-          "label": "Guide travelling, three corruption stages",
-          "status": "rejected",
-          "brief": "",
-          "image": "low_road_guide_011.png",
-          "profile": "scene"
-        },
-        {
-          "label": "Guide travelling, three corruption stages 003",
-          "status": "rejected",
-          "brief": "",
-          "image": "low_road_guide_006.png"
-        },
-        {
-          "label": "Guide travelling, three corruption stages 002",
-          "status": "rejected",
-          "brief": "",
-          "image": "low_road_guide_001.png"
-        },
-        {
-          "label": "Fight at the cliff foot",
-          "status": "rejected",
-          "brief": "",
-          "image": "low_road_guide_013.png",
-          "profile": "scene"
-        },
-        {
-          "label": "Fight at the cliff foot 005",
-          "status": "rejected",
-          "brief": "",
-          "image": "low_road_guide_012.png"
-        },
-        {
-          "label": "Fight at the cliff foot 004",
-          "status": "rejected",
-          "brief": "",
-          "image": "low_road_guide_009.png"
-        },
-        {
-          "label": "Fight at the cliff foot 004",
-          "status": "rejected",
-          "brief": "",
-          "image": "low_road_guide_007.png"
-        },
-        {
-          "label": "Fight at the cliff foot 002",
-          "status": "rejected",
-          "brief": "",
-          "image": "low_road_guide_003.png"
-        },
-        {
-          "label": "Restored",
-          "status": "rejected",
-          "brief": "",
-          "image": "low_road_guide_008.png",
-          "profile": "scene",
-          "branch": "Guide ending"
-        },
-        {
-          "label": "Restored 002",
-          "status": "rejected",
-          "brief": "",
-          "image": "low_road_guide_002.png"
-        },
-        {
-          "label": "Fallen",
-          "status": "rejected",
-          "brief": "",
-          "image": "low_road_guide_010.png",
-          "profile": "scene",
-          "branch": "Guide ending"
-        },
-        {
-          "label": "Fallen 002",
-          "status": "rejected",
-          "brief": "",
-          "image": "low_road_guide_004.png"
-        },
-        {
-          "label": "Left kneeling (skip)",
-          "status": "rejected",
-          "brief": "",
-          "image": "low_road_guide_005.png",
-          "branch": "Guide ending"
-        },
-        {
-          "label": "Guide travelling, three corruption stages",
-          "status": "approved",
-          "brief": "Foreground: a woman in her mid-to-late 30s, tall and weary, slightly stooped from years of walking, in a ragged hooded travelling cloak with wrapped hands and a long wooden staff, walking beside the player's ragged hooded pilgrim with wrapped hands, seen from behind, shown at three stages left to right. She is kind and weary, never menacing. Stage one: wrists wrapped and clean, but a faint dark vein already shows at the wrist so the corruption is visible from the first minute. Stage two: the vein climbs the forearm and neck, one eye clouded, her glancing at her own hand with worry. Stage three: black growth across half her face, the eyes still searching for someone to lead, a hand held out toward the player as if asking not to be left.\nMidground: a worn road with stacked-stone waymarks and small keepsakes pushed between the stones, no lanterns.\nBackground: dark forest and mist along a river.\nLight: dusk, low horizon, cold pale light in the mist.",
-          "image": "low_road_guide_014.png",
-          "profile": "scene"
-        },
-        {
-          "label": "Fight at the cliff foot",
-          "status": "approved",
-          "brief": "Foreground: a muddy trail at the foot of a sheer cliff face, black growth creeping at the edges.\nMidground: a wide, flat, open arena set into the rock, at least 30 metres across, with clear floor, a few low stones and growth patches at the rim and no clutter, so there is room to circle and dodge. An overhang covers one side. In it a woman in her mid-to-late 30s, tall and weary, slightly stooped from years of walking, in a ragged hooded travelling cloak with wrapped hands and a long wooden staff, face half lost to soft black growth, stands sorrowful and not monstrous: the corruption is plainly taking her, the eyes still searching for someone to lead, a hand half raised in a plea. She faces a ragged hooded pilgrim seen from behind.\nBackground: the cliff wall rising, a narrow trail climbing it. No sea, no clifftop, no distant castle, no lanterns.\nLight: cold pale dusk light.",
-          "image": "low_road_guide_015.png",
-          "profile": "scene"
-        },
-        {
-          "label": "Restored",
-          "status": "approved",
-          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff seen from behind, watching.\nMidground: a woman in her mid-to-late 30s, tall and weary, slightly stooped from years of walking, in a ragged hooded travelling cloak with wrapped hands and a long wooden staff, now restored and kneeling at the cliff foot as black film drains out of her face and body into the ground, her face tired and human again.\nBackground: the cliff wall and the trail climbing it, the ground nearby slightly lighter.\nLight: a paler dusk horizon, no lanterns.",
-          "image": "low_road_guide_016.png",
-          "profile": "scene",
-          "branch": "Guide ending"
-        },
-        {
-          "label": "Fallen",
-          "status": "approved",
-          "brief": "Foreground: a traveller's gloved hand taking a long wooden staff.\nMidground: a woman in her mid-to-late 30s, tall and weary, slightly stooped from years of walking, in a ragged hooded travelling cloak with wrapped hands and a long wooden staff, lying dead at the cliff foot, black growth still across half her face.\nBackground: the cliff wall and the trail climbing it, the ground still dark.\nLight: cold and dim, no lanterns.",
-          "image": "low_road_guide_017.png",
-          "profile": "scene",
-          "branch": "Guide ending"
-        },
-        {
-          "label": "Left kneeling (skip)",
-          "status": "approved",
-          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff, seen from behind, turning away toward a climbing trail.\nMidground: a woman in her mid-to-late 30s, tall and weary, slightly stooped from years of walking, in a ragged hooded travelling cloak with wrapped hands and a long wooden staff, kneeling and still at the cliff foot, black growth half-spent, head bowed.\nBackground: the cliff wall and the trail climbing it.\nLight: cold pale dusk light, no lanterns.",
-          "image": "low_road_guide_018.png",
-          "profile": "scene",
-          "branch": "Guide ending"
-        }
-      ]
-    },
-    {
-      "id": "settlement",
-      "title": "The Climb",
-      "purpose": "The first grey. People living well inside dark imbalance, whose life restoration would end.",
-      "round": "Round 2",
-      "chapter": "climb",
-      "shots": [
-        {
-          "label": "Area",
-          "status": "approved",
-          "brief": "Foreground: one child by lamplight, tools made of soft changing material.\nMidground: a handful of small dwellings on a ledge with only a few people, food growing in the black film.\nBackground: a canopy of black growth overhead.\nLight: warm amber lamplight inside the dark.",
-          "image": "climb_settlement_001.png",
-          "profile": "scene"
-        }
-      ]
-    },
-    {
-      "id": "cliff",
-      "title": "The cliff trail",
-      "purpose": "The ascent: each switchback reveals more of the world below.",
-      "round": "Round 2",
-      "chapter": "climb",
-      "shots": [
-        {
-          "label": "First switchback lookout, the low road below",
-          "status": "approved",
-          "brief": "Foreground: the first switchback ledge with a waymark shrine of stacked stones and keepsakes, and a pilgrim sitting very still beside it with a cup in a hand that does not shake.\nMidground: the whole low road, river and stone rest-house far below.\nBackground: the valley closing in dusk haze.\nLight: dusk. Draw as a triptych: dark if the guide was killed, balanced if skipped, lighter if restored.",
-          "image": "climb_cliff_004.png"
-        },
-        {
-          "label": "First switchback lookout, the low road below 003",
-          "status": "rejected",
-          "brief": "",
-          "image": "climb_cliff_003.png"
-        },
-        {
-          "label": "First switchback lookout, the low road below 002",
-          "status": "rejected",
-          "brief": "",
-          "image": "climb_cliff_002.png"
-        },
-        {
-          "label": "Cliff ledge",
-          "status": "approved",
-          "brief": "Foreground: a narrow ledge with a sheer drop, a ragged hooded pilgrim with wrapped hands and a staff seen from behind.\nMidground: a trail zigzagging up a sheer cliff face above thick dark forest and a river.\nBackground: a natural rock arch high above against the sky.\nLight: dusk deepening to night, last pale horizon.",
-          "image": "climb_cliff_001.png",
-          "profile": "scene"
-        }
-      ]
-    },
-    {
-      "id": "arches-area",
-      "title": "The Arches",
-      "purpose": "The chapter card and the first look at the whole area: sandstone arches over gorges, the first light beyond.",
-      "round": "Round 2",
-      "chapter": "arches",
-      "shots": [
-        {
-          "label": "Area",
-          "status": "approved",
-          "brief": "Foreground: a few tiny ragged hooded pilgrims seen from behind on a narrow rock ledge, spread far apart.\nMidground: tall sandstone arches over deep gorges, cracked and failing, a trail doubling back along the rock.\nBackground: a pale valley beyond, glowing in the first true light.\nLight: first light, low sun, warm pale gold with long shadows.",
-          "image": "arches_arches_area_001.png",
-          "profile": "scene"
-        }
-      ]
-    },
-    {
-      "id": "overlooks",
-      "title": "The rocky overlooks",
-      "purpose": "Zone 1. The rerouted trail doubles back along rocky overlooks and gives the first look at the arches up close and the road far below.",
-      "round": "Round 2",
-      "chapter": "arches",
-      "shots": [
-        {
-          "label": "Overlook",
-          "status": "approved",
-          "brief": "Foreground: a worn trail edge at a drop, a ragged hooded pilgrim seen from behind.\nMidground: a gorge with a sandstone arch spanning it, hairline cracks across its crown.\nBackground: the dark forest and river of the low road far below, small in the haze.\nLight: low early sun from the side, long cold shadows in the gorge.",
-          "image": "arches_overlooks_001.png",
-          "profile": "scene"
-        }
-      ]
-    },
-    {
-      "id": "gorge",
-      "title": "The gorge and the old bridge",
-      "purpose": "Zone 2. The old pilgrim road crossed the Arches bridge, which is now collapsed or barred, so the trail has to double back. Shafts of light show far below.",
-      "round": "Round 2",
-      "chapter": "arches",
-      "shots": [
-        {
-          "label": "Barred bridge",
-          "status": "approved",
-          "brief": "Foreground: a broken stone parapet and a barrier of lashed timber across the old road.\nMidground: a long sandstone arch bridge with a missing span over a gorge.\nBackground: the far side of the gorge, the road continuing into pale light.\nLight: first light from low on the left, dust hanging in the air.",
-          "image": "arches_gorge_001.png",
-          "profile": "scene"
-        },
-        {
-          "label": "Light shafts below",
-          "status": "approved",
-          "brief": "Foreground: a rock lip at the edge of a sinkhole, loose gravel.\nMidground: a deep gorge floor split by cracks, still black water far down.\nBackground: thin pale shafts of light rising from the dark below.\nLight: dim from above, the shafts the brightest thing in the scene.",
-          "image": "arches_gorge_002.png",
-          "profile": "scene"
-        }
-      ]
-    },
-    {
-      "id": "turn",
-      "title": "The first true light",
-      "purpose": "Zone 3. The light valley: the wonder moment and the reveal that ends Episode 1. Awe first, dread second.",
-      "round": "Round 2",
-      "chapter": "arches",
-      "shots": [
-        {
-          "label": "Light valley",
-          "status": "approved",
-          "brief": "Foreground: wildflowers bending in the wind.\nMidground: a valley with a flowing stream.\nBackground: birds in flight over distant hills.\nLight: ordinary overcast daylight.",
-          "image": "arches_turn_001.png",
-          "profile": "scene"
-        },
-        {
-          "label": "Person among the flowers",
-          "status": "approved",
-          "brief": "Foreground: white flowers.\nMidground: a person standing completely still, eyes open, one hand that shows no age or decay.\nBackground: a field of white flowers, nothing moving.\nLight: still, perfect light.",
-          "image": "arches_turn_001.jpg",
-          "profile": "scene"
-        }
-      ]
-    },
-    {
-      "id": "apprentice",
-      "title": "The smith's apprentice",
-      "purpose": "Zone 4. The person the player restores, kills or skips. The smith in Ch 6 speaks of them. Appearance and outcome states are still to be decided.",
-      "round": "Round 2",
-      "chapter": "arches",
-      "shots": [
-        {
-          "label": "Apprentice",
-          "status": "approved",
-          "brief": "Foreground: white flowers that do not bend.\nMidground: a worn smith's hammer lying in the stillness, further from the viewer, and a young person in a leather apron and plain clothes (no armour) standing near the edge of the valley, eyes open, unmoving, turned toward the pilgrims. The apprentice shows suggestive corruption, not total: a few dark veins creeping up one forearm and neck, one eye clouded, a small crystalline growth at the shoulder. They are still a person who could be saved, which is the restore, kill or skip choice.\nBackground: a still valley with a stream that does not flow, hanging dust and birds frozen in mid-air.\nLight: still, perfect light with no shadow movement.",
-          "image": "arches_apprentice_003.png",
-          "profile": "scene"
-        },
-        {
-          "label": "Apprentice 003",
-          "status": "rejected",
-          "brief": "",
-          "image": "arches_apprentice_002.png"
-        },
-        {
-          "label": "Apprentice 002",
-          "status": "rejected",
-          "brief": "",
-          "image": "arches_apprentice_001.png"
-        }
-      ]
-    },
-    {
-      "id": "fall",
-      "title": "The fall",
-      "purpose": "Zone 5. The arches fail and both players fall together, about 150 m, in stages: collapsing arch, rubble slope, chute, short drop into water.",
-      "round": "Round 2",
-      "chapter": "arches",
-      "shots": [
-        {
-          "label": "Collapsing arch",
-          "status": "approved",
-          "brief": "Foreground: cracked sandstone slabs tilting under tiny pilgrims, dust pouring off the edge.\nMidground: the arch crown splitting and dropping away.\nBackground: the pale valley sky, tilted.\nLight: bright first light turning to falling dust.",
-          "image": "arches_fall_001.png",
-          "profile": "scene"
-        },
-        {
-          "label": "Rubble slope and chute",
-          "status": "approved",
-          "brief": "Foreground: sliding rubble and broken stone, a pilgrim's hand clawing at the rock.\nMidground: a steep stone chute narrowing into darkness.\nBackground: a small shrinking patch of sky above.\nLight: the sky's light fading to blue-black.",
-          "image": "arches_fall_002.png",
-          "profile": "scene"
-        },
-        {
-          "label": "Into the water",
-          "status": "approved",
-          "brief": "Foreground: black water breaking in a wide splash, spray hanging in the air.\nMidground: two ragged pilgrims dropping in from a rock mouth high above.\nBackground: a cavern wall with a thin shaft of pale light.\nLight: dim, one cold shaft from above.",
-          "image": "arches_fall_003.png",
-          "profile": "scene"
-        }
-      ]
-    },
-    {
-      "id": "aquifer",
-      "title": "The Aquifer",
-      "purpose": "The change of register below the trail. Parallel routes, no party split.",
-      "round": "Round 2",
-      "chapter": "aquifer",
-      "shots": [
-        {
-          "label": "Water's edge",
-          "status": "approved",
-          "brief": "Foreground: a stone ledge at the water's edge.\nMidground: still black water and stone ledges forming several parallel routes across a vast flooded cave.\nBackground: the far dark wall of the cave.\nLight: shafts of pale light falling through holes in the roof.",
-          "image": "aquifer_aquifer_001.jpg",
-          "profile": "scene"
-        }
-      ]
-    },
-    {
-      "id": "escape",
-      "title": "The Escape",
-      "purpose": "The climb out as set pieces, not a corridor.",
-      "round": "Round 2",
-      "chapter": "escape",
-      "shots": [
-        {
-          "label": "Collapsing ledge",
-          "status": "approved",
-          "brief": "Foreground: handholds on a stone ledge that is collapsing, flood water rising.\nMidground: a cave tunnel climbing upward.\nBackground: a crack high above showing a few distant figures.\nLight: a faint warm glow through the crack.",
-          "image": "escape_escape_001.jpg",
-          "profile": "scene"
-        }
-      ]
-    },
-    {
-      "id": "tithe",
-      "title": "The Tithe and the Terraces",
-      "purpose": "The goal becomes concrete. The first real cost, and the smith.",
-      "round": "Round 2",
-      "chapter": "tithe",
-      "shots": [
-        {
-          "label": "Tithe table",
-          "status": "approved",
-          "brief": "Foreground: a plain stone table where a ragged pilgrim gives up a small keepsake to a hooded gatekeeper.\nMidground: a thin, slow line of scattered pilgrims winding a bare terraced dirt road, and further up the line, a few stilled figures standing motionless among them, dwarfed by the land.\nBackground: a great gate at the end.\nLight: a warm, still glow from the gate.",
-          "image": "tithe_tithe_003.png",
-          "profile": "scene"
-        },
-        {
-          "label": "Tithe table 002",
-          "status": "rejected",
-          "brief": "",
-          "image": "tithe_tithe_001.png"
-        },
-        {
-          "label": "Terraces and forge",
-          "status": "approved",
-          "brief": "Foreground: an anvil and a blacksmith's hands.\nMidground: a small settlement on a terrace, a few tents and stone huts, a few tired people, a forge at its centre, mostly empty ground.\nBackground: a high wall.\nLight: warm firelight and lamplight.",
-          "image": "tithe_tithe_002.png",
-          "profile": "scene"
-        }
-      ]
-    },
-    {
-      "id": "bastion",
-      "title": "The Bastion",
-      "purpose": "The promise. It must look like salvation, not a villain's fortress.",
-      "round": "Round 1",
-      "chapter": "bastion",
-      "shots": [
-        {
-          "label": "City from afar",
-          "status": "approved",
-          "brief": "Foreground: one or two tiny ragged pilgrims, seen from behind.\nMidground: a wasteland.\nBackground: a walled city of concentric rings on high ground, lit warm amber and perfectly still; the rings get brighter and stiller toward the centre; no movement, smoke or birds.\nLight: warm amber glow from the city. First seen from the Ch6 terraces; not visible in Ch1 to 5 (D-062).",
-          "image": "bastion_bastion_001.png",
-          "profile": "scene"
-        }
-      ]
-    },
-    {
-      "id": "gate",
-      "title": "The gate district",
-      "purpose": "Game 1 ends here. A small, dense place and a view that changes what the player thinks the Bastion is.",
-      "round": "Round 2",
-      "chapter": "bastion",
-      "shots": [
-        {
-          "label": "Gate arch",
-          "status": "approved",
-          "brief": "Foreground: a few ragged pilgrims waiting at a gate arch, small against it, seen from behind. Plain dark banners hang either side with no symbol or emblem on them.\nMidground: the gate district of a still, warm-lit walled city, only a few people.\nBackground: through the gate, a far larger kept land of rings of streets with a road running on across it toward a distant centre.\nLight: warm amber glow.",
-          "image": "bastion_gate_002.png",
-          "profile": "scene"
-        },
-        {
-          "label": "Gate arch 002",
-          "status": "rejected",
-          "brief": "",
-          "image": "bastion_gate_001.png"
         }
       ]
     },
@@ -946,6 +591,1011 @@
           "brief": "Earlier cave triptych with acid green light. Superseded.",
           "image": "colour_studies_reference_005.jpg",
           "note": "Superseded by the version with the agreed palettes. Light panel is acid green."
+        }
+      ]
+    },
+    {
+      "id": "climb-card",
+      "title": "Chapter card",
+      "purpose": "The first look at the whole area: dusk deepening to night: the whole cliff face from the cliff foot, switchbacks scratched up the rock, the settlement ledge and the rim far above. Balanced state, one wide establishing shot like the Ch1 and Ch3 cards.",
+      "round": "Round 3",
+      "chapter": "climb",
+      "shots": [
+        {
+          "label": "Area",
+          "status": "approved",
+          "brief": "Foreground: a pilgrim seen from behind at the cliff foot, small against the rock.\nMidground: the trail zig-zagging up the sheer face, a ledge with a few dark canopies and a faint fire.\nBackground: the rim and the faint line of the arches at the top.\nLight: dusk, last warm light on the upper rock, deep blue below.",
+          "image": "climb_climb_card_001.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "climb-z01",
+      "title": "Z01 Cliff Foot Ledge",
+      "purpose": "Trail leaves the Ch1 boss arena. First switchback pays off the guide deed. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "climb",
+      "shots": [
+        {
+          "label": "Z01 beat 1: First switchback lookout, the low road below",
+          "status": "approved",
+          "brief": "Foreground: the first switchback ledge with a waymark shrine of stacked stones and keepsakes, and a pilgrim sitting very still beside it with a cup in a hand that does not shake.\nMidground: the whole low road, river and stone rest-house far below.\nBackground: the valley closing in dusk haze.\nLight: dusk. Draw as a triptych: dark if the guide was killed, balanced if skipped, lighter if restored.",
+          "image": "climb_cliff_004.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z01 First switchback lookout, the low road below 003",
+          "status": "rejected",
+          "brief": "",
+          "image": "climb_cliff_003.png"
+        },
+        {
+          "label": "Z01 First switchback lookout, the low road below 002",
+          "status": "rejected",
+          "brief": "",
+          "image": "climb_cliff_002.png"
+        },
+        {
+          "label": "Z01 beat 2: Cliff ledge",
+          "status": "approved",
+          "brief": "Foreground: a narrow ledge with a sheer drop, a ragged hooded pilgrim with wrapped hands and a staff seen from behind.\nMidground: a trail zigzagging up a sheer cliff face above thick dark forest and a river.\nBackground: a natural rock arch high above against the sky.\nLight: dusk deepening to night, last pale horizon.",
+          "image": "climb_cliff_001.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z01 key: cliff foot ledge",
+          "status": "needed",
+          "brief": "Foreground: the worn trail mouth and a first waymark shrine of stacked stones with keepsakes, pilgrim boot-prints in the dust.\nMidground: the boss arena floor behind, a kneeling or empty patch where the guide was.\nBackground: the sheer cliff face rising, switchbacks scratched into it.\nLight: dusk, last warm light on the rock, valley already blue.\nSound: wind, one crow on the shrine. Read: the path up is the only way, and it is obviously steep. States: dark/restored/kneeling only differ in the arena patch (see lookout shots).",
+          "profile": "scene"
+        },
+        {
+          "label": "Z01 beat 3: look-back, guide killed (dark)",
+          "status": "needed",
+          "brief": "Foreground: the shrine and a pilgrim at the ledge edge seen from behind.\nMidground: the low road far below, black creeping along the river, the waystation grey.\nBackground: the valley closing in dusk haze.\nLight: dusk, sickly violet in the shadows.\nSound: wet murmur below. Read: the black has spread because of the player. Same framing as the approved lookout so the three states compare.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z01 beat 4: look-back, guide kneeling (skip)",
+          "status": "needed",
+          "brief": "Foreground: the shrine and a pilgrim at the ledge edge seen from behind.\nMidground: far below at the cliff foot a tiny kneeling figure, the low road otherwise unchanged.\nBackground: the valley in dusk haze.\nLight: dusk, plain overcast tan.\nSound: silence under the wind. Read: the guide is still there, waiting. Same framing as the approved lookout.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "climb-z02",
+      "title": "Z02 The Lower Switchbacks",
+      "purpose": "Tight hairpins, first sight of the arches above. Lone and paired creatures. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "climb",
+      "shots": [
+        {
+          "label": "Z02 key: hairpin run",
+          "status": "needed",
+          "brief": "Foreground: a hairpin turn with a low retaining wall of stacked stone, juniper roots in the crack.\nMidground: the trail doubling back on itself two and three times up the face.\nBackground: the arches as a faint pale line on the skyline far above.\nLight: dusk, rock lit orange on one side, deep blue in the cleft.\nSound: wind and loose stone. Read: each hairpin shows the next. Spring that never clouds (fair-play seed repeated from Ch1) sits at one bend.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z02 beat 1: lone goat on the ledge",
+          "status": "approved",
+          "brief": "Foreground: a pilgrim crouched behind a boulder, a lone warped cliff goat on the ledge ahead.\nMidground: the narrow ledge with a drop on the open side.\nBackground: the next switchback overhead.\nLight: dusk, rim light on the goat horns.\nRead: ambusher telegraphs by sound and dust. Dark state: extra horn growth, wet black sheen.",
+          "image": "climb_climb_z02_001.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "climb-z03",
+      "title": "Z03 The Ledge Settlement",
+      "purpose": "Optional branch. Adapted settlement under black canopies; elder scene; child name; Counter-Pilgrim at the fire. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "climb",
+      "shots": [
+        {
+          "label": "Z03 beat 1: Area",
+          "status": "approved",
+          "brief": "Foreground: one child by window glow, tools made of soft changing material.\nMidground: a handful of small dwellings on a ledge with only a few people, food growing in the black film.\nBackground: a canopy of black growth overhead.\nLight: warm amber window glow inside the dark.",
+          "image": "climb_settlement_001.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z03 key: settlement under canopies (balanced)",
+          "status": "needed",
+          "brief": "Foreground: a stone doorway with a lintel carved \"kept for ...\", the name left blank for now.\nMidground: a handful of stone huts on a broad ledge under black-vine canopies, pale fungus beds, few people.\nBackground: the cliff above and the dark drop.\nLight: dusk, warm low fire glow, canopy shadow.\nSound: murmur and water drips. Read: this place is living and adapted, not a ruin. State sheet: restored (canopies lifted, people thin) shown as a second image.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z03 beat 2: elder scene",
+          "status": "needed",
+          "brief": "Foreground: the elder seated at the hearth, seen over the player shoulder, a bowl in the hands.\nMidground: the household around the fire, thin children, the named family.\nBackground: the black canopy overhead, harvest baskets.\nLight: firelight.\nChoice read: restore / leave / skip. Restore cost is visible: the family is thinner. Same room redrawn for the restored state.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z03 beat 3: Counter-Pilgrim at the fire",
+          "status": "needed",
+          "brief": "Foreground: the Counter-Pilgrim (first appearance, weathered, not old yet) resting by the fire, hood back.\nMidground: a cur dog asleep at their feet, pack and staff.\nBackground: settlement huts in dusk.\nLight: firelight, rim on the hood.\nRead: someone who walked this road and turned back. Sheet in the cast scene.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "climb-z04",
+      "title": "Z04 The Chimney Stair",
+      "purpose": "Narrow stair cut inside the rock. Vertical set piece, drop ambush, night falls. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "climb",
+      "shots": [
+        {
+          "label": "Z04 key: the chimney stair",
+          "status": "needed",
+          "brief": "Foreground: steps cut into a narrow rock throat, a handhold rope of old twine.\nMidground: the throat narrowing upward, a sliver of dusk sky.\nBackground: a ledge high above where something waits.\nLight: night falling, one band of dusk on the wall, otherwise black.\nSound: breath echo, scrape. Read: vertical, cannot see the top. Shortcut S5 to S2 emerges here.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z04 beat 1: ledge wolf drops",
+          "status": "needed",
+          "brief": "Foreground: a pilgrim braced on the stair, shield up, seen from behind and below.\nMidground: a lone ledge wolf dropping from an overhang, claws out.\nBackground: the narrow strip of sky.\nLight: night, cold blue moon spill.\nRead: drops from above, telegraphed by falling grit. Lone encounter.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "climb-z05",
+      "title": "Z05 The Resting Shrine",
+      "purpose": "Lookout. The very still pilgrim who answers only \"rest here\". Counter-Pilgrim passes descending. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "climb",
+      "shots": [
+        {
+          "label": "Z05 key: Still pilgrim at the Ch2 lookout",
+          "status": "needed",
+          "brief": "Foreground: a pilgrim sitting very still beside a waymark shrine, eyes open, a cup in a hand that does not shake.\nMidground: a cliff ledge looking out over the valley.\nBackground: the low road far below in dusk haze.\nLight: dusk, pale horizon."
+        },
+        {
+          "label": "Z05 beat 1: the same pilgrim at night",
+          "status": "needed",
+          "brief": "Foreground: a waymark shrine with a still pilgrim sitting beside it, a cup in a hand that does not shake (do not repeat the approved Z01 image, make it the same figure at night).\nMidground: a cliff ledge looking out over the whole valley.\nBackground: the low road and the glow of the waystation far below.\nLight: night, pale horizon, faint gold edge on the still pilgrim.\nSound: silence. Read: the player is invited to stay (keep deed). He returns in Ch6 queue.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z05 beat 2: Counter-Pilgrim passing, descending",
+          "status": "needed",
+          "brief": "Foreground: the Counter-Pilgrim walking down past the shrine seen side-on, older, a lean in the step.\nMidground: the player pilgrim waiting at the shrine.\nBackground: the night valley.\nLight: night, starlight.\nRead: they look at the still pilgrim and do not speak. Dog at heel.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "climb-z06",
+      "title": "Z06 The Nest",
+      "purpose": "Herd-Mother arena on the rim shelf. Exit onto the Arches rim. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "climb",
+      "shots": [
+        {
+          "label": "Z06 key: the nest shelf",
+          "status": "needed",
+          "brief": "Foreground: a broken rim shelf strewn with bone and woven roots, eggs and chicks.\nMidground: a wide shelf with a drop on the left side.\nBackground: the dawn glow far east where the arches begin.\nLight: pre-dawn, grey-gold.\nSound: soft clicks, brood chirps. Read: arena edges are visible, brood nests are spawn points.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z06 beat 1: Herd-Mother phase 2, brood mutating",
+          "status": "needed",
+          "brief": "Foreground: a pilgrim seen from behind with weapon drawn.\nMidground: the warped goat-bird mother rearing over her brood, chicks growing mid-fight.\nBackground: the rim and the first arch silhouettes.\nLight: pre-dawn, eerie underlight.\nRead: three phases (see cast sheet). Restore calms the brood, kill takes a power, skip is a sneak lane at the edge.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "arches-area",
+      "title": "Chapter card",
+      "purpose": "The chapter card and the first look at the whole area: sandstone arches over gorges, the first light beyond.",
+      "round": "Round 3",
+      "chapter": "arches",
+      "shots": [
+        {
+          "label": "Area",
+          "status": "approved",
+          "brief": "Foreground: a few tiny ragged hooded pilgrims seen from behind on a narrow rock ledge, spread far apart.\nMidground: tall sandstone arches over deep gorges, cracked and failing, a trail doubling back along the rock.\nBackground: a pale valley beyond, glowing in the first true light.\nLight: first light, low sun, warm pale gold with long shadows.",
+          "image": "arches_arches_area_001.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "arches-z01",
+      "title": "Z01 The Rim Road",
+      "purpose": "Arrival from Ch2. First daylight. Arches across the gorge. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "arches",
+      "shots": [
+        {
+          "label": "Z01 key: first light on the rim",
+          "status": "needed",
+          "brief": "Foreground: a rim road of packed gravel, a waymark with dew.\nMidground: the road curving along the gorge edge.\nBackground: the Arches across the gorge, huge, pale and cracked, lit gold by first sun.\nLight: first light, long shadows.\nSound: birds, the only real birdsong in the game so far. Read: wonder first. The arches are promised from Ch1. No bridge goes across (barred).",
+          "profile": "scene"
+        },
+        {
+          "label": "Z01 beat 1: the road turns away",
+          "status": "needed",
+          "brief": "Foreground: a pilgrim seen from behind at the gorge rail.\nMidground: the rim road bending away along the gorge, a rerouting sign of stacked stones.\nBackground: the Arches broken against a pale sky.\nLight: first light.\nRead: the arches are failing, the road is turning away.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "arches-z02",
+      "title": "Z02 The Barred Bridge",
+      "purpose": "The old pilgrim road ends at a collapsed or barred arch. The route is diverted. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "arches",
+      "shots": [
+        {
+          "label": "Z02 beat 1: Barred bridge",
+          "status": "approved",
+          "brief": "Foreground: a broken stone parapet and a barrier of lashed timber across the old road.\nMidground: a long sandstone arch bridge with a missing span over a gorge.\nBackground: the far side of the gorge, the road continuing into pale light.\nLight: first light from low on the left, dust hanging in the air.",
+          "image": "arches_gorge_001.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z02 beat 2: Light shafts below",
+          "status": "approved",
+          "brief": "Foreground: a rock lip at the edge of a sinkhole, loose gravel.\nMidground: a deep gorge floor split by cracks, still black water far down.\nBackground: thin pale shafts of light rising from the dark below.\nLight: dim from above, the shafts the brightest thing in the scene.",
+          "image": "arches_gorge_002.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z02 key: barred bridge",
+          "status": "needed",
+          "brief": "Foreground: a barrier of stacked stone and rope with rerouting signs of old pilgrims.\nMidground: the arch bridge ahead, half fallen into the gorge.\nBackground: spalled slabs and dust hanging in the air.\nLight: morning light, dust glow.\nRead: the old road is cut because the arches fail from dark erosion. Not a puzzle, a closed door. Approved gorge shots cover this; add the diversion sign.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "arches-z03",
+      "title": "Z03 The Safe Ground Loop",
+      "purpose": "Rerouted trail that doubles back over safe ground. Lookout back to Ch2 and the low road. Counter-Pilgrim warns about the drop. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "arches",
+      "shots": [
+        {
+          "label": "Z03 beat 1: Overlook",
+          "status": "approved",
+          "brief": "Foreground: a worn trail edge at a drop, a ragged hooded pilgrim seen from behind.\nMidground: a gorge with a sandstone arch spanning it, hairline cracks across its crown.\nBackground: the dark forest and river of the low road far below, small in the haze.\nLight: low early sun from the side, long cold shadows in the gorge.",
+          "image": "arches_overlooks_001.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z03 key: the loop and the look-back",
+          "status": "needed",
+          "brief": "Foreground: a pilgrim seen from behind at the overlook rail of stacked stones.\nMidground: the trail doubling back along a ridge over safe ground.\nBackground: the Ch2 cliff and the low road small in the distance.\nLight: morning.\nSound: wind and erosion tick. Read: the loop is the safe route; burrowing eroded things on the dark side.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z03 beat 2: Counter-Pilgrim warns of the drop",
+          "status": "needed",
+          "brief": "Foreground: the Counter-Pilgrim, older, pointing at the failing arch beyond.\nMidground: the loop trail.\nBackground: the arch with a visible spalled face.\nLight: morning, cold.\nRead: a human voice warns about Z06. Dog at heel.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "arches-z04",
+      "title": "Z04 The Still Valley",
+      "purpose": "First light pocket. Wonder, then the wrong detail. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "arches",
+      "shots": [
+        {
+          "label": "Z04 beat 1: Light valley",
+          "status": "approved",
+          "brief": "Foreground: wildflowers bending in the wind.\nMidground: a valley with a flowing stream.\nBackground: birds in flight over distant hills.\nLight: ordinary overcast daylight.",
+          "image": "arches_turn_001.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z04 beat 2: Person among the flowers",
+          "status": "approved",
+          "brief": "Foreground: white flowers.\nMidground: a person standing completely still, eyes open, one hand that shows no age or decay.\nBackground: a field of white flowers, nothing moving.\nLight: still, perfect light.",
+          "image": "arches_turn_001.jpg",
+          "profile": "scene"
+        },
+        {
+          "label": "Z04 key: still valley (wonder)",
+          "status": "needed",
+          "brief": "Foreground: white flowers that do not bend, a frozen hare mid-leap.\nMidground: a valley floor of motionless grass and a stream that does not flow.\nBackground: frozen swallows in the air above, the arches beyond.\nLight: soft gold, shadowless, perfect.\nSound: nothing; the birds are absent or frozen. Read: pretty, then wrong. This is the light-state key image of the game: draw it balanced-warm, it is the reference the dark/light states vary from.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z04 beat 3: the unaged hand",
+          "status": "needed",
+          "brief": "Foreground: a person standing among the flowers, eyes open, one hand clearly unaged.\nMidground: the player pilgrim stopped a few steps off.\nBackground: hanging dust motes.\nLight: soft gold.\n\"Stay. It is safe here.\" Keep deed (accept stillness). Echoes Ch1 unaged hand.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "arches-z05",
+      "title": "Z05 The Apprentice",
+      "purpose": "The smith apprentice, stilled. Person-boss: restore, kill, skip, mercy. Light creatures test patience. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "arches",
+      "shots": [
+        {
+          "label": "Z05 beat 1: Apprentice",
+          "status": "approved",
+          "brief": "Foreground: white flowers that do not bend.\nMidground: a worn smith's hammer lying in the stillness, further from the viewer, and a young person in a leather apron and plain clothes (no armour) standing near the edge of the valley, eyes open, unmoving, turned toward the pilgrims. The apprentice shows suggestive corruption, not total: a few dark veins creeping up one forearm and neck, one eye clouded, a small crystalline growth at the shoulder. They are still a person who could be saved, which is the restore, kill or skip choice.\nBackground: a still valley with a stream that does not flow, hanging dust and birds frozen in mid-air.\nLight: still, perfect light with no shadow movement.",
+          "image": "arches_apprentice_003.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z05 Apprentice 003",
+          "status": "rejected",
+          "brief": "",
+          "image": "arches_apprentice_002.png"
+        },
+        {
+          "label": "Z05 Apprentice 002",
+          "status": "rejected",
+          "brief": "",
+          "image": "arches_apprentice_001.png"
+        },
+        {
+          "label": "Z05 key: the apprentice (redraw)",
+          "status": "needed",
+          "brief": "Foreground: a young man in a leather apron, a hammer in his belt, stilled mid-step.\nMidground: hanging dust and frozen birds around him.\nBackground: the arch edge and the valley beyond.\nLight: soft light, hanging dust.\nExisting: arches_apprentice (approved). Redraw to match story.md: apron, hammer, he left to find home. Brief the line the smith echoes in Ch6.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z05 beat 2: mercy ending",
+          "status": "needed",
+          "brief": "Foreground: the apprentice kneeling or stilled in pain, the pilgrim beside him seen from behind, weapon sheathed.\nMidground: the hammer set down carefully on stones.\nBackground: the still valley.\nLight: soft dusk light, lessening.\nMercy = return, no power taken. Separate from the kill image: same framing.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "fall",
+      "title": "Z06 The Failing Arch",
+      "purpose": "Staged three-drop fall, co-op safe, one way. Existing approved shots are the storyboard frames.",
+      "round": "Round 3",
+      "chapter": "arches",
+      "shots": [
+        {
+          "label": "Z06 key: Collapsing arch",
+          "status": "approved",
+          "brief": "Foreground: cracked sandstone slabs tilting under tiny pilgrims, dust pouring off the edge.\nMidground: the arch crown splitting and dropping away.\nBackground: the pale valley sky, tilted.\nLight: bright first light turning to falling dust.",
+          "image": "arches_fall_001.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z06 beat 1: Rubble slope and chute",
+          "status": "approved",
+          "brief": "Foreground: sliding rubble and broken stone, a pilgrim's hand clawing at the rock.\nMidground: a steep stone chute narrowing into darkness.\nBackground: a small shrinking patch of sky above.\nLight: the sky's light fading to blue-black.",
+          "image": "arches_fall_002.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z06 beat 2: Into the water",
+          "status": "approved",
+          "brief": "Foreground: black water breaking in a wide splash, spray hanging in the air.\nMidground: two ragged pilgrims dropping in from a rock mouth high above.\nBackground: a cavern wall with a thin shaft of pale light.\nLight: dim, one cold shaft from above.",
+          "image": "arches_fall_003.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "aquifer-card",
+      "title": "Chapter card",
+      "purpose": "The first look at the whole area: the whole cave system: flooded galleries, the drowned cathedral and shafts of light from above. Balanced state, one wide establishing shot like the Ch1 and Ch3 cards.",
+      "round": "Round 3",
+      "chapter": "aquifer",
+      "shots": [
+        {
+          "label": "Area",
+          "status": "approved",
+          "brief": "Foreground: a pilgrim seen from behind at the edge of dark water.\nMidground: a vast flooded cave, three braided galleries at different heights, stone pillars.\nBackground: shafts of pale light from far above, one pocket of still gold water.\nLight: timeless cave dark, cool shaft light, a faint dark seep on one wall.",
+          "image": "aquifer_aquifer_card_001.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "aquifer-z01",
+      "title": "Z01 The Landing Pool",
+      "purpose": "Land in water after the Ch3 fall. Injured pilgrims' gear floating. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "aquifer",
+      "shots": [
+        {
+          "label": "Z01 beat 1: Water's edge",
+          "status": "approved",
+          "brief": "Foreground: a stone ledge at the water's edge.\nMidground: still black water and stone ledges forming several parallel routes across a vast flooded cave.\nBackground: the far dark wall of the cave.\nLight: shafts of pale light falling through holes in the roof.",
+          "image": "aquifer_aquifer_001.jpg",
+          "profile": "scene"
+        },
+        {
+          "label": "Z01 key: the landing pool",
+          "status": "needed",
+          "brief": "Foreground: floating packs and a broken staff in dark water.\nMidground: the pool and a stone shore.\nBackground: shafts of light from far above, the arch hole.\nLight: pale shaft light on black water.\nExisting: Water's edge (approved). Redraw as landing: wider pool, gear floating, shaft light. Sound: drips, distant drain.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "aquifer-z02b",
+      "title": "Z02 Middle Gallery (wet)",
+      "purpose": "Wet route, set piece. Ch1 black seeps from the ceiling if restored. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "aquifer",
+      "shots": [
+        {
+          "label": "Z02 key: the wet gallery",
+          "status": "needed",
+          "brief": "Foreground: shin-deep water and a dark seep running down a wall.\nMidground: arches of rock.\nBackground: distant light.\nLight: dull blue-green.\nRead: where the Ch1 black surfaces. Dark seep state is the baseline for restored-Ch1 only; draw without it for balanced.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z02 beat 1: cave eel lunge",
+          "status": "needed",
+          "brief": "Foreground: a pilgrim seen from behind wading, weapon half raised.\nMidground: a cave eel lunging from the water edge.\nBackground: dark.\nLight: pale water glints.\nRead: water-edge lunge, telegraph by ripple and sound.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "aquifer-z02a",
+      "title": "Z02A High Gallery",
+      "purpose": "Dry upper route, pillars and ledges. Caves have crow absence. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "aquifer",
+      "shots": [
+        {
+          "label": "Z02A key: the high gallery",
+          "status": "needed",
+          "brief": "Foreground: a ledge edge over a drop, pale roots from a swallow hole.\nMidground: a long dry gallery with pillars.\nBackground: darkness, the middle gallery glowing below.\nLight: faint cool light from cracks.\nSound: eel splash below. Read: the safe quiet route; no splits for the party.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z02A beat 1: ledge over the galleries",
+          "status": "needed",
+          "brief": "Foreground: a pilgrim edging along a ledge.\nMidground: pillars and a drop to the middle gallery below.\nBackground: a swallow hole letting pale roots hang.\nLight: faint cool light.\nRead: the dry safe route; the player can see the other galleries rejoin below.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "aquifer-z02c",
+      "title": "Z02C Low Sump",
+      "purpose": "Low flooded route, swim and wade with breath. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "aquifer",
+      "shots": [
+        {
+          "label": "Z02C key: the low sump",
+          "status": "needed",
+          "brief": "Foreground: a pilgrim's hand on a rope at water level.\nMidground: a tunnel mostly flooded, a gap of air above water.\nBackground: darkness.\nLight: faint shimmer.\nOwned verb: swim. Read: breath hold and current. No split party.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z02C beat 1: swimming the sump",
+          "status": "needed",
+          "brief": "Foreground: a pilgrim's head and shoulders breaking the surface.\nMidground: a tunnel with a thin gap of air above the water, a current pulling.\nBackground: a faint shimmer ahead.\nLight: faint shimmer.\nOwned verb: swim. Read: breath hold and current, no party split.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "aquifer-z03",
+      "title": "Z03 The Ferryman's Crossing",
+      "purpose": "Pocket of still, clear, unmoving water. The stilled ferryman. A child's toy on the far bank. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "aquifer",
+      "shots": [
+        {
+          "label": "Z03 key: the ferryman's crossing",
+          "status": "needed",
+          "brief": "Foreground: the stilled ferryman mid-stroke with a pole, a boat in perfect water.\nMidground: a pocket of motionless water ringed by dark flowing water.\nBackground: a child's toy on the far bank.\nLight: soft gold in a dark cave.\nSound: silence in the pocket. Read: the light water is the wrong detail. Toy on the far bank is a visible long-term goal.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z03 beat 1: the toy",
+          "status": "needed",
+          "brief": "Foreground: a small wooden toy on a stone, no one near.\nMidground: dark stream beyond.\nBackground: the stilled ferryman a long way off.\nLight: soft gold.\nReturn it to a shrine = return deed.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "aquifer-z04",
+      "title": "Z04 The Drowned Cathedral",
+      "purpose": "Large flooded hall, shafts of light from the Arches above. Lookout. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "aquifer",
+      "shots": [
+        {
+          "label": "Z04 key: shafts of light",
+          "status": "needed",
+          "brief": "Foreground: drowned stone columns.\nMidground: a vast flooded hall.\nBackground: shafts of light from far above the hall.\nLight: gold beams on dark water.\nLookout: view up the shafts. Read: epic scale, nothing alive. Sound: slow drips and one deep resonance.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z04 beat 1: looking up the shafts",
+          "status": "needed",
+          "brief": "Foreground: a pilgrim seen from behind on a stone landing.\nMidground: the flooded hall, columns half submerged.\nBackground: shaft light falling on a drowned statue-like shape.\nLight: gold beams on dark water.\nLookout view up the shafts. Read: nothing alive, scale only.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "aquifer-z05",
+      "title": "Z05 The Sump Gate",
+      "purpose": "Shortcut back to S1. Rising signs of the aquifer drift. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "aquifer",
+      "shots": [
+        {
+          "label": "Z05 key: the sump gate",
+          "status": "needed",
+          "brief": "Foreground: a heavy stone gate half under water.\nMidground: a tunnel narrowing.\nBackground: darkness.\nLight: dim green.\nRead: shortcut back to the landing; water is slightly higher than expected (Ch5 foreshadow).",
+          "profile": "scene"
+        },
+        {
+          "label": "Z05 beat 1: the gate and the rising water",
+          "status": "needed",
+          "brief": "Foreground: the sump gate's iron wheel half under water.\nMidground: the gate and a short tunnel behind it.\nBackground: the landing pool visible as a pale disc far back.\nLight: dim green.\nShortcut opening back to S1. Read: the water is a hand higher than before.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "aquifer-z06",
+      "title": "Z06 The Upwelling",
+      "purpose": "Exit into Ch5; the aquifer surges. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "aquifer",
+      "shots": [
+        {
+          "label": "Z06 key: the upwelling",
+          "status": "needed",
+          "brief": "Foreground: a fresh upward jet of water.\nMidground: a rising vertical passage.\nBackground: a pinprick of light above.\nLight: cold blue-white.\nRead: the flood is coming, bats and rats climbing out first.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z06 beat 1: animals leave first",
+          "status": "needed",
+          "brief": "Foreground: bats and rats climbing out of a vertical passage.\nMidground: a jet of water starting to rise.\nBackground: a pinprick of light above.\nLight: cold blue-white.\nFair-play read: the animals leave first (Ch5 flood).",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "escape-card",
+      "title": "Chapter card",
+      "purpose": "The first look at the whole area: a vertical view of the collapsing cave climb: fault stairs, cisterns and a crack of daylight. Balanced state, one wide establishing shot like the Ch1 and Ch3 cards.",
+      "round": "Round 3",
+      "chapter": "escape",
+      "shots": [
+        {
+          "label": "Area",
+          "status": "approved",
+          "brief": "Foreground: a pilgrim seen from behind on a stair landing, water below.\nMidground: twin stairs either side of a rift, a bridge between them, old cisterns stacked upward.\nBackground: a crack in the rock showing a thin strip of golden sky and a faint line of people on a road.\nLight: dim crack light, cold blue water below.",
+          "image": "escape_escape_card_001.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "escape-z01",
+      "title": "Z01 The Collapse Hall",
+      "purpose": "Rising-water chase starts. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "escape",
+      "shots": [
+        {
+          "label": "Z01 beat 1: Collapsing ledge",
+          "status": "approved",
+          "brief": "Foreground: handholds on a stone ledge that is collapsing, flood water rising.\nMidground: a cave tunnel climbing upward.\nBackground: a crack high above showing a few distant figures.\nLight: a faint warm glow through the crack.",
+          "image": "escape_escape_001.jpg",
+          "profile": "scene"
+        },
+        {
+          "label": "Z01 key: the collapse hall",
+          "status": "needed",
+          "brief": "Foreground: a collapsed wall with water seeping.\nMidground: a hall filling slowly.\nBackground: a dark stair upward.\nLight: grey, dim.\nSound: rumble. Read: the water is the clock. Bats and rats flee upward first.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "escape-z02",
+      "title": "Z02 The Fault Stairs",
+      "purpose": "Two parallel stairs on either side of a rift, rejoining at a bridge. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "escape",
+      "shots": [
+        {
+          "label": "Z02 key: twin stairs and the rift",
+          "status": "needed",
+          "brief": "Foreground: a stair edge.\nMidground: a rift with a bridge between two stairs.\nBackground: a drop into black water.\nLight: cold crack light.\nRead: both stairs viable, each has a different set piece. Co-op: both players on same stair or split safely.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z02 beat 1: water catches a player",
+          "status": "needed",
+          "brief": "Foreground: a pilgrim seen from behind on a landing.\nMidground: the water surging and sweeping a player.\nBackground: the stair above.\nLight: blue.\nDowned, swept to last landing; not a death. Revives work.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "escape-z03",
+      "title": "Z03 The Crack",
+      "purpose": "Lookout. A split in the rock shows the surface road and queue overhead. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "escape",
+      "shots": [
+        {
+          "label": "Z03 key: the crack and the queue",
+          "status": "needed",
+          "brief": "Foreground: a vertical split in the rock edge.\nMidground: a thin line of living pilgrims and stilled figures on the surface road overhead, tiny.\nBackground: daylight (first real sky).\nLight: gold from above.\nSound: faint voices, no crows. Read: the queue is sparse; the player is below it and out of sight.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z03 beat 1: the queue seen from below",
+          "status": "needed",
+          "brief": "Foreground: a pilgrim seen from behind pressed to the rock.\nMidground: the crack, with a surface road beyond its edge.\nBackground: a few tiny pilgrims and stilled figures against the sky.\nLight: gold daylight from above.\nLookout. Sound: faint voices, no crows. Read: the queue is sparse and the player is hidden below it.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "escape-z04",
+      "title": "Z04 The Cistern Climb",
+      "purpose": "Vertical climb up old cisterns; shortcuts to S2. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "escape",
+      "shots": [
+        {
+          "label": "Z04 key: cistern shaft",
+          "status": "needed",
+          "brief": "Foreground: rung-and-ledge cistern wall.\nMidground: a tall cylindrical shaft with stacked cisterns.\nBackground: a circle of light at the top.\nLight: grey, slimy.\nRead: vertical set piece; shortcut gates back to S2.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z04 beat 1: climbing the cistern",
+          "status": "needed",
+          "brief": "Foreground: a pilgrim on a stone ledge reaching for the next hold.\nMidground: a cylindrical cistern shaft with old walkways.\nBackground: a disc of light at the top.\nLight: grey, slimy.\nVertical set piece; shortcuts back down to S2.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "escape-z05",
+      "title": "Z05 The Surge",
+      "purpose": "Boss: the Drowned Surge, a chase boss. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "escape",
+      "shots": [
+        {
+          "label": "Z05 key: the Surge arena",
+          "status": "needed",
+          "brief": "Foreground: a stairwell flooding.\nMidground: the Surge as a rising wall of dark water with shapes inside.\nBackground: the exit upward.\nLight: dark blue, rim of foam.\nRead: three phases follow the water. Restore calms and lowers it, kill drains it and takes a power, skip outruns it.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z05 beat 1: the Surge strikes (phase 2)",
+          "status": "needed",
+          "brief": "Foreground: a pilgrim seen from behind on a flooding stair.\nMidground: the Drowned Surge rising as a dark wall of water with shapes.\nBackground: the exit stair above.\nLight: dark blue, foam edges.\nPhase 2 of 3: the Surge strikes. Restore calms it, kill drains it, skip outruns it.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "escape-z06",
+      "title": "Z06 The Daylight Mouth",
+      "purpose": "First golden daylight. Exit at the queue foot (shared S1 with Ch6). Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "escape",
+      "shots": [
+        {
+          "label": "Z06 key: the daylight mouth",
+          "status": "needed",
+          "brief": "Foreground: wet stone steps.\nMidground: a wide cave mouth full of golden light.\nBackground: the queue foot, terraces and the glow far north.\nLight: golden afternoon, warm.\nSound: wind, first birds. Read: relief and arrival. Weeds and grasses (flora) first in the game.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z06 beat 1: stepping into daylight",
+          "status": "needed",
+          "brief": "Foreground: the pilgrim stepping out into the light.\nMidground: the cave mouth with weeds at its edge.\nBackground: the terraces and the far glow in the north.\nLight: golden afternoon.\nSound: wind and the first birds. Shrine shared with Ch6 S1.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "tithe-card",
+      "title": "Chapter card",
+      "purpose": "The first look at the whole area: the stilled queue climbing seven terraces to the wall and glow. Balanced state, one wide establishing shot like the Ch1 and Ch3 cards.",
+      "round": "Round 3",
+      "chapter": "tithe",
+      "shots": [
+        {
+          "label": "Area",
+          "status": "approved",
+          "brief": "Foreground: a pilgrim seen from behind at the queue foot.\nMidground: a thin line of pilgrims and stilled figures winding up dry-stone terraces, a settlement and a forge on one terrace.\nBackground: the far Bastion wall and a faint warm glow in the north.\nLight: still golden late afternoon, long shadows.",
+          "image": "tithe_tithe_card_001.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "tithe-z01",
+      "title": "Z01 The Queue Foot",
+      "purpose": "Exit from Ch5. The queue winds uphill. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "tithe",
+      "shots": [
+        {
+          "label": "Z01 key: the queue foot",
+          "status": "needed",
+          "brief": "Foreground: a worn stone stair at the queue start.\nMidground: a thin line of living pilgrims, most of its length stilled.\nBackground: terraces rising to a wall and a glow.\nLight: still golden afternoon.\nSound: low murmur, mules. Read: sparse, not a crowd.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z01 beat 1: nobody moves",
+          "status": "needed",
+          "brief": "Foreground: a stone stair at the queue start with a waymark shrine.\nMidground: a mule and a stilled traveller waiting.\nBackground: the line winding up the terraces.\nLight: still golden afternoon.\nShared S1 with Ch5. Read: nobody moves.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "tithe-z02",
+      "title": "Z02 The Stilled Line",
+      "purpose": "Walk along the queue; the Ch2 still pilgrim is here. Counter-Pilgrim near the front. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "tithe",
+      "shots": [
+        {
+          "label": "Z02 key: along the line",
+          "status": "needed",
+          "brief": "Foreground: a stilled pilgrim at the roadside with a cup and a held hand.\nMidground: the road climbing between stilled figures and a few living.\nBackground: terraces and the wall.\nLight: golden.\nRead: lore from the living; the Ch2 pilgrim is recognizable.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z02 beat 1: Counter-Pilgrim in the queue",
+          "status": "needed",
+          "brief": "Foreground: the Counter-Pilgrim, older and quiet, near the front.\nMidground: the line of stilled and living.\nBackground: the gate far ahead.\nLight: golden.\nIf spoken to they tell the truth about the road.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "tithe-z03",
+      "title": "Z03 The Tithe Stalls",
+      "purpose": "The tithe clerk. Pay, fight, speak or sneak. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "tithe",
+      "shots": [
+        {
+          "label": "Z03 beat 1: Tithe table",
+          "status": "approved",
+          "brief": "Foreground: a plain stone table where a ragged pilgrim gives up a small keepsake to a hooded gatekeeper.\nMidground: a thin, slow line of scattered pilgrims winding a bare terraced dirt road, and further up the line, a few stilled figures standing motionless among them, dwarfed by the land.\nBackground: a great gate at the end.\nLight: a warm, still glow from the gate.",
+          "image": "tithe_tithe_003.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z03 Tithe table 002",
+          "status": "rejected",
+          "brief": "",
+          "image": "tithe_tithe_001.png"
+        },
+        {
+          "label": "Z03 key: the clerk's table",
+          "status": "needed",
+          "brief": "Foreground: a stone table with tokens and keepsakes.\nMidground: the clerk behind it, hooded, patient.\nBackground: the line behind.\nLight: golden.\nExisting: Tithe table (approved). Add the clerk sheet and the four routes below.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z03 beat 2: four routes",
+          "status": "needed",
+          "brief": "Foreground: a diagram-like triptych of four inset scenes: pay a keepsake, fight the guards, speak the truth, sneak past.\nMidground: .\nBackground: .\nLight: golden.\nPay=keep, fight=change, speak=return, sneak=skip. Each also changes what the city keeps (D-062).",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "tithe-z04",
+      "title": "Z04 The Gate of Terraces",
+      "purpose": "The four tithe routes rejoin in one hub entrance. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "tithe",
+      "shots": [
+        {
+          "label": "Z04 key: terraces gate",
+          "status": "needed",
+          "brief": "Foreground: stone steps and a banner (no cross).\nMidground: an arched gate between terrace walls.\nBackground: the lower terrace beyond.\nLight: golden.\nRead: the rejoin point; S4 shrine nearby. Doves in a held loop.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z04 beat 1: the four routes rejoin",
+          "status": "needed",
+          "brief": "Foreground: a banner without a cross hanging still.\nMidground: the four tithe routes meeting at an arched gate.\nBackground: the lower terrace beyond.\nLight: golden.\nDoves in a held loop. Rejoin shrine S4.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "tithe-z05",
+      "title": "Z05 The Lower Terrace",
+      "purpose": "The outer settlement hub. Vendors and gear. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "tithe",
+      "shots": [
+        {
+          "label": "Z05 beat 1: Terraces and forge",
+          "status": "approved",
+          "brief": "Foreground: an anvil and a blacksmith's hands.\nMidground: a small settlement on a terrace, a few tents and stone huts, a few tired people, a forge at its centre, mostly empty ground.\nBackground: a high wall.\nLight: warm firelight and window glow.",
+          "image": "tithe_tithe_002.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z05 key: lower terrace hub",
+          "status": "needed",
+          "brief": "Foreground: a stall of tools and gear.\nMidground: a small settlement of tents and huts.\nBackground: a high wall.\nLight: golden, firelight.\nExisting: Terraces and forge (approved). Add vendors and the apprentice-related smith reaction lines.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "tithe-z06",
+      "title": "Z06 The Forge",
+      "purpose": "The smith. Duel. Explains the child. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "tithe",
+      "shots": [
+        {
+          "label": "Z06 key: the forge",
+          "status": "needed",
+          "brief": "Foreground: an anvil and the apprentice's hammer on a hook.\nMidground: the smith at the forge fire.\nBackground: a high wall.\nLight: warm firelight.\nRead: the smith reads at most three deeds (apprentice, harvest, toy).",
+          "profile": "scene"
+        },
+        {
+          "label": "Z06 beat 1: the duel",
+          "status": "needed",
+          "brief": "Foreground: a pilgrim seen from behind, weapon up.\nMidground: the smith with a great hammer.\nBackground: the forge fire.\nLight: firelight.\nOffered as a test, or forced if the apprentice was killed. Four states of the smith.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "tithe-z07",
+      "title": "Z07 The High Terrace",
+      "purpose": "Look-down over the route and back at the arches. First sight of the wall and glow. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "tithe",
+      "shots": [
+        {
+          "label": "Z07 beat 1: City from afar",
+          "status": "approved",
+          "brief": "Foreground: one or two tiny ragged pilgrims, seen from behind.\nMidground: a wasteland.\nBackground: a walled city of concentric rings on high ground, lit warm amber and perfectly still; the rings get brighter and stiller toward the centre; no movement, smoke or birds.\nLight: warm amber glow from the city. First seen from the Ch6 terraces; not visible in Ch1 to 5 (D-062).",
+          "image": "bastion_bastion_001.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z07 key: the vista",
+          "status": "needed",
+          "brief": "Foreground: a stone rail with a pilgrim seen from behind.\nMidground: the route and the arches far below.\nBackground: the Bastion wall and its glow in the far north (distance, not proximity; the ring city is not shown here).\nLight: still golden.\nSound: very faint wind. Read: this is the first view of the goal; the full ring city is held for Ch7.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "bastion-card",
+      "title": "Chapter card",
+      "purpose": "The first look at the whole area: the gate district: a small dense walled court under the glow, kept gardens, a distant arch. Balanced state, one wide establishing shot like the Ch1 and Ch3 cards.",
+      "round": "Round 3",
+      "chapter": "bastion",
+      "shots": [
+        {
+          "label": "Area",
+          "status": "approved",
+          "brief": "Foreground: a pilgrim seen from behind at the edge of the gate court.\nMidground: a paved court with a few standing figures, kept garden beds and topiary, a broad stair.\nBackground: the gate arch and rings of the city rising beyond it.\nLight: still golden late afternoon, absolute calm.",
+          "image": "bastion_bastion_card_001.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "bastion-z01",
+      "title": "Z01 The Gate Court",
+      "purpose": "Arrival past the Ch6 wall. A small crowd, never more. Banners without crosses. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "bastion",
+      "shots": [
+        {
+          "label": "Z01 beat 1: Gate arch",
+          "status": "approved",
+          "brief": "Foreground: a few ragged pilgrims waiting at a gate arch, small against it, seen from behind. Plain dark banners hang either side with no symbol or emblem on them.\nMidground: the gate district of a still, warm-lit walled city, only a few people.\nBackground: through the gate, a far larger kept land of rings of streets with a road running on across it toward a distant centre.\nLight: warm amber glow.",
+          "image": "bastion_gate_002.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Z01 Gate arch 002",
+          "status": "rejected",
+          "brief": "",
+          "image": "bastion_gate_001.png"
+        },
+        {
+          "label": "Z01 key: the gate court",
+          "status": "needed",
+          "brief": "Foreground: a stilled standing citizen.\nMidground: a court of paving, a few standing figures.\nBackground: the gate arch with banners (no cross).\nLight: golden, silent.\nSound: absolute silence. Read: everyone is still.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "bastion-z02",
+      "title": "Z02 The Keepsake Hall",
+      "purpose": "The kept memory from the Ch6 tithe is shown again (if paid). Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "bastion",
+      "shots": [
+        {
+          "label": "Z02 key: shelves of keepsakes",
+          "status": "needed",
+          "brief": "Foreground: a shelf with the player's keepsake.\nMidground: a hall of shelves of keepsakes.\nBackground: a window of golden light.\nLight: golden.\nRead: your own kept memory is played back.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z02 beat 1: your kept keepsake",
+          "status": "needed",
+          "brief": "Foreground: a shelf holding the player's own kept keepsake.\nMidground: rows of shelves of keepsakes.\nBackground: a tall window of golden light.\nLight: golden.\nThe kept tithe memory is shown again if paid. Silence.",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "bastion-z03",
+      "title": "Z03 The Keeper's Stair",
+      "purpose": "Approach and boss arena. Fight, then talk-down. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "bastion",
+      "shots": [
+        {
+          "label": "Z03 key: the Keeper's stair",
+          "status": "needed",
+          "brief": "Foreground: a broad stair with kept garden beds on both sides.\nMidground: the Keeper at the top, warm, reasonable, still.\nBackground: the arch above.\nLight: golden.\nRead: no leaf litter anywhere. Warden hound pair at the stair foot.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z03 beat 1: talk-down",
+          "status": "needed",
+          "brief": "Foreground: the player seen from behind, weapon down.\nMidground: the Keeper, grieving and unarmed.\nBackground: the stair.\nLight: golden.\nThe ruler grieves; the truth ends it (return).",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "bastion-z04",
+      "title": "Z04 The Arch",
+      "purpose": "The \"oh\": rings of kept streets and standing citizens, a road running on to the centre. Balanced key first; dark and light redraws follow once the key is approved (P3).",
+      "round": "Round 3",
+      "chapter": "bastion",
+      "shots": [
+        {
+          "label": "Z04 key: through the arch (the oh)",
+          "status": "needed",
+          "brief": "Foreground: the arch edge and the player seen from behind.\nMidground: a vast ring city of kept streets, standing citizens who mirror the player's lean.\nBackground: the road running to a distant centre.\nLight: golden, endless.\nExisting: City from afar and Gate arch. This is the complicity shot. One living dog at the gate.",
+          "profile": "scene"
+        },
+        {
+          "label": "Z04 beat 1: the living dog",
+          "status": "needed",
+          "brief": "Foreground: a single living dog sitting in the gateway, the only moving thing.\nMidground: the road running through kept streets.\nBackground: the standing citizens in rings.\nLight: golden.\nSound: the dog's breathing, the only sound. The \"oh\" animal.",
+          "profile": "scene"
         }
       ]
     },
@@ -1082,6 +1732,183 @@
       ]
     },
     {
+      "id": "cast-late",
+      "title": "Cast and creatures",
+      "purpose": "Character and creature sheets for the 3D model generator: front and side view against flat grey, 4:3. Balanced state, body and clothing only; gear, weapons and tools for these figures are listed under Objects and props (npc-gear). Dark and light variants follow from the approved image.",
+      "round": "Round 3",
+      "chapter": "characters",
+      "shots": [
+        {
+          "label": "Guide of the Low Road (woman, mid-to-late 30s)",
+          "status": "needed",
+          "brief": "Front and side view, T-pose. Woman in her mid-to-late 30s, plain weathered travelling clothes under a simple cloak with the hood back, short tied-back hair, lean and capable, a pale scar on one forearm, bare hands. Balanced state; the corruption stages are a parametric overlay on one rig (D-057), so only this base is needed.",
+          "profile": "sheet"
+        },
+        {
+          "label": "River lamprey (Ch1)",
+          "status": "needed",
+          "brief": "Front and side view. A river lamprey about a metre long: smooth slick eel-like body, round sucker mouth ringed with small teeth, small gill slits, dull olive-grey skin, body in a gentle S-curve. Balanced and harmless; dark and light variants follow.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Counter-Pilgrim, Ch2 (first appearance)",
+          "status": "needed",
+          "brief": "Front and side view, T-pose. Man or woman in their forties, practical travel-worn clothing under a plain hooded cloak, hood back, bare head, short cropped hair, lean and tough, small pilgrim's token on a cord at the neck. Looks like someone who turned back and survived.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Counter-Pilgrim, Ch3 (older)",
+          "status": "needed",
+          "brief": "Front and side view, T-pose. The same person in their fifties: greying hair and stubble or lines, thinner, cloak patched and sun-faded, hood back, token on a cord. Same clothing layers as Ch2.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Counter-Pilgrim, Ch6 (oldest)",
+          "status": "needed",
+          "brief": "Front and side view, T-pose. The same person in their sixties: white-grey hair, gaunt, slightly stooped, cloak heavily mended, hood back, token on a cord, quiet and tired. Same clothing layers.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Elder of the ledge settlement",
+          "status": "needed",
+          "brief": "Front and side view, T-pose. Elderly man or woman, thin, layered home-spun cloth dyed dark with black vine sap, belted sash, rope sandals, white beard or cropped white hair, hands open.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Smith of the terraces",
+          "status": "needed",
+          "brief": "Front and side view, T-pose. Broad, heavy man or woman in their forties, burnt forearms, scarred leather apron over a rough linen shirt, soot-streaked, bare head, close-cropped hair, bare hands.",
+          "profile": "sheet"
+        },
+        {
+          "label": "The smith's apprentice (stilled)",
+          "status": "needed",
+          "brief": "Front and side view, T-pose. Young man in his early twenties, plain leather apron over a rough shirt, leather wrist guards, simple trousers and boots, short hair, eyes open, perfectly calm, unaged and untouched as if stilled.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Ferryman (stilled)",
+          "status": "needed",
+          "brief": "Front and side view, T-pose. Lean man in his fifties, wet wool coat, rolled trousers, bare feet, flat cap, gaunt tanned face, skin glossy as if it never dried. Eyes open and calm.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Tithe clerk",
+          "status": "needed",
+          "brief": "Front and side view, T-pose. Slim person in a long plain grey-brown robe with a high collar, ink-stained fingers, hood back, tied-back hair, mild patient face. No religious symbols.",
+          "profile": "sheet"
+        },
+        {
+          "label": "The Keeper of the Gate",
+          "status": "needed",
+          "brief": "Front and side view, T-pose. Tall person in their fifties, a former pilgrim: a weathered travelling coat refined into a dark long coat with a plain high collar and a belted waist, plain boots, a pilgrim's token still on a cord at the neck, short tidy hair, a kind reasonable face. No crown, no crosses.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Stilled figure (queue and Bastion citizens)",
+          "status": "needed",
+          "brief": "Front and side view, T-pose. Generic adult pilgrim in plain weathered travel clothes, eyes open, face calm and unlined, skin slightly too even and pale as if stilled. Neutral unisex base with a simple cloak and boots so clothing and colour can be varied later.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Cur, the Counter-Pilgrim's dog",
+          "status": "needed",
+          "brief": "Four-legged stance, front and side view. Lean mongrel cur, medium size, short rough brindle and tan coat, floppy ears, tail low, calm, no collar.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Cliff goat (ibex)",
+          "status": "needed",
+          "brief": "Four-legged stance, front and side view. Wild cliff ibex with long ridged curved horns, shaggy dun coat, hooves made for rock. Ordinary and balanced.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Ledge wolf",
+          "status": "needed",
+          "brief": "Four-legged stance, front and side view. Lone lean grey wolf, powerful shoulders and thick forelegs for dropping and climbing, scarred muzzle, mouth closed.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Brood-chick",
+          "status": "needed",
+          "brief": "Four-legged stance, front and side view. Hunch-backed bird chick the size of a large dog, downy grey-brown feathers with a few pin feathers, oversized beak and claws, standing on two legs, wings folded.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Herd-Mother, phase 1 (guarding)",
+          "status": "needed",
+          "brief": "Four-legged stance, front and side view. Huge warped cliff goat and bird matriarch: the body of an ibex, curved bone-pale horns, a feathered ruff and wing-like forelimbs, dull watchful eyes. Calm, taller than a pilgrim. Rock-toned coat and feathers.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Herd-Mother, phase 3 (enraged)",
+          "status": "needed",
+          "brief": "Four-legged stance, front and side view. The same creature and proportions as phase 1: horns doubled and branching, feathers raised in a ruff, mouth open with a hooked beak, wings spread slightly, ribs showing, dark wet patches.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Frozen hare",
+          "status": "needed",
+          "brief": "Four-legged stance, front and side view. A hare at rest, long ears raised, pale fur with a frost-like crystalline sheen at the tips.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Hawk",
+          "status": "needed",
+          "brief": "Front and side view, wings spread. Wild hawk, talons down, tail fanned, brown barred plumage, calm.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Cave eel",
+          "status": "needed",
+          "brief": "Front and side view. Blind pale eel about two metres long, smooth slick skin, sealed eye spots, small fins, slightly open toothed mouth, body in a gentle S-curve.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Blind bat",
+          "status": "needed",
+          "brief": "Front and side view, wings spread flat. Large cave bat, pale membrane, no eyes, folded ear flaps, clear wing bones.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Drift hound",
+          "status": "needed",
+          "brief": "Four-legged stance, front and side view. Gaunt lean hound with a damp matted coat, pale and tired, ribs showing, long legs, narrow head, mouth closed, calm eyes. A weary animal, not a monster.",
+          "profile": "sheet"
+        },
+        {
+          "label": "The Drowned Surge",
+          "status": "needed",
+          "brief": "Front and side view, T-pose. Towering creature built from the aquifer's drift: a hulking stooped biped with a solid core of dark wet stone and silt, long heavy arms, a head-like crest, and sheets of dark water draped over the shoulders like a cloak. Modelled as a solid body; the water flow is a shader overlay later.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Tithe mastiff",
+          "status": "needed",
+          "brief": "Four-legged stance, front and side view. Heavy-set guard mastiff, short fawn coat, broad head, thick neck, plain leather collar and short chain, calm.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Warden hound",
+          "status": "needed",
+          "brief": "Four-legged stance, front and side view. Tall gaunt hound, rigid symmetrical posture, glossy short coat, plain polished collar, eyes open and empty. One of a matching pair, so keep it symmetrical.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Dark stag",
+          "status": "needed",
+          "brief": "Four-legged stance, front and side view. Wild stag with a wide antler rack, shaggy autumn coat, head up, antlers clear. Ordinary and balanced.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Crow",
+          "status": "needed",
+          "brief": "Front and side view. Carrion crow, wings folded, glossy black plumage, sharp eye, strong beak. The signature animal.",
+          "profile": "sheet"
+        }
+      ]
+    },
+    {
       "id": "ui-hud",
       "title": "UI and HUD",
       "purpose": "Menus, HUD and icons. Not started except the main menu background.",
@@ -1096,82 +1923,67 @@
     },
     {
       "id": "world-map",
-      "title": "World map",
-      "purpose": "The accepted layout for game 1 (D-049). Regenerate with node genmap.mjs and genchap.mjs in design/maps; the chapter maps share one key, scale bar and title block.",
+      "title": "Maps",
+      "purpose": "Overview map and one plan view per chapter (Ch 1 to Ch 7), drawn by unity-tools from design/world.json and the chapter scene.json files (world map; scene map --plan). The chapter maps share one key, scale bar and title block.",
       "round": "Reference",
       "chapter": "world",
       "shots": [
         {
-          "label": "World map v2",
-          "status": "draft",
-          "brief": "Plan view at 1 px = 2 m. The Bastion is far north and off the map; Ch6 climbs north in seven switchback terraces and Ch7 sits above it; the old road is barred at the arches and reaches the queue foot; the Ch3 fall is about 60 m and the elevation strip shows rim +180 m, caves to 0, Ch5 +320 m and Ch6 about +400 m (D-065). Revised after geographer and level designer review: shortcuts at most 70% of the walk, Ch4 under the plateau, old road branching near the Ch2 foot, ridge hiding the Bastion, boss markers and shrines per plan. Not yet viewed rendered.",
-          "image": "world_map_v2.svg",
-          "note": "Source: design/maps/world_map_v2.svg, built by genmap2.mjs from world2.mjs."
+          "label": "Overview map v2",
+          "status": "approved",
+          "brief": "Plan view at 1 px = 2 m. The Bastion is far north and off the map; Ch6 climbs north in seven switchback terraces and Ch7 sits above it; the old road branches near the Ch2 foot, detours round the south and east (about 1.9 km) and reaches the queue foot without passing the arches (D-065 item 10); the Ch3 fall is about 60 m and the elevation strip shows rim +180 m, caves to 0, Ch5 +320 m and Ch6 about +400 m (D-065). Revised after geographer and level designer review: shortcuts at most 70% of the walk, Ch4 under the plateau, old road branching near the Ch2 foot, ridge hiding the Bastion, boss markers and shrines per plan.",
+          "image": "world_map_v2.svg"
         },
         {
-          "label": "Chapter 2: The Climb",
-          "status": "draft",
-          "brief": "Six zones (settlement optional) from ch2-climb.scene.json at 1 px = 1 m, main trail about 1.0 km climbing about 170 m on ledges joined by long switchback links. Chimney shortcut S5 to S2, lookouts at the first switchback and the resting shrine, Herd-Mother arena, 11 fixed encounters, settlement deed, first Counter-Pilgrim and the child's name.",
-          "image": "world_map_v2_ch2.svg",
-          "note": "Source: design/maps/world_map_v2_ch2.svg, built by genchap2.mjs from the scene made by mkch2.mjs. Validated with unity-tools scene validate (no warnings). Not yet viewed rendered."
-        },
-        {
-          "label": "Chapter 3: The Arches",
-          "status": "draft",
-          "brief": "Six zones from ch3-arches.scene.json, main about 1.1 km at the +180 m rim: rim road, barred bridge over the gorge, safe-ground loop, still valley, apprentice, failing arch and the staged fall. Shortcut S5 to S3, stillness encounters, deeds for the apprentice and the valley.",
-          "image": "world_map_v2_ch3.svg",
-          "note": "Source: design/maps/world_map_v2_ch3.svg, built by genchap2.mjs from the scene made by mkch3.mjs. Validated with unity-tools scene validate (no warnings). Not yet viewed rendered."
-        },
-        {
-          "label": "Chapter 4: The Aquifer",
-          "status": "draft",
-          "brief": "Eight zones from ch4-aquifer.scene.json, main gallery about 0.77 km: landing pool, three galleries (high, wet, low) that rejoin at the ferryman's crossing, drowned cathedral, sump gate and upwelling. Descends from +118 m to valley level. Shortcut S6 to S1, black seep, toy and ferryman deed.",
-          "image": "world_map_v2_ch4.svg",
-          "note": "Source: design/maps/world_map_v2_ch4.svg, built by genchap2.mjs from the scene made by mkch4.mjs. Validated with unity-tools scene validate (no warnings). Not yet viewed rendered."
-        },
-        {
-          "label": "Chapter 5: The Escape",
-          "status": "draft",
-          "brief": "Seven zones from ch5-escape.scene.json, main about 0.86 km climbing about 320 m: collapse hall, two fault stairs that rejoin, the crack lookout, cistern climb, the Surge and the daylight mouth (shared shrine with Ch6 S1). Flood lines, drift hounds and the trapped-pilgrim deed. Grade limit relaxed to 1.6 for stairs and ladders.",
-          "image": "world_map_v2_ch5.svg",
-          "note": "Source: design/maps/world_map_v2_ch5.svg, built by genchap2.mjs from the scene made by mkch5.mjs. Validated with unity-tools scene validate (no warnings). Not yet viewed rendered."
-        },
-        {
-          "label": "Chapter 6: The Tithe and the Terraces",
-          "status": "draft",
-          "brief": "Seven zones from ch6-tithe-terraces.scene.json, main about 1.8 km up seven terraces: queue foot, the sparse stilled line, tithe stalls (pay, fight, speak, sneak), gate, lower terrace hub, forge and high terrace. Old road joins at the queue foot. Smith duel, Counter-Pilgrim and the named family.",
-          "image": "world_map_v2_ch6.svg",
-          "note": "Source: design/maps/world_map_v2_ch6.svg, built by genchap2.mjs from the scene made by mkch6.mjs. Validated with unity-tools scene validate (no warnings). Not yet viewed rendered."
-        },
-        {
-          "label": "Chapter 7: The Bastion Gate",
-          "status": "draft",
-          "brief": "Four zones from ch7-bastion-gate.scene.json, main about 1.0 km: gate court, keepsake hall, the Keeper's stair (talk-down) and the arch with the complicity view. The city lies beyond the arch, off this map.",
-          "image": "world_map_v2_ch7.svg",
-          "note": "Source: design/maps/world_map_v2_ch7.svg, built by genchap2.mjs from the scene made by mkch7.mjs. Validated with unity-tools scene validate (no warnings). Not yet viewed rendered."
-        },
-        {
-          "label": "World map v1",
-          "status": "rejected",
-          "brief": "Superseded by v2: the Bastion wall was about 650 m from the Ch3 trail, the Ch1 black drained uphill to the aquifer, the Ch3 fall was 150 m, Ch6 ran west and no surface road reached the queue.",
-          "image": "world_map_v1.svg",
-          "note": "Source: design/maps/world_map_v1.svg, built by genmap.mjs from world.mjs."
-        },
-        {
-          "label": "Chapter 1: The Low Road",
+          "label": "Ch 1: The Low Road",
           "status": "approved",
           "brief": "Six zones from ch1-low-road.scene.json at 1 px = 1 m, main road about 980 m. Fair-play seed markers added in Z02 and Z04. Next: Ch 2 to 7 at the same detail.",
-          "image": "world_map_v1_ch1.svg",
-          "note": "Source: design/maps/world_map_v1_ch1.svg, built by genchap.mjs."
+          "image": "world_map_v2_ch1.svg"
+        },
+        {
+          "label": "Ch 2: The Climb",
+          "status": "approved",
+          "brief": "Six zones (settlement optional) from ch2-climb.scene.json at 1 px = 1 m, main trail about 1.0 km climbing about 170 m on ledges joined by long switchback links. Chimney shortcut S5 to S2, lookouts at the first switchback and the resting shrine, Herd-Mother arena, 11 fixed encounters, settlement deed, first Counter-Pilgrim and the child's name.",
+          "image": "world_map_v2_ch2.svg"
+        },
+        {
+          "label": "Ch 3: The Arches",
+          "status": "approved",
+          "brief": "Six zones from ch3-arches.scene.json, main about 1.3 km at the +180 m rim: rim road, barred bridge over the gorge, safe-ground loop, still valley, apprentice, failing arch and the staged fall. Shortcut S5 to S3 (70% of the walk), stillness encounters, deeds for the apprentice and the valley.",
+          "image": "world_map_v2_ch3.svg"
+        },
+        {
+          "label": "Ch 4: The Aquifer",
+          "status": "approved",
+          "brief": "Eight zones from ch4-aquifer.scene.json, main gallery about 0.77 km: landing pool, three galleries (high, wet, low) that rejoin at the ferryman's crossing, drowned cathedral, sump gate and upwelling. Descends from +118 m to valley level. Shortcut S6 to S1, black seep, toy and ferryman deed.",
+          "image": "world_map_v2_ch4.svg"
+        },
+        {
+          "label": "Ch 5: The Escape",
+          "status": "approved",
+          "brief": "Seven zones from ch5-escape.scene.json, main about 1.0 km climbing about 320 m: collapse hall, two fault stairs that rejoin, the crack lookout, cistern climb, the Surge and the daylight mouth (shared shrine with Ch6 S1). Flood lines, drift hounds and the trapped-pilgrim deed. Grade limit relaxed to 1.6 for stairs and ladders.",
+          "image": "world_map_v2_ch5.svg"
+        },
+        {
+          "label": "Ch 6: The Tithe and the Terraces",
+          "status": "approved",
+          "brief": "Seven zones from ch6-tithe-terraces.scene.json, main about 1.8 km up seven terraces: queue foot, the sparse stilled line, tithe stalls (pay, fight, speak, sneak), gate, lower terrace hub, forge and high terrace. Old road joins at the queue foot. Smith duel, Counter-Pilgrim and the named family.",
+          "image": "world_map_v2_ch6.svg"
+        },
+        {
+          "label": "Ch 7: The Bastion Gate",
+          "status": "approved",
+          "brief": "Four zones from ch7-bastion-gate.scene.json, main about 1.0 km: gate court, keepsake hall, the Keeper's stair (talk-down) and the arch with the complicity view. The city lies beyond the arch, off this map.",
+          "image": "world_map_v2_ch7.svg"
         }
       ]
     },
     {
       "id": "bastion-ring",
-      "title": "The Bastion rings",
+      "title": "Ring diagram",
       "purpose": "Labelled cutaway of the walled city's rings. A reference diagram, not a camera shot.",
       "round": "Reference",
-      "chapter": "world",
+      "chapter": "bastion-city",
       "shots": [
         {
           "label": "Ring diagram",
@@ -1267,6 +2079,69 @@
       ]
     },
     {
+      "id": "npc-gear",
+      "title": "NPC and boss gear",
+      "purpose": "Gear, weapons and tools carried by NPCs and bosses, modelled separately from the figures (clothing stays on the figure). Front and side view against flat grey.",
+      "round": "Round 3",
+      "chapter": "objects",
+      "shots": [
+        {
+          "label": "Guide's staff and token",
+          "status": "needed",
+          "brief": "The guide's plain walking staff and a small pilgrim's token on a cord, as separate objects.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Counter-Pilgrim's staff, pack and bedroll",
+          "status": "needed",
+          "brief": "Worn walking staff, a patched canvas pack and a rolled bedroll, as separate objects.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Smith's hammer, tongs and gloves",
+          "status": "needed",
+          "brief": "The smith's great forge hammer, tongs and thick leather gloves, as separate objects.",
+          "profile": "sheet"
+        },
+        {
+          "label": "The apprentice's hammer",
+          "status": "needed",
+          "brief": "A blacksmith's hammer with a worn ash handle, a heavy iron head and a leather wrist loop.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Ferryman's pole and boat",
+          "status": "needed",
+          "brief": "A long wooden punting pole and a small flat river boat.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Tithe clerk's ledger and token tray",
+          "status": "needed",
+          "brief": "A heavy ledger, an ink pot and quill, a satchel and a tray of tokens.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Keeper's coat clasp and keys",
+          "status": "needed",
+          "brief": "The Keeper's gate keys on a ring and a plain coat clasp; no crowns or crosses.",
+          "profile": "sheet"
+        },
+        {
+          "label": "The child's toy",
+          "status": "needed",
+          "brief": "A small hand-carved wooden toy animal, worn smooth, faded paint, string tail.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Elder's bowl and fungus basket",
+          "status": "needed",
+          "brief": "A wooden bowl and a woven basket of pale fungus.",
+          "profile": "sheet"
+        }
+      ]
+    },
+    {
       "id": "starter-equipment",
       "title": "Starter equipment",
       "purpose": "What the pilgrim wears and carries at the start. Plain and worn, with room for later gear to grow from it.",
@@ -1317,30 +2192,6 @@
           "status": "needed",
           "brief": "a plain basic walking staff, shown from three views: front, side and back, on a neutral grey backdrop. Simple and worn, no effects.",
           "profile": "sheet"
-        }
-      ]
-    },
-    {
-      "id": "fair-play-seeds",
-      "title": "Fair-play seeds",
-      "purpose": "Early preserved things that read as blessed on the first walk and as wrong on the second (D-062).",
-      "round": "Round 2",
-      "chapter": "objects",
-      "shots": [
-        {
-          "label": "Clean spring (Ch1 Z02)",
-          "status": "needed",
-          "brief": "Foreground: a small clear spring of untouched water beside a dark river, black film stopping short of its edge.\nMidground: the river and a stacked-stone waymark.\nBackground: dark forest and mist.\nLight: dusk, a pale gleam on the spring."
-        },
-        {
-          "label": "The unaged hand (Ch1 Z04)",
-          "status": "needed",
-          "brief": "Foreground: a close view of one of the dead lying among stacked-stone waymarks, weathered cloth and bone, one hand showing no age or decay, as if asleep.\nMidground: other dead pilgrims lying neatly in a ring.\nBackground: bare dead trees and mist.\nLight: dusk, cold and dim."
-        },
-        {
-          "label": "Still pilgrim at the Ch2 lookout",
-          "status": "needed",
-          "brief": "Foreground: a pilgrim sitting very still beside a waymark shrine, eyes open, a cup in a hand that does not shake.\nMidground: a cliff ledge looking out over the valley.\nBackground: the low road far below in dusk haze.\nLight: dusk, pale horizon."
         }
       ]
     }
