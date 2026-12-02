@@ -936,6 +936,10 @@
    "at": [
     84,
     226
+   ],
+   "centre": [
+    84,
+    226
    ]
   },
   {
@@ -944,6 +948,10 @@
    "n": 2,
    "zone": "Z02",
    "at": [
+    345,
+    226
+   ],
+   "centre": [
     345,
     226
    ]
@@ -956,6 +964,10 @@
    "at": [
     596,
     200
+   ],
+   "centre": [
+    596,
+    200
    ]
   },
   {
@@ -964,6 +976,10 @@
    "n": 4,
    "zone": "Z06",
    "at": [
+    520,
+    60
+   ],
+   "centre": [
     520,
     60
    ]
@@ -976,6 +992,10 @@
    "at": [
     930,
     96
+   ],
+   "centre": [
+    930,
+    96
    ]
   },
   {
@@ -986,7 +1006,11 @@
     482,
     46
    ],
-   "sees": "Ch 3 arches, about 650 m north-north-west"
+   "sees": "Ch 3 arches, about 650 m north-north-west",
+   "centre": [
+    482,
+    46
+   ]
   },
   {
    "type": "boss",
@@ -996,7 +1020,11 @@
     972,
     60
    ],
-   "label": "Guide (boss, restore or kill)"
+   "label": "Guide (boss, restore or kill)",
+   "centre": [
+    972,
+    60
+   ]
   },
   {
    "type": "marker",
@@ -1004,6 +1032,10 @@
    "kind": "spawn",
    "zone": "Z01",
    "at": [
+    60,
+    226
+   ],
+   "centre": [
     60,
     226
    ]
@@ -1014,6 +1046,10 @@
    "kind": "guide-start",
    "zone": "Z01",
    "at": [
+    92,
+    232
+   ],
+   "centre": [
     92,
     232
    ]
@@ -1031,6 +1067,10 @@
     "stay",
     "take-token",
     "leave"
+   ],
+   "centre": [
+    172,
+    222
    ]
   },
   {
@@ -1044,7 +1084,11 @@
    ],
    "count": 2,
    "role": "weak",
-   "aggro_radius": 22
+   "aggro_radius": 22,
+   "centre": [
+    390,
+    215
+   ]
   },
   {
    "type": "marker",
@@ -1057,7 +1101,11 @@
    ],
    "count": 1,
    "role": "elite",
-   "aggro_radius": 18
+   "aggro_radius": 18,
+   "centre": [
+    470,
+    62
+   ]
   },
   {
    "type": "marker",
@@ -1070,7 +1118,11 @@
    ],
    "count": 2,
    "role": "standard",
-   "aggro_radius": 20
+   "aggro_radius": 20,
+   "centre": [
+    700,
+    212
+   ]
   },
   {
    "type": "marker",
@@ -1083,7 +1135,11 @@
    ],
    "count": 2,
    "role": "standard",
-   "aggro_radius": 20
+   "aggro_radius": 20,
+   "centre": [
+    648,
+    152
+   ]
   },
   {
    "type": "marker",
@@ -1114,6 +1170,25 @@
      715,
      215
     ]
+   ],
+   "centre": [
+    540,
+    225
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "seed-clean-spring",
+   "kind": "fair-play-seed",
+   "zone": "Z02",
+   "at": [
+    330,
+    236
+   ],
+   "note": "a spring beside the dark river that never clouds; reads as blessed",
+   "centre": [
+    330,
+    236
    ]
   },
   {
@@ -1124,6 +1199,10 @@
    "at": [
     626,
     134
+   ],
+   "centre": [
+    626,
+    134
    ]
   },
   {
@@ -1132,6 +1211,10 @@
    "kind": "guide-halt",
    "zone": "Z04",
    "at": [
+    800,
+    104
+   ],
+   "centre": [
     800,
     104
    ]
@@ -1145,7 +1228,26 @@
     800,
     78
    ],
-   "radius": 30
+   "radius": 30,
+   "centre": [
+    800,
+    78
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "seed-preserved-hand",
+   "kind": "fair-play-seed",
+   "zone": "Z04",
+   "at": [
+    790,
+    86
+   ],
+   "note": "one of the dead whose hand shows no decay; reads as peaceful",
+   "centre": [
+    790,
+    86
+   ]
   },
   {
    "type": "marker",
@@ -1156,13 +1258,21 @@
     958,
     76
    ],
-   "radius": 30
+   "radius": 30,
+   "centre": [
+    958,
+    76
+   ]
   },
   {
    "type": "marker",
    "id": "bastion-glow",
    "kind": "sky-glow",
    "at": [
+    450,
+    -800
+   ],
+   "centre": [
     450,
     -800
    ]

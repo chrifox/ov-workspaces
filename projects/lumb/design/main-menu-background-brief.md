@@ -1,5 +1,7 @@
 # Main menu background: art brief (vision-aligned)
 
+> Status 2026-12-02: the focal point below (a Shade Aquifer monolith) is stale. Use the Bastion's warm glow as the distant focal point on the horizon, a pilgrim silhouette on the right third, no light imbalance shown, and no lanterns. NEW ART needed against this update; the rest of the brief stands.
+
 ## Objective
 
 A grounded, atmospheric 2D background for the vertical slice title screen. It sits behind a live character preview and the menu UI. It must set the world tone (lonely wonder, mythic and dreamlike but grounded) at a glance without competing with the character or the menu text.

@@ -106,12 +106,15 @@ const scene = {
     { type: "marker", id: "E-Z03-well", kind: "encounter", zone: "Z03", at: [700, 212], count: 2, role: "standard", aggro_radius: 20 },
     { type: "marker", id: "E-Z03-ruin", kind: "encounter", zone: "Z03", at: [648, 152], count: 2, role: "standard", aggro_radius: 20 },
     { type: "marker", id: "E-Z03-patrol", kind: "encounter", zone: "Z03", at: [540, 225], count: 1, role: "standard", aggro_radius: 20, patrol: [[540, 225], [600, 232], [660, 236], [715, 215]] },
+    { type: "marker", id: "seed-clean-spring", kind: "fair-play-seed", zone: "Z02", at: [330, 236], note: "a spring beside the dark river that never clouds; reads as blessed" },
     { type: "marker", id: "pilgrim-ruin", kind: "reacting-pilgrim", zone: "Z03", at: [626, 134] },
     { type: "marker", id: "guide-halt", kind: "guide-halt", zone: "Z04", at: [800, 104] },
     { type: "marker", id: "remains-ring", kind: "remains-ring", zone: "Z04", at: [800, 78], radius: 30 },
+    { type: "marker", id: "seed-preserved-hand", kind: "fair-play-seed", zone: "Z04", at: [790, 86], note: "one of the dead whose hand shows no decay; reads as peaceful" },
     { type: "marker", id: "boss-arena", kind: "arena", zone: "Z05", at: [958, 76], radius: 30 },
     { type: "marker", id: "bastion-glow", kind: "sky-glow", at: [450, -800] },
   ],
 };
+for (const f of scene.features) if (f.at && !f.centre) f.centre = f.at;
 writeFileSync(new URL("./ch1-low-road.scene.json", import.meta.url), JSON.stringify(scene, null, 1));
 console.log(links.map((l) => `${l.from}>${l.to} ${l.kind ?? "main"}`).join(", "), "| exit from", exit.from);

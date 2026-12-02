@@ -8,7 +8,7 @@ const H = 1110;
 const people = [[412, 366]];
 
 const lenOf = (pts, a, b) => length(pts.slice(a, b + 1)) * M_PER_PX;
-const chapterLengths = [lenOf(r1, 0, 6), lenOf(r1, 6, 17), lenOf(r1, 17, 25), length(u4[1]) * M_PER_PX, length(u5) * M_PER_PX, lenOf(r6, 0, 17), lenOf(r6, 17, 26)];
+const chapterLengths = [lenOf(r1, 0, 15), lenOf(r1, 15, 25), lenOf(r1, 25, 33), length(u4[1]) * M_PER_PX, length(u5) * M_PER_PX, lenOf(r6, 0, 17), lenOf(r6, 17, 26)];
 const km = (m) => (m >= 1000 ? (m / 1000).toFixed(1) + " km" : Math.round(m / 10) * 10 + " m");
 
 const layout = makeLayout([14, 24, PLAN_RIGHT - 6, 770]);
