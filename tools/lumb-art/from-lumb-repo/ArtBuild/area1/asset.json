@@ -1,0 +1,12 @@
+{
+  "buildConfig": "B:/Users/confo/ov-workspace/projects/lumb/refs/area1/scene_build.json",
+  "buildDir": "B:/Users/confo/ov-workspace/projects/lumb/refs/area1/build",
+  "outputFbx": "Area1_Cave.fbx",
+  "textureScript": "B:/Users/confo/ov-workspace/tools/lumb-art/texgen.py",
+  "textureSize": 1024,
+  "textureDir": "{buildDir}/textures",
+  "resourcesDir": "Assets/Resources/Area1",
+  "materialBuilder": "Lumb.Regions.ShadeAquifer.Area1.Editor.Area1MaterialBuilder.Build",
+  "shotMethod": "Lumb.Regions.ShadeAquifer.Area1.Editor.Area1ShotTool.Render",
+  "testFilter": "Lumb.Regions.ShadeAquifer.Area1.Tests"
+}
