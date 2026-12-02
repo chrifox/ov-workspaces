@@ -1,8 +1,8 @@
 # Lumb: Pre-production Pack
 
-> Status 2026-12-02: the roadmap still applies. The Chapter 1 storyboard and the guide script were rewritten under D-057 and D-062 (the guide travels with the player, no lanterns, the guide is fought at the cliff foot). Chapters 2 to 7 follow `story.md`. The section 4 briefs are history; the live briefs are in `concept_art/board.json`.
+> Status 2026-12-02: history plus the Chapter 1 storyboard. The roadmap phases below are superseded by milestones M-001 to M-006 and the code already exists. The Chapter 1 storyboard and the guide script follow D-057, D-062 and D-063 (the guide is a woman who travels with the player; no lanterns; she is fought at the cliff foot). Chapters 2 to 7 follow `story.md`. The section 4 briefs are history; the live briefs are in `concept_art/board.json`.
 
-Status: working draft, 2026-12-01. Follows `design/concept.md` and VISION.md. No code is touched until the gates in section 1 are passed.
+Status: working draft, 2026-12-01. Follows `design/concept.md` and VISION.md. Code work now follows the milestones, not these gates.
 
 Contents: 1. Roadmap, 2. Storyboard (game 1), 3. Rough script, 4. Concept art briefs.
 
@@ -45,9 +45,11 @@ Purpose: establish tone, the Bastion as a rumour (only a faint sky-glow), the pl
 5. **Waymark shrine:** a cairn of stacked stones and small keepsakes at the roadside. First rest. Black film creeping over the stones.
 6. **The waystation:** a stone rest-house and well swallowed by black growth. Interior: bedrolls left in a hurry, a neat row of boots, scratched dates and "Keep going. It is not far."
 7. **The guide travels with you:** the guide waits at the first shrine and walks beside the player. Tells grow with the road: a tremor and a dark vein on the wrist at the riverbend, faster in the waystation yard, peaking in the hollow, where the dead the guide led before lie among stone waymarks and small objects. One of them shows an unaged hand. Early seeds: a spring beside the dark river that never clouds.
-8. **Boss, the guide:** a tall, bent person, face half lost to black growth, eyes still searching for someone to lead. Fought at the cliff foot, where the valley closes. Three phases, one body at three stages.
+8. **Boss, the guide:** a woman in her mid-to-late 30s, tall and weary, face half lost to black growth, eyes still searching for someone to lead. Fought at the cliff foot, where the valley closes. Three phases, one body at three stages.
 9. **The choice (restore, kill or skip):** when the boss drops to one knee. Restore: the black drains into the ground toward the aquifer and the nearby land lightens. Kill: the land stays dark. Skip: the guide is left kneeling. Each leaves a small visible change on the player.
 10. **The climb:** the trail turns up the cliff. The first switchback of Ch2 is the lookout: the whole low road from above, in the state the player's deed left it.
+
+Chapters 2 to 7 below are outlines. The detailed plans (zones, scenes, deeds) are in `ch2-climb.md` to `ch7-bastion-gate.md`, creatures and flora in `creatures.md`, and what art and storyboards are still needed in `art-requirements.md`. Where they disagree, those files win.
 
 ### Chapter 2: The Climb
 Purpose: the ascent begins; the world is revealed in layers.
@@ -120,7 +122,7 @@ Player options:
 > **Waystation yard:** "Not the well. It was clean when I came through last time."
 > **Hollow:** "I put them down gently. Every one of them said they could go on."
 > **Boss phase 1:** "Not that way. I know the way."
-> **Boss phase 2:** "Stay behind me. I have never lost anyone." (A lie. He has lost everyone.)
+> **Boss phase 2:** "Stay behind me. I have never lost anyone." (A lie. She has lost everyone.)
 > **Boss phase 3:** "I have to get you there."
 > **Kneeling:** "Please. Say it is not far."
 

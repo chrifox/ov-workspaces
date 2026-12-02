@@ -1,0 +1,48 @@
+import { build, enc, mk } from "./scenelib.mjs";
+import { u5 } from "./world2.mjs";
+
+export const cfg = {
+  slug: "ch5-escape",
+  ox: 560,
+  oy: 285,
+  defaults: { door_width: 5.0, corridor_height: 5.0, max_ramp_grade: 1.6, max_ramp_length: 160.0 },
+  main: (W) => W(u5),
+  paths: { stairB: (W, P, m) => [m(0.04), ...W([[700, 496], [746, 456]]), m(0.44)] },
+  pathRoles: { stairB: "alt" },
+  zones: [
+    { id: "Z01", name: "Collapse hall", elev: 6, ceil: 36, s0: 0, s1: 0.06, w: 18, tags: ["shrine", "chase-start", "collapse"] },
+    { id: "Z02", name: "Fault stairs (west)", elev: 88, ceil: 30, s0: 0.16, s1: 0.3, w: 12, tags: ["shrine", "parallel", "stairs"] },
+    { id: "Z02B", name: "Fault stairs (east)", elev: 92, ceil: 30, s0: 0.33, s1: 0.7, w: 10, path: "stairB", tags: ["parallel", "stairs"] },
+    { id: "Z03", name: "The crack", elev: 160, ceil: 26, s0: 0.43, s1: 0.5, w: 14, tags: ["shrine", "lookout", "sees-queue"] },
+    { id: "Z04", name: "Cistern climb", elev: 228, ceil: 44, s0: 0.6, s1: 0.66, w: 16, tags: ["shrine", "vertical", "cisterns"] },
+    { id: "Z05", name: "The surge", elev: 280, ceil: 30, s0: 0.76, s1: 0.84, w: 18, major: true, tags: ["boss", "creature-guardian", "chase"] },
+    { id: "Z06", name: "Daylight mouth", elev: 318, ceil: 0, s0: 0.95, s1: 1, w: 16, tags: ["exit", "first-daylight", "shared-shrine"] },
+  ],
+  chain: "Z01>Z02 Z02>Z03 Z03>Z04 Z04>Z05 Z05>Z06",
+  exit: { elev: 320, label: "Ch 6 The Tithe and the Terraces (queue foot)" },
+  shrines: [[0.03], [0.23], [0.465], [0.63], [0.8], [0.99]],
+  features: ({ P, at }) => [
+    { type: "shaft", zone: "Z03", centre: at(0.465), radius: 5, height: 26 },
+    { type: "shaft", zone: "Z04", centre: at(0.63), radius: 9, height: 44 },
+    { type: "water", zone: "Z01", centre: at(0.02), radii: [14, 12], surface_below: 1, depth: 4 },
+    { type: "climb", from: at(0.55), to: at(0.6) },
+    { type: "climb", from: at(0.36), to: at(0.42) },
+    { type: "shortcut", role: "shortcut", path: [at(0.63), P(690, 420), at(0.23)] },
+    { type: "lookout", id: "L-crack", zone: "Z03", at: at(0.47), sees: "the queue overhead, and the old surface road with its few living pilgrims" },
+    { type: "boss", id: "B-surge", zone: "Z05", at: at(0.8), label: "The Drowned Surge (restore, kill, skip)" },
+    mk("spawn", "spawn", "Z01", at(0.01)),
+    enc("E-Z01-hound", "Z01", at(0.04), 1, "weak", "drift hound, pursues during the chase"),
+    enc("E-Z02-rats", "Z02", at(0.2), 2, "weak", "rot-fed rats (dark)"),
+    enc("E-Z02B-bats", "Z02B", at(0.5, "stairB"), 2, "standard", "bats fleeing upward, then cornered"),
+    enc("E-Z03-hound", "Z03", at(0.46), 1, "standard", "drift hound"),
+    enc("E-Z04-rats", "Z04", at(0.61), 3, "standard", "rat swarm on the cisterns"),
+    enc("E-Z04-hound", "Z04", at(0.65), 1, "elite", "drift hound, faster as the water rises"),
+    mk("flood-stage-1", "flood-line", "Z01", at(0.045), { note: "water starts here; a choked outlet fills the passage from below in pulses; the drift sets the pace" }),
+    mk("flood-stage-2", "flood-line", "Z02", at(0.27), { note: "a caught player is downed and swept to the last stair landing; water never kills outright" }),
+    mk("flood-stage-3", "flood-line", "Z04", at(0.63)),
+    mk("deed-trapped-pilgrim", "deed", "Z02B", at(0.55, "stairB"), { options: ["free", "take-supplies", "leave"], note: "free the pilgrim and they appear on the Ch6 queue" }),
+    mk("seed-animals-leave", "fair-play-seed", "Z01", at(0.04), { note: "bats and rats flee upward ahead of the flood: the animals leave first" }),
+    mk("arena-surge", "arena", "Z05", at(0.8), { radius: 26 }),
+  ],
+};
+if (process.argv[1].endsWith("mkch5.mjs")) console.log(build(cfg));

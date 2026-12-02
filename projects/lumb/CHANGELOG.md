@@ -1,5 +1,28 @@
 # Changelog
 
+## v0.5.0: Chapter 1 playable area: The Low Road (2026-12-02)
+Ch1 plays from the road start to the guide boss and the exit to Ch2 in a standalone build, with the guide travelling with the player and corrupting in real time.
+
+- T-410 Ch1 deed payoff: look-back at the exit shows the valley in its changed state
+- T-411 Dev command to force the Ch1 valley into dark, balanced or light for the video
+- T-412 Ch1 deed rewards: guide senses (kill and restore) and the keepsake items
+- T-415 Ch1 NPC bodies: player rig for the guide and all NPCs, with she pronouns
+- T-418 Ch1 as the demo: Start launches Ch1 with intro, controls, objectives and a clean quit
+- T-419 Ch1 dusk ambience, boss music crossfade and rights list
+- T-420 Storyboard zones: Ch1 zone by zone beats and Ch2 to Ch7 zone lists
+- T-422 Ch1 intro, controls screen, objective prompts and clean quit
+- T-423 Ch1 footsteps by zone surface, guide corruption cue and combat feedback
+- T-395 Ch1 terrain: build with unity-tools and import into Unity
+- T-396 Ch1 look: terrain shader, procedural textures, water and dusk atmosphere
+- T-397 Ch1 shrines, teaching prompts and data-driven small encounters
+- T-398 Ch1 guide boss: three phases and restore, kill or skip ending
+- T-399 Ch1 guide escort, real-time corruption and the dying pilgrim deed
+- T-400 Ch1 QA scenario, standalone build check and asset rights list
+- T-401 Human checks M-006: Ch1 playtest and rights confirmation
+- T-407 Model and rig the Ch1 guide body with corruption overlay layers
+- T-408 Ch1 body mark: show the guide outcome on the player
+- T-409 Ch1 exit and end card: Chapter 2 The Climb
+
 ## v0.4.1: M-004 carry-over (2026-12-02)
 Tickets not finished when M-004 shipped.
 

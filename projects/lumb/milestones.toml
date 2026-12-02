@@ -41,8 +41,16 @@ criteria = []
 [M-006]
 title    = "Chapter 1 playable area: The Low Road"
 goal     = "Ch1 plays from the road start to the guide boss and the exit to Ch2 in a standalone build, with the guide travelling with the player and corrupting in real time."
+status   = "shipped"
+version  = "v0.5.0"
+shipped  = "2026-12-02"
+criteria = ["The terrain is built from ch1-low-road.scene.json (river, cliff, knoll, hollow, forest, rocks) and imported into Unity", "Shrines S1 to S5, the lookout, the boss arena and the exit work and the player cannot leave the valley", "A dusk look with fog, sky and the Bastion glow matches the concept art", "About 8 to 9 enemies in small spread groups, at most 3 to 4 attacking at once, defined as data (D-058)", "The guide waits at S1, travels with the player, corrupts in real time and reacts to the dying pilgrim deed (D-057)", "The guide boss has three phases and ends with restore, kill or skip, a body mark change and an end card", "A standalone build runs Ch1 and a Ch1 world QA scenario exists", "Start launches Ch1 with an intro, controls screen, objective prompts and a clean quit", "The body mark, a themed boss ability and a look-back at the valley in its changed state follow the guide ending (D-063)", "NPCs use the player rig (female or male) as placeholders", "A dev command shows the same place in dark, balanced and light for the video"]
+
+[M-007]
+title    = "M-006"
+goal     = ""
 status   = "active"
 version  = ""
 shipped  = ""
-criteria = ["The terrain is built from ch1-low-road.scene.json (river, cliff, knoll, hollow, forest, rocks) and imported into Unity", "Shrines S1 to S5, the lookout, the boss arena and the exit work and the player cannot leave the valley", "A dusk look with fog, sky and the Bastion glow matches the concept art", "About 8 to 9 enemies in small spread groups, at most 3 to 4 attacking at once, defined as data (D-058)", "The guide waits at S1, travels with the player, corrupts in real time and reacts to the dying pilgrim deed (D-057)", "The guide boss has three phases and ends with restore, kill or skip, a body mark change and an end card", "A standalone build runs Ch1 and a Ch1 world QA scenario exists"]
+criteria = []
 
