@@ -51,3 +51,7 @@ A chase-boss, not a duel: the player keeps ahead of rising water while it attack
 ## Map v2 revision (2026-12-02)
 
 - Measured 0.86 km, zig-zagging up stairs and cisterns with a second parallel stair at the fault. 5 shrines; the daylight-mouth shrine is shared with Ch6 S1. Shortcut S4 to S2 (280 m against 430 m). The crack lookout is near the queue foot, away from the Ch2/Ch3 trail. Encounter cap: 8-10.
+
+## Zone map (2026-12-02)
+
+- Terrain-first chapter map (`maps/ch5-escape.scene.json`): 0.99 km main route, replacing the 0.86 km schematic figure. Time target unchanged (1-1.5 h) as the flood chase sets the pace.

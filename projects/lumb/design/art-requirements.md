@@ -71,9 +71,9 @@ Each chapter storyboard follows the Ch1 form in `preproduction.md`: purpose, num
 | Ch7 | full | gate court; keepsake hall; Keeper fight and talk-down (including the ruler grieving); the arch and the complicity shot; the living dog |
 | Cross-cutting | needed | deed callbacks as small panels (each NPC's 3 reads); the Counter-Pilgrim thread across Ch2, 3, 4 and 6; the child's name and toy thread; Mend using the partner |
 
-## 5. Board.json changes (not yet made)
+## 5. Board.json changes (made 2026-12-02)
 
-`concept_art/board.json` is the tool-managed board. It needs: new scenes per zone above, the Counter-Pilgrim and boss sheets under 'characters', a creatures roster scene per chapter, and 'needed' status on every item without an image. Left for a separate ticket so the board stays consistent with its tooling.
+`concept_art/board.json` now has one scene per zone for Ch2 to Ch7 (ids `climb-z01` ... `bastion-z04`, round 3), each with a balanced key shot and beat shots as `needed` briefs (foreground, midground, background, light, then sound, gameplay read and state notes). zone scenes with a `Zxx key` shot plus numbered `Zxx beat N` shots (every zone has at least one beat), a Chapter card per chapter, plus `cast-late` under Characters: 26 character and creature sheets (existing `sheet` profile, front and side on flat grey, 4:3, balanced state, no gear), plus `npc-gear` under Objects (8 prop sheets for NPC and boss gear). Ch3 Z06 (the fall) is not added: its three approved shots already exist. Ch1 is not re-briefed.
 
 ## 6. Open
 

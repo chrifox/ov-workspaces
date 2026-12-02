@@ -55,3 +55,7 @@ Warped cliff goat or bird mother that nests on the shelf. Dark and changing: her
 ## Map v2 revision (2026-12-02)
 
 - Measured 1.0 km, 5 shrines on the map. The chimney shortcut opens from S5 (Resting Shrine) down to S2 (190 m against a 490 m walk). Lookouts at Z01 (first switchback, sees the low road) and Z05. The old road for living pilgrims branches off near the cliff foot and does not use this trail.
+
+## Zone map (2026-12-02)
+
+- Terrain-first chapter map (`maps/ch2-climb.scene.json`): 1.04 km. Chimney shortcut S5 to S2 is 193 m against a 348 m walk.

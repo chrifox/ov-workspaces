@@ -50,3 +50,7 @@ Person: the smith's apprentice (stilled). Counter-Pilgrim appears once more, war
 ## Map v2 revision (2026-12-02)
 
 - Measured 1.1 km with a safe-ground loop north of the rim road. 5 shrines; the shortcut runs from S5 back to S3 (340 m against a 520 m walk). The barred bridge and arches are off the route; the old road no longer passes here.
+
+## Zone map (2026-12-02)
+
+- Terrain-first chapter map (`maps/ch3-arches.scene.json`): 1.32 km. S3 sits at the east lip of the loop (722,152); the shortcut S5 to S3 is 529 m against a 761 m walk (70%). The still valley route winds through the bowl.
