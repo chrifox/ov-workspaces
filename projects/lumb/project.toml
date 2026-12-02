@@ -5,7 +5,6 @@ setup_skipped = ["vision", "goal"]
 autopilot = false
 auto_push = true
 plan_approval = false
-autopilot_milestone = "M-004"
 [stack.unity]
 kind      = "unity"
 dir       = "."

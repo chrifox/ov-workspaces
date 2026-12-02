@@ -10,7 +10,7 @@
       },
       {
         "id": "states",
-        "name": "State study (triptych)",
+        "name": "Triptych (dark, balanced, light)",
         "preprompt": "Style: Gritty grimdark fantasy oil painting, a loose rough painterly concept piece. Heavy impasto, thick visible brush strokes and palette-knife marks, rough canvas texture, painterly edges. Dramatic chiaroscuro, strong near-black silhouettes, epic scale and depth, atmospheric mist. Clear gameplay readability.\nNot a clean or smooth digital illustration, not flat, not vector, not cartoon, not storybook.\nThe world is lonely and sparse: mostly nature and empty land, few people, never crowds.\nTriptych: three tall portrait panels side by side, filling the whole frame edge to edge (about 16:9 overall), separated only by thin dark dividers. No cream or white borders, margins or frames. Identical framing in all three.\nUnless the scene says otherwise, a hooded pilgrim seen from behind stands large in the foreground as a dark silhouette, about a third of the panel height.\nScene: [Foreground left/right silhouettes] + [Midground path/action] + [Background landmark] + [Light source].",
         "camera": "Wide lens, eye-level 3rd-person perspective.",
         "expectations": "- Left (Dark): near-black foreground silhouettes against cold teal mist and sky, high contrast, sharp teal and amber light pops.\n- Centre (Balanced): plain overcast tan, weathered earthy stone, muted olive, calm and natural.\n- Right (Light): saturated and high contrast, not pastel: deep violet shadows, magenta and rose sky, warm golden-yellow haze."
@@ -18,8 +18,8 @@
       {
         "id": "sheet",
         "name": "Character and creature sheet",
-        "preprompt": "Style: Gritty grimdark fantasy oil painting, a loose rough painterly concept piece. Heavy impasto, thick visible brush strokes and palette-knife marks, rough canvas texture, painterly edges. Dramatic chiaroscuro, strong near-black silhouettes, epic scale and depth, atmospheric mist. Clear gameplay readability.\nNot a clean or smooth digital illustration, not flat, not vector, not cartoon, not storybook.\nThe world is lonely and sparse: mostly nature and empty land, few people, never crowds.\nTriptych: three tall portrait panels side by side, filling the whole frame edge to edge, separated only by thin dark dividers. No borders or margins.",
-        "camera": "Character turnarounds: front, side (left profile) and back, orthographic, full body, A-pose, neutral grey backdrop.\nSide-by-side lineups: single image, medium-wide, about 4 m away, neutral grey backdrop.\nCreature sheets: three different creatures, one per panel, side-on, same scale, solid black silhouettes on a pale backdrop.",
+        "preprompt": "Style: Gritty grimdark fantasy oil painting, a loose rough painterly concept piece. Heavy impasto, thick visible brush strokes and palette-knife marks, rough canvas texture, painterly edges. Dramatic chiaroscuro, epic scale and depth, atmospheric mist. Clear gameplay readability.\nNot a clean or smooth digital illustration, not flat, not vector, not cartoon, not storybook.",
+        "camera": "General: front and side (left profile), single image, neutral flat grey backdrop\nCharacter/humanoid turnarounds: full body, T-pose",
         "expectations": ""
       },
       {
@@ -70,65 +70,80 @@
       "title": "Ch 1: The Low Road",
       "group": "story",
       "summary": "Dusk, a few days in. Dark forest along a river, waymark shrines, the waystation and the guide, ending at the cliff edge.",
-      "cover": "image_cd36942d.jpg"
+      "cover": "image (3).png"
     },
     {
       "id": "climb",
       "title": "Ch 2: The Climb",
       "group": "story",
       "summary": "The trail snakes up a sheer cliff. The adapted settlement and the first lookout.",
-      "cover": "image_83fc471.jpg"
+      "cover": "climb_cliff_001.png"
     },
     {
       "id": "arches",
       "title": "Ch 3: The Arches",
       "group": "story",
-      "summary": "Rocky overlooks and the first light zone. The apprentice. Ends in a fall into the aquifer.",
-      "cover": "image_b87d28c4.jpg"
+      "summary": "Rocky overlooks and the first light zone. The apprentice. Ends in a fall into the aquifer."
     },
     {
       "id": "aquifer",
       "title": "Ch 4: The Aquifer",
       "group": "story",
       "summary": "Flooded caves below the trail. Parallel routes that rejoin.",
-      "cover": "image_ea590b79.jpg"
+      "cover": "aquifer_aquifer_001.jpg"
     },
     {
       "id": "escape",
       "title": "Ch 5: The Escape",
       "group": "story",
       "summary": "The climb out of the cave toward the tithing queue.",
-      "cover": "image_c0f46faa.jpg"
+      "cover": "escape_escape_001.jpg"
     },
     {
       "id": "tithe",
       "title": "Ch 6: The Tithe and the Terraces",
       "group": "story",
-      "summary": "The queue, the tithe and the outer settlement where the smith lives."
+      "summary": "The queue, the tithe and the outer settlement where the smith lives.",
+      "cover": "tithe_tithe_002.png"
     },
     {
       "id": "bastion",
       "title": "Ch 7: The Bastion",
       "group": "story",
-      "summary": "The gate district and the view beyond. Arrive and say \"oh\"."
+      "summary": "The gate district and the view beyond. Arrive and say \"oh\".",
+      "cover": "bastion_bastion_001.png"
     },
     {
       "id": "colour-studies",
       "title": "Colour studies",
       "group": "existing",
-      "summary": "Early three-state studies that set the colour direction."
+      "summary": "Early three-state studies that set the colour direction.",
+      "cover": "colour_studies_reference_001.jpg"
     },
     {
       "id": "characters",
       "title": "Characters and creatures",
       "group": "other",
-      "summary": "The pilgrim, its lean stages, the zone blend and creature families."
+      "summary": "The pilgrim, its lean stages, the zone blend and creature families.",
+      "cover": "characters_pilgrim_004.png"
     },
     {
       "id": "ui",
       "title": "UI and HUD",
       "group": "other",
       "summary": "Menus, HUD, prompts and icons."
+    },
+    {
+      "id": "equipment",
+      "title": "Equipment",
+      "group": "other",
+      "summary": "Starter equipment only for now. Later designs add gear on top of the plain character models."
+    },
+    {
+      "id": "weapons",
+      "title": "Weapons",
+      "group": "other",
+      "summary": "Basic weapons for now: sword, shield, bow and staff."
     },
     {
       "id": "world",
@@ -146,24 +161,175 @@
   ],
   "scenes": [
     {
+      "id": "area",
+      "title": "The Low Road",
+      "purpose": "The chapter card and the first look at the whole area: dark forest, river and road under dusk, the cliff ahead.",
+      "round": "Round 2",
+      "chapter": "low-road",
+      "shots": [
+        {
+          "label": "Area",
+          "status": "approved",
+          "brief": "Foreground: a few tiny ragged hooded pilgrims seen from behind on the road, spread far apart.\nMidground: a road winding through dark forest beside a river, a waymark shrine and a stone rest-house small in the distance.\nBackground: sheer cliffs closing the valley.\nLight: dusk, low horizon, cold pale light in the mist.",
+          "image": "image (3).png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
       "id": "three-states",
       "title": "One place, three states",
       "purpose": "Proves the light, dark and balance rules in a single location. Same camera, same composition, only the state changes. This is the first piece to commission.",
       "round": "Round 1",
-      "chapter": "low-road",
+      "chapter": "colour-studies",
       "shots": [
         {
           "label": "Road in three states",
-          "status": "approved",
+          "status": "draft",
           "brief": "Foreground: a waist-high cairn of stacked stones on the left, a leaning tree on the right. No people.\nMidground: the road winding beside a wide river, thick forest on both banks.\nBackground: sheer cliffs at the road's end.\nLight: dusk, low light behind the cliffs.",
-          "image": "image_b7db3b5d.jpg",
+          "image": "colour_studies_three_states_001.jpg",
           "profile": "states"
         },
         {
           "label": "Generated river gorge",
-          "status": "approved",
+          "status": "draft",
           "brief": "Foreground: two ragged hooded pilgrims with wrapped hands and a staff at a shrine.\nMidground: a river gorge.\nBackground: sheer cliffs.\nLight: dusk.",
-          "image": "image_cd36942d.jpg",
+          "image": "colour_studies_three_states_002.jpg",
+          "profile": "states"
+        }
+      ]
+    },
+    {
+      "id": "states_road",
+      "title": "The low road",
+      "purpose": "Dark, balanced and light studies moved out of Ch 1: The Low Road. Left to right: dark, balanced, light. Colour and mood only; the chapter shot covers layout and camera.",
+      "round": "Reference",
+      "chapter": "colour-studies",
+      "shots": [
+        {
+          "label": "Pilgrims walking",
+          "status": "draft",
+          "brief": "Foreground: three ragged hooded pilgrims with wrapped hands and staffs, spread far apart, seen from behind, tiny against the land.\nMidground: a long road through thick forest beside a river.\nBackground: sheer cliffs ahead.\nLight: dusk, low horizon.",
+          "image": "colour_studies_states_road_001.jpg",
+          "profile": "states"
+        },
+        {
+          "label": "The low road 001",
+          "status": "draft",
+          "brief": "",
+          "image": "colour_studies_states_road_002.jpg",
+          "profile": "states"
+        },
+        {
+          "label": "The low road 002",
+          "status": "draft",
+          "brief": "",
+          "image": "colour_studies_states_road_003.jpg",
+          "profile": "states"
+        },
+        {
+          "label": "The low road 003",
+          "status": "draft",
+          "brief": "",
+          "image": "colour_studies_states_road_004.jpg",
+          "profile": "states"
+        }
+      ]
+    },
+    {
+      "id": "states_waystation",
+      "title": "The waystation",
+      "purpose": "Dark, balanced and light studies moved out of Ch 1: The Low Road. Left to right: dark, balanced, light. Colour and mood only; the chapter shot covers layout and camera.",
+      "round": "Reference",
+      "chapter": "colour-studies",
+      "shots": [
+        {
+          "label": "Outside",
+          "status": "approved",
+          "brief": "Foreground: black growth creeping over a stone well and hanging lamps.\nMidground: a stone rest-house beside the road with a clear open space in front; smoke-like black tendrils drift off the roof.\nBackground: forest and a pale horizon.\nLight: cold pale dusk light behind the building.",
+          "image": "colour_studies_states_waystation_001.jpg",
+          "profile": "states"
+        },
+        {
+          "label": "Inside",
+          "status": "draft",
+          "brief": "Foreground: a neat row of boots by the wall.\nMidground: half-packed bedrolls on the floor of a small abandoned stone rest-house.\nBackground: the wall, with tally marks and dates scratched into it and the words \"Keep going. It is not far.\"\nLight: cold window light, dust in the air.",
+          "image": "colour_studies_states_waystation_002.jpg",
+          "profile": "states"
+        }
+      ]
+    },
+    {
+      "id": "states_guide",
+      "title": "The pilgrim guide",
+      "purpose": "Dark, balanced and light studies moved out of Ch 1: The Low Road. Left to right: dark, balanced, light. Colour and mood only; the chapter shot covers layout and camera.",
+      "round": "Reference",
+      "chapter": "colour-studies",
+      "shots": [
+        {
+          "label": "Lantern trail and the dead",
+          "status": "draft",
+          "brief": "Foreground: a small cairn of stacked stones with a lit lantern, a ragged hooded pilgrim with wrapped hands and a staff seen from behind.\nMidground: a trail through dark forest with more cairns and lanterns, getting messier along the trail.\nBackground: a hollow where a small ring of dead pilgrims lie neatly, each beside a lantern.\nLight: the lanterns, the only warm points.",
+          "image": "colour_studies_states_guide_001.jpg",
+          "profile": "states"
+        },
+        {
+          "label": "Fighting",
+          "status": "draft",
+          "brief": "Foreground: a muddy trail beside a cliff edge, black growth at the edges.\nMidground: a tall, bent pilgrim carrying a long lantern pole, face half lost to soft black growth, eyes still searching for someone to lead.\nBackground: a pale horizon beyond the cliff.\nLight: cold horizon light and one lantern.",
+          "image": "colour_studies_states_guide_002.jpg",
+          "profile": "states"
+        },
+        {
+          "label": "Restored",
+          "status": "approved",
+          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff seen from behind, watching.\nMidground: the tall, bent pilgrim with the lantern pole, now restored and kneeling on the trail as black film drains out of their face and body into the ground.\nBackground: the trail and cliff, the ground nearby slightly lighter.\nLight: the lantern and a paler horizon.",
+          "image": "colour_studies_states_guide_003.jpg",
+          "profile": "states"
+        },
+        {
+          "label": "Fallen",
+          "status": "draft",
+          "brief": "Foreground: a traveller's gloved hand taking a long lantern pole.\nMidground: the tall, bent pilgrim lying dead on the trail.\nBackground: the trail and cliff, the ground still dark.\nLight: cold and dim, only the lantern.",
+          "image": "colour_studies_states_guide_004.jpg",
+          "profile": "states"
+        }
+      ]
+    },
+    {
+      "id": "states_settlement",
+      "title": "The adapted settlement",
+      "purpose": "Dark, balanced and light studies moved out of Ch 2: The Climb. Left to right: dark, balanced, light. Colour and mood only; the chapter shot covers layout and camera.",
+      "round": "Reference",
+      "chapter": "colour-studies",
+      "shots": [
+        {
+          "label": "Settlement under the dark",
+          "status": "approved",
+          "brief": "Foreground: one child by lamplight, tools made of soft changing material.\nMidground: a handful of small dwellings on a ledge with only a few people, food growing in the black film.\nBackground: a canopy of black growth overhead.\nLight: warm amber lamplight inside the dark.",
+          "image": "colour_studies_states_settlement_001.jpg",
+          "profile": "states"
+        },
+        {
+          "label": "The adapted settlement 001",
+          "status": "approved",
+          "brief": "",
+          "image": "colour_studies_states_settlement_001.png"
+        }
+      ]
+    },
+    {
+      "id": "states_turn",
+      "title": "The first true light",
+      "purpose": "Dark, balanced and light studies moved out of Ch 3: The Arches. Left to right: dark, balanced, light. Colour and mood only; the chapter shot covers layout and camera.",
+      "round": "Reference",
+      "chapter": "colour-studies",
+      "shots": [
+        {
+          "label": "Person among the flowers",
+          "status": "approved",
+          "brief": "Foreground: white flowers.\nMidground: a person standing completely still, eyes open, one hand that shows no age or decay.\nBackground: a field of white flowers, nothing moving.\nLight: still, perfect light.",
+          "image": "colour_studies_states_turn_001.jpg",
           "profile": "states"
         }
       ]
@@ -177,30 +343,41 @@
       "shots": [
         {
           "label": "Pilgrims walking",
-          "status": "draft",
-          "brief": "Foreground: three ragged hooded pilgrims with wrapped hands and staffs, spread far apart, seen from behind, tiny against the land.\nMidground: a long road through thick forest beside a river.\nBackground: sheer cliffs ahead.\nLight: dusk, low horizon.",
-          "image": "image_29a48ccf.jpg",
-          "profile": "scene"
-        },
-        {
-          "label": "New art",
-          "status": "draft",
-          "brief": "",
-          "image": "image_b68d0a45.jpg",
-          "profile": "scene"
-        },
-        {
-          "label": "New art",
-          "status": "draft",
-          "brief": "",
-          "image": "image_8785b61c.jpg",
-          "profile": "scene"
-        },
-        {
-          "label": "New art",
           "status": "approved",
-          "brief": "",
-          "image": "image_c0289a9e.jpg",
+          "brief": "Foreground: three ragged hooded pilgrims with wrapped hands and staffs, spread far apart, seen from behind, tiny against the land.\nMidground: a long road through thick forest beside a river.\nBackground: sheer cliffs ahead.\nLight: dusk, low horizon.",
+          "image": "low_road_road_001.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "road-start",
+      "title": "The road start",
+      "purpose": "Z01. Where the player arrives: the first waymark shrine and a wide, safe stretch of road that teaches movement.",
+      "round": "Round 2",
+      "chapter": "low-road",
+      "shots": [
+        {
+          "label": "Road start",
+          "status": "approved",
+          "brief": "Foreground: a waist-high waymark cairn beside a wide, empty stretch of road, a ragged hooded pilgrim seen from behind.\nMidground: the road running straight and open between dark trees, the river a pale line off to the left.\nBackground: the valley narrowing into mist, no cliffs yet.\nLight: dusk, low horizon, cold pale light in the mist.",
+          "image": "low_road_road_start_001.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "riverbend",
+      "title": "The riverbend",
+      "purpose": "Z02. The river bends beside the road and the forest closes in. First quiet stretch after the road start.",
+      "round": "Round 2",
+      "chapter": "low-road",
+      "shots": [
+        {
+          "label": "Riverbend",
+          "status": "approved",
+          "brief": "Foreground: wet stones and reeds at the river's edge on the left, a leaning dead tree on the right.\nMidground: the river curving away beside the road, a ragged hooded pilgrim seen from behind.\nBackground: dark forest on the far bank and mist.\nLight: dusk, cold pale light on the water.",
+          "image": "low_road_riverbend_001.png",
           "profile": "scene"
         }
       ]
@@ -216,14 +393,30 @@
           "label": "Outside",
           "status": "approved",
           "brief": "Foreground: black growth creeping over a stone well and hanging lamps.\nMidground: a stone rest-house beside the road with a clear open space in front; smoke-like black tendrils drift off the roof.\nBackground: forest and a pale horizon.\nLight: cold pale dusk light behind the building.",
-          "image": "image_ab6c7620.jpg",
+          "image": "low_road_waystation_001.png",
           "profile": "scene"
         },
         {
           "label": "Inside",
           "status": "approved",
           "brief": "Foreground: a neat row of boots by the wall.\nMidground: half-packed bedrolls on the floor of a small abandoned stone rest-house.\nBackground: the wall, with tally marks and dates scratched into it and the words \"Keep going. It is not far.\"\nLight: cold window light, dust in the air.",
-          "image": "image_18b5ed0a.jpg",
+          "image": "low_road_waystation_002.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "hollow",
+      "title": "The hollow",
+      "purpose": "Z04. The hollow, dead ring where the pilgrims the guide led before lie among stone waymarks and small objects, and where the guide's corruption peaks (D-057). The brief below still shows a lantern: redraw before use.",
+      "round": "Round 2",
+      "chapter": "low-road",
+      "shots": [
+        {
+          "label": "Hollow, dead ring",
+          "status": "approved",
+          "brief": "Foreground: black growth over fallen stones at the edge of a circular clearing.\nMidground: a ring of dead, bare trees around an empty hollow, a single lit lantern on a stick at its centre.\nBackground: the cliff faces beyond the trees.\nLight: dusk, the lantern as the only warm point.",
+          "image": "low_road_hollow_001.png",
           "profile": "scene"
         }
       ]
@@ -231,7 +424,7 @@
     {
       "id": "guide",
       "title": "The pilgrim guide",
-      "purpose": "The first restore-or-kill choice, a person the player has already met through their traces.",
+      "purpose": "The guide travels with the player through Ch1 and corrupts in real time, then becomes the Z05 boss; restore-or-kill comes at the end (D-057). The shot briefs below predate this and still show lanterns and a guide met only at the end: redraw before use.",
       "round": "Round 2",
       "chapter": "low-road",
       "shots": [
@@ -239,28 +432,28 @@
           "label": "Lantern trail and the dead",
           "status": "approved",
           "brief": "Foreground: a small cairn of stacked stones with a lit lantern, a ragged hooded pilgrim with wrapped hands and a staff seen from behind.\nMidground: a trail through dark forest with more cairns and lanterns, getting messier along the trail.\nBackground: a hollow where a small ring of dead pilgrims lie neatly, each beside a lantern.\nLight: the lanterns, the only warm points.",
-          "image": "image_31aef381.jpg",
+          "image": "low_road_guide_001.png",
           "profile": "scene"
         },
         {
           "label": "Fighting",
           "status": "approved",
-          "brief": "Foreground: a muddy trail beside a cliff edge, black growth at the edges.\nMidground: a tall, bent pilgrim carrying a long lantern pole, face half lost to soft black growth, eyes still searching for someone to lead.\nBackground: a pale horizon beyond the cliff.\nLight: cold horizon light and one lantern.",
-          "image": "image_100ccb4d.jpg",
+          "brief": "Foreground: a muddy trail beside a cliff edge, black growth at the edges.\nMidground: a tall, bent pilgrim slumped over, face half lost to soft black growth, eyes still searching for someone to lead.\nBackground: a pale horizon beyond the cliff.\nLight: cold horizon light and roadside lantern.",
+          "image": "low_road_guide_003.png",
           "profile": "scene"
         },
         {
           "label": "Restored",
           "status": "approved",
-          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff seen from behind, watching.\nMidground: the tall, bent pilgrim with the lantern pole, now restored and kneeling on the trail as black film drains out of their face and body into the ground.\nBackground: the trail and cliff, the ground nearby slightly lighter.\nLight: the lantern and a paler horizon.",
-          "image": "image_62e96b6d.jpg",
+          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff seen from behind, watching.\nMidground: the tall, bent pilgrim, now restored and kneeling on the trail as black film drains out of their face and body into the ground.\nBackground: the trail and cliff, the ground nearby slightly lighter.\nLight: roadside lantern and a paler horizon.",
+          "image": "low_road_guide_002.png",
           "profile": "scene"
         },
         {
           "label": "Fallen",
           "status": "approved",
-          "brief": "Foreground: a traveller's gloved hand taking a long lantern pole.\nMidground: the tall, bent pilgrim lying dead on the trail.\nBackground: the trail and cliff, the ground still dark.\nLight: cold and dim, only the lantern.",
-          "image": "image_b71989ff.jpg",
+          "brief": "Foreground: a traveller's gloved hand reaching out.\nMidground: the tall, bent pilgrim lying dead on the trail.\nBackground: the trail and cliff, the ground still dark.\nLight: cold and dim",
+          "image": "low_road_guide_004.png",
           "profile": "scene"
         }
       ]
@@ -273,56 +466,55 @@
       "chapter": "low-road",
       "shots": [
         {
-          "label": "Balanced",
+          "label": "Waymark shrine",
           "status": "draft",
-          "brief": "Foreground: a waist-high cairn of stacked stones with small personal objects pushed between them: a boot sole, a bent spoon, a knotted cord, a carved wooden bird.\nMidground: the road behind it.\nBackground: the surrounding landscape.\nLight: dusk.",
-          "image": "image.png",
+          "brief": "Foreground: a waist-high cairn of stacked stones no larger than a fist with small personal objects pushed between them: a torn piece of cloth, a bent spoon, a knotted cord, a carved wooden bird. A simple stone plaque shows a roughly carved arrow pointing the way.\nMidground: the road behind it.\nBackground: the surrounding landscape.\nLight: dusk.",
+          "image": "low_road_shrine_001.png",
           "profile": "scene"
         },
         {
-          "label": "Dark",
-          "status": "needed",
-          "brief": "Dark version of the balanced image. Black film creeps over the stones.",
-          "profile": "dark-state"
-        },
-        {
-          "label": "Light",
-          "status": "needed",
-          "brief": "Light version of the balanced image. Stones fused and crystalline, keepsakes held in place.",
-          "profile": "light-state"
-        },
-        {
-          "label": "New art",
-          "status": "draft",
+          "label": "Waymark shrine 002",
+          "status": "approved",
           "brief": "",
-          "image": "image (1).png"
+          "image": "low_road_shrine_001.webp"
+        }
+      ]
+    },
+    {
+      "id": "arch-knoll",
+      "title": "The arch knoll",
+      "purpose": "Z06, optional. A knoll with a stone arch off the main path, a sightline towards the arches of Ch 3.",
+      "round": "Round 2",
+      "chapter": "low-road",
+      "shots": [
+        {
+          "label": "Arch knoll",
+          "status": "approved",
+          "brief": "Foreground: a worn side path climbing a grassy knoll, a ragged hooded pilgrim seen from behind.\nMidground: a lone weathered stone arch at the top of the knoll.\nBackground: far rocky overlooks hinting at Ch 3.\nLight: low dusk light through the arch.",
+          "image": "low_road_arch_knoll_001.png",
+          "profile": "scene"
         },
         {
-          "label": "New art",
-          "status": "draft",
-          "brief": "",
-          "image": "image (2).png"
-        },
-        {
-          "label": "New art",
-          "status": "draft",
-          "brief": "",
-          "image": "image (4).png"
+          "label": "Cliff-edge lookout",
+          "status": "approved",
+          "brief": "Foreground: the worn cliff edge where the trail turns upward, a ragged hooded pilgrim seen from behind at the lip, a waymark shrine beside them.\nMidground: the forest and river far below, the stone waystation small beside the road.\nBackground: the low road winding back into dusk haze towards where the player arrived.\nLight: dusk, low horizon. The land below reads lighter if the guide was restored and stays dark if killed.",
+          "image": "low_road_arch_knoll_002.png",
+          "profile": "scene"
         }
       ]
     },
     {
       "id": "settlement",
-      "title": "The adapted settlement",
+      "title": "The Climb",
       "purpose": "The first grey. People living well inside dark imbalance, whose life restoration would end.",
       "round": "Round 2",
       "chapter": "climb",
       "shots": [
         {
-          "label": "Settlement under the dark",
+          "label": "Area",
           "status": "approved",
           "brief": "Foreground: one child by lamplight, tools made of soft changing material.\nMidground: a handful of small dwellings on a ledge with only a few people, food growing in the black film.\nBackground: a canopy of black growth overhead.\nLight: warm amber lamplight inside the dark.",
-          "image": "image_83fc471.jpg",
+          "image": "climb_settlement_001.png",
           "profile": "scene"
         }
       ]
@@ -335,166 +527,212 @@
       "chapter": "climb",
       "shots": [
         {
-          "label": "Balanced",
-          "status": "needed",
+          "label": "Cliff ledge",
+          "status": "approved",
           "brief": "Foreground: a narrow ledge with a sheer drop, a ragged hooded pilgrim with wrapped hands and a staff seen from behind.\nMidground: a trail zigzagging up a sheer cliff face above thick dark forest and a river.\nBackground: a natural rock arch high above against the sky.\nLight: dusk, pale horizon.",
+          "image": "climb_cliff_001.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "arches-area",
+      "title": "The Arches",
+      "purpose": "The chapter card and the first look at the whole area: sandstone arches over gorges, the first light beyond.",
+      "round": "Round 2",
+      "chapter": "arches",
+      "shots": [
+        {
+          "label": "Area",
+          "status": "approved",
+          "brief": "Foreground: a few tiny ragged hooded pilgrims seen from behind on a narrow rock ledge, spread far apart.\nMidground: tall sandstone arches over deep gorges, cracked and failing, a trail doubling back along the rock.\nBackground: a pale valley beyond, glowing in the first true light.\nLight: first light, low sun, warm pale gold with long shadows.",
+          "image": "arches_arches_area_001.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "overlooks",
+      "title": "The rocky overlooks",
+      "purpose": "Zone 1. The rerouted trail doubles back along rocky overlooks and gives the first look at the arches up close and the road far below.",
+      "round": "Round 2",
+      "chapter": "arches",
+      "shots": [
+        {
+          "label": "Overlook",
+          "status": "approved",
+          "brief": "Foreground: a worn trail edge at a drop, a ragged hooded pilgrim seen from behind.\nMidground: a gorge with a sandstone arch spanning it, hairline cracks across its crown.\nBackground: the dark forest and river of the low road far below, small in the haze.\nLight: low early sun from the side, long cold shadows in the gorge.",
+          "image": "arches_overlooks_001.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "gorge",
+      "title": "The gorge and the old bridge",
+      "purpose": "Zone 2. The old pilgrim road crossed the Arches bridge, which is now collapsed or barred, so the trail has to double back. Shafts of light show far below.",
+      "round": "Round 2",
+      "chapter": "arches",
+      "shots": [
+        {
+          "label": "Barred bridge",
+          "status": "approved",
+          "brief": "Foreground: a broken stone parapet and a barrier of lashed timber across the old road.\nMidground: a long sandstone arch bridge with a missing span over a gorge.\nBackground: the far side of the gorge, the road continuing into pale light.\nLight: first light from low on the left, dust hanging in the air.",
+          "image": "arches_gorge_001.png",
           "profile": "scene"
         },
         {
-          "label": "Dark",
-          "status": "needed",
-          "brief": "Dark version of the balanced image. Black film running down the cliff face and trail, the forest below smothered.",
-          "profile": "dark-state"
-        },
-        {
-          "label": "Light",
-          "status": "needed",
-          "brief": "Light version of the balanced image. Crystalline growth along the ledges, the river below perfectly still, the arch glowing.",
-          "profile": "light-state"
+          "label": "Light shafts below",
+          "status": "approved",
+          "brief": "Foreground: a rock lip at the edge of a sinkhole, loose gravel.\nMidground: a deep gorge floor split by cracks, still black water far down.\nBackground: thin pale shafts of light rising from the dark below.\nLight: dim from above, the shafts the brightest thing in the scene.",
+          "image": "arches_gorge_002.png",
+          "profile": "scene"
         }
       ]
     },
     {
       "id": "turn",
       "title": "The first true light",
-      "purpose": "The wonder moment and the reveal that ends Episode 1. Awe first, dread second.",
+      "purpose": "Zone 3. The light valley: the wonder moment and the reveal that ends Episode 1. Awe first, dread second.",
       "round": "Round 2",
       "chapter": "arches",
       "shots": [
         {
-          "label": "Balanced",
+          "label": "Light valley",
           "status": "approved",
           "brief": "Foreground: wildflowers bending in the wind.\nMidground: a valley with a flowing stream.\nBackground: birds in flight over distant hills.\nLight: ordinary overcast daylight.",
-          "image": "image_b87d28c4.jpg",
+          "image": "arches_turn_001.png",
           "profile": "scene"
-        },
-        {
-          "label": "Dark",
-          "status": "needed",
-          "brief": "Dark version of the balanced image. Black film and tendrils spreading across the valley floor, the flowers rotting and swollen.",
-          "profile": "dark-state"
-        },
-        {
-          "label": "Light",
-          "status": "needed",
-          "brief": "Light version of the balanced image. Perfect still light: motionless water, dust hanging in the air, birds frozen mid-flight, white flowers that never bend.",
-          "profile": "light-state"
         },
         {
           "label": "Person among the flowers",
           "status": "approved",
           "brief": "Foreground: white flowers.\nMidground: a person standing completely still, eyes open, one hand that shows no age or decay.\nBackground: a field of white flowers, nothing moving.\nLight: still, perfect light.",
-          "image": "image_d4e6807d.jpg",
+          "image": "arches_turn_001.jpg",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "apprentice",
+      "title": "The smith's apprentice",
+      "purpose": "Zone 4. The person the player restores, kills or skips. The smith in Ch 6 speaks of them. Appearance and outcome states are still to be decided.",
+      "round": "Round 2",
+      "chapter": "arches",
+      "shots": [
+        {
+          "label": "Apprentice",
+          "status": "approved",
+          "brief": "Foreground: white flowers and a worn smith's hammer lying in the stillness.\nMidground: a young person in a leather apron standing near the edge of the valley, eyes open, unmoving, turned toward the pilgrims.\nBackground: the still valley, hanging dust, frozen birds.\nLight: still, perfect light with no shadow movement.",
+          "image": "arches_apprentice_001.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "fall",
+      "title": "The fall",
+      "purpose": "Zone 5. The arches fail and both players fall together, about 150 m, in stages: collapsing arch, rubble slope, chute, short drop into water.",
+      "round": "Round 2",
+      "chapter": "arches",
+      "shots": [
+        {
+          "label": "Collapsing arch",
+          "status": "approved",
+          "brief": "Foreground: cracked sandstone slabs tilting under tiny pilgrims, dust pouring off the edge.\nMidground: the arch crown splitting and dropping away.\nBackground: the pale valley sky, tilted.\nLight: bright first light turning to falling dust.",
+          "image": "arches_fall_001.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Rubble slope and chute",
+          "status": "approved",
+          "brief": "Foreground: sliding rubble and broken stone, a pilgrim's hand clawing at the rock.\nMidground: a steep stone chute narrowing into darkness.\nBackground: a small shrinking patch of sky above.\nLight: the sky's light fading to blue-black.",
+          "image": "arches_fall_002.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Into the water",
+          "status": "approved",
+          "brief": "Foreground: black water breaking in a wide splash, spray hanging in the air.\nMidground: two ragged pilgrims dropping in from a rock mouth high above.\nBackground: a cavern wall with a thin shaft of pale light.\nLight: dim, one cold shaft from above.",
+          "image": "arches_fall_003.png",
           "profile": "scene"
         }
       ]
     },
     {
       "id": "aquifer",
-      "title": "The aquifer",
+      "title": "The Aquifer",
       "purpose": "The change of register below the trail. Parallel routes, no party split.",
       "round": "Round 2",
       "chapter": "aquifer",
       "shots": [
         {
-          "label": "Balanced",
+          "label": "Water's edge",
           "status": "approved",
           "brief": "Foreground: a stone ledge at the water's edge.\nMidground: still black water and stone ledges forming several parallel routes across a vast flooded cave.\nBackground: the far dark wall of the cave.\nLight: shafts of pale light falling through holes in the roof.",
-          "image": "image_ea590b79.jpg",
+          "image": "aquifer_aquifer_001.jpg",
           "profile": "scene"
-        },
-        {
-          "label": "Dark",
-          "status": "needed",
-          "brief": "Dark version of the balanced image. Black film on the water and ledges, tendrils hanging from the roof.",
-          "profile": "dark-state"
-        },
-        {
-          "label": "Light",
-          "status": "needed",
-          "brief": "Light version of the balanced image. Crystalline growth on the ledges, the water perfectly still and clear, droplets hanging in the air.",
-          "profile": "light-state"
         }
       ]
     },
     {
       "id": "escape",
-      "title": "The escape",
+      "title": "The Escape",
       "purpose": "The climb out as set pieces, not a corridor.",
       "round": "Round 2",
       "chapter": "escape",
       "shots": [
         {
-          "label": "Balanced",
+          "label": "Collapsing ledge",
           "status": "approved",
           "brief": "Foreground: handholds on a stone ledge that is collapsing, flood water rising.\nMidground: a cave tunnel climbing upward.\nBackground: a crack high above showing a few distant figures.\nLight: a faint warm glow through the crack.",
-          "image": "image_c0f46faa.jpg",
+          "image": "escape_escape_001.jpg",
           "profile": "scene"
-        },
-        {
-          "label": "Dark",
-          "status": "needed",
-          "brief": "Dark version of the balanced image. Black film streaming down the tunnel with the flood water, tendrils across the ledge.",
-          "profile": "dark-state"
-        },
-        {
-          "label": "Light",
-          "status": "needed",
-          "brief": "Light version of the balanced image. The flood water frozen mid-rise, crystalline growth on the ledge, dust hanging in the air.",
-          "profile": "light-state"
         }
       ]
     },
     {
       "id": "tithe",
-      "title": "The tithe and the terraces",
+      "title": "The Tithe and the Terraces",
       "purpose": "The goal becomes concrete. The first real cost, and the smith.",
       "round": "Round 2",
       "chapter": "tithe",
       "shots": [
         {
-          "label": "Balanced",
-          "status": "needed",
-          "brief": "Foreground: a table where a ragged pilgrim gives up a small keepsake.\nMidground: a thin, slow line of a dozen pilgrims, spaced out, winding up a bare terraced hillside, dwarfed by the land.\nBackground: a great gate at the top.\nLight: a warm, still glow from the gate.",
+          "label": "Tithe table",
+          "status": "approved",
+          "brief": "Foreground: a table where a ragged pilgrim gives up a small keepsake.\nMidground: a thin, slow line of scattered pilgrims, spaced out, winding a bare terraced dirt road, dwarfed by the land.\nBackground: a great gate at the end.\nLight: a warm, still glow from the gate.",
+          "image": "tithe_tithe_001.png",
           "profile": "scene"
         },
         {
-          "label": "Dark",
-          "status": "needed",
-          "brief": "Dark version of the balanced image. Black film creeping up the terraces, the line of pilgrims thinner and slower.",
-          "profile": "dark-state"
-        },
-        {
-          "label": "Light",
-          "status": "needed",
-          "brief": "Light version of the balanced image. Everyone standing perfectly still, the terraces crystalline, a golden glow from the gate.",
-          "profile": "light-state"
-        },
-        {
           "label": "Terraces and forge",
-          "status": "needed",
+          "status": "approved",
           "brief": "Foreground: an anvil and a blacksmith's hands.\nMidground: a small settlement on a terrace, a few tents and stone huts, a few tired people, a forge at its centre, mostly empty ground.\nBackground: a high wall.\nLight: warm firelight and lamplight.",
+          "image": "tithe_tithe_002.png",
           "profile": "scene"
         }
       ]
     },
     {
       "id": "bastion",
-      "title": "The Bastion from afar",
+      "title": "The Bastion",
       "purpose": "The promise. It must look like salvation, not a villain's fortress.",
       "round": "Round 1",
       "chapter": "bastion",
       "shots": [
         {
           "label": "City from afar",
-          "status": "needed",
+          "status": "approved",
           "brief": "Foreground: one or two tiny ragged pilgrims, seen from behind.\nMidground: a wasteland.\nBackground: a walled city of concentric rings on high ground, lit warm amber and perfectly still; the rings get brighter and stiller toward the centre; no movement, smoke or birds.\nLight: warm amber glow from the city.",
+          "image": "bastion_bastion_001.png",
           "profile": "scene"
         },
         {
           "label": "Ring diagram",
-          "status": "needed",
+          "status": "approved",
           "brief": "A labelled cutaway diagram of a distant walled city of concentric rings on high ground, lit warm amber and perfectly still, side-on, drawn as a technical sketch on a plain pale background. Outer ring: pilgrims admitted at the gate. Middle ring: citizens standing perfectly still. Centre: a seat of rule. Light is mild at the gate and total at the centre. Labels are allowed in this image only.",
+          "image": "bastion_bastion_002.png",
           "profile": "scene"
         }
       ]
@@ -507,22 +745,11 @@
       "chapter": "bastion",
       "shots": [
         {
-          "label": "Balanced",
-          "status": "needed",
+          "label": "Gate arch",
+          "status": "approved",
           "brief": "Foreground: a few ragged pilgrims waiting at a gate arch, small against it, seen from behind.\nMidground: the gate district of a still, warm-lit walled city.\nBackground: through the gate, a far larger place with a road continuing across the land.\nLight: warm amber glow.",
+          "image": "bastion_gate_001.png",
           "profile": "scene"
-        },
-        {
-          "label": "Dark",
-          "status": "needed",
-          "brief": "Dark version of the balanced image. Black film creeping across the approach and gate arch, the city glow pale and cold.",
-          "profile": "dark-state"
-        },
-        {
-          "label": "Light",
-          "status": "needed",
-          "brief": "Light version of the balanced image. The approach and gate crystalline and still, the city glow golden.",
-          "profile": "light-state"
         }
       ]
     },
@@ -537,43 +764,36 @@
           "label": "Skyline, violet and gold",
           "status": "approved",
           "brief": "Ruined skyline in dark, balanced and violet-and-gold light. Colour reference only.",
-          "image": "image_80e5be7e.jpg",
+          "image": "colour_studies_reference_001.jpg",
           "note": "Chosen light reference. Deep violet shadows, saturated magenta sky and golden haze keep the weight of the other two states. Borrow the paler, creamier haze from the pastel version for the mist and horizon."
         },
         {
           "label": "Skyline, pastel lilac",
           "status": "rejected",
           "brief": "Same skyline with pastel lilac light. Rejected.",
-          "image": "image_544b186e.jpg",
+          "image": "colour_studies_reference_002.jpg",
           "note": "Tempting but the contrast is low and the shadows are gone, so it feels soft and dreamy, not heavy."
         },
         {
           "label": "Skyline, magenta and lime",
           "status": "rejected",
           "brief": "Same skyline with magenta and lime light. Rejected light panel.",
-          "image": "image_12a20d7c.jpg",
+          "image": "colour_studies_reference_003.jpg",
           "note": "Light panel rejected: lime reads toxic, not tempting. Dark and balanced panels are kept."
         },
         {
           "label": "Cave and spider",
           "status": "draft",
           "brief": "Cave with falling figure and spider in dark, balanced and light. Balanced needs more colour; no tentacles in balanced or light.",
-          "image": "image_7fcfa615.jpg",
+          "image": "colour_studies_reference_004.jpg",
           "note": "Dark and light match the rulebook. Balanced is nearly single-hue sepia and needs grey, olive and mud. Tentacles persist in the balanced and light panels, which conflicts with ordinary balanced creatures and rigid light."
         },
         {
           "label": "Cave and spider, acid green",
           "status": "rejected",
           "brief": "Earlier cave triptych with acid green light. Superseded.",
-          "image": "image_12a6495c.jpg",
+          "image": "colour_studies_reference_005.jpg",
           "note": "Superseded by the version with the agreed palettes. Light panel is acid green."
-        },
-        {
-          "label": "Iridescent cathedral",
-          "status": "draft",
-          "brief": "Ruined cathedral with rainbow-lit tentacles. Possible look for where both imbalances collide, not a light-zone reference.",
-          "image": "image_7ed16bf2.jpg",
-          "note": "Mixes light colour with dark shapes (soft tentacles), which breaks the rule that light is rigid and crystalline. Candidate for where both imbalances collide, such as the ruler's core. Not a light-zone reference."
         }
       ]
     },
@@ -586,85 +806,73 @@
       "shots": [
         {
           "label": "Starting design",
-          "status": "draft",
-          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. Plain starting design with room to grow. No special effects.",
-          "image": "image_8e327801.jpg",
+          "status": "approved",
+          "brief": "the same plain unadorned pilgrim in every panel, standing in a T-pose: bare head, simple plain tunic and trousers, bare hands and feet. No cloak, hood, staff, props, gear or armour. Plain starting design with room to grow. No special effects.",
+          "image": "characters_pilgrim_001.jpg",
           "profile": "sheet"
         },
         {
           "label": "Balanced",
-          "status": "needed",
-          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. This pilgrim has been through things: scars, wear, patched and stained cloth. No glow, no particles.",
+          "status": "approved",
+          "brief": "the same plain unadorned pilgrim in every panel, standing in a T-pose: bare head, simple plain tunic and trousers, bare hands and feet. No cloak, hood, staff, props, gear or armour. This pilgrim has been through things: scars, wear, stained plain cloth. No glow, no particles.",
+          "image": "characters_pilgrim_007.png",
           "profile": "sheet"
         },
         {
-          "label": "Light, early",
-          "status": "needed",
-          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. This pilgrim is touched by stillness: pale patches on skin and cloth, a thin warm rim light, fabric that holds its shape too well, as if starched.",
+          "label": "Light",
+          "status": "approved",
+          "brief": "the same plain unadorned pilgrim in every panel, standing in a T-pose: bare head, simple plain tunic and trousers, bare hands and feet. No cloak, hood, staff, props, gear or armour. This pilgrim is touched by stillness: pale patches on skin and cloth, a thin warm rim light, fabric that holds its shape too well, as if starched.",
+          "image": "characters_pilgrim_009.png",
           "profile": "sheet"
         },
         {
-          "label": "Light, deep",
-          "status": "needed",
-          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. This pilgrim is deeply touched by stillness: pale, rigid, crystalline skin and cloth, fixed unblinking eyes, wounds that never close, a warm pale rim light and a few floating motes.",
+          "label": "Dark",
+          "status": "approved",
+          "brief": "the same plain unadorned pilgrim in every panel, standing in a T-pose: bare head, simple plain tunic and trousers, bare hands and feet. No cloak, hood, staff, props, gear or armour. This pilgrim is touched by dark change: soft dark marks spreading across skin and cloth, loosened slouching posture, a thin cold dark rim light.",
+          "image": "characters_pilgrim_006.png",
           "profile": "sheet"
         },
         {
-          "label": "Dark, early",
-          "status": "needed",
-          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. This pilgrim is touched by dark change: soft dark marks spreading across skin and cloth, loosened slouching posture, a thin cold dark rim light.",
-          "profile": "sheet"
+          "label": "Starting design 002",
+          "status": "draft",
+          "brief": "",
+          "image": "characters_pilgrim_001.png"
         },
         {
-          "label": "Dark, deep",
-          "status": "needed",
-          "brief": "the same ragged pilgrim in every panel: hooded patched cloak, wrapped hands, walking staff, plain outfit, no armour. This pilgrim is deeply touched by dark change: soft spreading dark across the body, a hungry face, cloth and hair drifting as if underwater, a cold violet rim light, smoke at the hem.",
-          "profile": "sheet"
+          "label": "Starting design 003",
+          "status": "draft",
+          "brief": "",
+          "image": "characters_pilgrim_002.png"
         },
         {
-          "label": "Side by side",
-          "status": "needed",
-          "brief": "Three ragged pilgrims standing side by side on a neutral grey backdrop, same height, same hooded cloak and staff, differing only in effect. Left: soft dark marks, drifting cloth, cold violet rim light. Centre: plain, scarred, worn, no effects. Right: pale rigid crystalline cloth, warm pale rim light.",
-          "profile": "sheet"
-        }
-      ]
-    },
-    {
-      "id": "character-zone",
-      "title": "Character in the zone",
-      "purpose": "The lean and the zone are separate channels that blend. The two mismatched cases are the most important to paint; the matched cases must still separate from the background.",
-      "round": "Round 2",
-      "chapter": "characters",
-      "shots": [
-        {
-          "label": "Light in dark zone",
-          "status": "needed",
-          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff, seen from behind, touched by stillness (pale crystalline cloth, warm pale rim light, floating motes), glowing against the dark.\nMidground: a dark landscape.\nBackground: a pale cold horizon.\nLight: the pilgrim's glow lights the nearby ground.",
-          "profile": "scene"
+          "label": "Starting design 004",
+          "status": "approved",
+          "brief": "",
+          "image": "characters_pilgrim_003.png"
         },
         {
-          "label": "Dark in light zone",
-          "status": "needed",
-          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff, seen from behind, touched by dark change (soft dark marks, drifting cloth, cold violet rim), a soft dark smear in a bright field with the outline still readable.\nMidground: a bright landscape of rose, gold and violet.\nBackground: golden haze.\nLight: warm golden light.",
-          "profile": "scene"
+          "label": "Starting design 005",
+          "status": "approved",
+          "brief": "",
+          "image": "characters_pilgrim_004.png"
         },
         {
-          "label": "Light in light zone",
-          "status": "needed",
-          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff, seen from behind, touched by stillness (pale crystalline cloth, warm pale rim light), with a slightly darker outline and shadowed side so the pale figure separates from the pale field.\nMidground: a bright landscape of rose, gold and violet.\nBackground: golden haze.\nLight: warm golden light.",
-          "profile": "scene"
+          "label": "Dark, early 002",
+          "status": "approved",
+          "brief": "",
+          "image": "characters_pilgrim_005.png"
         },
         {
-          "label": "Dark in dark zone",
-          "status": "needed",
-          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff, seen from behind, touched by dark change (soft dark marks, cold violet rim), a thin cold rim keeping the dark figure readable.\nMidground: a dark landscape.\nBackground: a pale horizon behind the figure.\nLight: cold light from the horizon.",
-          "profile": "scene"
+          "label": "Balanced 002",
+          "status": "approved",
+          "brief": "",
+          "image": "characters_pilgrim_008.png"
         },
         {
-          "label": "Balanced in light zone",
-          "status": "needed",
-          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff, seen from behind, plain and scarred, no glow, looking ordinary next to the glow.\nMidground: a bright landscape of rose, gold and violet.\nBackground: golden haze.\nLight: warm golden light.",
-          "profile": "scene"
+          "label": "Light, early 002",
+          "status": "approved",
+          "brief": "",
+          "image": "characters_pilgrim_010.png"
         }
       ]
     },
@@ -677,21 +885,42 @@
       "shots": [
         {
           "label": "Light creatures",
-          "status": "needed",
+          "status": "draft",
           "brief": "a silhouette sheet of stillness-aligned creatures: animals and land creatures only, no humans or humanoids. Solid black shapes on a pale backdrop.",
+          "image": "characters_creatures_002.png",
           "profile": "sheet"
         },
         {
           "label": "Dark creatures",
-          "status": "needed",
+          "status": "draft",
           "brief": "a silhouette sheet of dark-change creatures: animals and land creatures only, no humans or humanoids. Solid black shapes on a pale backdrop.",
+          "image": "characters_creatures_001.webp",
           "profile": "sheet"
         },
         {
           "label": "Balanced creatures",
-          "status": "needed",
+          "status": "draft",
           "brief": "a silhouette sheet of ordinary creatures: animals and land creatures only, no humans or humanoids. Solid black shapes on a pale backdrop.",
+          "image": "characters_creatures_001.png",
           "profile": "sheet"
+        },
+        {
+          "label": "Balanced creatures 002",
+          "status": "approved",
+          "brief": "",
+          "image": "characters_creatures_003.png"
+        },
+        {
+          "label": "Dark creatures 002",
+          "status": "approved",
+          "brief": "",
+          "image": "characters_creatures_004.png"
+        },
+        {
+          "label": "Light creatures 002",
+          "status": "approved",
+          "brief": "",
+          "image": "characters_creatures_005.png"
         }
       ]
     },
@@ -711,14 +940,14 @@
       "shots": [
         {
           "label": "Overview, all seven chapters",
-          "status": "draft",
+          "status": "approved",
           "brief": "Plan view at 1 px = 2 m. Aquifer under the Low Road, Escape under the Climb, a fall of about 150 m, five shrines per chapter, in-chapter shortcuts, mid-chapter lookouts and sightlines, elevation strip.",
           "image": "world_map_v1.svg",
           "note": "Source: design/maps/world_map_v1.svg, built by genmap.mjs from world.mjs."
         },
         {
           "label": "Chapter 1: The Low Road",
-          "status": "draft",
+          "status": "approved",
           "brief": "Six zones from ch1-low-road.scene.json at 1 px = 1 m. Next: Ch 2 to 7 at the same detail.",
           "image": "world_map_v1_ch1.svg",
           "note": "Source: design/maps/world_map_v1_ch1.svg, built by genchap.mjs."
@@ -739,37 +968,16 @@
           "profile": "sheet"
         },
         {
-          "label": "Balanced",
+          "label": "Cliff-trail shrine",
           "status": "needed",
           "brief": "A waymark shrine on a cliff trail: stacked stones, small personal objects (a boot sole, a bent spoon, a knotted cord), dry and worn.",
           "profile": "scene"
         },
         {
-          "label": "Dark",
-          "status": "needed",
-          "brief": "Dark version of the balanced image. Black film creeps over the stones.",
-          "profile": "dark-state"
-        },
-        {
-          "label": "Light",
-          "status": "needed",
-          "brief": "Light version of the balanced image. Stones fused and crystalline, keepsakes held in place.",
-          "profile": "light-state"
-        }
-      ]
-    },
-    {
-      "id": "keepsakes",
-      "title": "Keepsakes",
-      "purpose": "The small objects pilgrims leave at shrines and carry. They carry the story of the people who walked before the player.",
-      "round": "Round 2",
-      "chapter": "objects",
-      "shots": [
-        {
-          "label": "Keepsake sheet",
-          "status": "needed",
-          "brief": "Foreground: twelve small personal objects laid out in a grid: a boot sole, a bent spoon, a knotted cord, a carved wooden bird, a child's shoe, a broken comb, a tin cup, a tally stick, a ring of keys, a pressed flower, a cracked bowl, a scrap of embroidered cloth.\nBackground: neutral grey.\nLight: even, flat.",
-          "profile": "sheet"
+          "label": "Waymark shrines across the chapters 001",
+          "status": "approved",
+          "brief": "",
+          "image": "low_road_shrine_002.png"
         }
       ]
     },
@@ -815,6 +1023,60 @@
           "status": "needed",
           "brief": "Foreground: a plain stone table with a bowl of surrendered keepsakes.\nMidground: a gatekeeper's hands taking a small object.\nBackground: the thin queue of pilgrims.\nLight: warm still glow from the gate.",
           "profile": "scene"
+        }
+      ]
+    },
+    {
+      "id": "starter-equipment",
+      "title": "Starter equipment",
+      "purpose": "What the pilgrim wears and carries at the start. Plain and worn, with room for later gear to grow from it.",
+      "round": "Round 2",
+      "chapter": "equipment",
+      "shots": [
+        {
+          "label": "Starter outfit",
+          "status": "needed",
+          "brief": "the starter outfit laid out on a neutral grey backdrop: a hooded patched cloak, wrapped hands, plain tunic and trousers, worn boots. No armour, no effects.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Starter pack",
+          "status": "needed",
+          "brief": "the starter carried items laid out on a neutral grey backdrop: a small satchel, a water skin, a coil of rope, a bedroll. Plain and worn, no effects.",
+          "profile": "sheet"
+        }
+      ]
+    },
+    {
+      "id": "basic-weapons",
+      "title": "Basic weapons",
+      "purpose": "The four basic weapons: sword, shield, bow and staff. Each must read clearly in silhouette at game camera distance.",
+      "round": "Round 2",
+      "chapter": "weapons",
+      "shots": [
+        {
+          "label": "Sword",
+          "status": "needed",
+          "brief": "a plain basic sword, shown from three views: front, side and back, on a neutral grey backdrop. Simple and worn, no effects.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Shield",
+          "status": "needed",
+          "brief": "a plain basic shield, shown from three views: front, side and back, on a neutral grey backdrop. Simple and worn, no effects.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Bow",
+          "status": "needed",
+          "brief": "a plain basic bow with a few arrows, shown from three views: front, side and back, on a neutral grey backdrop. Simple and worn, no effects.",
+          "profile": "sheet"
+        },
+        {
+          "label": "Staff",
+          "status": "needed",
+          "brief": "a plain basic walking staff, shown from three views: front, side and back, on a neutral grey backdrop. Simple and worn, no effects.",
+          "profile": "sheet"
         }
       ]
     }

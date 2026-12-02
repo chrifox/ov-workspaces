@@ -1,55 +1,117 @@
 import { writeFileSync } from "node:fs";
-const toM = (p) => [Math.round((p[0] - 80) * 2), Math.round((p[1] - 580) * 2)];
-const poly = (cx, cy, rx, ry, seed) => {
-  let s = seed;
-  const r = () => ((s = (s * 16807) % 2147483647) / 2147483647);
-  return Array.from({ length: 10 }, (_, i) => {
-    const t = (i / 10) * Math.PI * 2;
-    const k = 0.88 + r() * 0.24;
-    return [Math.round(cx + Math.cos(t) * rx * k), Math.round(cy + Math.sin(t) * ry * k)];
-  });
-};
-const zone = (id, name, c, rx, ry, elevation, tags, major = false) => ({ id, name, major, elevation, ceiling: 0, tags, outline: poly(c[0], c[1], rx, ry, id.charCodeAt(2) * 31 + 7) });
-const z = [
-  zone("Z01", "Road start", toM([122, 690]), 90, 62, 0, ["shrine", "teach-move"]),
-  zone("Z02", "Riverbend", toM([250, 684]), 110, 66, 1, ["shrine", "first-fight"]),
-  zone("Z03", "Waystation yard", toM([398, 664]), 130, 78, 3, ["shrine", "combat-space", "dark-overtaken"], true),
-  zone("Z04", "Hollow and lantern trail", toM([476, 630]), 110, 70, 6, ["guide-traces", "dead-ring"], true),
-  zone("Z05", "Cliff edge (guide boss)", toM([548, 616]), 96, 66, 9, ["boss", "shrine", "restore-or-kill"], true),
-  zone("Z06", "Arch knoll (optional)", toM([330, 624]), 80, 52, 5, ["optional", "lookout", "sees-arches"]),
+
+const STEP = 0.25;
+const EXIT_RUN = 28;
+const zone = (id, name, elevation, tags, outline, major = false) => ({ id, name, major, elevation, ceiling: 0, tags, outline });
+const zones = [
+  zone("Z01", "Road start", 0, ["shrine", "teach-move"], [[8, 196], [30, 176], [70, 166], [112, 172], [150, 186], [188, 204], [198, 224], [186, 244], [150, 256], [110, 268], [64, 272], [26, 262], [6, 238]]),
+  zone("Z02", "Riverbend", 1.5, ["shrine", "first-fight"], [[252, 214], [270, 190], [310, 176], [360, 170], [410, 178], [448, 196], [462, 220], [446, 244], [408, 254], [360, 250], [320, 256], [280, 252], [256, 238]]),
+  zone("Z03", "Waystation yard", 5, ["shrine", "combat-space", "dark-overtaken"], [[508, 160], [512, 120], [548, 104], [600, 100], [660, 100], [708, 108], [736, 134], [742, 176], [726, 214], [690, 236], [630, 242], [570, 238], [528, 222], [510, 194]], true),
+  zone("Z04", "Hollow (dead ring)", 6, ["guide-traces", "dead-ring"], [[742, 66], [752, 40], [780, 22], [816, 20], [846, 38], [856, 68], [850, 100], [832, 124], [800, 134], [766, 128], [746, 102]], true),
+  zone("Z05", "Cliff foot (guide boss)", 11, ["boss", "shrine", "restore-or-kill"], [[906, 70], [914, 40], [942, 18], [980, 14], [1008, 28], [1020, 60], [1016, 96], [996, 126], [958, 138], [922, 128], [904, 102]], true),
+  zone("Z06", "Arch knoll", 11, ["optional", "lookout", "sees-arches"], [[428, 64], [440, 40], [474, 24], [514, 24], [546, 44], [552, 72], [530, 94], [490, 100], [450, 90]]),
 ];
-const P = (a) => a.map(toM);
+
+const main = [[84, 226], [150, 216], [230, 224], [300, 230], [345, 226], [420, 212], [500, 196], [570, 186], [636, 180], [700, 166], [780, 126], [850, 104], [894, 92], [950, 74], [1004, 62], [1034, 58]];
+const alt = [[345, 226], [395, 190], [420, 150], [450, 112], [480, 96], [512, 72], [548, 100], [560, 140], [570, 186]];
+const shortcut = [[894, 92], [880, 160], [820, 205], [740, 215], [690, 196], [700, 166]];
+const river = [[900, 284], [850, 270], [830, 262], [770, 268], [710, 284], [650, 292], [590, 284], [530, 268], [480, 270], [430, 284], [380, 282], [330, 268], [290, 266], [250, 276], [200, 298], [140, 316], [70, 324], [-20, 326]];
+const cliffNorth = [[914, 40], [942, 18], [980, 14], [1008, 28], [1013, 42]];
+const cliffSouth = [[1018, 76], [1016, 96], [996, 126], [958, 138]];
+
+const inside = (p, o) => o.reduce((c, q, i) => { const r = o[(i + o.length - 1) % o.length]; return (q[1] > p[1]) !== (r[1] > p[1]) && p[0] < ((r[0] - q[0]) * (p[1] - q[1])) / (r[1] - q[1]) + q[0] ? !c : c; }, false);
+const zoneAt = (p) => zones.findIndex((q) => inside(p, q.outline));
+const samples = (path) => {
+  const out = [];
+  path.slice(1).forEach((b, i) => {
+    const a = path[i];
+    const n = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / STEP);
+    for (let k = 0; k < n; k++) out.push([a[0] + ((b[0] - a[0]) * k) / n, a[1] + ((b[1] - a[1]) * k) / n]);
+  });
+  return out.concat([path[path.length - 1]]);
+};
+const round = (p) => p.map((v) => Math.round(v * 100) / 100);
+const crossings = (path) => {
+  const out = [];
+  let last = -1;
+  let lastPoint = null;
+  let leftAt = null;
+  let from = null;
+  samples(path).forEach((p) => {
+    const at = zoneAt(p);
+    if (at !== last) {
+      if (last >= 0) { leftAt = lastPoint; from = zones[last].id; }
+      if (at >= 0 && from && zones[at].id !== from) out.push({ from, to: zones[at].id, a: round(leftAt), b: round(p) });
+      last = at;
+    }
+    lastPoint = p;
+  });
+  return out;
+};
+const exitFrom = (path) => {
+  const pts = samples(path);
+  const i = pts.length - 1 - [...pts].reverse().findIndex((p) => zoneAt(p) >= 0) + 1;
+  const a = pts[i - 1];
+  const prev = pts[i - 2];
+  const len = Math.hypot(a[0] - prev[0], a[1] - prev[1]);
+  return { from: zones[zoneAt(a)].id, a: round(a), b: round([a[0] + ((a[0] - prev[0]) / len) * EXIT_RUN, a[1] + ((a[1] - prev[1]) / len) * EXIT_RUN]) };
+};
+
+const order = (id) => zones.findIndex((q) => q.id === id);
+const mainLinks = crossings(main).filter((l) => order(l.to) > order(l.from));
+const links = [
+  ...mainLinks.map((l) => ({ ...l, width: 6 })),
+  ...crossings(alt).map((l) => ({ ...l, width: 4, kind: "optional" })),
+];
+const chain = mainLinks.map((l) => `${l.from}>${l.to}`).join(" ");
+if (chain !== "Z01>Z02 Z02>Z03 Z03>Z04 Z04>Z05") throw new Error(`main road links: ${chain}`);
+const exit = exitFrom(main);
+
+const relief = (path, width, height) => ({ type: "relief", path, width, height });
 const scene = {
   version: 1,
   name: "ch1-low-road",
   map: { height: 360, z_origin: 360, units: "metres", origin_in_world_map_v1: [80, 580], world_map_m_per_px: 2 },
-  defaults: { door_width: 5.0, corridor_height: 5.0, max_ramp_grade: 0.4, max_ramp_length: 60.0 },
-  zones: z,
-  links: [
-    { from: "Z01", to: "Z02", a: toM([172, 684]), b: toM([196, 684]), width: 6 },
-    { from: "Z02", to: "Z03", a: toM([300, 678]), b: toM([340, 670]), width: 6 },
-    { from: "Z03", to: "Z04", a: toM([450, 650]), b: toM([460, 640]), width: 6 },
-    { from: "Z04", to: "Z05", a: toM([510, 630]), b: toM([520, 626]), width: 6 },
-    { from: "Z02", to: "Z06", a: toM([290, 664]), b: toM([300, 646]), width: 4, kind: "optional" },
-    { from: "Z06", to: "Z03", a: toM([360, 640]), b: toM([380, 650]), width: 4, kind: "optional" },
-  ],
-  exits: [{ from: "Z05", a: toM([590, 596]), b: toM([590, 612]), width: 8, elevation: 9, label: "Ch 2 The Climb" }],
+  defaults: { door_width: 5.0, corridor_height: 5.0, max_ramp_grade: 0.4, max_ramp_length: 120.0 },
+  zones,
+  links,
+  exits: [{ ...exit, width: 8, elevation: 11, label: "Ch 2 The Climb" }],
   features: [
-    { type: "stream", path: P([[548, 732], [500, 728], [420, 742], [330, 730], [220, 724], [120, 734], [60, 730]]), width: 22, label: "river, flows west from the aquifer spring" },
-    { type: "cliff", path: P([[556, 590], [562, 630], [556, 680], [548, 735]]) },
-    { type: "path", role: "main", path: P([[122, 690], [190, 672], [250, 684], [320, 676], [398, 664], [470, 642], [527, 626], [592, 606]]), width: 4 },
-    { type: "path", role: "alt", path: P([[250, 684], [290, 650], [330, 624], [372, 632], [398, 664]]), width: 2.5 },
-    { type: "path", role: "shortcut", path: P([[527, 626], [505, 682], [450, 700], [398, 664]]), width: 2 },
-    { type: "building", kind: "house", centre: toM([399, 656]), size: [60, 40, 5], yaw: 0, label: "Waystation" },
-    { type: "well", centre: toM([424, 676]), radius: 3, label: "well" },
-    { type: "hollow", centre: toM([476, 619]), radius: 44, label: "Hollow, dead ring" },
-    { type: "shrine", id: "S1", n: 1, zone: "Z01", at: toM([122, 690]) },
-    { type: "shrine", id: "S2", n: 2, zone: "Z02", at: toM([250, 684]) },
-    { type: "shrine", id: "S3", n: 3, zone: "Z03", at: toM([398, 664]) },
-    { type: "shrine", id: "S4", n: 4, zone: "Z06", at: toM([372, 632]) },
-    { type: "shrine", id: "S5", n: 5, zone: "Z05", at: toM([527, 626]) },
-    { type: "lookout", id: "L-arches", zone: "Z06", at: toM([330, 624]), sees: "Ch 3 arches, 520 m north-north-west" },
-    { type: "boss", id: "B-guide", zone: "Z05", at: toM([566, 610]), label: "Guide (boss, restore or kill)" },
+    { type: "stream", path: river, width: 22, label: "river, flows west from the aquifer outflow below the Climb" },
+    relief(river, 55, -3.5),
+    relief([[205, 185], [212, 255]], 30, 3),
+    relief([[10, 140], [120, 134]], 45, 6),
+    relief([[780, 78], [804, 78]], 46, -3.5),
+    relief([[490, 52], [515, 60]], 60, 4),
+    { type: "cliff", path: cliffNorth },
+    { type: "cliff", path: cliffSouth },
+    { type: "path", role: "main", path: main, width: 4 },
+    { type: "path", role: "alt", path: alt, width: 2.5 },
+    { type: "path", role: "shortcut", path: shortcut, width: 2 },
+    { type: "building", kind: "ruin", centre: [640, 142], size: [50, 34, 5], yaw: 0, open: ["s"], label: "Waystation" },
+    { type: "well", centre: [688, 200], radius: 3, label: "well" },
+    { type: "hollow", centre: [800, 78], radius: 44, label: "Hollow, dead ring" },
+    { type: "shrine", id: "S1", n: 1, zone: "Z01", at: [84, 226] },
+    { type: "shrine", id: "S2", n: 2, zone: "Z02", at: [345, 226] },
+    { type: "shrine", id: "S3", n: 3, zone: "Z03", at: [596, 200] },
+    { type: "shrine", id: "S4", n: 4, zone: "Z06", at: [520, 60] },
+    { type: "shrine", id: "S5", n: 5, zone: "Z05", at: [930, 96] },
+    { type: "lookout", id: "L-arches", zone: "Z06", at: [482, 46], sees: "Ch 3 arches, about 650 m north-north-west" },
+    { type: "boss", id: "B-guide", zone: "Z05", at: [972, 60], label: "Guide (boss, restore or kill)" },
+    { type: "marker", id: "spawn", kind: "spawn", zone: "Z01", at: [60, 226] },
+    { type: "marker", id: "guide-start", kind: "guide-start", zone: "Z01", at: [92, 232] },
+    { type: "marker", id: "deed-dying-pilgrim", kind: "deed", zone: "Z01", at: [172, 222], options: ["stay", "take-token", "leave"] },
+    { type: "marker", id: "E-Z02", kind: "encounter", zone: "Z02", at: [390, 215], count: 2, role: "weak", aggro_radius: 22 },
+    { type: "marker", id: "E-Z06", kind: "encounter", zone: "Z06", at: [470, 62], count: 1, role: "elite", aggro_radius: 18 },
+    { type: "marker", id: "E-Z03-well", kind: "encounter", zone: "Z03", at: [700, 212], count: 2, role: "standard", aggro_radius: 20 },
+    { type: "marker", id: "E-Z03-ruin", kind: "encounter", zone: "Z03", at: [648, 152], count: 2, role: "standard", aggro_radius: 20 },
+    { type: "marker", id: "E-Z03-patrol", kind: "encounter", zone: "Z03", at: [540, 225], count: 1, role: "standard", aggro_radius: 20, patrol: [[540, 225], [600, 232], [660, 236], [715, 215]] },
+    { type: "marker", id: "pilgrim-ruin", kind: "reacting-pilgrim", zone: "Z03", at: [626, 134] },
+    { type: "marker", id: "guide-halt", kind: "guide-halt", zone: "Z04", at: [800, 104] },
+    { type: "marker", id: "remains-ring", kind: "remains-ring", zone: "Z04", at: [800, 78], radius: 30 },
+    { type: "marker", id: "boss-arena", kind: "arena", zone: "Z05", at: [958, 76], radius: 30 },
+    { type: "marker", id: "bastion-glow", kind: "sky-glow", at: [450, -800] },
   ],
 };
 writeFileSync(new URL("./ch1-low-road.scene.json", import.meta.url), JSON.stringify(scene, null, 1));
+console.log(links.map((l) => `${l.from}>${l.to} ${l.kind ?? "main"}`).join(", "), "| exit from", exit.from);

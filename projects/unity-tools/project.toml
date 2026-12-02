@@ -3,11 +3,12 @@ branch = 'main'
 setup_skipped = ["vision", "goal"]
 group = "Go Board & AI project tooling"
 
+autopilot = false
 [stack.py]
 kind      = "python"
 dir       = "."
 lint      = ""
-test      = "python -m pytest"
+test      = "python -m unittest discover tests"
 build     = ""
 dead      = ""
 tests     = ["test_*.py", "*_test.py", "**/tests/**"]

@@ -11,26 +11,37 @@ Status: working draft. Builds on `concept.md` (premise, attunement, co-op) and `
 
 ## 2. Space rules
 
-- Each chapter is a twisting zone: a main path, loops, shortcuts that connect back to earlier lookouts, and one or two optional branches.
+- Each chapter is a twisting zone: a main path, loops, shortcuts, and one or two optional branches. Shortcuts inside a chapter connect its shrines. Later in the game a shortcut can also lead back to an earlier area, opening secrets and lore items that were out of reach the first time (D-050).
 - Areas are visible from other areas. Something seen in one chapter is reached in a later one.
 - Concept art follows one rule: scene shots are drawn in the balanced state, focusing on style and composition. Each chapter has at least one state study: the balanced concept plus a dark and a light version redrawn from it.
 - Every zone exists in three states: dark, balanced, light. The balance drifts on its own to maintain order (the bargain) and reacts to deeds. This is why the concept art is triptychs.
-- The world is lonely and sparse: mostly nature and empty land, a few people at a time, never crowds. Even the tithing queue is a thin line.
+- The world is lonely and sparse: mostly nature and empty land, a few people at a time, never crowds. The tithing queue is a thin line of living pilgrims; most of its length is stilled, preserved figures (D-050).
 - No path splits the party. Co-op needs players together, so routes can run in parallel but must rejoin.
-- The Bastion is not visible in chapters 1 to 5. Pilgrims talk about it, but the player first sees it at the tithing queue in chapter 6.
+- The Bastion structure is not visible in chapters 1 to 5. Only a faint sky-glow on the horizon is, and a ridge hides the structure from the Ch3 trail. Pilgrims talk about it, but the player first sees it at the tithing queue in chapter 6 (D-050).
 - Each chapter has a lookout where the player sees what they crossed and what their deeds did to it.
 
 ## 3. Chapters (working titles)
 
 | # | Chapter | Space and mood | Person who carries it |
 |---|---|---|---|
-| 1 | The Low Road | Dusk, a few days into the journey. Low dark ground, thick forest along a river. The trail ends at sheer cliff edges. | A guide or another pilgrim, corrupted. Boss. |
+| 1 | The Low Road | Dusk, a few days into the journey. Low dark ground, thick forest along a river. The trail ends at sheer cliff edges. | The guide, who travels with the player and corrupts in real time (D-057). Boss. |
 | 2 | The Climb | The trail snakes up the cliff face. Each switchback reveals more of the forest below. | |
 | 3 | The Arches | Rocky overlooks, gorges and arches. The first light zone: awe first, dread second. Ends in a fall through into the aquifer. | The smith's apprentice. |
 | 4 | The Aquifer | Flooded caves below. Parallel routes that rejoin, no split. | |
 | 5 | The Escape | The cave climbs toward the tithing queue. Set pieces: a rising-water chase, a collapsing section, a view of the queue overhead. Must not be a corridor. | |
 | 6 | The Tithe and the Terraces | The queue is a gauntlet: pay, sneak or fight through. Then the outer settlement, a hub where the smith lives. | The smith. |
 | 7 | The Bastion | Small on purpose: the gate district only. One dense level, one last person to face, and a view beyond. | The ruler's agent. |
+
+### Chapter notes (D-050)
+
+- Route: the old pilgrim road crossed the Arches bridge. The arches are failing (soluble layer under the sandstone caprock), so the road was rerouted over safe ground, which is why the trail doubles back. The bridge is collapsed or barred.
+- Ch3 fall (about 150 m), one-way and co-op safe, staged: collapsing arch, rubble slope, chute, short drop into water. Both players fall together.
+- Ch5 rising water: the aquifer swells when the balance drifts toward dark change, tying the chase to the drift and to Ch4 deeds.
+- Bosses: every chapter has a boss or mini-boss. Ch1, 3, 6 and 7 are people; Ch2, 4 and 5 are creature guardians. This replaces D-035.
+- Pacing: the Ch3 turn lands at about 43%, so Ch4 and 5 keep small light-wrongness cues (stilled water pockets, repeating creatures).
+- Geology: a soluble layer under the sandstone caprock. Dark is accelerated erosion and karst (arches failing); light is an arrested process, drawn as a stillness gradient (wind, cloud, sound, erosion, frozen sun) in the common.mjs key. Time of day: dusk, night, first light at Ch3, timeless caves, frozen noon Ch6-7. The soluble layer name and the Ch6 terrace water are still to be written.
+- States: two authored variants per chapter plus a modelled overlay layer, not a lighting-only tint. Each state adds physical extrusions and props: mushrooms, crystal, rot, corruption, veins of light and dark, fog (D-050).
+- Map fixes for map v2: re-measure Ch6 (~1.5 km) and Ch7 (~1.3 km) against the 2-3 h budget, add relief to Ch1, and raise Ch6 or lower Ch3 so p6 gets a usable look-down.
 
 ### The "oh"
 
@@ -69,15 +80,18 @@ Every deed the player can make is recorded. Each row has three parts: the option
 
 Rules:
 - Options are keep, change, return or skip. Skip is always valid, because speedrunners will walk past people.
+- Every chapter has at least one deed, ideally several, including small actions, so the player drives the story. Ch2, 4, 5 and the adapted settlement (772,522) need rows; they are drafted separately (D-050).
 - Co-op: each player's vote is recorded separately. NPCs can refer to both.
 - No alignment meter and no respec of the lean. See D-047.
 
 | Chapter | Choice | Options | Immediate | Callback |
 |---|---|---|---|---|
-| 1 | The corrupted guide or pilgrim | restore, kill, skip | Zone state around the lookout | Pilgrims further up speak of it; the lookout shows it |
+| 1 | The guide, corrupted in real time | restore, kill, skip | Zone state around the lookout | Pilgrims further up speak of it; the lookout shows it |
 | 3 | The smith's apprentice | restore, kill, skip | Zone state in the Arches | The smith in chapter 6 |
 | 6 | The smith's reaction | four states: apprentice restored, apprentice killed, never met, the two players chose differently | Gear and quests offered | Written lines for all four states |
-| 6 | The tithe | pay, sneak, fight, skip | Which route and what is owed | Not set yet |
+| 6 | The tithe | pay, sneak, fight, skip | Which route and what is owed | Pay is paid in stasis: a memory or ability the city holds. Pay=keep, fight=change, sneak=skip, truth or restore=return. The held thing is seen again in the Bastion in chapter 7 |
+| 2, 4, 5 | To be drafted | | | |
+| 4 or 5 | The adapted settlement (772,522) | restore, leave, skip | Zone state around it | To be drafted |
 
 More rows are added as chapters get detailed. The smith can be killed or lost; this replaces the old "smith cannot be killed" rule that D-047 superseded.
 
@@ -95,9 +109,16 @@ A landmark is only promised if the player reaches it later. Each one must serve 
 ## 8. Open questions
 
 - Confirm the "oh". The gate is the leading option.
-- Who is the chapter 1 boss: the guide, or another pilgrim? Chapters 2, 4 and 5 have no person assigned.
+- Chapters 2, 4 and 5 have creature guardians, still to design. The chapter 1 boss is the guide (D-057).
 - What is the final fight in chapter 7 and who is the ruler's agent?
-- What does the tithe cost, and what happens when a player pays it?
-- Optional: does resting nudge the balance?
+- Draft the Ch2, Ch4, Ch5 and adapted-settlement deeds and callbacks.
+- Drift in-chapter: resting nudges the balance. Confirm after play (D-050).
 - Final name for the Bastion and the game title.
-- Concept art needs updating: the cairn, lantern post and guide's lantern trail assumed lanterns on the waymarks. Pilgrims now leave stones and objects instead.
+- Concept art needs updating: the cairn, lantern post and guide's lantern trail assumed lanterns on the waymarks, and the guide concept art shows a warped figure met only at the end. Pilgrims now leave stones and objects, and the guide travels with the player (D-057).
+
+## Maps
+
+Generated by `node genmap.mjs` and `node genchap.mjs` in `design/maps/` from `world.mjs` and `ch1-low-road.scene.json` (made by `mkch1.mjs`). Copies for the Concept page are in `concept_art/`.
+
+- `design/maps/world_map_v1.svg`: overview of all seven chapters (D-049). Its Chapter 1 shape predates the terrain-first redraw.
+- `design/maps/world_map_v1_ch1.svg`: Chapter 1, The Low Road, from the redrawn scene.
