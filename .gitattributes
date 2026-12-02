@@ -4,3 +4,6 @@
 *.jpeg binary
 *.gif binary
 *.webp binary
+*.fbx binary
+*.blend binary
+*.blend1 binary
