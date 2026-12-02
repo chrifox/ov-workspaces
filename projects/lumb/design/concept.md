@@ -1,6 +1,6 @@
 # Lumb: Concept and Vision (revised)
 
-Status: working draft, 2026-12-01. Supersedes the premise, attunement and alignment sections of the current VISION.md. Existing work (combat and the Area 1 cave assets) is reused where it fits; the cave is rebuilt as Ch4 and Ch1 is a new starting area (D-048).
+Status: working draft, 2026-12-01, with later decisions in `story.md` and D-064 to D-066 taking precedence (the Bastion is far north and off-map, Mend returns, the drift is defined in story.md). Supersedes the premise, attunement and alignment sections of the current VISION.md. Existing work (combat and the Area 1 cave assets) is reused where it fits; the cave is rebuilt as Ch4 and Ch1 is a new starting area (D-048).
 
 ---
 
@@ -137,7 +137,7 @@ The old separate alignment axis is dropped. Deeds are remembered by specific NPC
 
 ### 6.4 Abilities and gear
 
-- **Abilities:** each weapon has a base moveset and two abilities, and the lean picks a light or dark variant of one ability. Weapons are unique items, each found in one location; game 1 has swords, staves and bows. There are no skill points and no combat skill tree; the only tree left is restoration, bought with restoration essence (D-051, D-053, D-054, D-059).
+- **Abilities:** each weapon has a base moveset and two abilities, and the lean picks a light or dark variant of one ability. Weapons are unique items, each found in one location; game 1 has swords, staves and bows. There are no skill points and no combat skill tree; the only tree left is restoration, bought with restoration essence (D-051, D-053, D-054, D-059). Mend is a starting ability with no charges that moves the wound to the nearest living thing, the co-op partner (limited) or a visible scar (D-066).
 - **Gear:** always relevant. An item found at any point stays useful for the whole game. Items differ in moveset, effects, trade-offs and look, never in raw power tier. Gear may remember the deeds done with it. There is no loot treadmill.
 
 ### 6.5 The carry-over character

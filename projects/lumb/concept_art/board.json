@@ -384,14 +384,20 @@
       "shots": [
         {
           "label": "Waymark shrine",
-          "status": "draft",
+          "status": "approved",
           "brief": "Foreground: a waist-high cairn of stacked stones no larger than a fist with small personal objects pushed between them: a torn piece of cloth, a bent spoon, a knotted cord, a carved wooden bird. A simple stone plaque shows a roughly carved arrow pointing the way.\nMidground: the road behind it.\nBackground: the surrounding landscape.\nLight: dusk.",
-          "image": "low_road_shrine_001.png",
+          "image": "low_road_shrine_002.webp",
           "profile": "scene"
         },
         {
+          "label": "Waymark shrine 003",
+          "status": "rejected",
+          "brief": "",
+          "image": "low_road_shrine_001.png"
+        },
+        {
           "label": "Waymark shrine 002",
-          "status": "approved",
+          "status": "rejected",
           "brief": "",
           "image": "low_road_shrine_001.webp"
         }
@@ -485,14 +491,14 @@
     {
       "id": "guide",
       "title": "The pilgrim guide",
-      "purpose": "The guide travels with the player through Ch1 and corrupts in real time, then becomes the Z05 boss; restore-or-kill comes at the end (D-057). The shot briefs below predate this and still show lanterns and a guide met only at the end: redraw before use.",
+      "purpose": "The guide is a woman in her mid-to-late 30s who travels with the player through Ch1 and corrupts in real time, then becomes the Z05 boss; restore, kill or skip comes at the end (D-057). No lanterns, no crosses.",
       "round": "Round 2",
       "chapter": "low-road",
       "shots": [
         {
           "label": "Guide travelling, three corruption stages",
-          "status": "approved",
-          "brief": "Foreground: a tall, bent pilgrim with a wooden staff walking beside the player's ragged hooded pilgrim with wrapped hands, seen from behind, shown at three stages left to right. The guide is kind and weary, never menacing. Stage one: wrists wrapped and clean, but a faint dark vein already shows at the wrist so the corruption is visible from the first minute. Stage two: the vein climbs the forearm and neck, one eye clouded, the guide glancing at their own hand with worry. Stage three: black growth across half the face, the eyes still searching for someone to lead, a hand held out toward the player as if asking not to be left.\nMidground: a worn road with stacked-stone waymarks and small keepsakes pushed between the stones, no lanterns.\nBackground: dark forest and mist along a river.\nLight: dusk, low horizon, cold pale light in the mist.",
+          "status": "rejected",
+          "brief": "",
           "image": "low_road_guide_011.png",
           "profile": "scene"
         },
@@ -510,8 +516,8 @@
         },
         {
           "label": "Fight at the cliff foot",
-          "status": "approved",
-          "brief": "Foreground: a muddy trail at the foot of a sheer cliff face, black growth creeping at the edges.\nMidground: a wide, flat, open arena set into the rock, at least 30 metres across, with clear floor, a few low stones and growth patches at the rim and no clutter, so there is room to circle and dodge. An overhang covers one side. In it a tall, bent pilgrim with a wooden staff, face half lost to soft black growth, stands sorrowful and not monstrous: the corruption is plainly taking them, the eyes still searching for someone to lead, a hand half raised in a plea. They face a ragged hooded pilgrim seen from behind.\nBackground: the cliff wall rising, a narrow trail climbing it. No sea, no clifftop, no distant castle, no lanterns.\nLight: cold pale dusk light.",
+          "status": "rejected",
+          "brief": "",
           "image": "low_road_guide_013.png",
           "profile": "scene"
         },
@@ -541,8 +547,8 @@
         },
         {
           "label": "Restored",
-          "status": "approved",
-          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff seen from behind, watching.\nMidground: the tall, bent pilgrim, now restored and kneeling at the cliff foot as black film drains out of their face and body into the ground.\nBackground: the cliff wall and the trail climbing it, the ground nearby slightly lighter.\nLight: a paler dusk horizon, no lanterns.",
+          "status": "rejected",
+          "brief": "",
           "image": "low_road_guide_008.png",
           "profile": "scene",
           "branch": "Guide ending"
@@ -555,8 +561,8 @@
         },
         {
           "label": "Fallen",
-          "status": "approved",
-          "brief": "Foreground: a traveller's gloved hand taking a long wooden staff.\nMidground: the tall, bent pilgrim lying dead at the cliff foot.\nBackground: the cliff wall and the trail climbing it, the ground still dark.\nLight: cold and dim, no lanterns.",
+          "status": "rejected",
+          "brief": "",
           "image": "low_road_guide_010.png",
           "profile": "scene",
           "branch": "Guide ending"
@@ -569,9 +575,47 @@
         },
         {
           "label": "Left kneeling (skip)",
-          "status": "approved",
-          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff, seen from behind, turning away toward a climbing trail.\nMidground: the guide kneeling and still at the cliff foot, black growth half-spent, head bowed.\nBackground: the cliff wall and the trail climbing it.\nLight: cold pale dusk light, no lanterns.",
+          "status": "rejected",
+          "brief": "",
           "image": "low_road_guide_005.png",
+          "branch": "Guide ending"
+        },
+        {
+          "label": "Guide travelling, three corruption stages",
+          "status": "approved",
+          "brief": "Foreground: a woman in her mid-to-late 30s, tall and weary, slightly stooped from years of walking, in a ragged hooded travelling cloak with wrapped hands and a long wooden staff, walking beside the player's ragged hooded pilgrim with wrapped hands, seen from behind, shown at three stages left to right. She is kind and weary, never menacing. Stage one: wrists wrapped and clean, but a faint dark vein already shows at the wrist so the corruption is visible from the first minute. Stage two: the vein climbs the forearm and neck, one eye clouded, her glancing at her own hand with worry. Stage three: black growth across half her face, the eyes still searching for someone to lead, a hand held out toward the player as if asking not to be left.\nMidground: a worn road with stacked-stone waymarks and small keepsakes pushed between the stones, no lanterns.\nBackground: dark forest and mist along a river.\nLight: dusk, low horizon, cold pale light in the mist.",
+          "image": "low_road_guide_014.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Fight at the cliff foot",
+          "status": "approved",
+          "brief": "Foreground: a muddy trail at the foot of a sheer cliff face, black growth creeping at the edges.\nMidground: a wide, flat, open arena set into the rock, at least 30 metres across, with clear floor, a few low stones and growth patches at the rim and no clutter, so there is room to circle and dodge. An overhang covers one side. In it a woman in her mid-to-late 30s, tall and weary, slightly stooped from years of walking, in a ragged hooded travelling cloak with wrapped hands and a long wooden staff, face half lost to soft black growth, stands sorrowful and not monstrous: the corruption is plainly taking her, the eyes still searching for someone to lead, a hand half raised in a plea. She faces a ragged hooded pilgrim seen from behind.\nBackground: the cliff wall rising, a narrow trail climbing it. No sea, no clifftop, no distant castle, no lanterns.\nLight: cold pale dusk light.",
+          "image": "low_road_guide_015.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Restored",
+          "status": "approved",
+          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff seen from behind, watching.\nMidground: a woman in her mid-to-late 30s, tall and weary, slightly stooped from years of walking, in a ragged hooded travelling cloak with wrapped hands and a long wooden staff, now restored and kneeling at the cliff foot as black film drains out of her face and body into the ground, her face tired and human again.\nBackground: the cliff wall and the trail climbing it, the ground nearby slightly lighter.\nLight: a paler dusk horizon, no lanterns.",
+          "image": "low_road_guide_016.png",
+          "profile": "scene",
+          "branch": "Guide ending"
+        },
+        {
+          "label": "Fallen",
+          "status": "approved",
+          "brief": "Foreground: a traveller's gloved hand taking a long wooden staff.\nMidground: a woman in her mid-to-late 30s, tall and weary, slightly stooped from years of walking, in a ragged hooded travelling cloak with wrapped hands and a long wooden staff, lying dead at the cliff foot, black growth still across half her face.\nBackground: the cliff wall and the trail climbing it, the ground still dark.\nLight: cold and dim, no lanterns.",
+          "image": "low_road_guide_017.png",
+          "profile": "scene",
+          "branch": "Guide ending"
+        },
+        {
+          "label": "Left kneeling (skip)",
+          "status": "approved",
+          "brief": "Foreground: a ragged hooded pilgrim with wrapped hands and a staff, seen from behind, turning away toward a climbing trail.\nMidground: a woman in her mid-to-late 30s, tall and weary, slightly stooped from years of walking, in a ragged hooded travelling cloak with wrapped hands and a long wooden staff, kneeling and still at the cliff foot, black growth half-spent, head bowed.\nBackground: the cliff wall and the trail climbing it.\nLight: cold pale dusk light, no lanterns.",
+          "image": "low_road_guide_018.png",
+          "profile": "scene",
           "branch": "Guide ending"
         }
       ]
@@ -1052,15 +1096,64 @@
     },
     {
       "id": "world-map",
-      "title": "World map v1",
+      "title": "World map",
       "purpose": "The accepted layout for game 1 (D-049). Regenerate with node genmap.mjs and genchap.mjs in design/maps; the chapter maps share one key, scale bar and title block.",
       "round": "Reference",
       "chapter": "world",
       "shots": [
         {
-          "label": "Overview, all seven chapters",
-          "status": "approved",
-          "brief": "Plan view at 1 px = 2 m. Aquifer under the Low Road, Escape under the Climb, a fall of about 150 m, five shrines per chapter, in-chapter shortcuts, mid-chapter lookouts and sightlines, elevation strip.",
+          "label": "World map v2",
+          "status": "draft",
+          "brief": "Plan view at 1 px = 2 m. The Bastion is far north and off the map; Ch6 climbs north in seven switchback terraces and Ch7 sits above it; the old road is barred at the arches and reaches the queue foot; the Ch3 fall is about 60 m and the elevation strip shows rim +180 m, caves to 0, Ch5 +320 m and Ch6 about +400 m (D-065). Revised after geographer and level designer review: shortcuts at most 70% of the walk, Ch4 under the plateau, old road branching near the Ch2 foot, ridge hiding the Bastion, boss markers and shrines per plan. Not yet viewed rendered.",
+          "image": "world_map_v2.svg",
+          "note": "Source: design/maps/world_map_v2.svg, built by genmap2.mjs from world2.mjs."
+        },
+        {
+          "label": "Chapter 2: The Climb",
+          "status": "draft",
+          "brief": "Six zones (settlement optional) from ch2-climb.scene.json at 1 px = 1 m, main trail about 1.0 km climbing about 170 m on ledges joined by long switchback links. Chimney shortcut S5 to S2, lookouts at the first switchback and the resting shrine, Herd-Mother arena, 11 fixed encounters, settlement deed, first Counter-Pilgrim and the child's name.",
+          "image": "world_map_v2_ch2.svg",
+          "note": "Source: design/maps/world_map_v2_ch2.svg, built by genchap2.mjs from the scene made by mkch2.mjs. Validated with unity-tools scene validate (no warnings). Not yet viewed rendered."
+        },
+        {
+          "label": "Chapter 3: The Arches",
+          "status": "draft",
+          "brief": "Six zones from ch3-arches.scene.json, main about 1.1 km at the +180 m rim: rim road, barred bridge over the gorge, safe-ground loop, still valley, apprentice, failing arch and the staged fall. Shortcut S5 to S3, stillness encounters, deeds for the apprentice and the valley.",
+          "image": "world_map_v2_ch3.svg",
+          "note": "Source: design/maps/world_map_v2_ch3.svg, built by genchap2.mjs from the scene made by mkch3.mjs. Validated with unity-tools scene validate (no warnings). Not yet viewed rendered."
+        },
+        {
+          "label": "Chapter 4: The Aquifer",
+          "status": "draft",
+          "brief": "Eight zones from ch4-aquifer.scene.json, main gallery about 0.77 km: landing pool, three galleries (high, wet, low) that rejoin at the ferryman's crossing, drowned cathedral, sump gate and upwelling. Descends from +118 m to valley level. Shortcut S6 to S1, black seep, toy and ferryman deed.",
+          "image": "world_map_v2_ch4.svg",
+          "note": "Source: design/maps/world_map_v2_ch4.svg, built by genchap2.mjs from the scene made by mkch4.mjs. Validated with unity-tools scene validate (no warnings). Not yet viewed rendered."
+        },
+        {
+          "label": "Chapter 5: The Escape",
+          "status": "draft",
+          "brief": "Seven zones from ch5-escape.scene.json, main about 0.86 km climbing about 320 m: collapse hall, two fault stairs that rejoin, the crack lookout, cistern climb, the Surge and the daylight mouth (shared shrine with Ch6 S1). Flood lines, drift hounds and the trapped-pilgrim deed. Grade limit relaxed to 1.6 for stairs and ladders.",
+          "image": "world_map_v2_ch5.svg",
+          "note": "Source: design/maps/world_map_v2_ch5.svg, built by genchap2.mjs from the scene made by mkch5.mjs. Validated with unity-tools scene validate (no warnings). Not yet viewed rendered."
+        },
+        {
+          "label": "Chapter 6: The Tithe and the Terraces",
+          "status": "draft",
+          "brief": "Seven zones from ch6-tithe-terraces.scene.json, main about 1.8 km up seven terraces: queue foot, the sparse stilled line, tithe stalls (pay, fight, speak, sneak), gate, lower terrace hub, forge and high terrace. Old road joins at the queue foot. Smith duel, Counter-Pilgrim and the named family.",
+          "image": "world_map_v2_ch6.svg",
+          "note": "Source: design/maps/world_map_v2_ch6.svg, built by genchap2.mjs from the scene made by mkch6.mjs. Validated with unity-tools scene validate (no warnings). Not yet viewed rendered."
+        },
+        {
+          "label": "Chapter 7: The Bastion Gate",
+          "status": "draft",
+          "brief": "Four zones from ch7-bastion-gate.scene.json, main about 1.0 km: gate court, keepsake hall, the Keeper's stair (talk-down) and the arch with the complicity view. The city lies beyond the arch, off this map.",
+          "image": "world_map_v2_ch7.svg",
+          "note": "Source: design/maps/world_map_v2_ch7.svg, built by genchap2.mjs from the scene made by mkch7.mjs. Validated with unity-tools scene validate (no warnings). Not yet viewed rendered."
+        },
+        {
+          "label": "World map v1",
+          "status": "rejected",
+          "brief": "Superseded by v2: the Bastion wall was about 650 m from the Ch3 trail, the Ch1 black drained uphill to the aquifer, the Ch3 fall was 150 m, Ch6 ran west and no surface road reached the queue.",
           "image": "world_map_v1.svg",
           "note": "Source: design/maps/world_map_v1.svg, built by genmap.mjs from world.mjs."
         },
