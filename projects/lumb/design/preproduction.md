@@ -1,5 +1,7 @@
 # Lumb: Pre-production Pack
 
+> Status 2026-12-02: the roadmap and concept art briefs still apply. The Episode 1 storyboard and script are superseded by `story.md` (seven chapters, D-050) and by D-057 (the guide travels with the player). Concept art briefs that mention lanterns or a three-episode structure are stale.
+
 Status: working draft, 2026-12-01. Follows `design/concept.md` and VISION.md. No code is touched until the gates in section 1 are passed.
 
 Contents: 1. Roadmap, 2. Storyboard (game 1), 3. Rough script, 4. Concept art briefs.

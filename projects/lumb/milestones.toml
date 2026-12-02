@@ -33,8 +33,16 @@ criteria = ["Area 1 plays start to finish in a standalone build outside the edit
 [M-005]
 title    = "M-004 carry-over"
 goal     = "Tickets not finished when M-004 shipped."
+status   = "shipped"
+version  = "v0.4.1"
+shipped  = "2026-12-02"
+criteria = []
+
+[M-006]
+title    = "Chapter 1 playable area: The Low Road"
+goal     = "Ch1 plays from the road start to the guide boss and the exit to Ch2 in a standalone build, with the guide travelling with the player and corrupting in real time."
 status   = "active"
 version  = ""
 shipped  = ""
-criteria = []
+criteria = ["The terrain is built from ch1-low-road.scene.json (river, cliff, knoll, hollow, forest, rocks) and imported into Unity", "Shrines S1 to S5, the lookout, the boss arena and the exit work and the player cannot leave the valley", "A dusk look with fog, sky and the Bastion glow matches the concept art", "About 8 to 9 enemies in small spread groups, at most 3 to 4 attacking at once, defined as data (D-058)", "The guide waits at S1, travels with the player, corrupts in real time and reacts to the dying pilgrim deed (D-057)", "The guide boss has three phases and ends with restore, kill or skip, a body mark change and an end card", "A standalone build runs Ch1 and a Ch1 world QA scenario exists"]
 

@@ -1,5 +1,7 @@
 # Smith boss mechanics rework: plan
 
+> Status 2026-12-02: describes the Area 1 cave smith boss, built before the D-047 rework. The smith is now the Chapter 6 boss and can be killed (D-047). The Chapter 1 boss is the guide (D-055, D-057) and does not use this framework.
+
 Supersedes the Attacks and telegraphs section of `smith-boss.md` (update that doc in ticket 1).
 
 ## Decisions

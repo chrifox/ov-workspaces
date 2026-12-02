@@ -79,12 +79,12 @@ ${surface.map((c) => `<path d="${outline(c)}" fill="${c.fill}" fill-opacity=".92
 <g class="cont">${contourSet()}</g>
 
 <g id="land">
-${cliff([[556, 590], [562, 630], [556, 680], [548, 735]])}
+${cliff([[593, 590], [599, 630], [593, 680], [585, 735]])}
 ${cliff([[790, 520], [792, 600], [788, 650], [772, 700]])}
 ${cliff([[790, 520], [772, 480], [700, 462], [600, 452], [500, 450], [400, 452], [300, 450], [215, 432], [150, 398]])}
-<circle cx="548" cy="732" r="9" fill="#2f6aa0" stroke="#d9cdb4" stroke-width="1.5"/>
-<path class="bank" d="${smooth([[548, 732], [500, 728], [420, 742], [330, 730], [220, 724], [120, 734], [60, 730]])}"/>
-<path class="river" d="${smooth([[548, 732], [500, 728], [420, 742], [330, 730], [220, 724], [120, 734], [60, 730]])}"/>
+<circle cx="585" cy="735" r="9" fill="#2f6aa0" stroke="#d9cdb4" stroke-width="1.5"/>
+<path class="bank" d="${smooth([[585, 735], [500, 728], [420, 742], [330, 730], [220, 724], [120, 734], [60, 730]])}"/>
+<path class="river" d="${smooth([[585, 735], [500, 728], [420, 742], [330, 730], [220, 724], [120, 734], [60, 730]])}"/>
 <ellipse cx="470" cy="368" rx="72" ry="26" fill="#9b7fdc" fill-opacity=".4" stroke="#c3b1f0" stroke-width="2"/>
 <path class="stream" d="${smooth([[500, 376], [440, 380], [370, 396], [300, 410], [282, 414]])}"/>
 <g fill="#cbbf9e" fill-opacity=".85"><circle cx="478" cy="606" r="3"/><circle cx="470" cy="613" r="3"/><circle cx="463" cy="621" r="3"/><circle cx="459" cy="631" r="3"/><circle cx="486" cy="612" r="3"/><circle cx="492" cy="622" r="3"/><circle cx="495" cy="632" r="3"/></g>

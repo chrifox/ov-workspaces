@@ -1,6 +1,6 @@
 # Lumb: Concept and Vision (revised)
 
-Status: working draft, 2026-12-01. Supersedes the premise, attunement and alignment sections of the current VISION.md. Existing work (the Area 1 cave, combat, skill tree data) stays; a new starting area will be built to carry this concept.
+Status: working draft, 2026-12-01. Supersedes the premise, attunement and alignment sections of the current VISION.md. Existing work (combat and the Area 1 cave assets) is reused where it fits; the cave is rebuilt as Ch4 and Ch1 is a new starting area (D-048).
 
 ---
 
@@ -19,7 +19,7 @@ You are a ragged pilgrim walking a broken world toward the last place anyone bel
 - **Authorship.** The character's body, gear, reputation and the places they pass all change because of choices the player made. You can look at your character and read your story.
 - **Mastery.** Combat is demanding and learnable: telegraphed attacks, stamina rhythm, bosses you beat by understanding them.
 - **Grey morality.** There is no clean answer and no morality meter. Players argue about what they did.
-- **A character that lasts.** What you become in one episode follows you into the next.
+- **A character that lasts.** What you become in one game follows you into the next.
 - **Shared decisions (co-op).** The central choices are hard enough to debate with a friend, and disagreeing is part of the fun.
 
 ## 3. Design pillars
@@ -91,7 +91,7 @@ The full light imbalance, the ruler, and the choice of what to do with the debt.
 
 Endings reflect the player's deeds and the state of the regions they passed through.
 
-**Episodic structure (to decide).** The full journey can span several episodes. Open options: episode one ends on the first sight of the light, with the bastion reached in a later episode; or the bastion is reached in episode two or three with the final choice in the last one. The carry-over character record (see 6.5) is what links episodes.
+**Structure (decided, D-050).** Game 1 is seven chapters and ends at the Bastion's gate with the "oh". Later games carry the Bastion interior and the final choice. The carry-over character record (see 6.5) links games.
 
 ## 6. The player
 
@@ -101,7 +101,7 @@ Starts simple and ragged. Growth, appearance and character come from what they d
 
 ### 6.2 Attunement comes from deeds only
 
-The player's lean toward light or shadow is derived entirely from their deeds. It is not a currency, not a toggle, not respec-able. Skill points buy abilities only.
+The player's lean toward light or shadow is derived entirely from their deeds. It is not a currency, not a toggle, not respec-able.
 
 Three kinds of deed leave a mark:
 
@@ -137,12 +137,12 @@ The old separate alignment axis is dropped. Deeds are remembered by specific NPC
 
 ### 6.4 Abilities and gear
 
-- **Abilities:** a skill tree buys abilities and passives. Signature nodes change behaviour depending on the player's lean, rather than depending on a light/shadow points choice. Minor nodes work the same for everyone. Three paths (melee, ranged, magic) with room to specialise or hybridise. One path should be complete and fun before the next is started.
+- **Abilities:** each weapon has a base moveset and two abilities, and the lean picks a light or dark variant of one ability. Weapons are unique items, each found in one location; game 1 has swords, staves and bows. There are no skill points and no combat skill tree; the only tree left is restoration, bought with restoration essence (D-051, D-053, D-054, D-059).
 - **Gear:** always relevant. An item found at any point stays useful for the whole game. Items differ in moveset, effects, trade-offs and look, never in raw power tier. Gear may remember the deeds done with it. There is no loot treadmill.
 
 ### 6.5 The carry-over character
 
-What persists between episodes: the body state and lean, the deed history, and the gear (with its history). Because gear power is flat and growth is breadth rather than height, no episode invalidates the last.
+What persists between games: the body state and lean, the deed history, and the gear (with its history). Because gear power is flat and growth is breadth rather than height, no game invalidates the last.
 
 ## 7. The world reacts
 
@@ -161,7 +161,7 @@ Hard, fair, short, readable fights. Clear windup telegraphs, a stamina and timin
 - Freedom comes from order and method (which region first, how to approach it, which allegiance to back), not from distance.
 - The world has its own clock. The ruler's extensions push the imbalance outward over time, so choosing not to act is also a choice.
 - Vertical slice: a new starting area built to demonstrate the core question, with one major restore-or-kill choice, deeds that visibly shift the player, and one NPC reacting to them.
-- The existing Area 1 cave remains as built and can be reused or reframed.
+- The Area 1 cave is rebuilt from scratch as Ch4, The Aquifer (D-048).
 
 ## 10. Co-op
 
@@ -184,7 +184,7 @@ Co-op is a core consideration, not an add-on. The structure suits shared play be
 ## 12. Non-goals (for now)
 
 - Open world.
-- Companions and character creation.
+- Controllable or party companions, and character creation. Ch1 has one scripted escort, the guide (D-057).
 - A point-buy light/dark toggle, an alignment meter, or respec of the lean.
 - A loot treadmill, collectibles with no story or mechanical effect.
 - Pure good-versus-evil framing of light and dark.
@@ -194,7 +194,7 @@ Co-op is a core consideration, not an add-on. The structure suits shared play be
 
 | Current | Revised |
 |---|---|
-| Attunement is light versus shadow points spent on a skill tree, shifted by respec | Attunement is derived from deeds only; skill points buy abilities |
+| Attunement is light versus shadow points spent on a skill tree, shifted by respec | Attunement is derived from deeds only; weapons carry the abilities |
 | Alignment is a separate axis | Dropped; NPCs remember specific deeds |
 | Light and shadow are neither good nor evil | Both are surrender, corruption is bad for the world but not evil in intent |
 | Restoring is free | Restoring is harder and costlier; killing is easier and more powerful |
@@ -206,14 +206,14 @@ Co-op is a core consideration, not an add-on. The structure suits shared play be
 ## 14. Resolved decisions
 
 1. **The Bastion's layout.** A ringed city. The outer ring is where pilgrims are admitted and kept, the middle holds the preserved citizens, the core is the ruler's seat. The further in, the stiller it gets: mild light at the gate, total at the centre. Final name to be chosen.
-2. **Episodes.** Three. Episode 1: the wilds (dark), ending on the first sight of true light and the turn. Episode 2: the light regions and the approach, ending at the Bastion's gate. Episode 3: the Bastion and the final choice. The Bastion is visible in the distance from episode 1 as a faint glow.
-3. **The first killable-or-restorable character.** A pilgrim guide: a warped person who was leading others to the Bastion and kept going past the point where they should have stopped. The player meets their traces first (cairns, waymarks, a lantern line, the dead they left behind), then them. Restoring them lets them tell the truth about the road; killing them takes their power and loses that truth. Either way, pilgrims met afterwards treat the player differently.
+2. **Episodes.** Game 1 is seven chapters (story.md) and ends at the Bastion's gate with the "oh". Later games carry the Bastion interior and the final choice. Only a faint sky-glow of the Bastion is visible before chapter 6 (D-050).
+3. **The first killable-or-restorable character.** A pilgrim guide who travels with the player through Ch1 as a scripted escort and corrupts in real time (D-057). The guide knows the road, keeps their distance in fights and never deals damage. They led others past the point they should have stopped, and the player sees it happen again: the corruption grows through the chapter, peaks in the dead ring among the pilgrims they left behind (stone waymarks and small objects), and the guide becomes the boss at the cliff foot. Restore-or-kill comes only at the end, when the boss drops to one knee. Restoring lets them tell the truth about the road; killing takes their power and loses that truth. Either way, pilgrims met afterwards treat the player differently.
 4. **What the ruler protects.** Their child, kept in stasis at the moment before death. Ending the bargain would end the child.
 5. **The pilgrim's reason.** The player picks one line at the start from a few (a lost family member, a debt, a promise, nothing left behind). It has no mechanical effect and NPCs can reference it. It is not character creation.
 6. **The adapted dark community.** A small settlement living inside dark imbalance, people who have learned to eat, sleep and work with the changing world. Restoring their region would end that life. It is the first place the player must weigh restoration against harm.
 7. **Co-op.** See section 10: two players, independent votes, no blocking, each player's choices recorded on their own character, world state follows the decisive act.
 8. **Light and shadow abilities.** Light: hold, bind, ward, brace; stronger when still; they preserve and never heal. Shadow: drain, spread, shift, devour; stronger when moving; they heal by consuming and always want more. Each signature node has a light and a shadow version, chosen by the player's lean. Balance gets neither, only mortality and flat power.
-9. **The new starting area: the Roadside.** A stretch of the pilgrim road where a waystation has been overtaken by dark imbalance. It teaches movement, combat and the first restore-or-kill choice (the pilgrim guide), shows the adapted settlement, and ends with the first faint glow of the Bastion. The existing cave stays as a later region or a branch off the road.
+9. **The new starting area: Ch1, The Low Road.** A stretch of the pilgrim road along a river, with a waystation overtaken by dark imbalance. It teaches movement, combat and the first restore-or-kill choice (the pilgrim guide) and ends with the first faint glow of the Bastion. The adapted settlement is in Ch2 and the cave is rebuilt as Ch4 (D-048, D-050).
 
 ## 15. Next steps
 

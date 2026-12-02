@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.4.1: M-004 carry-over (2026-12-02)
+Tickets not finished when M-004 shipped.
+
+- T-402 Delete skill casting, Mend and the skill hotbar (D-059 step 1)
+- T-403 Trim skill catalog to restoration nodes and remove skill point grants (D-059 step 2)
+- T-404 Drop skill points from SaveData and ContinueSave; old saves still load (D-059 step 3)
+- T-405 Show only the Restoration tab in the tree menu and fix CharacterMenu references (D-059 step 4)
+- T-384 Decide and record Unity code conventions and enforce them with editorconfig
+- T-392 Move shipping gameplay out of Sandbox and rename ambiguous members
+
 ## v0.4.0: Unity fellowship demo and showcase (2026-11-29)
 A polished 5-10 minute Area 1 demo, standalone build and 60-90 second showcase video for the Unity fellowship application due 2026-12-18.
 
