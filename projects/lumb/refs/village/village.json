@@ -1,5 +1,5 @@
 {
- "build": "village_mesh",
+ "build": "terrain_mesh",
  "scene": "scene.json",
  "style": {
   "preset": "village",
