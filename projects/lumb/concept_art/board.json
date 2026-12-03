@@ -2631,6 +2631,18 @@
           "profile": "ui"
         },
         {
+          "label": "Loading screen (coin)",
+          "status": "needed",
+          "profile": "ui",
+          "brief": "NO BACKGROUND, NO COIN ART: do not paint any landscape, scenery, sky, floor, figure or creature, and do not paint the coin. The coin is a live 3D object lit in the engine, and the background is drawn live (the dimmed menu stage). Show the UI on a flat, plain neutral mid-grey screen only, with the coin's space marked as one plain empty circle outline labelled 'coin' for this mockup only.\nLayout: 16:9 screen. A near-black scrim gradient in the left 28%, solid at the left edge and fading to nothing by about 33% of the width, as its own layerable element. The coin space is a clear empty area centred in the right 60%, about 25% of the frame height across, with a wide empty floor-shadow area beneath it for the live cast shadow.\nContains, in the left column and bottom edge only: the chapter name in chiselled inscription lettering (placeholder: 'Chapter 1: The Low Road'), a thin scratched divider, one short hint line in smaller bone-white lettering (placeholder: 'Stones left at a waymark are never taken.'), a slim hand-scratched progress line along the bottom of the left column that fills in amber ink (#D9A441) as loading advances, and a small 'Loading' word beneath it. Under the coin space, one quiet hint with controller and key glyphs: 'Flip'.\nStates to show as separate strips: progress empty, half, full; a long hint wrapping to two lines; the flip hint hidden at 100%.\nDo not: use a spinner, percentage number, tip title or any ornament. The progress line is scratched and uneven, not a tech bar. Hints never reveal plot, never rank choices as good or evil. No score, streak, tally or reward for flipping: the coin means nothing."
+        },
+        {
+          "label": "Coin: light and dark faces",
+          "status": "needed",
+          "profile": "model-ref",
+          "brief": "Subject: one hand-struck pilgrim's coin, thick, slightly irregular and worn, the same coin as the game's logo. Two faces, nothing else on it.\nLight face: bright pearl-gold metal, a chiselled sun-disc of scratched rays, one raised rim. Dark face: near-black charred iron, the same disc pitted and cracked with a thin cold-teal edge catch. Both faces carry the same disc, so the coin reads as one thing seen two ways; neither is the good side.\nViews: front (light face), back (dark face) and edge on one image at the same scale, aligned on a common baseline, plus two small close-ups of the rim and the pitting. Edge shows the thickness and a rough reeded rim.\nSurface: scratches, dents, worn high points, no polish, no gloss, no glow, no text, no letters, no cross, no halo, no lantern. Supplies the face textures for the 3D coin; the engine adds the harsh light and shadow."
+        },
+        {
           "label": "Character screen",
           "status": "needed",
           "brief": "Layout: a panel on the left 45% of the frame; the right is left empty for the 3D character model.\nContains: the four attributes (Strength, Dexterity, Endurance, Focus) with values and the derived stats beside them; a short written description of the body's stage; a plain written deed history list.\nDo not: show a lean, light/dark or alignment meter, a points total, or any colour coding of deeds. Deeds are only written lines.",
@@ -2805,6 +2817,12 @@
           "status": "needed",
           "brief": "Layout: a neat grid sheet on the plain grey screen, each icon with a small plain label beneath.\nContains: item type icons (sword, staff, bow, shield, keepsake, tool); the attribute icons (Strength, Dexterity, Endurance, Focus); ability icons for Mend and the weapon ability slots (placeholder); input glyphs for keyboard keys and controller buttons (A, B, X, Y, L stick, triggers).\nStyle: each icon reads as a simple carved or scratched mark that stays legible at 32 px and 64 px; show both sizes.\nDo not: use gradients, glows, bright colours or ornament.",
           "profile": "ui"
+        },
+        {
+          "label": "Logo rework: the coin",
+          "status": "needed",
+          "profile": "scene",
+          "brief": "NO TEXT: paint no words or letters. The wordmark is added separately.\nSubject: the game's emblem, rebuilt as the same hand-struck coin seen face-on and slightly tilted, half in harsh light and half in deep shadow, split by a hard vertical line through its centre: the left half pearl-gold metal catching a single hard raking light, the right half near-black iron swallowed in shadow with only a thin cold-teal rim catch. Pitted, scratched, worn, chiselled sun-disc on the face. It must match the loading-screen coin exactly.\nReplaces: the current moon-and-star mark, which is too glossy and glowing, has a four-point star that reads as a compass or cross, and does not look hand-made.\nBackground: plain near-black, no vignette. A hard cast shadow from the coin falls to one side.\nLight: one harsh light from the left, deep contrast, no bloom or lens glow. The mark must stay readable at 64 px and as a single-colour version (bone-white on black).\nOutput: one 4096 px square with transparent or flat black background, plus a flat one-colour version on a second image."
         }
       ]
     },

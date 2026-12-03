@@ -1,0 +1,21 @@
+{
+  "build": "character",
+  "mode": "keep",
+  "name": "Guide",
+  "texture_prefix": "guide",
+  "source": {
+    "fbx": "../models/the_guide/tripo_convert_e46bb697-0473-443b-b333-b163ff890610.fbx"
+  },
+  "output": {
+    "dir": "out/guide"
+  },
+  "weights": {},
+  "limits": {
+    "boundary_edges": null,
+    "tiny_islands": null
+  },
+  "cape": {},
+  "install": {
+    "fbx_dir": "../../../../../repos/lumb/Assets/Resources/Ch1/Guide"
+  }
+}

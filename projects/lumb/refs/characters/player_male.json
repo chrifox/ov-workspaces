@@ -1,0 +1,8 @@
+{
+  "build": "character",
+  "name": "PlayerMale",
+  "texture_prefix": "male",
+  "source": {"fbx": "../models/character_m/tripo_convert_185ad6d3-416a-4ffc-8974-337ade18ddfe.fbx"},
+  "output": {"dir": "out/male"},
+  "install": {"fbx_dir": "../../../../../repos/lumb/Assets/Art/Player", "texture_dir": "../../../../../repos/lumb/Assets/Art/Player/Male"}
+}

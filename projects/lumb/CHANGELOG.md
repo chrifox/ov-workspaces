@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.6.9: Ch1 human work: art, audio, decisions, playtest and submission (2026-12-03)
+Everything only the author can do to make Ch1 finished and submitted. Four tickets, done in order: A supply assets, B decide and tune, C playtest and build, D rights and application. Fellowship submit 2026-12-17.
+
+- T-549 Main menu stage: permanent idle, and bg_002 on the start screen
+- T-550 Player models: weld, weight once, split by region, proper materials
+- T-551 Exactly one AudioListener, enforced by a guard instead of per-caller Claim
+
 ## v0.6.8: Chapter streaming (2026-12-03)
 Chapters stream into each other at run time using world.json offsets and sidecar tiles
 

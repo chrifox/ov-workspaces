@@ -1,0 +1,8 @@
+{
+  "build": "character",
+  "name": "PlayerFemale",
+  "texture_prefix": "female",
+  "source": {"fbx": "../models/character_f/tripo_convert_5b927525-8fb7-4f75-bfc7-948f78579354.fbx"},
+  "output": {"dir": "out/female"},
+  "install": {"fbx_dir": "../../../../../repos/lumb/Assets/Art/Player", "texture_dir": "../../../../../repos/lumb/Assets/Art/Player/Female"}
+}
