@@ -8,7 +8,7 @@ Status: own = made by us with our tools; licensed = licence text in the repo; un
 | Ch1 scene data | Assets/Resources/Ch1/ch1.scene.json | our map design | hand-authored | own | own |
 | Ch1 ground, mud, rock, stone, cliff, trunk, conifer, water textures and materials | Assets/Resources/Ch1/Materials, Assets/Resources/Ch1 textures | procedural | tools/lumb-art/texgen_ch1.py (Pillow) | own | own |
 | Guide body, eyes, growth, veins | Assets/Resources/Ch1/Guide (Guide.fbx, Guide.prefab, Guide_*.mat, Textures/*) | modelled for Lumb (T-407) | tools/lumb-art Blender script, texgen | own | own |
-| Guide skeleton and animations | Guide rig | Not recorded in the repo whether the rig or clips derive from the Quaternius player pack | Blender | unknown | unknown |
+| Guide skeleton and animations | Guide rig | tools/lumb-art/guide.py builds GuideRig and its mesh from scratch in Blender, no imported rig or clips (checked 2026-12-03, T-432) | Blender | own | own |
 | Shaders Ch1Sky, Ch1Silhouette, terrain shader | Assets (Rendering) | our code | hand-written | own | own |
 | Dusk lighting profile | Resources/Ch1/Ch1_Dusk | our settings | Unity | own | own |
 | Player model, rig, animations | Assets/Art/Player (Male, Female) | Quaternius | none recorded | CC0 1.0 per Assets/Art/Player/Quaternius_License.txt | licensed |
@@ -24,6 +24,6 @@ Status: own = made by us with our tools; licensed = licence text in the repo; un
 
 1. Every audio file except the menu music credit: find the source and licence.
 2. Main menu music: confirm the Uppbeat licence covers a commercial release.
-3. Guide rig and animations: confirm they are ours or CC0.
+3. Guide rig and animations: resolved as own (T-432, 2026-12-03).
 4. Logo and glyph: confirm origin.
 5. Any AI-generated item: none is recorded, none is known to be present.

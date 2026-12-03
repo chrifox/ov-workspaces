@@ -207,3 +207,24 @@ ok
 ## FB-026 2026-12-02 0dc57c1a82801e9974202e0fb1a589994ec7679b
 ok
 
+## FB-027 2026-12-03 6139cb88a589520167aacdf00ec7192b13e229df
+ok
+
+## FB-028 2026-12-03 d8cd6daba76b01784b59cb1372da17e9b385e636
+1 characters button disabled if no characters
+2 no model show if no characters or none selected
+3 move "made with unity" to left side (center under menu items)
+4 character menu default animation should be the same as idle animation
+5 controls should have tabs for keyboard (default) and controller mappings
+6 background has used the wrong image - use http://localhost:5173/api/p/lumb/concept/main_menu_main_menu_bg_002.png (replace current in project) - later we will build a real 3d scene instead of flat image - if this is already done please advise before starting work
+7 don't show tutorials or HUD during intro, fade in once player lands into game
+8 after clicking start we need a character creation screen, same layout as main menu model on the right (spinnable) menu items can just have male|female for now
+9 UI needs reworking to use the new concept art (check UI HUD concept art and rework all)
+10 the "Why do you walk?" intro needs work, it lacks depth and meaning - important to get game intent across here early as it will sink or swim the game if it's weak or shit (also allow cursor to click options not just keyboard selection)
+11 remove enter hotkey from dev input - use only / to open commands
+12 seeing "pop-ip" on scene items
+13 no clear sense of direction at the start, need some sort of compass mechanic or "pull" that gently guides the player without making them feel railroaded, it says "follow the guide up the road" but I don't see her or the road so it's unclear
+14 guide holding something giant I think, probably her staff - new models for her and staff
+15 for choices use different keys for options not e for all, difficult to aim at the one you want - I propose "q" for dark option or an onscreen UI that can be clicked, refer to point 9
+16 crouch doesn't get under the rock -_- probably need to build some real scenery in for this one, lot of placeholder stuff still atm
+Handed to overseer
