@@ -121,8 +121,8 @@ criteria = ["No visible seam at a chapter join"]
 [M-016]
 title    = "Ch1 human work: art, audio, decisions, playtest and submission"
 goal     = "Everything only the author can do to make Ch1 finished and submitted. Four tickets, done in order: A supply assets, B decide and tune, C playtest and build, D rights and application. Fellowship submit 2026-12-17."
-status   = "active"
-version  = ""
-shipped  = ""
+status   = "shipped"
+version  = "v0.6.9"
+shipped  = "2026-12-03"
 criteria = ["Every Ch1 audio file, mesh, NPC model and clip exists, is wired and has a recorded source and licence", "The intro wording, body marks and look are tuned by eye and the Ch1 board shots are done", "Ch1 is played end to end, scored, built standalone and passes a clean-PC run", "The video is cut and the application is submitted on 2026-12-17"]
 

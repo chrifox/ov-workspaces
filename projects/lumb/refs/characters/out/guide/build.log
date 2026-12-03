@@ -1,0 +1,16 @@
+00:03.609  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\characters\out\guide\_shot.png'
+00:03.641  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\characters\out\guide\_shot.png'
+00:03.672  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\characters\out\guide\_shot.png'
+00:03.688  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\characters\out\guide\_shot.png'
+00:03.719  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\characters\out\guide\_shot.png'
+00:03.734  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\characters\out\guide\_shot.png'
+FBX version: 7400
+Warning: No mesh data to join
+Info: 8428 vertex weights limited
+
+FBX export starting... 'B:\\Users\\confo\\ov-workspace\\projects\\lumb\\refs\\characters\\out\\guide\\Guide.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.0443 sec.
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

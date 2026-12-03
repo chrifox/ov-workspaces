@@ -1,0 +1,23 @@
+00:06.031  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\characters\out\male\_shot.png'
+00:06.047  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\characters\out\male\_shot.png'
+00:06.063  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\characters\out\male\_shot.png'
+00:06.094  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\characters\out\male\_shot.png'
+00:06.109  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\characters\out\male\_shot.png'
+00:06.141  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\characters\out\male\_shot.png'
+FBX version: 7400
+Info: Removed 31 vertices
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: 1114 vertex weights limited
+Info: 1214 vertex weights limited
+
+FBX export starting... 'B:\\Users\\confo\\ov-workspace\\projects\\lumb\\refs\\characters\\out\\male\\PlayerMale.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.0685 sec.
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
