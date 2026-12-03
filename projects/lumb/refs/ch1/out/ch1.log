@@ -1,11 +1,11 @@
-00:29.234  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\ch1\out\previews\road_start.png'
-00:29.437  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\ch1\out\previews\riverbend.png'
-00:29.640  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\ch1\out\previews\waystation.png'
-00:29.859  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\ch1\out\previews\hollow.png'
-00:30.078  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\ch1\out\previews\boss_arena.png'
+00:32.125  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\ch1\out\previews\road_start.png'
+00:32.328  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\ch1\out\previews\riverbend.png'
+00:32.515  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\ch1\out\previews\waystation.png'
+00:32.719  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\ch1\out\previews\hollow.png'
+00:32.922  render           | Saved: 'B:\Users\confo\ov-workspace\projects\lumb\refs\ch1\out\previews\boss_arena.png'
 
 FBX export starting... 'B:\\Users\\confo\\ov-workspace\\projects\\lumb\\refs\\ch1\\out\\ch1.fbx'
-export finished in 0.1940 sec.
+export finished in 0.1865 sec.
 TRIS 234528
 Info: Saved as "ch1.blend"
 Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)

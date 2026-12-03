@@ -1,4 +1,8 @@
 {
+ "source": {
+  "scene": "ch1-low-road.scene.json",
+  "sha256": "67fd07ca99c119de0e2e91c1bd629f8985a8d2cbc55cd91a76e17c8fd7c9292d"
+ },
  "modules": [
   {
    "name": "ruin_0_Stone",
@@ -223,6 +227,42 @@
     172,
     -0.001,
     138
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "arch-low",
+   "kind": "low-arch",
+   "zone": "Z01",
+   "at": [
+    222,
+    226
+   ],
+   "width": 6,
+   "yaw": 0,
+   "position": [
+    222,
+    2.183,
+    134
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "E-Z02-sneak",
+   "kind": "encounter",
+   "zone": "Z02",
+   "at": [
+    275,
+    221
+   ],
+   "count": 2,
+   "role": "weak",
+   "aggro_radius": 12,
+   "ambush": 1,
+   "position": [
+    275,
+    1.188,
+    139
    ]
   },
   {
@@ -493,7 +533,7 @@
    "Rock": 17636,
    "Stone": 36
   },
-  "seconds": 27.5
+  "seconds": 29.2
  },
  "tiles": [
   {

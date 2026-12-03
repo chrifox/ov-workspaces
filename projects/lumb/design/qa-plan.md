@@ -45,7 +45,7 @@ A chapter's rows are added only when its scene is in the build. Until then they 
 
 ## ui
 
-One shot per screen: main menu, controls screen, why-do-you-walk card, HUD, pause menu, character menu, loot window, dialogue card, boss restore/kill prompt, shrine rest, objective prompt, chapter end card. The dev console is out of scope.
+One shot per screen: main menu (live 3D stage, default starter state, one shot only; left third must stay clear, character grounded, Ch1 backdrop; no aspect, character-count or slot variants), controls screen, why-do-you-walk card, HUD, pause menu, character menu, loot window, dialogue card, boss restore/kill prompt, shrine rest, objective prompt, chapter end card. The dev console is out of scope.
 
 ## Rules
 

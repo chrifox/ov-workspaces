@@ -26,12 +26,13 @@ Time: dusk. Route order: Z01, Z02, Z03, Z04, Z05. Z06 is an optional branch off 
 |---|---|---|---|---|
 | 1 | Chapter card | Dusk road, small pilgrims far apart, cliffs closing the valley | Area (`low_road_area`) | approved |
 | 2 | Teach: look | Long road, line of pilgrims heads down, one looks back at the camera | Pilgrims walking (`low_road_road_001`) | approved |
-| 3 | Teach: question | Close on cracked wrapped hands holding a worn keepsake | Hands and keepsake | new |
+| 3 | Teach: question | Close on cracked wrapped hands holding a worn keepsake | Hands and keepsake | approved (`road-start` opening close) |
 | 4 | Card | "Why do you walk?" with four lines: someone is waiting for me, I owe a debt, I made a promise, there is nothing behind me (`preproduction.md` 3.1). One line is chosen. | Why-do-you-walk card (no art, UI scenario) | new |
 | 5 | Shrine | First rest, guide waits here and starts walking beside the player | Waymark shrine (`low_road_shrine_002`) | approved |
 | 6 | Teach: move | Wide, safe road to learn movement, lock-on and stamina | Road start (`low_road_road_start_001`) | approved |
 | 7 | Seed: guide | Guide shown calm and unmarked, wraps hide the old marks | Guide travelling, stage 1 (`low_road_guide_014`, three stages) | approved |
-| 8 | Deed: dying pilgrim | Stay (return), take their token (change), leave (skip). The token is a stat-less keepsake (D-063). The guide reacts. | Dying pilgrim at the roadside | new |
+| 8 | Deed: dying pilgrim | Stay (return), take their token (change), leave (skip). The token is a stat-less keepsake (D-063). The guide reacts. | Dying pilgrim at the roadside | approved (`road-start` beat 3, 3a) |
+| 9 | Teach: crouch | Low rock arch on the road at about (222,226). The Crouch prompt shows within 14 m and completes inside the arch's crawl volume. Standing is blocked by the lintel. Marker `arch-low`. | Low arch on the road | new |
 
 Open: the dying pilgrim's token needs one prop design with the keepsakes list.
 
@@ -44,8 +45,9 @@ Open: the dying pilgrim's token needs one prop design with the keepsakes list.
 | # | Beat | What happens | Shot | Status |
 |---|---|---|---|---|
 | 1 | Teach | Forest closes in, first quiet stretch, first guide tell: tremor and a dark vein on the wrist | Riverbend (`low_road_riverbend_001`) | approved |
-| 2 | Seed: clean spring | A spring beside the dark river that never clouds. Reads as blessed on the first walk (D-062). | Clean spring | new |
+| 2 | Seed: clean spring | A spring beside the dark river that never clouds. Reads as blessed on the first walk (D-062). | Clean spring | approved (`riverbend`) |
 | 3 | Shrine | S2 | Waymark shrine, second use | approved (reuse S1 art) |
+| 3a | Teach: sneak | Two sleeping weak creatures 3 to 4 m off the road at about (275,221), marker `E-Z02-sneak` (ambush). Crouching (1.5 m) passes unnoticed, walking (3 m) or sprinting (4.5 m) wakes them. The Sneak prompt shows within 22 m and completes 8 m past them. If they wake they give up at the leash radius and the prompt re-shows on the next approach. | Sleeping creatures beside the road | new |
 | 4 | Encounter | First fight, 2 weak enemies at (390,215) | Combat scenario, no board shot | see Open |
 | 5 | Branch | Path forks to the arch knoll (Z06) | none | none needed |
 
@@ -77,7 +79,7 @@ Open: the reacting pilgrim's lines and the three reaction states (stay, take, le
 |---|---|---|---|---|
 | 1 | Teach | Ring of the pilgrims the guide led before, lying among stone waymarks and small objects | Hollow, dead ring (`low_road_hollow_002`) | approved (check it shows the stone marks) |
 | 2 | Guide halt | Guide stops at (800,104), corruption at its peak | Guide stage 3 in the ring | approved (`low_road_guide_014`) |
-| 3 | Seed: unaged hand | One of the dead, at (790,86), has a hand with no age or decay. Reads as peaceful (D-062). | Unaged hand, close | new |
+| 3 | Seed: unaged hand | One of the dead, at (790,86), has a hand with no age or decay. Reads as peaceful (D-062). | Unaged hand, close | approved (`hollow`) |
 | 4 | Lookout | None here | none | none |
 
 ### Z05 Cliff foot (guide boss)
@@ -89,10 +91,10 @@ Open: the reacting pilgrim's lines and the three reaction states (stay, take, le
 | # | Beat | What happens | Shot | Status |
 |---|---|---|---|---|
 | 1 | Shrine | S5 before the boss | Waymark shrine, dark and balanced | approved (reuse) |
-| 2 | Boss | Fight at the cliff foot, three phases, one body at three stages, arena (958,76) | Fight at the cliff foot | needed |
-| 3 | Deed: restore | Guide on one knee. Black drains into the ground toward the aquifer. Pale scarred arm, clear eyes. Ability: sense truth. | Restored | needed |
-| 4 | Deed: kill | Land stays dark. Vein on the arm, dim eyes, slight shadow. Ability: sense life. | Fallen | needed |
-| 5 | Deed: skip | The guide is left kneeling at the cliff foot, no mark, no ability | Left kneeling (skip) | needed |
+| 2 | Boss | Fight at the cliff foot, three phases, one body at three stages, arena (958,76) | Fight at the cliff foot | approved (`guide`) |
+| 3 | Deed: restore | Guide on one knee. Black drains into the ground toward the aquifer. Pale scarred arm, clear eyes. Ability: sense truth. | Restored | approved (`guide`) |
+| 4 | Deed: kill | Land stays dark. Vein on the arm, dim eyes, slight shadow. Ability: sense life. | Fallen | approved (`guide`) |
+| 5 | Deed: skip | The guide is left kneeling at the cliff foot, no mark, no ability | Left kneeling (skip) | approved (`guide`) |
 | 6 | Exit look-back | At the exit the player turns and sees the valley in its new state (D-063) | Exit look-back, three states | new |
 
 Decision to record: D-062 placed the payoff view at the first Ch2 switchback and D-063 added a look-back at the Z05 exit. Both are kept. The exit look-back is short and local, the switchback is the full view (see Ch2).
@@ -112,13 +114,13 @@ Decision to record: D-062 placed the payoff view at the first Ch2 switchback and
 
 ### Ch1 shots still missing
 
-1. Dying pilgrim (Z01 beat 8).
-2. Clean spring (Z02 beat 2).
-3. Unaged hand (Z04 beat 3).
-4. Exit look-back (Z05 beat 6).
-5. Why-do-you-walk card (Z01 beat 4, no art).
+Checked against `concept_art/board.json` on 2026-12-03.
 
-Also new but smaller: the hands-and-keepsake close (Z01 beat 3) and the reacting pilgrim at the ruin (Z03 beat 4). Four guide shots on the board are "needed" (fight, restored, fallen, kneeling).
+1. Exit look-back, three states (Z05 beat 6): no board shot.
+2. Reacting pilgrim at the ruin (Z03 beat 4): no board shot.
+3. Dying pilgrim character sheet (`chars-ch1`): needed.
+4. Why-do-you-walk screen (`ui-dialogue`): draft only.
+5. Why-do-you-walk card (Z01 beat 4) has no scene art.
 
 ## Chapter 2: The Climb
 

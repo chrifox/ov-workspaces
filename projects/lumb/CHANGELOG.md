@@ -1,5 +1,78 @@
 # Changelog
 
+## v0.6.8: Chapter streaming (2026-12-03)
+Chapters stream into each other at run time using world.json offsets and sidecar tiles
+
+- T-437 Stream chapters into each other at run time using the world.json offsets and sidecar tiles
+
+## v0.6.7: Ch1 release candidate (2026-12-03)
+Release 7 of 7, ships 2026-12-15. A clean standalone build of the finished chapter. Tester sessions, the scorecard re-run and the submission work are backlog tickets, not part of this milestone, so they never hold up a release.
+
+- T-474 Hard-blocker triage and feature freeze
+
+## v0.6.6: Ch1 story beats, showpieces and UI (2026-12-03)
+Release 6 of 7, ships 2026-12-13. The four showpieces and every zone beat land, with title, intro, HUD and end card at the same finish.
+
+- T-467 Opening two minutes and the dying pilgrim deed
+- T-468 Guide corruption arc and the two fair-play seeds
+- T-469 Boss ending: body mark change and the themed ability
+- T-470 Look-back and the state dev command
+- T-498 Unify all Ch1 UI in one uGUI MenuKit style and show the Made with Unity logo on the main menu
+
+## v0.6.5: Ch1 audio and music (2026-12-03)
+Release 5 of 7, ships 2026-12-11. Sound leads the read in every zone and the mix feels finished.
+
+- T-462 Ambient beds per zone and state
+- T-463 Fill SFX gaps and footsteps by surface
+- T-465 Guide corruption cues and vocal sounds
+- T-480 Rebalance cue vs ambience gains, add ambience ducking, one shared level table
+
+## v0.6.4: Ch1 combat feel and encounters (2026-12-03)
+Release 4 of 7, ships 2026-12-10. Fights are weighted, fair and readable from the first hit.
+
+- T-459 Ch1 encounter data to D-058
+- T-460 Guide boss three phases and the kneel choice
+- T-461 Pacing and difficulty tuning
+- T-457 Hit feel pass
+- T-458 Telegraphs and sound cues for every Ch1 enemy
+
+## v0.6.3: Ch1 characters, creatures and animation (2026-12-03)
+Release 3 of 7, ships 2026-12-08. No placeholder rigs or default animations are visible in Ch1.
+
+- T-451 Guide model and rig from the approved T-pose sheet
+- T-452 Guide corruption stages and body mark
+- T-453 Dying pilgrim and dead ring NPC variants
+- T-454 Ch1 creature models in three states
+- T-455 Player animation set
+- T-456 Guide and creature animation
+
+## v0.6.2: Ch1 look: lighting, fog, sky, state looks and dressing (2026-12-03)
+Release 2 of 7, ships 2026-12-06. Every Ch1 zone reads as art-directed and matches the approved concept art in dark, balanced and light.
+
+- T-449 Hand-placed dressing pass for every Ch1 zone
+- T-450 Hold 60 fps in every Ch1 zone and build the concept match capture list
+- T-479 Ch1 analytic volumetric fog pass behind IZoneFog, fed by per-zone profile fog values
+- T-445 Lighting profiles for Z01 and Z02
+- T-446 Lighting profiles for Z03 and Z04
+- T-447 Lighting profiles for Z05 and Z06
+- T-448 Dark, balanced and light looks from one level
+
+## v0.6.1: Ch1 quality bar and gap audit (2026-12-03)
+Release 1 of 7, ships 2026-12-03. Define what uniform AA means for Chapter 1 and find every gap against it without needing a human playthrough. Milestones ship in order; anything that does not block development stays unassigned.
+
+- T-438 Write the Ch1 quality bar and scorecard
+- T-439 Audit Z01 Road Start and Z02 Riverbend against the quality bar
+- T-440 Audit Z03 Waystation Yard and Z04 The Hollow against the quality bar
+- T-441 Audit Z05 Cliff Foot, Z06 Arch Knoll, boss, UI and end card against the quality bar
+- T-442 List every visible placeholder in Ch1
+- T-444 Rank the punch list and rewrite the tickets for M-009 to M-013
+
+## v0.6.0: QA scenario overhaul (2026-12-03)
+
+- T-424 QA rebuild 1/3: QaManifest framework, world suite, delete old scenarios
+- T-475 QA rebuild 2/3: character and cast suites (rest poses and animations)
+- T-476 QA rebuild 3/3: ui suite
+
 ## v0.5.0: Chapter 1 playable area: The Low Road (2026-12-02)
 Ch1 plays from the road start to the guide boss and the exit to Ch2 in a standalone build, with the guide travelling with the player and corrupting in real time.
 

@@ -101,6 +101,8 @@ const scene = {
     { type: "marker", id: "spawn", kind: "spawn", zone: "Z01", at: [60, 226] },
     { type: "marker", id: "guide-start", kind: "guide-start", zone: "Z01", at: [92, 232] },
     { type: "marker", id: "deed-dying-pilgrim", kind: "deed", zone: "Z01", at: [172, 222], options: ["stay", "take-token", "leave"] },
+    { type: "marker", id: "arch-low", kind: "low-arch", zone: "Z01", at: [222, 226], width: 6, yaw: 0 },
+    { type: "marker", id: "E-Z02-sneak", kind: "encounter", zone: "Z02", at: [275, 221], count: 2, role: "weak", aggro_radius: 12, ambush: 1 },
     { type: "marker", id: "E-Z02", kind: "encounter", zone: "Z02", at: [390, 215], count: 2, role: "weak", aggro_radius: 22 },
     { type: "marker", id: "E-Z06", kind: "encounter", zone: "Z06", at: [470, 62], count: 1, role: "elite", aggro_radius: 18 },
     { type: "marker", id: "E-Z03-well", kind: "encounter", zone: "Z03", at: [700, 212], count: 2, role: "standard", aggro_radius: 20 },

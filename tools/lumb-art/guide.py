@@ -105,7 +105,12 @@ body_parts = [
     part("sphere", "Chest", (0, 0, 1.38), (0.2, 0.12, 0.14), "chest"),
     limb("Neck", (0, 0, 1.46), (0, 0, 1.58), 0.05, 0.045, "neck"),
     part("sphere", "Head", (0, 0, 1.68), (0.1, 0.11, 0.125), "head"),
-    part("cube", "Head", (0, -0.075, 1.77), (0.115, 0.06, 0.03), "hood_brow"),
+    part("sphere", "Head", (0, 0.07, 1.8), (0.05, 0.05, 0.05), "bun"),
+    part("cube", "Chest", (0, 0.1, 1.05), (0.26, 0.02, 0.42), "cloak_back"),
+    part("cube", "Chest", (0, 0.04, 1.46), (0.27, 0.15, 0.03), "cape_shoulders"),
+    part("sphere", "Chest", (0, -0.02, 1.5), (0.14, 0.12, 0.07), "hood_fold"),
+    part("cube", "Spine", (0, 0, 1.18), (0.185, 0.125, 0.025), "belt"),
+    part("cube", "Hips", (0.17, -0.02, 1.0), (0.04, 0.05, 0.05), "pouch"),
 ]
 for side, s in (("Left", 1), ("Right", -1)):
     body_parts += [
@@ -116,6 +121,8 @@ for side, s in (("Left", 1), ("Right", -1)):
         limb(side + "UpperLeg", (s * 0.10, 0, 0.95), (s * 0.10, 0, 0.52), 0.085, 0.065, side + "_upperleg"),
         limb(side + "LowerLeg", (s * 0.10, 0, 0.52), (s * 0.10, 0, 0.09), 0.065, 0.045, side + "_lowerleg"),
         part("cube", side + "Foot", (s * 0.10, -0.06, 0.05), (0.05, 0.12, 0.045), side + "_foot"),
+        part("cyl", side + "LowerLeg", (s * 0.10, 0, 0.2), (0.075, 0.075, 0.14), side + "_bootcuff"),
+        part("cyl", side + "LowerArm", (s * 0.55, 0, 1.43), (0.058, 0.058, 0.06), side + "_sleeveroll", (0, math.pi / 2, 0)),
     ]
 body = join(body_parts, "Guide_Body")
 bind(body)
@@ -258,12 +265,116 @@ save("Guide_Growth_Albedo", rgba)
 
 for obj in (body, veins, growth, eyes):
     obj.select_set(True)
+import rigkit as rk
+
+ARMS_DOWN = 72
+
+
+def stand(extra=None):
+    pose = {
+        "LeftUpperArm": {"rot": [("y", ARMS_DOWN)]},
+        "RightUpperArm": {"rot": [("y", -ARMS_DOWN)]},
+        "LeftLowerArm": {"rot": [("z", -18)]},
+        "RightLowerArm": {"rot": [("z", 18)]},
+    }
+    for bone, spec in (extra or {}).items():
+        merged = {"rot": list(pose.get(bone, {}).get("rot", [])) + list(spec.get("rot", []))}
+        if "loc" in spec:
+            merged["loc"] = spec["loc"]
+        pose[bone] = merged
+    return pose
+
+
+def guide_hit(t):
+    k = rk.pulse(t, 0.0, 0.25, 1.0)
+    return stand({
+        "Hips": {"loc": (0, 0.05 * k, -0.03 * k)},
+        "Spine": {"rot": [("x", -14 * k)]},
+        "Chest": {"rot": [("x", -10 * k)]},
+        "Head": {"rot": [("x", -18 * k), ("z", 12 * k)]},
+        "LeftUpperArm": {"rot": [("y", -25 * k)]},
+        "RightUpperArm": {"rot": [("y", 25 * k)]},
+    })
+
+
+def guide_attack(t):
+    w = rk.pulse(t, 0.0, 0.4, 0.5)
+    s = rk.pulse(t, 0.42, 0.55, 0.85)
+    return stand({
+        "Spine": {"rot": [("x", -8 * w + 22 * s)]},
+        "Chest": {"rot": [("x", -6 * w + 12 * s)]},
+        "Head": {"rot": [("x", 8 * s)]},
+        "LeftUpperArm": {"rot": [("y", -(ARMS_DOWN + 30) * w + 20 * s), ("x", -60 * s)]},
+        "RightUpperArm": {"rot": [("y", (ARMS_DOWN + 30) * w - 20 * s), ("x", -60 * s)]},
+        "LeftLowerArm": {"rot": [("z", 18 * s)]},
+        "RightLowerArm": {"rot": [("z", -18 * s)]},
+    })
+
+
+def guide_death(t):
+    d = rk.window(t, 0.0, 0.8)
+    pose = stand({
+        "Hips": {"loc": (0, -0.12 * d, -0.45 * d)},
+        "Spine": {"rot": [("x", 30 * d)]},
+        "Chest": {"rot": [("x", 25 * d)]},
+        "Head": {"rot": [("x", 35 * d)]},
+        "LeftUpperArm": {"rot": [("y", -10 * d)]},
+        "RightUpperArm": {"rot": [("y", 10 * d)]},
+    })
+    for side in ("Left", "Right"):
+        pose[side + "UpperLeg"] = {"rot": [("x", 80 * d)]}
+        pose[side + "LowerLeg"] = {"rot": [("x", -125 * d)]}
+        pose[side + "Foot"] = {"rot": [("x", 45 * d)]}
+    return pose
+
+
+def face_minus_y(fn):
+    def wrapped(t):
+        pose = fn(t)
+        for spec in pose.values():
+            spec["rot"] = [(a, -d if a == "x" else d) for a, d in spec.get("rot", [])]
+            if "loc" in spec:
+                x, y, z = spec["loc"]
+                spec["loc"] = (x, -y, z)
+        return pose
+    return wrapped
+
+
+for clip, frames, fn in (("hit", 14, guide_hit), ("attack", 30, guide_attack), ("death", 40, guide_death)):
+    rk.pose_clip(arm_obj, clip, frames, face_minus_y(fn))
+sun = bpy.data.objects.new("ClipSun", bpy.data.lights.new("ClipSun", "SUN"))
+sun.data.energy = 4
+sun.rotation_euler = (0.9, 0.2, 0.6)
+bpy.context.scene.collection.objects.link(sun)
+bpy.context.scene.world = bpy.data.worlds.new("w")
+bpy.context.scene.world.color = (0.35, 0.35, 0.37)
+for clip, peak in (("hit", 0.25), ("attack", 0.52), ("death", 1.0)):
+    rk.pose_at(arm_obj, clip, peak)
+    sc = bpy.context.scene
+    sc.render.engine = "BLENDER_EEVEE"
+    sc.render.resolution_x = sc.render.resolution_y = 512
+    cam = bpy.data.objects.new("ClipCam", bpy.data.cameras.new("ClipCam"))
+    cam.data.type = "ORTHO"
+    cam.data.ortho_scale = 2.6
+    sc.collection.objects.link(cam)
+    sc.camera = cam
+    cam.location = (10, 0, 0.9)
+    cam.rotation_euler = (Vector((0, 0, 0.9)) - cam.location).to_track_quat("-Z", "Y").to_euler()
+    sc.render.filepath = os.path.join(out, "guide_%s.png" % clip)
+    bpy.ops.render.render(write_still=True)
+    bpy.data.objects.remove(cam)
+arm_obj.animation_data.action = None
+for pb in arm_obj.pose.bones:
+    pb.rotation_quaternion = (1, 0, 0, 0)
+    pb.location = (0, 0, 0)
+
 bpy.ops.object.select_all(action="DESELECT")
 for obj in (arm_obj, body, veins, growth, eyes):
     obj.select_set(True)
 bpy.ops.export_scene.fbx(
     filepath=os.path.join(out, "Guide.fbx"), use_selection=True, object_types={"ARMATURE", "MESH"},
     apply_unit_scale=True, global_scale=1.0, bake_space_transform=False, add_leaf_bones=False,
-    use_mesh_modifiers=False, bake_anim=False, path_mode="STRIP", mesh_smooth_type="FACE")
+    use_mesh_modifiers=False, bake_anim=True, bake_anim_use_all_actions=True, bake_anim_use_nla_strips=False,
+    bake_anim_simplify_factor=0.0, path_mode="STRIP", mesh_smooth_type="FACE")
 
 common.render_previews(out, "guide", angles=(0, 90, 180, 270), size=512)
