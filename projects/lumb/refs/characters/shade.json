@@ -12,5 +12,9 @@
   "limits": {
     "boundary_edges": null,
     "tiny_islands": null
+  },
+  "install": {
+    "fbx_dir": "../../../../../repos/lumb/Assets/Resources/Creatures/Ch1/Shade",
+    "texture_dir": "../../../../../repos/lumb/Assets/Resources/Creatures/Ch1/Shade"
   }
 }
