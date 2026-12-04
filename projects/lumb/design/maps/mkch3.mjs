@@ -119,6 +119,7 @@ const scene = {
     { type: "lookout", id: "L-loop", zone: "Z03", at: [744, 160], sees: "the Ch2 cliff and the low road beyond, in the state the guide deed left it" },
     { type: "boss", id: "B-apprentice", zone: "Z05", at: [214, 332], label: "Smith's apprentice, stilled (restore, kill, skip)" },
     mk("spawn", "spawn", "Z01", [890, 308]),
+  mk("O3", "obelisk", "Z03", [656, 126], { height: 30, note: "chapter obelisk, a far landmark for bearings that stands above the treeline or cavern roof" }),
     mk("barred-bridge", "landmark", "Z02", [630, 308], { note: "the old pilgrim road ends at the barred bridge; the road was rerouted over safe ground" }),
     mk("arches-view", "landmark", "Z01", [830, 308], { note: "the arches seen across the gorge, as promised in Ch1" }),
     mk("overlook-east", "landmark", "Z03", [742, 200], { note: "overlook on the gorge lip" }),

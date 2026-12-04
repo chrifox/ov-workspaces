@@ -660,6 +660,21 @@
    "type": "relief",
    "path": [
     [
+     120,
+     196
+    ],
+    [
+     120,
+     256
+    ]
+   ],
+   "width": 20,
+   "height": 2.5
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
      10,
      140
     ],
@@ -2134,12 +2149,12 @@
    "n": 1,
    "zone": "Z01",
    "at": [
-    84.4,
-    232
+    130.4,
+    223.7
    ],
    "centre": [
-    84.4,
-    232
+    130.4,
+    223.7
    ]
   },
   {
@@ -2232,13 +2247,29 @@
    "kind": "spawn",
    "zone": "Z01",
    "at": [
-    60,
+    100,
     226
    ],
    "clear": 16,
    "centre": [
-    60,
+    100,
     226
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "O1",
+   "kind": "obelisk",
+   "zone": "Z06",
+   "at": [
+    492,
+    62
+   ],
+   "height": 25,
+   "note": "chapter obelisk, a far landmark for bearings that stands above the treeline or cavern roof",
+   "centre": [
+    492,
+    62
    ]
   },
   {
@@ -2247,11 +2278,99 @@
    "kind": "guide-start",
    "zone": "Z01",
    "at": [
-    92,
+    136,
+    231
+   ],
+   "clear": 15,
+   "centre": [
+    136,
+    231
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "opening-rise",
+   "kind": "blind-crest",
+   "zone": "Z01",
+   "at": [
+    118,
+    226
+   ],
+   "centre": [
+    118,
+    226
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "cairn-sword",
+   "kind": "cairn-sword",
+   "zone": "Z01",
+   "at": [
+    131,
+    229
+   ],
+   "centre": [
+    131,
+    229
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "snuffed-torch",
+   "kind": "prop",
+   "zone": "Z01",
+   "at": [
+    133,
+    233
+   ],
+   "centre": [
+    133,
+    233
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "guide-staff",
+   "kind": "prop",
+   "zone": "Z01",
+   "at": [
+    139,
+    233
+   ],
+   "centre": [
+    139,
+    233
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "E-Z01-shade",
+   "kind": "encounter",
+   "zone": "Z01",
+   "at": [
+    137,
+    229
+   ],
+   "count": 1,
+   "role": "scripted",
+   "aggro_radius": 24,
+   "centre": [
+    137,
+    229
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "guide-gift",
+   "kind": "guide-gift",
+   "zone": "Z01",
+   "at": [
+    132,
     232
    ],
    "centre": [
-    92,
+    132,
     232
    ]
   },

@@ -112,6 +112,7 @@ const features = [
   { type: "shrine", id: "S5", n: 5, zone: "Z04", at: at([590, 160]) },
   { type: "shrine", id: "S6", n: 6, zone: "Z05", at: at([574, 332]) },
   mk("spawn", "spawn", "Z01", at([44, 118])),
+  mk("O4", "obelisk", "Z04", [433, 94], { height: 30, note: "chapter obelisk, a far landmark for bearings that stands above the treeline or cavern roof" }),
   enc("E-Z01-eel", "Z01", at([92, 132]), 1, "weak", "cave eel, water-edge lunge"),
   enc("E-Z02-bats", "Z02", at([262, 124]), 2, "standard", "blind bat pair"),
   enc("E-Z02A-eel", "Z02A", at([300, 50]), 1, "standard", "cave eel"),

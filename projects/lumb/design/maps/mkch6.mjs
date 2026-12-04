@@ -124,6 +124,7 @@ const scene = {
     { type: "shrine", id: "S6", n: 6, zone: "Z06", at: [214, 244] },
     { type: "shrine", id: "S7", n: 7, zone: "Z07", at: [196, 112] },
     mk("spawn", "spawn", "Z01", [90, 926]),
+  mk("O6", "obelisk", "Z07", [224, 90], { height: 30, note: "chapter obelisk, a far landmark for bearings that stands above the treeline or cavern roof" }),
     enc("E-Z01-crow", "Z01", [236, 930], 1, "weak", "carrion crow"),
     enc("E-Z02-rats", "Z02", [196, 760], 2, "weak", "rot-fed rats (dark)"),
     enc("E-Z02-doves", "Z02", [310, 790], 1, "standard", "dove held in a loop (light)"),

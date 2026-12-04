@@ -114,6 +114,7 @@ const scene = {
     { type: "boss", id: "B-herd-mother", zone: "Z06", at: [262, -2], label: "Herd-Mother (restore, kill, skip)" },
     { type: "climb", from: [350, 140], to: [346, 118] },
     { type: "marker", id: "spawn", kind: "spawn", zone: "Z01", at: [34, 338] },
+    { type: "marker", id: "O2", kind: "obelisk", zone: "Z05", at: [208, 96], height: 30, note: "chapter obelisk, a far landmark for bearings that stands above the treeline or cavern roof" },
     enc("E-Z01-goat", "Z01", [96, 340], 1, "weak", "cliff goat"),
     enc("E-Z02-goat", "Z02", [250, 308], 1, "standard", "cliff goat"),
     enc("E-Z02-pair", "Z02", [334, 282], 2, "weak", "cliff goat and cur"),

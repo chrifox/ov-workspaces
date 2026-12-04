@@ -1469,6 +1469,22 @@
   },
   {
    "type": "marker",
+   "id": "O4",
+   "kind": "obelisk",
+   "zone": "Z04",
+   "at": [
+    433,
+    94
+   ],
+   "height": 30,
+   "note": "chapter obelisk, a far landmark for bearings that stands above the treeline or cavern roof",
+   "centre": [
+    433,
+    94
+   ]
+  },
+  {
+   "type": "marker",
    "id": "E-Z01-eel",
    "kind": "encounter",
    "zone": "Z01",
