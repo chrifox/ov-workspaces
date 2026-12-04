@@ -8,8 +8,9 @@
   "output": {
     "dir": "out/shade"
   },
-  "body": {
-    "source_faces": 200000,
-    "voxel": 0.01
+  "mode": "keep",
+  "limits": {
+    "boundary_edges": null,
+    "tiny_islands": null
   }
 }
