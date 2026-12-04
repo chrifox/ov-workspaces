@@ -29,5 +29,7 @@ Source of truth for credits: `Assets/Resources/Audio/Botkin_Credit.txt`.
 | menu_click.mp3 | Menu click | unknown |
 | menu_back.mp3 | Menu back | unknown |
 | menu_confirm.mp3 | Menu confirm | unknown |
+| scruff_bark_1.wav to scruff_bark_3.wav | Scruff's barks in the opening (split from a 3-bark file, source not recorded) | unknown |
+| scruff_growl.wav | Scruff's growl in the opening (Freesound 829986 by randbsoundbites) | unknown; licence and attribution not verified here |
 
 Not present in Resources/Audio though mapped in Sfx.cs (silent until added): dodge, footstep_water, impact, death, guide_corruption.
