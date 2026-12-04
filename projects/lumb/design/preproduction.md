@@ -40,8 +40,7 @@ Follows `design/story.md`: seven chapters, a twisting climb toward the Bastion. 
 Purpose: establish tone, the Bastion as a rumour (only a faint sky-glow), the player as one of many, and the first deed.
 1. **Wide:** a long road at dusk, a few days into the journey. Low dark ground, thick forest following a river. Further off, a rocky arch against the sky that the player will reach in chapter 3.
 2. **Medium:** a line of pilgrims walking, heads down. One looks back at the camera.
-3. **Close:** the pilgrim's hands, wrapped and cracked, holding a worn keepsake. Prompt: why do you walk?
-4. **Choice card** (no art): one line chosen from a short list.
+3. **Close:** the pilgrim's hands, wrapped and cracked, holding a worn keepsake.
 5. **Waymark shrine:** a cairn of stacked stones and small keepsakes at the roadside. First rest. Black film creeping over the stones.
 6. **The waystation:** a stone rest-house and well swallowed by black growth. Interior: bedrolls left in a hurry, a neat row of boots, scratched dates and "Keep going. It is not far."
 7. **The guide travels with you:** the guide waits at the first shrine and walks beside the player. Tells grow with the road: a tremor and a dark vein on the wrist at the riverbend, faster in the waystation yard, peaking in the hollow, where the dead the guide led before lie among stone waymarks and small objects. One of them shows an unaged hand. Early seeds: a spring beside the dark river that never clouds.
@@ -95,11 +94,7 @@ Note: written before `design/story.md`. The scenes still fit chapters 1 to 3; re
 Tone: terse, plain, heavy. People speak like they are tired. Nobody explains the world. Dialogue options are not labelled; the player picks lines and sees consequences.
 
 ### 3.1 Opening prompt
-> Why do you walk?
-> - Someone is waiting for me.
-> - I owe a debt.
-> - I made a promise.
-> - There is nothing behind me.
+Rejected (2026-12-04): there is no opening prompt.
 
 ### 3.2 A pilgrim on the road
 > **Pilgrim:** You are going to the Bastion.
