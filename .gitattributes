@@ -7,3 +7,6 @@
 *.fbx binary
 *.blend binary
 *.blend1 binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
