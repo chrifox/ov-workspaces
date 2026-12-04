@@ -1,7 +1,7 @@
 {
  "source": {
   "scene": "ch1-low-road.scene.json",
-  "sha256": "67fd07ca99c119de0e2e91c1bd629f8985a8d2cbc55cd91a76e17c8fd7c9292d"
+  "sha256": "a31548d920e417811a1ecbd18727dc973878606245ba1ddd37665dadbd7dcd1b"
  },
  "modules": [
   {
@@ -80,13 +80,13 @@
    "n": 1,
    "zone": "Z01",
    "at": [
-    84,
-    226
+    84.4,
+    232
    ],
    "position": [
-    84,
-    -0.059,
-    134
+    84.4,
+    -0.041,
+    128
    ]
   },
   {
@@ -95,13 +95,13 @@
    "n": 2,
    "zone": "Z02",
    "at": [
-    345,
-    226
+    346.1,
+    231.9
    ],
    "position": [
-    345,
-    1.104,
-    134
+    346.1,
+    0.812,
+    128.1
    ]
   },
   {
@@ -188,6 +188,7 @@
     60,
     226
    ],
+   "clear": 16,
    "position": [
     60,
     0.036,
@@ -215,8 +216,8 @@
    "kind": "deed",
    "zone": "Z01",
    "at": [
-    172,
-    222
+    173.5,
+    218.7
    ],
    "options": [
     "stay",
@@ -224,9 +225,9 @@
     "leave"
    ],
    "position": [
-    172,
-    -0.001,
-    138
+    173.5,
+    0.101,
+    141.3
    ]
   },
   {
@@ -235,15 +236,15 @@
    "kind": "low-arch",
    "zone": "Z01",
    "at": [
-    222,
-    226
+    223.2,
+    222.5
    ],
    "width": 6,
    "yaw": 0,
    "position": [
-    222,
-    2.183,
-    134
+    223.2,
+    2.069,
+    137.5
    ]
   },
   {
@@ -279,7 +280,7 @@
    "aggro_radius": 22,
    "position": [
     390,
-    1.472,
+    1.411,
     145
    ]
   },
@@ -463,8 +464,83 @@
    "radius": 30,
    "position": [
     958,
-    10.971,
+    10.974,
     284
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "W1",
+   "kind": "waymark",
+   "zone": "Z01",
+   "at": [
+    108.3,
+    219.8
+   ],
+   "position": [
+    108.3,
+    0.025,
+    140.2
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "W2",
+   "kind": "waymark",
+   "zone": "Z02",
+   "at": [
+    253.3,
+    218.5
+   ],
+   "position": [
+    253.3,
+    1.308,
+    141.5
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "W3",
+   "kind": "waymark",
+   "zone": "Z03",
+   "at": [
+    511.3,
+    191.5
+   ],
+   "position": [
+    511.3,
+    4.911,
+    168.5
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "W4",
+   "kind": "waymark",
+   "zone": "Z04",
+   "at": [
+    770.8,
+    125.2
+   ],
+   "position": [
+    770.8,
+    5.994,
+    234.8
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "W5",
+   "kind": "waymark",
+   "zone": "Z05",
+   "at": [
+    920.6,
+    77
+   ],
+   "position": [
+    920.6,
+    11.075,
+    283
    ]
   },
   {
@@ -484,56 +560,37 @@
   {
    "from": "Z05",
    "a": [
-    1019.74,
-    59.9
+    1019.81,
+    60.8
    ],
    "b": [
-    1047.49,
-    56.2
+    1047.54,
+    56.92
    ],
    "width": 8,
    "elevation": 11,
    "label": "Ch 2 The Climb",
    "type": "exit",
    "position": [
-    1033.615,
+    1033.675,
     11,
-    301.95
+    301.14
    ]
   }
  ],
- "scatter": [
-  {
-   "name": "Trunk_LOD0",
-   "lod": "Trunk_LOD1",
-   "cast_shadows": true
-  },
-  {
-   "name": "Conifer_LOD0",
-   "lod": "Conifer_LOD1",
-   "cast_shadows": true
-  },
-  {
-   "name": "Rock_LOD0",
-   "lod": "Rock_LOD1",
-   "cast_shadows": true
-  }
- ],
+ "scatter": [],
  "stats": {
-  "objects": 56,
-  "materials": 8,
-  "triangles": 386244,
+  "objects": 50,
+  "materials": 5,
+  "triangles": 270630,
   "triangles_by_class": {
-   "Ground": 255182,
-   "Cliff": 11498,
-   "Mud": 2230,
+   "Ground": 255190,
+   "Cliff": 11490,
+   "Mud": 2640,
    "Water": 1274,
-   "Trunk": 12240,
-   "Conifer": 86148,
-   "Rock": 17636,
    "Stone": 36
   },
-  "seconds": 29.2
+  "seconds": 72.8
  },
  "tiles": [
   {
@@ -714,7 +771,7 @@
    ],
    "max": [
     810,
-    22.194,
+    21.625,
     266
    ]
   },
@@ -1007,26 +1064,26 @@
   {
    "name": "Cliff_c4",
    "min": [
-    398,
-    10.719,
+    396,
+    10.538,
     232
    ],
    "max": [
-    412,
-    23.305,
-    240
+    410,
+    24.736,
+    242
    ]
   },
   {
    "name": "Cliff_c5",
    "min": [
-    784,
+    786,
     5.826,
     118
    ],
    "max": [
     810,
-    23.25,
+    23.696,
     140
    ]
   },

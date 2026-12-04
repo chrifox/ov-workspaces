@@ -9,12 +9,12 @@
   "output": {
     "dir": "out/guide"
   },
-  "weights": {},
+  "weights": {"limb_reach": 0.14},
   "limits": {
     "boundary_edges": null,
     "tiny_islands": null
   },
-  "cape": {},
+  "cape": {"taper": 0.55},
   "install": {
     "fbx_dir": "../../../../../repos/lumb/Assets/Resources/Ch1/Guide"
   }

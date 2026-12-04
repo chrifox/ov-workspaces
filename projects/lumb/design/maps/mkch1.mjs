@@ -12,9 +12,32 @@ const zones = [
   zone("Z06", "Arch knoll", 11, ["optional", "lookout", "sees-arches"], [[428, 64], [440, 40], [474, 24], [514, 24], [546, 44], [552, 72], [530, 94], [490, 100], [450, 90]]),
 ];
 
-const main = [[84, 226], [150, 216], [230, 224], [300, 230], [345, 226], [420, 212], [500, 196], [570, 186], [636, 180], [700, 166], [780, 126], [850, 104], [894, 92], [950, 74], [1004, 62], [1034, 58]];
-const alt = [[345, 226], [395, 190], [420, 150], [450, 112], [480, 96], [512, 72], [548, 100], [560, 140], [570, 186]];
-const shortcut = [[894, 92], [880, 160], [820, 205], [740, 215], [690, 196], [700, 166]];
+const WANDER_STEP = 5;
+const WANDER_SHARE = 0.07;
+const WANDER_MAX = 5;
+const wander = (path, seed) => {
+  const phase = (k) => ((Math.sin((seed + k) * 12.9898) * 43758.5453) % 1 + 1) % 1;
+  const out = [path[0]];
+  path.slice(1).forEach((b, i) => {
+    const a = path[i];
+    const length = Math.hypot(b[0] - a[0], b[1] - a[1]);
+    const n = Math.max(2, Math.round(length / WANDER_STEP));
+    const amp = Math.min(WANDER_MAX, length * WANDER_SHARE);
+    const p1 = phase(i * 2);
+    const p2 = phase(i * 2 + 1);
+    for (let k = 1; k < n; k++) {
+      const t = k / n;
+      const wave = 0.65 * Math.sin(Math.PI * 2 * (t * 1.3 + p1)) + 0.35 * Math.sin(Math.PI * 2 * (t * 2.9 + p2));
+      const offset = amp * Math.sin(Math.PI * t) * wave;
+      out.push([a[0] + (b[0] - a[0]) * t - ((b[1] - a[1]) / length) * offset, a[1] + (b[1] - a[1]) * t + ((b[0] - a[0]) / length) * offset].map((v) => Math.round(v * 10) / 10));
+    }
+    out.push(b);
+  });
+  return out;
+};
+const main = wander([[84, 226], [150, 216], [230, 224], [300, 230], [345, 226], [420, 212], [500, 196], [570, 186], [636, 180], [700, 166], [780, 126], [850, 104], [894, 92], [950, 74], [1004, 62], [1034, 58]], 1);
+const alt = wander([[345, 226], [395, 190], [420, 150], [450, 112], [480, 96], [512, 72], [548, 100], [560, 140], [570, 186]], 2);
+const shortcut = wander([[894, 92], [880, 160], [820, 205], [740, 215], [690, 196], [700, 166]], 3);
 const river = [[900, 284], [850, 270], [830, 262], [770, 268], [710, 284], [650, 292], [590, 284], [530, 268], [480, 270], [430, 284], [380, 282], [330, 268], [290, 266], [250, 276], [200, 298], [140, 316], [70, 324], [-20, 326]];
 const cliffNorth = [[914, 40], [942, 18], [980, 14], [1008, 28], [1013, 42]];
 const cliffSouth = [[1018, 76], [1016, 96], [996, 126], [958, 138]];
@@ -67,6 +90,34 @@ const chain = mainLinks.map((l) => `${l.from}>${l.to}`).join(" ");
 if (chain !== "Z01>Z02 Z02>Z03 Z03>Z04 Z04>Z05") throw new Error(`main road links: ${chain}`);
 const exit = exitFrom(main);
 
+const onRoad = (at) => {
+  let best = { d: Infinity, p: at };
+  main.slice(1).forEach((b, i) => {
+    const a = main[i];
+    const ex = b[0] - a[0];
+    const ey = b[1] - a[1];
+    const t = Math.max(0, Math.min(1, ((at[0] - a[0]) * ex + (at[1] - a[1]) * ey) / (ex * ex + ey * ey)));
+    const p = [a[0] + t * ex, a[1] + t * ey];
+    const d = Math.hypot(at[0] - p[0], at[1] - p[1]);
+    if (d < best.d) best = { d, p: p.map((v) => Math.round(v * 10) / 10) };
+  });
+  return best.p;
+};
+const beside = (at, offset) => {
+  const on = onRoad(at);
+  let seg = [main[0], main[1]];
+  let best = Infinity;
+  main.slice(1).forEach((b, i) => {
+    const a = main[i];
+    const d = Math.min(Math.hypot(on[0] - a[0], on[1] - a[1]) + Math.hypot(on[0] - b[0], on[1] - b[1]) - Math.hypot(b[0] - a[0], b[1] - a[1]));
+    if (d < best) { best = d; seg = [a, b]; }
+  });
+  const len = Math.hypot(seg[1][0] - seg[0][0], seg[1][1] - seg[0][1]);
+  return [Math.round((on[0] - ((seg[1][1] - seg[0][1]) / len) * offset) * 10) / 10, Math.round((on[1] + ((seg[1][0] - seg[0][0]) / len) * offset) * 10) / 10];
+};
+const WAYMARK_SIDE = -5;
+const SHRINE_SIDE = 6;
+const waymarkSpots = [[112, 226], mainLinks[0].b, mainLinks[1].b, mainLinks[2].b, [920, 82]];
 const relief = (path, width, height) => ({ type: "relief", path, width, height });
 const scene = {
   version: 1,
@@ -91,17 +142,17 @@ const scene = {
     { type: "building", kind: "ruin", centre: [640, 142], size: [50, 34, 5], yaw: 0, open: ["s"], label: "Waystation" },
     { type: "well", centre: [688, 200], radius: 3, label: "well" },
     { type: "hollow", centre: [800, 78], radius: 44, label: "Hollow, dead ring" },
-    { type: "shrine", id: "S1", n: 1, zone: "Z01", at: [84, 226] },
-    { type: "shrine", id: "S2", n: 2, zone: "Z02", at: [345, 226] },
+    { type: "shrine", id: "S1", n: 1, zone: "Z01", at: beside([84, 226], SHRINE_SIDE) },
+    { type: "shrine", id: "S2", n: 2, zone: "Z02", at: beside([345, 226], SHRINE_SIDE) },
     { type: "shrine", id: "S3", n: 3, zone: "Z03", at: [596, 200] },
     { type: "shrine", id: "S4", n: 4, zone: "Z06", at: [520, 60] },
     { type: "shrine", id: "S5", n: 5, zone: "Z05", at: [930, 96] },
     { type: "lookout", id: "L-arches", zone: "Z06", at: [482, 46], sees: "Ch 3 arches, about 650 m north-north-west" },
     { type: "boss", id: "B-guide", zone: "Z05", at: [972, 60], label: "Guide (boss, restore or kill)" },
-    { type: "marker", id: "spawn", kind: "spawn", zone: "Z01", at: [60, 226] },
+    { type: "marker", id: "spawn", kind: "spawn", zone: "Z01", at: [60, 226], clear: 16 },
     { type: "marker", id: "guide-start", kind: "guide-start", zone: "Z01", at: [92, 232] },
-    { type: "marker", id: "deed-dying-pilgrim", kind: "deed", zone: "Z01", at: [172, 222], options: ["stay", "take-token", "leave"] },
-    { type: "marker", id: "arch-low", kind: "low-arch", zone: "Z01", at: [222, 226], width: 6, yaw: 0 },
+    { type: "marker", id: "deed-dying-pilgrim", kind: "deed", zone: "Z01", at: onRoad([172, 222]), options: ["stay", "take-token", "leave"] },
+    { type: "marker", id: "arch-low", kind: "low-arch", zone: "Z01", at: onRoad([222, 226]), width: 6, yaw: 0 },
     { type: "marker", id: "E-Z02-sneak", kind: "encounter", zone: "Z02", at: [275, 221], count: 2, role: "weak", aggro_radius: 12, ambush: 1 },
     { type: "marker", id: "E-Z02", kind: "encounter", zone: "Z02", at: [390, 215], count: 2, role: "weak", aggro_radius: 22 },
     { type: "marker", id: "E-Z06", kind: "encounter", zone: "Z06", at: [470, 62], count: 1, role: "elite", aggro_radius: 18 },
@@ -114,6 +165,7 @@ const scene = {
     { type: "marker", id: "remains-ring", kind: "remains-ring", zone: "Z04", at: [800, 78], radius: 30 },
     { type: "marker", id: "seed-preserved-hand", kind: "fair-play-seed", zone: "Z04", at: [790, 86], note: "one of the dead whose hand shows no decay; reads as peaceful" },
     { type: "marker", id: "boss-arena", kind: "arena", zone: "Z05", at: [958, 76], radius: 30 },
+    ...waymarkSpots.map((p, i) => ({ type: "marker", id: `W${i + 1}`, kind: "waymark", zone: `Z0${i + 1}`, at: beside(p, WAYMARK_SIDE) })),
     { type: "marker", id: "bastion-glow", kind: "sky-glow", at: [450, -800] },
   ],
 };

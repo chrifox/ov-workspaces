@@ -228,3 +228,9 @@ ok
 15 for choices use different keys for options not e for all, difficult to aim at the one you want - I propose "q" for dark option or an onscreen UI that can be clicked, refer to point 9
 16 crouch doesn't get under the rock -_- probably need to build some real scenery in for this one, lot of placeholder stuff still atm
 Handed to overseer
+## FB-029 2026-12-04 1701367f6b3f06efd05764dc6b34a27a1fbf0d71
+ok
+
+## FB-030 2026-12-04 510fc90c2184d7beef09763afe778dbdf0318447
+ok
+

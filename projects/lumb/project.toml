@@ -4,7 +4,7 @@ branch = 'main'
 setup_skipped = ["vision", "goal"]
 autopilot = false
 auto_push = true
-plan_approval = false
+plan_approval = true
 parallel = 2
 [stack.unity]
 kind      = "unity"

@@ -7,16 +7,24 @@
   "margin": 70,
   "grid": 2,
   "trees": {
-   "count": 900,
+   "count": 1800,
    "inner": 6,
    "outer": 70,
    "margin": 4,
    "max_height": 16,
-   "conifer_ratio": 0.8
+   "conifer_ratio": 0.8,
+   "interior": 0.3
   },
   "rocks": {
-   "count": 160,
+   "count": 400,
    "radius": 1.8
+  },
+  "export": {
+   "dead": "deadwood",
+   "tree": "alder",
+   "rock": "rock",
+   "tree_tuft": "bracken",
+   "rock_tuft": "sedge"
   },
   "chunk": 150,
   "collision": {

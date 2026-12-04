@@ -7,7 +7,7 @@ Status: working draft, updated 2026-12-02 (D-063). Builds on `concept.md` (premi
 - The player climbs a twisting pilgrim trail toward the Bastion. Ascending is the structure and the double meaning: the world is revealed in layers, and the pilgrim changes as they climb.
 - Seven chapters. Ch1 is a short opener (about 20 to 30 minutes: a 1 km road and 8 to 9 enemies; D-063). Ch2 and Ch4 take about 1.5-2 hours, Ch3 and Ch6 about 2-3 hours, Ch5 about 1-1.5 hours and Ch7 about 1-2 hours, so about 9-14 hours for the story on a first run. Replay (builds from deeds, co-op, a drifting world, shortcuts) is where hundreds of hours come from, not length.
 - Game 1 ends at the Bastion's gate with "oh": through the gate the player sees that the Bastion is not a fortress but a vast kept land, and the road runs on across it to the centre (D-062). It is the end of the game, not the end of the journey.
-- Why pilgrims walk: the bargain was made a generation ago. Later generations only know the promise ("the city takes it back when the term ends"), not the extensions, so they walk to the Bastion to collect what they were promised. The tithe is where they find the price (D-062).
+- Why pilgrims walk: the bargain was made about 150 years ago (a 100-year term, now two generations overdue). Later generations only know the promise ("the city takes it back when the term ends"), not the extensions, so they walk to the Bastion to collect what they were promised. The tithe is where they find the price (D-062).
 - The player is a wanderer, never the ruler's replacement. The road must stay open for later games.
 
 ## 2. Space rules
