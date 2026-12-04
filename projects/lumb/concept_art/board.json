@@ -2329,6 +2329,13 @@
           "brief": "From the approved balanced sheet characters_cast_late_007.png. Light lamprey: pearly crystalline plated body held perfectly rigid and symmetrical, a gold edge on the fins, crystal flecks around it.\nRead: still in clear water.",
           "image": "creatures_cr_ch1_004.png",
           "profile": "creature-light"
+        },
+        {
+          "label": "Shade",
+          "status": "approved",
+          "brief": "Front and side view, arms out in a neutral pose. A shade: a tall, gaunt, man-sized dark creature that lurks in the shadow under the alder and is drawn out by light and heat. Glossy near-black skin like wet slate, ribs and sinew showing, a net of fine teal-cyan veins running down the chest and limbs, clusters of orange fungal bulbs swelling on the shoulders, ribs, hips and knees that glow faintly, the one warm colour on the body, so the figure is readable as it comes out of dark fog, over the existing dark palette of black film and tendrils. Tattered strips of black film and rotted cloth hang from the body. Long arms ending in curved black claws, bird-like talons on the feet, a narrow elongated head with a slack open mouth and dripping strands. Dark state only, uneven and restless, heavy at the shoulders.\nRead: lurks in shade, rears back for a telegraphed strike, then rakes with its claws; a raked wound goes darker than it should. First seen in the opening, attacking the guide.",
+          "image": "creatures_cr_ch1_015.png",
+          "profile": "creature-dark"
         }
       ]
     },
@@ -3439,7 +3446,7 @@
         {
           "label": "Keepsakes",
           "status": "needed",
-          "brief": "A flat-lay on a neutral grey backdrop of the stat-less keepsakes the player handles in Ch1.\nThe four keepsakes the opening prompt 'Why do you walk?' picks between, each small enough to be held in cracked, wrapped hands: someone is waiting for me (a braided lock of hair tied with thread), I owe a debt (a notched wooden tally stick), I made a promise (a knotted cord), there is nothing behind me (a plain smooth stone from the road). Plus the dying pilgrim's token (taken or left in Z01), a small worn token on a cord.\nEach shown front and back and in a cupped hand for scale. Plain, worn.\nDo not: add glow, gems, cross, emblem or lantern. Pilgrims leave stones and keepsakes at waymark shrines for free.",
+          "brief": "A flat-lay on a neutral grey backdrop of the stat-less keepsakes the player handles in Ch1.\nFour keepsakes a pilgrim might carry, each small enough to be held in cracked, wrapped hands: a braided lock of hair tied with thread, a notched wooden tally stick, a knotted cord, a plain smooth stone from the road. Plus the dying pilgrim's token (taken or left in Z01), a small worn token on a cord.\nEach shown front and back and in a cupped hand for scale. Plain, worn.\nDo not: add glow, gems, cross, emblem or lantern. Pilgrims leave stones and keepsakes at waymark shrines for free.",
           "profile": "model-ref"
         }
       ]
