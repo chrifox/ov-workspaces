@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Ch1_Alder_A",
+    "triangles": 2208,
+    "max_triangles": 3500,
+    "dimensions": [
+      5.863,
+      6.463,
+      8.267
+    ]
+  },
+  {
+    "name": "Ch1_Alder_B",
+    "triangles": 1700,
+    "max_triangles": 3500,
+    "dimensions": [
+      6.907,
+      6.105,
+      9.803
+    ]
+  },
+  {
+    "name": "Ch1_Bracken",
+    "triangles": 20,
+    "max_triangles": 200,
+    "dimensions": [
+      0.63,
+      0.637,
+      0.5
+    ]
+  },
+  {
+    "name": "Ch1_Sedge",
+    "triangles": 16,
+    "max_triangles": 200,
+    "dimensions": [
+      0.524,
+      0.506,
+      0.42
+    ]
+  }
+]

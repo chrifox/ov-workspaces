@@ -1,0 +1,75 @@
+{
+  "build": "prop",
+  "output": {
+    "dir": "out/menu_vignette"
+  },
+  "install": {
+    "fbx_dir": "B:/Users/confo/repos/lumb/Assets/Art/MenuVignette/Models",
+    "texture_dir": "B:/Users/confo/repos/lumb/Assets/Art/MenuVignette/Textures"
+  },
+  "texture": {
+    "size": 2048
+  },
+  "props": [
+    {
+      "name": "Ch1_Cairn",
+      "source": "source/cairn",
+      "size": 1.4,
+      "axis": "height",
+      "tris": 6000,
+      "lift": 2.0
+    },
+    {
+      "name": "Ch1_Rock_150",
+      "source": "source/rock_1.5m",
+      "size": 1.5,
+      "axis": "width",
+      "tris": 1500,
+      "trim": 0.06,
+      "lift": 1.6
+    },
+    {
+      "name": "Ch1_Rock_100",
+      "source": "source/rock_1.0m",
+      "size": 1.0,
+      "axis": "width",
+      "tris": 1500,
+      "trim": 0.06,
+      "lift": 1.6
+    },
+    {
+      "name": "Ch1_Rock_070",
+      "source": "source/rock_0.7m",
+      "size": 0.7,
+      "axis": "width",
+      "tris": 1500,
+      "trim": 0.06,
+      "lift": 1.6
+    },
+    {
+      "name": "Ch1_Rock_040",
+      "source": "source/rock_0.4m",
+      "size": 0.4,
+      "axis": "width",
+      "tris": 1500,
+      "trim": 0.06,
+      "lift": 1.6
+    },
+    {
+      "name": "Ch1_DeadTree_A",
+      "source": "source/dead_tree_A",
+      "size": 3.8,
+      "axis": "height",
+      "tris": 2500,
+      "lift": 1.3
+    },
+    {
+      "name": "Ch1_DeadTree_B",
+      "source": "source/dead_tree_B",
+      "size": 3.2,
+      "axis": "height",
+      "tris": 2500,
+      "lift": 1.3
+    }
+  ]
+}

@@ -56,6 +56,7 @@ Need: gate court; keepsake hall (the kept memory); the Keeper's stair and the Ke
 | UI | Mend (no charges, partner prompt, scar), lean stages, shrine rest, deed-less HUD |
 | Maps | Per-chapter map SVG and scene.json for Ch2 to Ch7 (same pipeline as Ch1); overview map v2 with the Bastion off-map, the surface road and the elevation profile |
 | Key art | Bastion from afar (far north, glow only) and the full ring city (Ch6 vista and Ch7 'oh'); main menu background |
+| Menu vignette (Ch1) | 3D set for the main menu, see concept_art board scene main-menu-vignette and D-074: cairn, rocks, alder, dead trees, bracken and sedge tufts, ground patch, far plate; prefab Resources/MenuStage/Ch1_Vignette.prefab with anchors CharacterSpot, CrowPerch, CairnTop |
 
 ## 4. Storyboard requirements
 
