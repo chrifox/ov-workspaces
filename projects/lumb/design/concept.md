@@ -54,7 +54,7 @@ Light and dark are not factions at war. They are two ends of one ledger: perfect
 
 ### 4.2 The bargain
 
-Long ago a plague (or war) was killing everyone. The people of the last great city could only survive if someone else carried the decay for a fixed term, about a generation. The people of the wilds agreed, because the alternative was everyone dying, and because the city promised to take the debt back when the term ended. Both sides believed they would survive. A generation on, only the promise survives in the wilds ("the city takes it back when the term ends"), not the extensions, so pilgrims walk to the Bastion to collect what was promised (D-062).
+Long ago a war ended in plague, and the plague was killing everyone. The people of the last great city could only survive if someone else carried the decay for a fixed term of one hundred years. The people of the wilds agreed, because the alternative was everyone dying, and because the city promised to take the debt back when the term ended. Both sides believed they would survive. Generations on, only the promise survives in the wilds ("the city takes it back when the term ends"), not the extensions, so pilgrims walk to the Bastion to collect what was promised (D-062).
 
 The term ended and the city did not return the debt. Its ruler extended the bargain, and keeps extending it. Each extension pushes more decay onto the land and strengthens the preserving hold on the city, so the world is getting worse, everywhere, over time.
 

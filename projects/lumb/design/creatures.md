@@ -30,7 +30,7 @@ Absence is a tell: no birds means stasis or die-off nearby.
 ## 3. The signature animal and the dog thread
 
 - **The crow** is the witness and scavenger at every waymark shrine from Ch1 to Ch6. It is the at-a-glance state read. Scavengers ignore the unaged hand in Ch1 Z04 (fair-play seed).
-- **The dog thread.** Ch1: the guide's dog, a lone feral cur (fight or spare). Later: the Counter-Pilgrim's dog (never fought, never a companion). Ch6: the tithe mastiff. Ch7: one living dog at the gate, the "oh" animal. Wolves stay separate lone ambushers in Ch2.
+- **The dog thread.** Ch1: the guide's dog follows her, is cast aside as she succumbs, and after a kill or restore the player can take, leave or kill it (D-077); the wild cur is a separate encounter. Later: the Counter-Pilgrim's dog (never fought, never a companion). Ch6: the tithe mastiff. Ch7: one living dog at the gate, the "oh" animal. Wolves stay separate lone ambushers in Ch2.
 
 ## 4. Roster (about 16 archetypes)
 

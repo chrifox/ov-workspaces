@@ -28,11 +28,11 @@ No active milestone.
 - M-016 Ch1 human work: art, audio, decisions, playtest and submission: shipped v0.6.9 on 2026-12-03 (3/6)
 
 ## Waiting for you
-0 tickets, 0 draft specs. Unassigned open tickets: 0.
+0 tickets, 0 draft specs. Unassigned open tickets: 3.
 
 ## Recent decisions
-- D-069 2026-12-02 QA is rebuilt as four manifest-driven suites (world, character, cast, ui) per design/qa-plan.md: 1 wide shot per chapter and zone in balanced state, front and left side only for characters, NPCs and creatures, combat and scenery removed. Rules are in project.toml notes so workers see them; tickets T-424, T-425, T-426 in M-007.
-- D-070 2026-12-02 [T-437] T-437 moved from M-007 to new M-015 Chapter streaming: it is a streaming feature, not QA
 - D-071 2026-12-03 Never split or re-create tickets because of file-entry count or width. One worker handles a ticket as written; the file-entry limit is not binding. Overseers must answer such questions with 'proceed', not close and split. Splitting costs more LLM spend and separates context.
 - D-072 2026-12-03 [T-500] Tree was dirty with unrelated menu edits; committed as ebe3687. Proceed with T-500.
 - D-073 2026-12-03 [T-534] T-534 waits for T-524 (concept art into Assets/Art/Concept/UI). Proceed once T-524 lands; do not split T-534 (D-071).
+- D-074 2026-12-04 [T-555] Main menu becomes an AA 3D vignette, not a flat painting: one artist-built prefab Resources/MenuStage/Ch1_Vignette.prefab (alder trees per D-066, rocks, bracken and sedge, muddy road patch, shrine cairn with the crow perched on top as shrine witness) in front of a painted far plate (sky, hills, haze only, no figure or cairn), one shadow light, 60k triangle / 8 material / 80 renderer budget, no scene load, no spawners, no hostiles. The menu look follows player 0 attunement (dark cooler, dimmer, thicker fog; light warmer, brighter; balanced = today's). Anchors CharacterSpot, CrowPerch, CairnTop. Briefs are in the concept_art board scene main-menu-vignette; T-555 stays draft until the art exists. The vignette and Ch1 far plate also serve the new-game start screen. Per-wayshrine views are a later option. Rejected: loading the real Ch1 level for the menu (14 MB mesh, spawners, hostile risk) and a sphere-primitive cairn (below the AA bar).
+- D-075 2026-12-04 [T-555] Menu vignette cairn and stone piles are built from rounded river stones, none bigger than a human skull (about 15 to 22 cm), heaped into a tapering mound, not flat slabs or angular blocks. Concept tiles show only label, status and image, so technical specs live in T-555 and the briefs, not in shot notes.

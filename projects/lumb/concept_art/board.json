@@ -317,11 +317,10 @@
           "profile": "scene"
         },
         {
-          "label": "Z01 opening close: the hands and the keepsake",
-          "status": "approved",
-          "brief": "Foreground: the pilgrim's hands, wrapped in cloth strips and cracked, holding one worn keepsake (a braided lock of hair, a notched tally stick, a knotted cord or a plain stone; draw one, the others are variants), held up in the upper 60% of the frame, centred.\nMidground: soft, out-of-focus pilgrims walking the road with heads down.\nBackground: the dusk road, dark forest and river fading in mist.\nLight: dusk, cold and dim, a faint pale rim on the hands.\nSound: a slow breath, boots on gravel. Read: the question 'Why do you walk?' is asked over this shot. The lower third must stay dark, calm and low-detail (soft shadow fading to near-black) for the question and the four answers; nothing important sits there.",
-          "image": "low_road_road_start_005.png",
-          "profile": "scene"
+          "label": "Z01 opening close: the hands and the keepsake 002",
+          "status": "rejected",
+          "brief": "",
+          "image": "low_road_road_start_005.png"
         }
       ]
     },
@@ -2246,9 +2245,15 @@
         {
           "label": "Crow",
           "status": "approved",
-          "brief": "Front and side view. Carrion crow, wings folded, glossy black plumage, sharp eye, strong beak. The signature animal.",
-          "image": "characters_cast_late_005.png",
+          "brief": "Front and side view. Carrion crow, wings open, glossy black plumage, sharp eye, strong beak. The signature animal.",
+          "image": "creatures_cr_ch1_014.png",
           "profile": "sheet"
+        },
+        {
+          "label": "Crow 002",
+          "status": "rejected",
+          "brief": "",
+          "image": "characters_cast_late_005.png"
         },
         {
           "label": "Crow, dark",
@@ -2552,8 +2557,9 @@
       "shots": [
         {
           "label": "Main menu UI",
-          "status": "needed",
+          "status": "approved",
           "brief": "NO BACKGROUND, NO CHARACTER: do not paint any landscape, scenery, sky, floor, figure, silhouette or creature. The live background and the 3D character are made separately. Show the UI on a flat, plain neutral mid-grey screen only.\nLayout: 16:9 screen. All UI sits inside the left 28% of the frame. The rest (the right 60-95% especially) stays plain empty grey, left for the live background and the character; mark nothing in it.\nScrim: a near-black gradient panel behind the UI, solid at the left edge and fading to nothing by about 33% of the width, drawn as its own element so it can be layered over any background and keep text legible.\nLeft column, top to bottom: game title (placeholder text), thin divider, then four entries: Continue (selected, warm accent), New game, Settings, Quit (all idle). Small version text at the bottom left.\nBottom: one slim hint bar (Navigate, Select) with controller glyphs, within the left 28% only.\nDo not: put the keyboard and controller state grids over the screen. Deliver them as a SEPARATE second image: selected, idle, disabled, focus, for keyboard and controller. Quit is never disabled; Continue is disabled only when there is no save.\nStyle: a grimdark pilgrim's world, not a tech interface. The menu should feel like something a ragged pilgrim carved, scratched or inked by hand: chiselled waymark inscriptions, charcoal and chalk on worn stone, old vellum and scorched cloth.\nType: hand-cut serif or chiselled inscription lettering, slightly uneven and imperfect. No monospace, no geometric sans, no sci-fi or techno fonts, no perfect letter spacing.\nFrames and buttons: rough hand-drawn or scratched borders with broken, uneven lines, chipped corners and worn edges, like cut stone or torn leather. No crisp thin vector rectangles, no perfect alignment, no HUD or sci-fi corner brackets.\nSurface: visible grain, stains, soot and scratches on the panels; flat 2D, no gloss, no glow, no gradients except the scrim, no bevels.\nColour: muted. Pale bone or ash text on charred near-black. The selected entry gets one tarnished amber ink mark or underline, like an ember or a chalk tally, not a glowing box.\nFocus marker: a hand-scratched double outline or small waymark-style pointer, clearly visible; controller glyphs are plain scratched circles.\nKeep text and outlines clearly legible despite the roughness. No ornament, no emblem, no cross.\nType: Marcellus SC, a serif small-caps face, the same as the shared skin sheet (ui_ui_hud_002). No monoline sans.",
+          "image": "ui_ui_hud_016.png",
           "profile": "ui"
         },
         {
@@ -2667,8 +2673,9 @@
       "shots": [
         {
           "label": "Dialogue box",
-          "status": "needed",
+          "status": "approved",
           "brief": "Layout: a box across the lower third; the rest empty so the speaker and scene stay visible.\nContains: speaker name, the spoken line (no voice, so it is read), and two to four reply options. In co-op, each option can show a small marker per player for their own vote, independent of the other.\nDo not: label options as light, dark, good, evil or with consequences; no alignment colouring; no portraits needed.\nStates: single player, two player with different picks.\nType: Marcellus SC, a serif small-caps face, the same as the shared skin sheet (ui_ui_hud_002). No monoline sans.",
+          "image": "ui_ui_dialogue_005.png",
           "profile": "ui"
         },
         {
@@ -2680,8 +2687,9 @@
         },
         {
           "label": "Restore or kill choice",
-          "status": "needed",
+          "status": "approved",
           "brief": "BOSS STAYS CLEARLY VISIBLE: the kneeling boss is the focus of the screen, so the UI must never cover, dim or crowd them. Leave the whole centre of the frame empty: the middle 60% of the width and the top 75% of the height is plain empty grey, reserved for the live scene (the boss kneeling and the player). Mark nothing inside it.\nLayout: a slim, low band along the bottom 20% of the frame only, centred, about 50% of the width. No full-screen scrim, no dimming of the scene, no modal box, no vignette. Appears when the boss drops to one knee.\nContains: two plain options side by side in the band, restore and kill, as equal, plain, unlabelled choices with nothing implying which is better or worse, and a short plain line above them (placeholder). In co-op, a marker per player under each option.\nStates: nothing selected, one selected, co-op with two different picks. Keyboard and controller focus visible.\nDo not: place anything over the boss, use red and green, good and evil icons, warnings, a timer bar, or a name plate that overlaps the boss. The boss health bar is already gone at this point.\nType: Marcellus SC, a serif small-caps face, the same as the shared skin sheet (ui_ui_hud_002). No monoline sans.",
+          "image": "ui_ui_dialogue_004.png",
           "profile": "ui"
         },
         {
@@ -2720,8 +2728,9 @@
         },
         {
           "label": "Character screen",
-          "status": "needed",
-          "brief": "Layout: a panel on the left 45% of the frame; the right is left empty for the 3D character model. A read-only view. Changing anything happens at a shrine, so this screen has no spend controls.\nContains: the five attributes (Vitality, Endurance, Focus, Agility, Luck) each with its icon, its value and one plain line saying what it changes; a plain written level (a single number, derived from the attributes); the equipped build (weapon, its two abilities and Mend) in one row; the worn equipment as ten slots: head, neck, chest, hands, legs, feet and three finger slots, each showing its slot icon and the item name or an empty mark; a short written description of the body's stage; a plain written deed history list.\nDo not: show a lean, light/dark or alignment meter, a points total of deeds, or any colour coding of deeds. Deeds are only written lines. The level is only a number and gates nothing: no unlock, rank or comparison next to it.\nAttributes are exactly five, in this order: Vitality, Endurance, Focus, Agility, Luck.",
+          "status": "approved",
+          "brief": "Layout: a panel on the left 45% of the frame; the right is left empty for the 3D character model. A read-only view. Changing anything happens at a shrine, so this screen has no spend controls.\nContains: the five attributes (Vitality, Endurance, Focus, Agility, Luck) each with its icon, its value and one plain line saying what it changes; a plain written level (a single number, derived from the attributes); the equipped build (weapon, its two abilities and Mend) in one row; the worn equipment as nine slots: head, neck, chest, hands, legs, feet and three finger slots, each showing its slot icon and the item name or an empty mark; a short written description of the body's stage; a plain written deed history list.\nDo not: show a lean, light/dark or alignment meter, a points total of deeds, or any colour coding of deeds. Deeds are only written lines. The level is only a number and gates nothing: no unlock, rank or comparison next to it.\nAttributes are exactly five, in this order: Vitality, Endurance, Focus, Agility, Luck.",
+          "image": "ui_ui_screens_007.png",
           "profile": "ui"
         },
         {
@@ -2733,9 +2742,16 @@
         },
         {
           "label": "Inventory and gear",
-          "status": "needed",
-          "brief": "Layout: an item list or grid on the left, an item detail panel beside it, the right left empty for the 3D character model.\nContains: items by type (weapons, tools, keepsakes), the selected item's detail: its moveset and abilities, effects and trade-offs, weight, and a line for what the item remembers if it does.\nDo not: use rarity colours, tier stars, level numbers or green and red better/worse arrows. Gear differs in feel, never power tier.\nNo lanterns anywhere (D-057): no Lantern tool. Use items that fit the world, such as a grappling hook or a rope.\nTabs: Weapons, Armour, Jewellery, Tools, Keepsakes. The player wears exactly ten slots: head, neck, chest, hands, legs, feet and three finger slots. Armour lists head, chest, hands, legs and feet pieces; Jewellery lists neck pieces and rings. The item detail shows which slot the item fills and, if that slot is taken, what it replaces. Weapons: sword and shield, bow and staff only. No defence or armour numbers, no tiers.",
+          "status": "approved",
+          "brief": "Layout: an item list or grid on the left, an item detail panel beside it, the right left empty for the 3D character model.\nContains: items by type (weapons, tools, keepsakes), the selected item's detail: its moveset and abilities, effects and trade-offs, weight, and a line for what the item remembers if it does.\nDo not: use rarity colours, tier stars, level numbers or green and red better/worse arrows. Gear differs in feel, never power tier.\nNo lanterns anywhere (D-057): no Lantern tool. Use items that fit the world, such as a grappling hook or a rope.\nTabs: Weapons, Armour, Jewellery, Tools, Keepsakes. The player wears exactly nine slots: head, neck, chest, hands, legs, feet and three finger slots. Armour lists head, chest, hands, legs and feet pieces; Jewellery lists neck pieces and rings. The item detail shows which slot the item fills and, if that slot is taken, what it replaces. Weapons: sword and shield, bow and staff only. No defence or armour numbers, no tiers.\nCorrections: the Equipped list has exactly nine rows (head, neck, chest, hands, legs, feet, finger 1, finger 2, finger 3) and its counter reads 9/9. There are no hand, left hand or right hand rows: the weapon is chosen from the Weapons tab and shown as the equipped build, not as a slot. Weapons are only three types: sword and shield, bow and staff. List only variants of those three (for example Longsword and Buckler, Hunting Bow, Oak Staff). No hand axe, greatsword or other weapon types. Keep Weight and It remembers as separate, evenly spaced sections. Footer hints, each different: Navigate (left stick), Scroll (right stick), Equip (A), View character (Y), Sort (X), Back (B); tab switching shown by LB and RB at the tab bar.",
+          "image": "ui_ui_screens_011.png",
           "profile": "ui"
+        },
+        {
+          "label": "Inventory and gear (rejected 009)",
+          "status": "rejected",
+          "brief": "",
+          "image": "ui_ui_screens_009.png"
         },
         {
           "label": "Inventory and gear (rejected)",
@@ -2753,8 +2769,9 @@
         },
         {
           "label": "Shrine rest",
-          "status": "needed",
+          "status": "approved",
           "brief": "Layout: a small centred panel opened when resting at a waymark shrine, with the shrine's name as the title and the essence balance in a small slot at its top right (the one place the balance is always shown).\nContains: a Rest entry, then Attributes (opens the attribute spend), Restoration tree, Abilities (opens the loadout), and Character. Quiet and sparse, with the focus marker on the first entry.\nStates: the panel as first opened, an entry focused, an entry disabled, and the short moment after Rest.\nDo not: add fast travel, shops or any menu that is not listed (confirm the real shrine functions before final art).",
+          "image": "ui_ui_screens_012.png",
           "profile": "ui"
         },
         {
@@ -2765,8 +2782,9 @@
         },
         {
           "label": "Shrine: attributes and respec",
-          "status": "needed",
+          "status": "approved",
           "brief": "Layout: a panel on the left 50% of the frame over the scrim; the right is left empty for the 3D character model. Opened from the shrine rest panel.\nContains: the essence balance at the top. Five attribute rows, each with its icon, name, current value, a stepper (minus and plus), the essence cost of the next point, and one plain line saying what that point changes (for example more stamina, faster ability recovery, how a weapon type handles). A weapon fit line under the rows, naming the equipped weapon and which attribute it handles best. A plain level number that updates as points change. Confirm and Cancel entries, and a Respec entry.\nRespec confirm: a small modal over the panel with a plain line that attributes are returned at an essence cost, the cost, and Confirm and Cancel. The deeds, marks on the body and lean are never respec'd, so say nothing about them here.\nStates: nothing changed, points added (a pending marker on the changed rows), not enough essence (the plus is disabled and the cost dimmed), the respec modal, and a row at its maximum.\nDo not: show a pie chart, radar chart, a percentage damage readout, rarity, a light and dark split, or red and green for good and bad builds. No build is shown as better than another.\nAttributes are exactly five, in this order: Vitality, Endurance, Focus, Agility, Luck.",
+          "image": "ui_ui_screens_008.png",
           "profile": "ui"
         },
         {
@@ -2778,8 +2796,9 @@
         },
         {
           "label": "Shrine: ability loadout",
-          "status": "needed",
+          "status": "approved",
           "brief": "Layout: a panel on the left 55% of the frame, the right left empty for the 3D character model. Opened from the shrine rest panel.\nContains: the equipped weapon at the top with its type icon; below it the two ability slots, each showing the ability's icon, its plain name, one line of what it does, and the variant picked by the player's lean written as a plain line (never a colour or a light and dark label); a row for Mend as fixed (not changeable); and a list of the other weapons the player holds with a small swap entry. Weapons are exactly three types: sword and shield, bow, staff. Use only these (no axe, hammer, spear, greatsword or longsword). Weapon, ability and attribute icons are the ones on the icon sheet. A detail box shows the focused ability.\nStates: slots filled, a slot focused, choosing between two abilities for one slot, a weapon swapped (before and after).\nDo not: show damage numbers, power tiers, rarity, a lean meter or light and dark colouring.\nKeyboard hints: Enter select, Esc back. Type: Marcellus SC.",
+          "image": "ui_ui_screens_010.png",
           "profile": "ui"
         },
         {
@@ -3076,16 +3095,23 @@
       "chapter": "objects",
       "shots": [
         {
-          "label": "Shrine family, five chapters",
-          "status": "needed",
-          "brief": "Foreground: five waymark shrines side by side, one per chapter style: roadside cairn, cliff ledge cairn, arch-stone pile, cave-wall niche, terrace wall stack. All stacked stones with small personal objects pushed between them. No lanterns.\nMidground: a neutral grey backdrop.\nBackground: none.\nLight: even, flat.",
-          "profile": "model-ref"
-        },
-        {
           "label": "Waymark shrines across the chapters 001",
           "status": "rejected",
           "brief": "",
           "image": "low_road_shrine_002.png"
+        },
+        {
+          "label": "Cairn (menu hero prop)",
+          "status": "approved",
+          "brief": "One waymark cairn, a pile of rounded stones hand-stacked by pilgrims: smooth dark river stones of mixed sizes, none bigger than a human skull (about 15 to 22 cm), most smaller, heaped into a tapering mound about 1.4 m tall and 0.9 m wide at the base, stones nestled against each other, light moss and mud at the base. No flat slabs, no angular blocks, no mortar. The top is a small cluster of two or three rounded stones forming a stable seat about 20 cm across, where a crow can stand. Two or three small keepsakes (a bead string, a cloth strip) pushed between the lower stones, drawn so they can be texture-only. Front, side, back and a top-down view of the top at the same scale, a three-quarter view, and close-ups of stone stacking, moss and a keepsake. A scale bar showing 1.4 m. Same dark stone, moss and mud palette as the approved Ch1 menu backdrop. Balanced state only: plain, overcast, no dark or light overlay. No lanterns, no crosses, no carved symbols, no glow.",
+          "image": "main_menu_main_menu_vignette_002.png",
+          "profile": "model-ref"
+        },
+        {
+          "label": "Cairn (menu hero prop) 002",
+          "status": "rejected",
+          "brief": "",
+          "image": "main_menu_main_menu_vignette_007.png"
         }
       ]
     },
@@ -3204,21 +3230,159 @@
       "chapter": "objects",
       "shots": [
         {
-          "label": "Waymark stones and cairns",
-          "status": "needed",
-          "brief": "A prop sheet on a neutral grey backdrop: stacked-stone cairns in three sizes, a few single standing waymark stones, and loose leave-behind stones and small keepsakes (a bead, a cloth strip, a carved bone) as pilgrims leave them. Front and side of each. Plain weathered stone, moss at the base. No lanterns, no crosses, no carved symbols.",
+          "label": "Keepsakes and leave-behind stones",
+          "status": "approved",
+          "brief": "A prop sheet on a neutral grey backdrop: loose leave-behind stones and the small keepsakes pilgrims push between cairn stones (a bead, a cloth strip, a carved bone, a knotted cord), about 6 to 10 pieces, each front and side at the same scale. Plain weathered stone and worn natural materials. No lanterns, no crosses, no carved symbols. Cairns are covered by the approved cairn sheet and the shrine family; standing stones by the chapter waymark obelisk.",
+          "image": "objects_ch1_props_004.png",
           "profile": "model-ref"
         },
         {
-          "label": "Alder and willow",
-          "status": "needed",
-          "brief": "A plant sheet on a neutral grey backdrop: the Ch1 forest baseline, alder (several heights, trunk and leaf close-up) and willow for the riverbank (trailing branches). Front and side views of one tree each plus leaf and bark detail. Balanced state, plain and natural; no dark or light overlay yet.",
+          "label": "Willow",
+          "status": "approved",
+          "brief": "A plant sheet on a neutral grey backdrop: the willow for the Ch1 riverbank, trailing branches, about 5 m tall. Front and side views of one tree plus a leaf and bark close-up. Same bark and leaf language as the approved alder. Balanced state, plain and natural; no dark or light overlay yet.",
+          "image": "objects_ch1_props_001.png",
           "profile": "model-ref"
         },
         {
           "label": "Clean spring and watercress",
-          "status": "needed",
+          "status": "approved",
           "brief": "A prop and plant sheet on a neutral grey backdrop: the small stone spring pool of Z02 with its clear running water and a bank of bright green watercress. It looks blessed and ordinary at first glance. Front and side views plus a watercress close-up. Balanced state.",
+          "image": "objects_ch1_props_003.png",
+          "profile": "model-ref"
+        },
+        {
+          "label": "Alder (two or three variants)",
+          "status": "approved",
+          "brief": "A plant sheet of the Ch1 baseline forest tree, alder (D-066), balanced state: two or three variants of different height (6 to 9 m), slender, often multi-stemmed, dark fissured grey-brown bark, a rounded ragged crown of dark rounded leaves with a thin, sparse canopy at dusk, a few small woody cones and catkins, roots gripping wet ground. Front and side view of each at the same scale, plus close-ups of bark and a leaf cluster. Foliage drawn so it can be modelled as alpha-cutout cards over a trunk mesh. A scale bar showing 6 m. Same dark stone, moss and mud palette as the approved Ch1 menu backdrop. Balanced state only: plain, overcast, no dark or light overlay. No lanterns, no crosses, no carved symbols, no glow.",
+          "image": "main_menu_main_menu_vignette_008.png",
+          "profile": "model-ref"
+        },
+        {
+          "label": "Willow 002",
+          "status": "rejected",
+          "brief": "",
+          "image": "objects_ch1_props_002.png"
+        },
+        {
+          "label": "Standing torch",
+          "status": "needed",
+          "brief": "A prop sheet on a neutral grey backdrop: a free-standing roadside torch, about 2 m tall, for lighting the low road and the waystation yard. A weathered wooden or iron-banded post set in a small stone base, with an empty iron cradle or bowl at the top where the flame will sit. Show the torch UNLIT and without any flame, glow or smoke (the engine adds fire and light). Front and side views plus a close-up of the cradle and base, one scale bar showing 2 m. Plain, worn, hand-made; no lanterns, no crosses, no carved symbols. Balanced state only.",
+          "profile": "model-ref"
+        }
+      ]
+    },
+    {
+      "id": "waymark-obelisk",
+      "title": "Chapter waymarks (obelisks)",
+      "purpose": "A waymark is a chapter marker, not a rest point (rest points are cairn shrines). One tall standing stone at each chapter entrance and at major forks, with arrows scratched into it by pilgrims pointing down each road. Ch1 sets the language; later chapters reuse it in local stone.",
+      "round": "Round 3",
+      "chapter": "objects",
+      "shots": [
+        {
+          "label": "Ch1 waymark obelisk",
+          "status": "approved",
+          "brief": "One tall weathered stone obelisk, about 2.5 m tall, square section tapering slightly to a rough broken-flat top, leaning a few degrees, standing on a small ring of packed rubble. Surface carries many arrows scratched and chiselled by hand at different heights, ages and depths, some overlapping, some worn almost smooth, all pointing in a few different directions; no letters, no words, no symbols other than arrows. The arrows are carved texture on the stone, not annotation. Moss at the base, a few pale lichen patches, a hairline crack. Plain grey valley stone matching the Ch1 rocks. No lanterns, no crosses, no inscriptions, no ornament. Orthographic front, side and back at the same scale with a scale panel of a 1.8 m figure outline kept clear of the main views. Close-up panels: three arrow scratches at different wear levels, the top, the base rubble ring.",
+          "image": "objects_waymark_obelisk_003.png",
+          "profile": "model-ref"
+        },
+        {
+          "label": "Ch1 waymark obelisk 002",
+          "status": "rejected",
+          "brief": "",
+          "image": "objects_waymark_obelisk_001.png"
+        },
+        {
+          "label": "Arrow scratches (decal sheet)",
+          "status": "approved",
+          "brief": "A flat sheet on a neutral grey backdrop of 12 separate hand-scratched arrow marks as they would be cut into stone: short and long shafts, single and double barbed heads, fresh pale cuts, old weathered cuts, one crossed out by later scratches. Each straight-on, evenly lit, spaced well apart, no stone detail around them except a little plain grey surface. Used as decals on the obelisk and on trail rocks and trees. Arrows only: no letters, no numbers, no symbols.",
+          "image": "objects_waymark_obelisk_002.png",
+          "profile": "model-ref"
+        }
+      ]
+    },
+    {
+      "id": "ch1-trees-deadwood",
+      "title": "Ch1 dead trees and deadwood",
+      "purpose": "The bare dead trees and fallen timber scattered along the Low Road, used as dressing in every zone and as the main silhouette in the hollow (Z04).",
+      "round": "Round 3",
+      "chapter": "objects",
+      "shots": [
+        {
+          "label": "Fallen logs and stump",
+          "status": "needed",
+          "brief": "A prop sheet on a neutral grey backdrop: a snapped stump with splintered top about 1.5 m tall, and two fallen logs (one whole with root plate, one broken in half) with bark peeling and grey bleached wood, in the same wood as the approved dead trees. Front and side of each plus a bark and broken-wood close-up. Balanced state, plain and natural; no black growth or crystal yet.",
+          "profile": "model-ref"
+        },
+        {
+          "label": "Dead trees (one or two variants)",
+          "status": "approved",
+          "brief": "A plant sheet of one or two bare dead trees, 3 to 5 m: grey weathered trunk, a few snapped branches, split and hollowed at the base, no foliage, a little moss on the roots. Front, side and back at the same scale, with close-ups of cracked bark and a snapped branch end. A scale bar showing 4 m. Same dark stone, moss and mud palette as the approved Ch1 menu backdrop. Balanced state only: plain, overcast, no dark or light overlay. No lanterns, no crosses, no carved symbols, no glow.",
+          "image": "main_menu_main_menu_vignette_011.png",
+          "profile": "model-ref"
+        }
+      ]
+    },
+    {
+      "id": "ch1-rocks",
+      "title": "Ch1 rocks and boulders",
+      "purpose": "The rock set that dresses the whole low road: loose stones, field rocks and boulders in one shared stone, so scattering them reads as one geology.",
+      "round": "Round 3",
+      "chapter": "objects",
+      "shots": [
+        {
+          "label": "Rocks (four variants)",
+          "status": "approved",
+          "brief": "A prop sheet of four ground rocks of the same dark stone as the cairn, weathered and rounded, no sharp slabs, each shown front, side and back at the same scale: a 0.4 m loose stone, a 0.7 m blocky rounded rock, a 1.0 m low rounded boulder half-buried with a flat underside, and a 1.5 m split boulder with a moss cap. Close-ups of fracture faces, lichen and wet mud staining. A scale bar showing 1 m. Same dark stone, moss and mud palette as the approved Ch1 menu backdrop. Balanced state only: plain, overcast, no dark or light overlay. No lanterns, no crosses, no carved symbols, no glow.",
+          "image": "main_menu_main_menu_vignette_003.png",
+          "profile": "model-ref"
+        },
+        {
+          "label": "Rocks (four variants) 004",
+          "status": "approved",
+          "brief": "",
+          "image": "main_menu_main_menu_vignette_006.png"
+        }
+      ]
+    },
+    {
+      "id": "ch1-understory",
+      "title": "Ch1 undergrowth and shrubs",
+      "purpose": "Ground cover that breaks up the road edge and sits at the foot of rocks and trees: bracken under alders, sedge and reed tufts by rocks and the river.",
+      "round": "Round 3",
+      "chapter": "objects",
+      "shots": [
+        {
+          "label": "Reeds, bramble and fern",
+          "status": "needed",
+          "brief": "A plant sheet on a neutral grey backdrop: a taller river reed clump (about 1.2 m), a low bramble or gorse shrub (about 1 m) and a fern, in the same dull dusk greens and dry brown as the approved bracken and sedge tufts. Front and side of each plus a leaf close-up. Balanced state, plain and natural.",
+          "profile": "model-ref"
+        },
+        {
+          "label": "Bracken and sedge tufts",
+          "status": "approved",
+          "brief": "A small plant sheet of two tufts to scatter along the road verge, from the Ch1 flora list: a spray of olive-brown bracken fronds and a clump of dark sedge with a few seed heads, about 0.4 m tall. Front and side of each, plus a close-up of frond and blade colour variation. Drawn as alpha-cutout cards. Same dark stone, moss and mud palette as the approved Ch1 menu backdrop. Balanced state only: plain, overcast, no dark or light overlay. No lanterns, no crosses, no carved symbols, no glow.",
+          "image": "main_menu_main_menu_vignette_012.png",
+          "profile": "model-ref"
+        }
+      ]
+    },
+    {
+      "id": "ch1-traversal",
+      "title": "Ch1 traversal pieces",
+      "purpose": "The pieces that teach crouching and jumping on the road, and have to read as part of the world rather than as a gym obstacle.",
+      "round": "Round 3",
+      "chapter": "objects",
+      "shots": [
+        {
+          "label": "Low crawl arch",
+          "status": "needed",
+          "brief": "A low natural rock arch the player crawls under: two squat pillars and a heavy lintel slab, the opening about 1.1 m high and 6 m wide, worn smooth on the underside from pilgrims passing. Front, side and three-quarter, plus a close-up of the worn underside. Weathered grey valley stone, moss at the base, no carving, no ornament.",
+          "profile": "model-ref"
+        },
+        {
+          "label": "Low jump wall",
+          "status": "needed",
+          "brief": "A knee-high obstacle across the path, about 0.6 m high, that reads clearly as something to hop over: a collapsed dry-stone field wall segment that tiles end to end to span 1 to 6 m. Front and side, plus a stone close-up. Same stone as the approved rocks, mossy at the base, plain and natural. Fallen logs come from the fallen log sheet.",
           "profile": "model-ref"
         }
       ]
@@ -3445,53 +3609,24 @@
       "chapter": "main-menu",
       "shots": [
         {
-          "label": "Vignette composition (assembly reference)",
+          "label": "Vignette composition",
           "status": "approved",
           "brief": "NO CHARACTER: do not paint any character, pilgrim, figure, silhouette or creature anywhere in the image, overriding any profile instruction to include one. The character and the crow are 3D models placed in the engine.\nPurpose: the target look for the 3D menu set, used to assemble the prefab. Camera is the menu stage camera: eye level, 50mm, character in the right third (about 74 percent across), calm dark left third for menu items.\nForeground: a muddy road edge in the right third with a clear flat empty standing spot for the 3D character, grass and reed tufts and one half-buried rock along the lower edge, a shallow puddle catching the sky.\nMidground: one cairn, a pile of rounded stones none bigger than a human skull, just behind and to the right of the standing spot, its top left clear (no bird painted), two or three rocks around it, dark alder at two depths on the right, one bare dead tree on the left edge. The road winds back to the left of centre.\nBackground: river haze, low hills and distant treeline fading into dusk mist, a thin warm break at the horizon.\nLight: low dusk sun behind the scene, long soft shadows falling toward the camera, cold ambient fill, mist deepening with distance so the ground fades out before the plate.\nHorizon low, strong depth layering so parallax reads. Native 3840x2160 with 10 percent bleed for 21:9.",
           "image": "main_menu_main_menu_vignette_001.png",
           "profile": "scene"
         },
         {
-          "label": "Cairn (menu hero prop)",
-          "status": "approved",
-          "brief": "One waymark cairn, a pile of rounded stones hand-stacked by pilgrims: smooth dark river stones of mixed sizes, none bigger than a human skull (about 15 to 22 cm), most smaller, heaped into a tapering mound about 1.4 m tall and 0.9 m wide at the base, stones nestled against each other, light moss and mud at the base. No flat slabs, no angular blocks, no mortar. The top is a small cluster of two or three rounded stones forming a stable seat about 20 cm across, where a crow can stand. Two or three small keepsakes (a bead string, a cloth strip) pushed between the lower stones, drawn so they can be texture-only. Front, side, back and a top-down view of the top at the same scale, a three-quarter view, and close-ups of stone stacking, moss and a keepsake. A scale bar showing 1.4 m. Same dark stone, moss and mud palette as the approved Ch1 menu backdrop. Balanced state only: plain, overcast, no dark or light overlay. No lanterns, no crosses, no carved symbols, no glow.",
-          "image": "main_menu_main_menu_vignette_002.png",
-          "profile": "model-ref"
-        },
-        {
-          "label": "Rocks (four variants)",
-          "status": "approved",
-          "brief": "A prop sheet of four ground rocks of the same dark stone as the cairn, weathered and rounded, no sharp slabs, each shown front, side and back at the same scale: a 0.4 m loose stone, a 0.7 m blocky rounded rock, a 1.0 m low rounded boulder half-buried with a flat underside, and a 1.5 m split boulder with a moss cap. Close-ups of fracture faces, lichen and wet mud staining. A scale bar showing 1 m. Same dark stone, moss and mud palette as the approved Ch1 menu backdrop. Balanced state only: plain, overcast, no dark or light overlay. No lanterns, no crosses, no carved symbols, no glow.",
-          "image": "main_menu_main_menu_vignette_003.png",
-          "profile": "model-ref"
-        },
-        {
-          "label": "Alder (two or three variants)",
-          "status": "approved",
-          "brief": "A plant sheet of the Ch1 baseline forest tree, alder (D-066), balanced state: two or three variants of different height (6 to 9 m), slender, often multi-stemmed, dark fissured grey-brown bark, a rounded ragged crown of dark rounded leaves with a thin, sparse canopy at dusk, a few small woody cones and catkins, roots gripping wet ground. Front and side view of each at the same scale, plus close-ups of bark and a leaf cluster. Foliage drawn so it can be modelled as alpha-cutout cards over a trunk mesh. A scale bar showing 6 m. Same dark stone, moss and mud palette as the approved Ch1 menu backdrop. Balanced state only: plain, overcast, no dark or light overlay. No lanterns, no crosses, no carved symbols, no glow.",
-          "image": "main_menu_main_menu_vignette_008.png",
-          "profile": "model-ref"
-        },
-        {
-          "label": "Dead trees (one or two variants)",
-          "status": "approved",
-          "brief": "A plant sheet of one or two bare dead trees, 3 to 5 m: grey weathered trunk, a few snapped branches, split and hollowed at the base, no foliage, a little moss on the roots. Front, side and back at the same scale, with close-ups of cracked bark and a snapped branch end. A scale bar showing 4 m. Same dark stone, moss and mud palette as the approved Ch1 menu backdrop. Balanced state only: plain, overcast, no dark or light overlay. No lanterns, no crosses, no carved symbols, no glow.",
-          "image": "main_menu_main_menu_vignette_011.png",
-          "profile": "model-ref"
-        },
-        {
-          "label": "Bracken and sedge tufts",
-          "status": "approved",
-          "brief": "A small plant sheet of two tufts to scatter along the road verge, from the Ch1 flora list: a spray of olive-brown bracken fronds and a clump of dark sedge with a few seed heads, about 0.4 m tall. Front and side of each, plus a close-up of frond and blade colour variation. Drawn as alpha-cutout cards. Same dark stone, moss and mud palette as the approved Ch1 menu backdrop. Balanced state only: plain, overcast, no dark or light overlay. No lanterns, no crosses, no carved symbols, no glow.",
-          "image": "main_menu_main_menu_vignette_012.png",
-          "profile": "model-ref"
-        },
-        {
           "label": "Ground patch layout",
           "status": "approved",
           "brief": "NO CHARACTER: do not paint any character, pilgrim, figure, silhouette or creature anywhere in the image, overriding any profile instruction to include one. The character and the crow are 3D models placed in the engine.\nA high three-quarter view of the whole 3D ground patch, about 30 m wide by 40 m deep, as a layout diagram for the modeller. A muddy road strip with wheel ruts and shallow puddle dips winding from the front-right standing spot back toward the left of centre, grass and reed verges on both sides, a small raised bank where the cairn sits, a few rock positions, the patch edges breaking up into mist and grass so there is no visible rectangle. Labels allowed on this diagram: Standing spot, Cairn, Road, Verge, Puddle.\nLight: flat overcast so the shapes read.\nUse the existing Ch1 ground, mud and water materials for surfaces.",
-          "image": "main_menu_main_menu_vignette_009.png",
+          "image": "main_menu_main_menu_vignette_010.png",
           "profile": "scene"
+        },
+        {
+          "label": "Ground patch layout 004",
+          "status": "rejected",
+          "brief": "",
+          "image": "main_menu_main_menu_vignette_009.png"
         },
         {
           "label": "Ground patch layout 002",
@@ -3505,24 +3640,6 @@
           "brief": "NO CHARACTER: do not paint any character, pilgrim, figure, silhouette or creature anywhere in the image, overriding any profile instruction to include one. The character and the crow are 3D models placed in the engine.\nOnly the far distance, to sit behind the 3D set: no road in the foreground, no cairn, no rocks, no near trees, no ground detail below the haze.\nBackground: a dusk overcast sky with a thin warm break at the horizon, low blue-grey hills, a river glint in the mid distance, a distant treeline of dark alder, rounded crowns, no conifers, thick haze at the bottom.\nThe lower fifth of the image fades into flat pale mist the same value as the engine fog so the 3D ground meets it without a seam. Calm and low contrast on the left third for menu items.\nNative 3840x2160 with 10 percent bleed for 21:9; layered PSD groups Sky, Hills, Treeline, Haze.",
           "image": "main_menu_main_menu_vignette_005.png",
           "profile": "scene"
-        },
-        {
-          "label": "Rocks (four variants) 004",
-          "status": "approved",
-          "brief": "",
-          "image": "main_menu_main_menu_vignette_006.png"
-        },
-        {
-          "label": "Cairn (menu hero prop) 002",
-          "status": "rejected",
-          "brief": "",
-          "image": "main_menu_main_menu_vignette_007.png"
-        },
-        {
-          "label": "Ground patch layout 003",
-          "status": "approved",
-          "brief": "",
-          "image": "main_menu_main_menu_vignette_010.png"
         }
       ]
     }
