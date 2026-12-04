@@ -46,7 +46,7 @@ First choice: a pilgrim guide who travels with the player through Chapter 1 as a
 
 First area (Chapter 1, The Low Road): a stretch of the pilgrim road along a river in a valley, with a waystation overtaken by dark. It teaches movement, combat and the first restore-or-kill choice, shows an early small deed (a dying pilgrim) and ends with the first glow of the Bastion. The old Area 1 cave is rebuilt from scratch as Chapter 4, The Aquifer (D-048).
 
-Protagonist: a ragged pilgrim. No character creation; the player picks one line for why they walk (a lost family member, a debt, a promise, nothing left behind) with no mechanical effect, which NPCs may reference. Origins, temperament, player-chosen name and NPC memory of them were removed on 2026-11-27 to narrow scope; deeds are now remembered instead.
+Protagonist: a ragged pilgrim. No character creation; the protagonist is silent and never voiced, and the player is never asked or told why they walk. Origins, temperament, player-chosen name and NPC memory of them were removed on 2026-11-27 to narrow scope; deeds are now remembered instead.
 
 Co-op: two players, shared world, individual characters. Each player votes independently in dialogue, quests and combat, even if only one speaks aloud, and each player's choices are recorded on their own character and carry over. No blocking or overriding. NPCs react to each player separately. Where the world must resolve one way, it follows the player who lands the decisive act. It may get messy; that is part of the fun.
 

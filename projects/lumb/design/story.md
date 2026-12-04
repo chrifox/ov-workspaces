@@ -65,6 +65,7 @@ The Bastion is the largest risk. Game 1 shows one district and a vista, not a fu
 - **Geography.** The valley closes at a sheer cliff face. The guide boss is fought at the cliff foot (Z05) and the trail up the cliff is Ch2. The Ch1 map has no cliff edge.
 - **Why the guide corrupts and the player does not.** The guide has walked this road many times leading pilgrims, and each trip left a mark hidden under their wraps. The dark rouses those old marks, so the corruption rises with the road. The player is on a first walk and carries none.
 - **The guide.** A woman in her mid-to-late 30s, tall and weary, in a ragged hooded travelling cloak with a wooden staff. Early dev uses the player rig (female) as her model and the same rigs, male or female, for every NPC until separate assets replace them.
+- **The Shade.** The creature in the opening is a Shade, a person the dark has finished. Tana becomes one if her corruption keeps running, so the first fight shows where she is headed. See `creatures.md`.
 - **Restoring the guide.** The black sinks into the ground and, drawn upslope by the drift (D-065), surfaces as a dark seep in Ch4. Ch4 and Ch5 show where it went (the aquifer swells with dark drift).
 - **Skipping the guide.** The player leaves the boss kneeling at the cliff foot and climbs without choosing. Later pilgrims say someone kneels at the cliff foot and says they are waiting for you. It is its own callback state beside restored and killed.
 - **Fair-play seeds in Ch1 and Ch2.** Z02: a spring beside the dark river that never clouds. Z04: one of the dead whose hand shows no age, lying peacefully among the others. Ch2 lookout shrine: a pilgrim sitting very still who answers only "rest here". All read as blessed on the first walk.
@@ -129,6 +130,25 @@ A landmark is only promised if the player reaches it later. Each one must serve 
 | The Bastion | Not visible early. First seen at the tithing queue in chapter 6 | Chapter 7 | Held back so that arriving lands as "oh". Pilgrims know of it but the player does not see it |
 | Light shafts from the aquifer | Chapter 3 | Chapter 4 | Foreshadow the fall and the route below |
 | The tithing queue | Chapter 4 or 5 | Chapter 6 | Show the goal before the player can enter it |
+| Chapter obelisk (markers O1 to O7, one per chapter) | Along each chapter's route | The same chapter | A tall stone that clears the treeline or cavern roof so the player can get their bearings; each has its own top so they are told apart; placed on high ground or in a clearing off the main path, 14 to 45 m from it |
+
+## 7a. Lore delivery (2026-12-04)
+
+The game opens on action, with no lore cards. The old 11 intro cards' lore is kept and told by play. The original card text is kept word for word in an optional Road Lore page in the pause menu, which unlocks one line per beat the first time the player meets it.
+
+| Cards | Beat | Delivered by | When |
+|---|---|---|---|
+| 1, 2 | War forgotten; plague outran the burying | The Z04 dead ring, a dying pilgrim, Tana: "Nobody buried them fast enough." | Ch1 |
+| 3 | One city held | The faint horizon glow, and Tana at the first rest | Ch1 S1 |
+| 4, 5 | The 100-year carry, "your people agreed" | Tana's talk at a shrine, as the version pilgrims know (the promise only) | Ch1 |
+| 8 | The promise handed down; pilgrims collect it | Tana, and keepsake text | Ch1 |
+| 9 | "You are one of them"; the walking pays | The road and what pilgrims leave behind. No reason line or menu. | Ch1 |
+| 7 | The rot still grows | The clean spring and the dark river (Z02), and Tana's marks | Ch1 |
+| 6, 7 (term overdue) | The term ended and was extended | The Ch2 settlement elder, the Counter-Pilgrim (Ch3 and Ch4), the smith (Ch6) and the tithe | Ch2 to Ch6 |
+| 10 | "Someone always pays" | The first restore deed (Mend moves a wound) and the Counter-Pilgrim | Ch1 to Ch2 |
+| 11 | "Keep to the road." | Tana's refrain, stone inscriptions, and its return in Ch7 | Ch1 and Ch7 |
+
+Cards 6 and 7 are not told early: later generations only know the promise, and the player finds the price at the tithe (D-062).
 
 ## 8. Open questions
 
@@ -174,7 +194,7 @@ Four reviewers (psychologist, philosopher, novelist, game designer) fed these an
 5. Chapter verbs: Ch2 climb, Ch3 light and stillness, Ch4 swim, Ch5 flee, Ch6 social choice, Ch7 duel and talk-down.
 6. Co-op at shared choices: each player gets their own result, NPCs read each separately, and the world state follows the decisive actor.
 7. Each NPC reacts to at most 3 deeds through modular lines.
-8. The player's reason for walking gets one line in Ch7.
+8. Rejected (2026-12-04): there is no reason-for-walking line, at the start or in Ch7.
 9. Mercy and appetite are told apart by method. Ending someone who is kneeling and in pain, without taking their power, is return. Taking power is change.
 10. The debt is finite. The child cannot live under any ending except "join".
 

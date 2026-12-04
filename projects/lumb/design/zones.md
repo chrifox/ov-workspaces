@@ -2,7 +2,7 @@
 
 Status: draft 2026-12-02. Content half of the storyboard; the board template (zone and beat fields) comes from the go-board ticket, so nothing here is written into `concept_art/board.json` yet.
 
-Sources: `story.md` (D-050, D-057, D-058, D-062, D-063), `maps/ch1-low-road.scene.json` (zones, markers, shrines), `world.json` and `maps/ch2-climb.scene.json` to `ch7-bastion-gate.scene.json` (Ch2 to Ch7 shrines, branches, lookouts, bosses), `concept_art/board.json` (shot status), `preproduction.md` section 2 (Ch1 shot list, "why do you walk" prompt).
+Sources: `story.md` (D-050, D-057, D-058, D-062, D-063), `maps/ch1-low-road.scene.json` (zones, markers, shrines), `world.json` and `maps/ch2-climb.scene.json` to `ch7-bastion-gate.scene.json` (Ch2 to Ch7 shrines, branches, lookouts, bosses), `concept_art/board.json` (shot status), `preproduction.md` section 2 (Ch1 shot list).
 
 ## How to read this
 
@@ -19,22 +19,24 @@ Time: dusk. Route order: Z01, Z02, Z03, Z04, Z05. Z06 is an optional branch off 
 
 - Entry: spawn (60,226), first scene after the chapter card.
 - Exit: link to Z02 at about (196,221).
-- Shrine: S1 (84,226).
+- Shrine: S1 at the opening cairn, about (130,226).
 - Variants: dark and balanced. The only zone change is S1 (balanced: dry, worn stones; dark: black film on the pile). The deed does not change the zone, only the guide's reaction.
 
 | # | Beat | What happens | Shot | Status |
 |---|---|---|---|---|
-| 1 | Chapter card | Dusk road, small pilgrims far apart, cliffs closing the valley | Area (`low_road_area`) | approved |
-| 2 | Teach: look | Long road, line of pilgrims heads down, one looks back at the camera | Pilgrims walking (`low_road_road_001`) | approved |
-| 3 | Teach: question | Close on cracked wrapped hands holding a worn keepsake | Hands and keepsake | approved (`road-start` opening close) |
-| 4 | Card | "Why do you walk?" with four lines: someone is waiting for me, I owe a debt, I made a promise, there is nothing behind me (`preproduction.md` 3.1). One line is chosen. | Why-do-you-walk card (no art, UI scenario) | new |
-| 5 | Shrine | First rest, guide waits here and starts walking beside the player | Waymark shrine (`low_road_shrine_002`) | approved |
+| 1 | Card: pre-lap | Chapter card over black. Tana's scream and a snarl play over it. Nothing else explains the scene. No lore and no start menu. | Chapter card (`low_road_area`) | approved |
+| 2 | Sprint-in | The first frame is the player's boots on the dusk road, already running, a short way behind Tana, so the sprint toward the scream needs no explaining. The first 2 to 3 s are a forced sprint, then full control; sprint to the rise is under 6 s. The only HUD is the goal "Find Tana". Stamina is off and no crouch or sneak prompt shows in this opening (they come later, beat 9 and Z02 3a). The rise is a blind crest: terrain hides the scene until about 1.5 s before arrival. Then the player sees Tana pinned against a tree beside a cairn, Scruff harrying the creature. A borrowed pilgrim's sword is driven into the cairn on the sprint line, and Tana's dropped staff lies on the far side of the tree. A knocked-over, snuffed torch lies near her. | Pinned at the tree | new |
+| 3 | Fight | The sword pull is the first strike: hold interact for 0.5 s, never a gate, cancellable by dodge, with a stone-scrape and a camera kick. The far staff and punching skip it. Contextual prompts only: Attack on the grab and Dodge on the first telegraph. The creature, a Shade, aims its first telegraph and strike at Tana until the player's first weapon action or 3 s. It telegraphs 0.8 s and strikes for about 20% of max HP. As the player arrives it rakes Tana's wrapped arm, the arm that hides her old marks, and the wound is darker than it should be (a second rake lands if the player stalls). The stakes are real: the player can die, and if Tana's grip runs out she goes down, which reads as slipping, not dying. Either failure is a 0.3 s cut to black and a reset in 2 to 3 s: the zone stays loaded, a snapshot is taken when the fight starts, and the creature, Tana's grip, the cairn sword and the player position all reset. The retry starts at the rise with the scream and snarl audio, without the card. After two failures the fight eases silently. Tana never dies for good, since she is the Ch1 boss. The staff is a stat-less keepsake (D-063) and stays Tana's. | Sword in the cairn | new |
+| 4 | Settle | Tana looks at the player first, before the creature, with relief that has an edge and no thanks. Scruff goes to Tana, not the player. Wordless: Tana cannot stand, her weight on the player's shoulder as they help her the few metres to lie against the cairn, the S1 waymark, and she flinches when the arm is touched. | Tana against the cairn | new |
+| 5 | Shrine | First rest, framed with the cairn and Tana together, no UI until she finishes talking. About six short lines, all deflection, and the player only listens and nods (multiple-choice replies are reserved for key moments). "Took your time." "It's nothing. Scratch." while she tucks the arm away; Scruff presses against it and whines, and she pulls the wrap tighter. The torch, as her own mistake: light and heat draw the creatures out of the shade, so she snuffed it, but too late. If the player looks at the arm: "Old ones. Don't." The player already knows Tana, so she never introduces herself, and Scruff's name is heard when she shouts it in the fight. Who lit the torch stays unanswered. She then starts walking beside the player. | Waymark shrine (`low_road_shrine_002`) | approved |
+| 5a | Gift: weapon | Tana hands over a proper kit with her good hand, not a menu: sword and shield, bow and arrows, or a real staff (not her keepsake). The cairn sword was a nicked, borrowed pilgrim blade, so every option is an upgrade. The default highlight follows what the player used in the fight, and her line refers to how they fought. Choosing the sword swaps in the better kit and the old blade stays at the cairn. Co-op: the cairn sword is per-player, and each player makes a separate gift choice. This is the one exception to weapons being unique items found in one location (`concept.md`). Marker `guide-gift`. | Guide offering three kits at the cairn | new |
+| 5b | Teach: inventory and equipment | Deferred until the walk resumes, not right after the gift. A prompt opens the inventory and the player equips the new kit, learning the slots, the weapon panel and the equip button. Completes when the kit is equipped. | Inventory and gear (UI concept shot) | new |
 | 6 | Teach: move | Wide, safe road to learn movement, lock-on and stamina | Road start (`low_road_road_start_001`) | approved |
 | 7 | Seed: guide | Guide shown calm and unmarked, wraps hide the old marks | Guide travelling, stage 1 (`low_road_guide_014`, three stages) | approved |
-| 8 | Deed: dying pilgrim | Stay (return), take their token (change), leave (skip). The token is a stat-less keepsake (D-063). The guide reacts. | Dying pilgrim at the roadside | approved (`road-start` beat 3, 3a) |
+| 8 | Deed: dying pilgrim | Moved later in the chapter, placement open. Stay (return), take their token (change), leave (skip). The token is a stat-less keepsake (D-063). The guide reacts. | Dying pilgrim at the roadside | approved (`road-start` beat 3, 3a) |
 | 9 | Teach: crouch | Low rock arch on the road at about (222,226). The Crouch prompt shows within 14 m and completes inside the arch's crawl volume. Standing is blocked by the lintel. Marker `arch-low`. | Low arch on the road | new |
 
-Open: the dying pilgrim's token needs one prop design with the keepsakes list.
+Ledger flags, flags only with one callback each: first weapon (sword, staff, fists), Tana's grip failures, and the gift choice. Open: the guide is named Tana and her dog Scruff. Open: move the S1 marker to the opening cairn in `mkch1.mjs`. Open: who lit the torch stays unanswered (the dying pilgrim, later, is one option). The Shade is a person the dark has finished, and Tana becomes one if her corruption keeps running (`creatures.md`). Open: the dying pilgrim's token needs one prop design with the keepsakes list. Open: the weapon gift (beat 5a) has no board shot and no `guide-gift` marker in `mkch1.mjs`.
 
 ### Z02 Riverbend
 
@@ -119,8 +121,6 @@ Checked against `concept_art/board.json` on 2026-12-03.
 1. Exit look-back, three states (Z05 beat 6): no board shot.
 2. Reacting pilgrim at the ruin (Z03 beat 4): no board shot.
 3. Dying pilgrim character sheet (`chars-ch1`): needed.
-4. Why-do-you-walk screen (`ui-dialogue`): draft only.
-5. Why-do-you-walk card (Z01 beat 4) has no scene art.
 
 ## Chapter 2: The Climb
 

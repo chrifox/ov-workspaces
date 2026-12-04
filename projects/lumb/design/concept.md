@@ -70,7 +70,7 @@ Not a tyrant and not a conqueror. They extended the term because ending it would
 
 ### 4.5 Where the human weight sits
 
-Monsters are warped animals and the life of the land, so combat stays readable. Named bosses are people (warped descendants of the wilds' people who agreed to carry the cost, pilgrims who made it partway, the ruler's agents). Killing or restoring a boss is a human decision with a human cost. Some bosses cannot be killed.
+Monsters are warped animals and the life of the land, and rarely Shades (warped, corrupted humanoids; dark state only, no balanced version), so combat stays readable. Named bosses are people (warped descendants of the wilds' people who agreed to carry the cost, pilgrims who made it partway, the ruler's agents). Killing or restoring a boss is a human decision with a human cost. Some bosses cannot be killed.
 
 ## 5. Story outline
 
@@ -209,7 +209,7 @@ Co-op is a core consideration, not an add-on. The structure suits shared play be
 2. **Episodes.** Game 1 is seven chapters (story.md) and ends at the Bastion's gate with the "oh". Later games carry the Bastion interior and the final choice. Only a faint sky-glow of the Bastion is visible before chapter 6 (D-050).
 3. **The first killable-or-restorable character.** A pilgrim guide who travels with the player through Ch1 as a scripted escort and corrupts in real time (D-057). The guide knows the road, keeps their distance in fights and never deals damage. They led others past the point they should have stopped, and the player sees it happen again: the corruption grows through the chapter, peaks in the dead ring among the pilgrims they left behind (stone waymarks and small objects), and the guide becomes the boss at the cliff foot. Restore-or-kill comes only at the end, when the boss drops to one knee. Restoring lets them tell the truth about the road; killing takes their power and loses that truth. Either way, pilgrims met afterwards treat the player differently.
 4. **What the ruler protects.** Their child, kept in stasis at the moment before death. Ending the bargain would end the child.
-5. **The pilgrim's reason.** The player picks one line at the start from a few (a lost family member, a debt, a promise, nothing left behind). It has no mechanical effect and NPCs can reference it. It is not character creation.
+5. **The pilgrim's reason.** Rejected (2026-12-04): the player never chooses, states or is asked why they walk, and there is no start menu for it. The protagonist is silent and never voiced.
 6. **The adapted dark community.** A small settlement living inside dark imbalance, people who have learned to eat, sleep and work with the changing world. Restoring their region would end that life. It is the first place the player must weigh restoration against harm.
 7. **Co-op.** See section 10: two players, independent votes, no blocking, each player's choices recorded on their own character, world state follows the decisive act.
 8. **Light and shadow abilities.** Light: hold, bind, ward, brace; stronger when still; they preserve and never heal. Shadow: drain, spread, shift, devour; stronger when moving; they heal by consuming and always want more. Each signature node has a light and a shadow version, chosen by the player's lean. Balance gets neither, only mortality and flat power.

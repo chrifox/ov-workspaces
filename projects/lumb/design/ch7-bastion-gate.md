@@ -33,7 +33,7 @@ Not a tyrant; believes they help. Fight phases test the lean the player carries.
 ## Review round 1 decisions (2026-12-02)
 
 - Final shot is complicity. The standing citizens mirror the player's own deeds and lean, and the kept tithe memory is the player's own. The "oh" is that the player belongs to the Bastion.
-- The Keeper reads at most 3 deeds: the guide, the apprentice, the tithe. Lines are modular. The player's reason for walking gets one line (four lines in total, one per reason).
+- The Keeper reads at most 3 deeds: the guide, the apprentice, the tithe. Lines are modular.
 - Co-op: each player is read separately. The world resolves to the decisive actor.
 - The debt is finite and conserved. The child cannot live under any ending except "join", which keeps them by making the player a beneficiary. Make the Keeper's truth scene let the ruler grieve rather than only lose.
 

@@ -1,6 +1,6 @@
 # Creatures, fauna and flora
 
-Status: draft, 2026-12-02. Source: wildlife review round (botanist, zoologist, creature designer) and the designer's answers. Monsters are warped animals; named bosses are people (concept.md 4.5). Builds on `story.md`.
+Status: draft, 2026-12-02. Source: wildlife review round (botanist, zoologist, creature designer) and the designer's answers. Monsters are warped animals, plus Shades (warped, corrupted humanoids, dark state only); named bosses are people (concept.md 4.5). Builds on `story.md`.
 
 ## 1. Rules
 
@@ -52,8 +52,17 @@ Absence is a tell: no birds means stasis or die-off nearby.
 | 14 | Terrace dove | 6 | ambient | rot | held in a loop |
 | 15 | Warden hound pair | 7 | n/a | n/a | paired, attacks in sequence, final rhythm test |
 | 16 | Dark stag | 1-3 | deer, ambient | warped elite, lone, mutates once | frozen standing stag (light elite) |
+| 17 | Shade | 1+ | n/a | a lone, tall, gaunt humanoid the dark has finished; lurks in shade and is drawn out by light and heat; telegraphed claw rake that leaves a wound darker than it should be | n/a (no balanced version; its light counterpart is a stilled figure) |
 
 Ch1 enemies come from rows 1, 2, 3 and 16. Every row needs one telegraph sentence (tell animation, sound cue) before build.
+
+### The Shade
+
+- A Shade is a person the dark has finished. Tana, the Ch1 guide, becomes one if her corruption keeps running. The opening shows the end of that road: a Shade rakes her arm, the arm that hides her old marks.
+- Light and heat draw Shades out of the shade. Dark is appetite, and it craves what can still change and end: warmth, fire and living bodies. Shrines are stone piles, not lanterns, so the pull comes from campfires, torches and bodies.
+- Dark state only, no balanced version. Teal veins and orange bulbs over the existing black film; the orange glows faintly so it reads coming out of fog.
+- Restoring a Shade returns a body and a keepsake, a return deed (mercy rule, story.md review decision 9).
+- Open: whether a Tana left kneeling (skip) is later met as a Shade.
 
 ## 5. Per-chapter wildlife
 
