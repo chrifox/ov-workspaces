@@ -1,2 +1,10 @@
 .cache/
 .secrets.env
+
+# Generated build output
+**/out/
+!**/out/**/backup/
+**/*.blend1
+**/*.log
+bin/
+projects/*/refs/area1/build/
