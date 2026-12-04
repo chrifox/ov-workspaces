@@ -140,6 +140,7 @@ const features = [
   { type: "lookout", id: "L-crack", zone: "Z03", at: [288, 104], sees: "the queue overhead, and the old surface road with its few living pilgrims" },
   { type: "boss", id: "B-surge", zone: "Z05", at: [366, 32], label: "The Drowned Surge (restore, kill, skip)" },
   mk("spawn", "spawn", "Z01", [36, 420]),
+  mk("O5", "obelisk", "Z04", [208, 105], { height: 34, note: "chapter obelisk, a far landmark for bearings that stands above the treeline or cavern roof" }),
   enc("E-Z01-hound", "Z01", [90, 416], 1, "weak", "drift hound, pursues during the chase"),
   enc("E-Z02-rats", "Z02", rift(95, -26), 2, "weak", "rot-fed rats (dark)"),
   enc("E-Z02B-bats", "Z02B", rift(120, 28), 2, "standard", "bats fleeing upward, then cornered"),

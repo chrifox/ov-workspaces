@@ -2279,6 +2279,22 @@
   },
   {
    "type": "marker",
+   "id": "O3",
+   "kind": "obelisk",
+   "zone": "Z03",
+   "at": [
+    656,
+    126
+   ],
+   "height": 30,
+   "note": "chapter obelisk, a far landmark for bearings that stands above the treeline or cavern roof",
+   "centre": [
+    656,
+    126
+   ]
+  },
+  {
+   "type": "marker",
    "id": "barred-bridge",
    "kind": "landmark",
    "zone": "Z02",

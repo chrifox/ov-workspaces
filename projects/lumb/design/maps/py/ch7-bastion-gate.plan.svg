@@ -8,7 +8,7 @@
 .lb{font-size:12px;fill:#fff;paint-order:stroke;stroke:#111;stroke-width:3.2px}.sm{font-size:12px;fill:#aab}.lg{font-size:13px;fill:#eee}
 .mainu{fill:none;stroke:#a9c4dc;stroke-width:4;stroke-linecap:round}.wear{fill:none;stroke:#6f7a55;stroke-width:15;stroke-linecap:round;opacity:.55}
 .stair{fill:none;stroke:#e8dcc0;stroke-width:6;stroke-dasharray:1.5 3}.cliffh{fill:none;stroke:#d9cdb4;stroke-width:13;stroke-dasharray:1.5 5}
-.npc{fill:#81c784;stroke:#111;stroke-width:1.5}.lm{fill:#9ec9c0;stroke:#111}.seed{fill:#f6e08a;stroke:#111}.grid{stroke:#fff;stroke-opacity:.07}
+.npc{fill:#81c784;stroke:#111;stroke-width:1.5}.lm{fill:#9ec9c0;stroke:#111}.seed{fill:#f6e08a;stroke:#111}.wm{fill:#d8d2c0;stroke:#111;stroke-width:1.4}.ob{fill:#f2a65a;stroke:#111;stroke-width:1.6}.grid{stroke:#fff;stroke-opacity:.07}
 </style><rect class="bg" width="958" height="904"/>
 <path d="M250.0,174.0 C284.3,172.0 421.7,164.0 456.0,162.0" fill="none" stroke="#8a7656" stroke-opacity="0.45" stroke-width="96.0" stroke-linecap="round"/>
 <path d="M70.0,94.0 C95.8,93.3 199.2,90.7 225.0,90.0" fill="none" stroke="#8a7656" stroke-opacity="0.45" stroke-width="128.0" stroke-linecap="round"/>
@@ -58,6 +58,7 @@
 <path class="alt" d="M391.0,676.0 C387.3,680.7 381.2,698.5 369.0,704.0 C356.8,709.5 333.2,714.0 318.0,709.0 C302.8,704.0 283.0,687.3 278.0,674.0 C273.0,660.7 280.5,638.2 288.0,629.0 C295.5,619.8 317.2,620.7 323.0,619.0"/>
 <path class="stair" d="M450.0,294.0 C451.5,289.0 463.3,272.7 459.0,264.0 C454.7,255.3 439.2,247.0 424.0,242.0 C408.8,237.0 384.5,236.0 368.0,234.0 C351.5,232.0 339.5,231.7 325.0,230.0 C310.5,228.3 293.5,226.7 281.0,224.0 C268.5,221.3 255.2,215.7 250.0,214.0"/>
 <path d="M471.0,710.0 l7,-14 l7,14 Z" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<path class="ob" d="M384.0,614.0 l6,10 l0,22 l-12,0 l0,-22 Z"/><text class="lb" x="394.0" y="636.0">O7</text>
 <circle cx="416.0" cy="320.0" r="7" fill="#8b1a1a" fill-opacity=".8" stroke="#ffb4a8" stroke-width="1.4"/><text class="sn" style="fill:#fff" x="416.0" y="323.0">2</text>
 <rect class="lm" x="415.0" y="647.0" width="10" height="10"/>
 <circle class="npc" cx="444.0" cy="674.0" r="8"/>

@@ -963,6 +963,22 @@
   },
   {
    "type": "marker",
+   "id": "O7",
+   "kind": "obelisk",
+   "zone": "Z01",
+   "at": [
+    606,
+    582
+   ],
+   "height": 25,
+   "note": "chapter obelisk, a far landmark for bearings that stands above the treeline or cavern roof",
+   "centre": [
+    606,
+    582
+   ]
+  },
+  {
+   "type": "marker",
    "id": "E-Z03-hounds",
    "kind": "encounter",
    "zone": "Z03",
@@ -1126,7 +1142,7 @@
     "fight",
     "skip"
    ],
-   "note": "lets the ruler grieve rather than only lose; reads at most 3 deeds (guide, apprentice, tithe) and the player's reason for walking",
+   "note": "lets the ruler grieve rather than only lose; reads at most 3 deeds (guide, apprentice, tithe)",
    "centre": [
     662,
     238
