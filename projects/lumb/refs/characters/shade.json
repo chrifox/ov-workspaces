@@ -1,0 +1,15 @@
+{
+  "build": "character",
+  "name": "Shade",
+  "texture_prefix": "shade",
+  "source": {
+    "fbx": "../models/shade_rigged/tripo_convert_7d4813f7-eaef-4645-8cc1-73a785e6a2d1.fbx"
+  },
+  "output": {
+    "dir": "out/shade"
+  },
+  "body": {
+    "source_faces": 200000,
+    "voxel": 0.01
+  }
+}
