@@ -1,52 +1,142 @@
 {
- "build": "terrain_mesh",
- "scene": "../../design/maps/ch1-low-road.scene.json",
- "style": {
-  "preset": "valley",
-  "seed": 11,
-  "margin": 70,
-  "grid": 2,
-  "trees": {
-   "count": 1800,
-   "inner": 8,
-   "outer": 70,
-   "margin": 8,
-   "min_spacing": 2,
-   "scale": [0.5, 1.5],
-   "max_height": 16,
-   "conifer_ratio": 0.8,
-   "interior": 0.3
+  "build": "terrain_mesh",
+  "scene": "../../design/maps/ch1-low-road.scene.json",
+  "style": {
+    "preset": "valley",
+    "seed": 11,
+    "margin": 70,
+    "valley": {
+      "floor_amp": 1.0,
+      "floor_freq": 0.05,
+      "patch_freq": 0.06,
+      "patch_lo": 0.45,
+      "patch_hi": 0.62,
+      "mud_strength": 0.55,
+      "path_ribbon": false
+    },
+    "grid": 2,
+    "trees": {
+      "count": 1300,
+      "inner": 8,
+      "outer": 70,
+      "margin": 8,
+      "min_spacing": 6,
+      "scale": [
+        1.9,
+        2.8
+      ],
+      "max_height": 16,
+      "conifer_ratio": 0.8,
+      "interior": 0.3
+    },
+    "rocks": {
+      "count": 400,
+      "radius": 1.8
+    },
+    "export": {
+      "dead": "deadwood",
+      "tree": "alder",
+      "rock": "rock",
+      "tree_tuft": "bracken",
+      "rock_tuft": "sedge"
+    },
+    "chunk": 150,
+    "collision": {
+      "max_feature": 4
+    },
+    "shots": [
+      {
+        "name": "road_start",
+        "eye": [
+          62,
+          226
+        ],
+        "target": [
+          220,
+          222
+        ],
+        "eye_h": 2.0,
+        "target_h": 3
+      },
+      {
+        "name": "riverbend",
+        "eye": [
+          300,
+          242
+        ],
+        "target": [
+          410,
+          226
+        ],
+        "eye_h": 2.0,
+        "target_h": 3
+      },
+      {
+        "name": "waystation",
+        "eye": [
+          600,
+          204
+        ],
+        "target": [
+          640,
+          142
+        ],
+        "eye_h": 2.0,
+        "target_h": 3
+      },
+      {
+        "name": "hollow",
+        "eye": [
+          770,
+          124
+        ],
+        "target": [
+          800,
+          78
+        ],
+        "eye_h": 2.0,
+        "target_h": 1
+      },
+      {
+        "name": "boss_arena",
+        "eye": [
+          900,
+          94
+        ],
+        "target": [
+          972,
+          60
+        ],
+        "eye_h": 2.0,
+        "target_h": 5
+      }
+    ],
+    "lights": [
+      {
+        "kind": "SUN",
+        "at": [
+          500,
+          180
+        ],
+        "height": 80,
+        "rotation_deg": [
+          50,
+          0,
+          30
+        ],
+        "energy": 6,
+        "color": [
+          0.75,
+          0.8,
+          0.85
+        ]
+      }
+    ],
+    "exposure": 1.1
   },
-  "rocks": {
-   "count": 400,
-   "radius": 1.8
-  },
-  "export": {
-   "dead": "deadwood",
-   "tree": "alder",
-   "rock": "rock",
-   "tree_tuft": "bracken",
-   "rock_tuft": "sedge"
-  },
-  "chunk": 150,
-  "collision": {
-   "max_feature": 4
-  },
-  "shots": [
-   {"name": "road_start", "eye": [62, 226], "target": [220, 222], "eye_h": 2.0, "target_h": 3},
-   {"name": "riverbend", "eye": [300, 242], "target": [410, 226], "eye_h": 2.0, "target_h": 3},
-   {"name": "waystation", "eye": [600, 204], "target": [640, 142], "eye_h": 2.0, "target_h": 3},
-   {"name": "hollow", "eye": [770, 124], "target": [800, 78], "eye_h": 2.0, "target_h": 1},
-   {"name": "boss_arena", "eye": [900, 94], "target": [972, 60], "eye_h": 2.0, "target_h": 5}
-  ],
-  "lights": [
-   {"kind": "SUN", "at": [500, 180], "height": 80, "rotation_deg": [50, 0, 30], "energy": 6, "color": [0.75, 0.8, 0.85]}
-  ],
-  "exposure": 1.1
- },
- "output": {
-  "fbx": "out/ch1.fbx",
-  "blend": "out/ch1.blend",
-  "previews_dir": "out/previews"
- }
+  "output": {
+    "fbx": "out/ch1.fbx",
+    "blend": "out/ch1.blend",
+    "previews_dir": "out/previews"
+  }
 }
