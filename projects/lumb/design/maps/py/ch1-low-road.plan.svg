@@ -67,7 +67,7 @@
 <circle cx="630.0" cy="301.0" r="7" fill="#8b1a1a" fill-opacity=".8" stroke="#ffb4a8" stroke-width="1.4"/><text class="sn" style="fill:#fff" x="630.0" y="304.0">1</text>
 <path class="seed" d="M420.0,304.0 l2.5,5.5 l5.5,0 l-4.5,4 l1.5,6.5 l-5,-4 l-5,4 l1.5,-6.5 l-4.5,-4 l5.5,0 Z"/>
 <path class="seed" d="M880.0,154.0 l2.5,5.5 l5.5,0 l-4.5,4 l1.5,6.5 l-5,-4 l-5,4 l1.5,-6.5 l-4.5,-4 l5.5,0 Z"/>
-<path class="wm" d="M198.3,281.8 l4,6 l0,14 l-8,0 l0,-14 Z"/><text class="sm" x="205.3" y="295.8">W1</text>
+<path class="wm" d="M265.2,276.0 l4,6 l0,14 l-8,0 l0,-14 Z"/><text class="sm" x="272.2" y="290.0">W1</text>
 <path class="wm" d="M343.3,280.5 l4,6 l0,14 l-8,0 l0,-14 Z"/><text class="sm" x="350.3" y="294.5">W2</text>
 <path class="wm" d="M601.3,253.5 l4,6 l0,14 l-8,0 l0,-14 Z"/><text class="sm" x="608.3" y="267.5">W3</text>
 <path class="wm" d="M860.8,187.2 l4,6 l0,14 l-8,0 l0,-14 Z"/><text class="sm" x="867.8" y="201.2">W4</text>
