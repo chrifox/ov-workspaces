@@ -8,7 +8,7 @@
   "grid": 2,
   "trees": {
    "count": 1800,
-   "inner": 6,
+   "inner": 8,
    "outer": 70,
    "margin": 4,
    "max_height": 16,
