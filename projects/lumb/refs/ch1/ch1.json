@@ -10,7 +10,9 @@
    "count": 1800,
    "inner": 8,
    "outer": 70,
-   "margin": 4,
+   "margin": 8,
+   "min_spacing": 2,
+   "scale": [0.5, 1.5],
    "max_height": 16,
    "conifer_ratio": 0.8,
    "interior": 0.3
