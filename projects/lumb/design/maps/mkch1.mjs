@@ -117,7 +117,7 @@ const beside = (at, offset) => {
 };
 const WAYMARK_SIDE = -5;
 const SHRINE_SIDE = 6;
-const waymarkSpots = [[112, 226], mainLinks[0].b, mainLinks[1].b, mainLinks[2].b, [920, 82]];
+const waymarkSpots = [[170, 226], mainLinks[0].b, mainLinks[1].b, mainLinks[2].b, [920, 82]];
 const relief = (path, width, height) => ({ type: "relief", path, width, height });
 const scene = {
   version: 1,
