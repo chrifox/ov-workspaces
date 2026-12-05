@@ -31,5 +31,6 @@ Source of truth for credits: `Assets/Resources/Audio/Botkin_Credit.txt`.
 | menu_confirm.mp3 | Menu confirm | unknown |
 | scruff_bark_1.wav to scruff_bark_3.wav | Scruff's barks in the opening (split from a 3-bark file, source not recorded) | unknown |
 | scruff_growl.wav | Scruff's growl in the opening (Freesound 829986 by randbsoundbites) | unknown; licence and attribution not verified here |
+| tana_scream.wav | Tana's scream under the chapter card (Freesound 326893, "Female screaming for help" by AmeAngelofSin, https://freesound.org/s/326893/) | CC BY 4.0, attribution required: credit AmeAngelofSin in the game credits |
 
 Not present in Resources/Audio though mapped in Sfx.cs (silent until added): dodge, footstep_water, impact, death, guide_corruption.
