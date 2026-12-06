@@ -144,7 +144,7 @@ const scene = {
     { type: "building", kind: "ruin", centre: [640, 142], size: [50, 34, 5], yaw: 0, open: ["s"], label: "Waystation" },
     { type: "well", centre: [688, 200], radius: 3, label: "well" },
     { type: "hollow", centre: [800, 78], radius: 44, label: "Hollow, dead ring" },
-    { type: "shrine", id: "S1", n: 1, zone: "Z01", at: [125, 232] },
+    { type: "shrine", id: "S1", n: 1, zone: "Z01", at: [128.5, 233] },
     { type: "shrine", id: "S2", n: 2, zone: "Z02", at: beside([345, 226], SHRINE_SIDE) },
     { type: "shrine", id: "S3", n: 3, zone: "Z03", at: [596, 200] },
     { type: "shrine", id: "S4", n: 4, zone: "Z06", at: [520, 60] },
