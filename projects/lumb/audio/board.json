@@ -242,7 +242,7 @@
       "title": "Ch1 end card sting",
       "kind": "music",
       "brief": "single dark chord, low strings and bowed metal, long decay, unresolved, dry, close-miked. Trim to 8-15 s.",
-      "acquired": false,
+      "acquired": true,
       "weirdness": 35,
       "influence": 70
     },
@@ -274,12 +274,12 @@
       "bare": true
     },
     {
-      "id": "amb_wind",
+      "id": "amb_river",
       "group": "Ambient beds",
-      "title": "Wind bed (amb_wind)",
+      "title": "River bed (amb_river)",
       "kind": "sfx",
-      "brief": "Road river and thin wind. Loop. Not Suno: SFX tool or Freesound with proof row.",
-      "acquired": false
+      "brief": "amb_river.wav, renamed from amb_wind. Looping river heard from the Z02 spring: fades in as the player nears and faces the water. SFX tool or Freesound with proof row.",
+      "acquired": true
     },
     {
       "id": "amb_birds",
@@ -287,7 +287,7 @@
       "title": "Birds bed (amb_birds)",
       "kind": "sfx",
       "brief": "Thin birdsong for the road. Loop. Not Suno. None in the dead ring.",
-      "acquired": false
+      "acquired": true
     },
     {
       "id": "amb_murmur",
@@ -295,7 +295,7 @@
       "title": "Murmur bed (amb_murmur)",
       "kind": "sfx",
       "brief": "Waystation creak, drip, murmur. Loop. Not Suno.",
-      "acquired": false
+      "acquired": true
     },
     {
       "id": "amb_crows",
@@ -303,15 +303,31 @@
       "title": "Crows bed (amb_crows)",
       "kind": "sfx",
       "brief": "Distant crows. Loop. Not Suno.",
-      "acquired": false
+      "acquired": true
     },
     {
       "id": "sfx_impact",
       "group": "Sound effects",
       "title": "Impact",
       "kind": "sfx",
-      "brief": "Heavy cloth-and-flesh thump, 60-80 Hz body, short wet crack, 0.3 s. 3 variants (name, name_2, name_3).",
-      "acquired": false
+      "brief": "Heavy cloth-and-flesh thump, 60-80 Hz body, short wet crack, 0.3 s. 8 hits cut from stabs.wav by nicktermer (CC0): impact, impact_2 to impact_8.",
+      "acquired": true
+    },
+    {
+      "id": "sfx_tree_fall",
+      "group": "Sound effects",
+      "title": "Tree crack and fall",
+      "kind": "sfx",
+      "brief": "tree_crack_fall.flac by kyles (CC0). Ch1 forest run tree fall, beat 2d. Not yet wired.",
+      "acquired": true
+    },
+    {
+      "id": "sfx_wood_logs",
+      "group": "Sound effects",
+      "title": "Wood logs impacts and scrapes",
+      "kind": "sfx",
+      "brief": "wood_logs_woodshed.wav by Vrymaa (CC0). Ch1 forest run log hit and scrape. Not yet wired.",
+      "acquired": true
     },
     {
       "id": "sfx_dodge",
@@ -343,7 +359,7 @@
       "title": "Block",
       "kind": "sfx",
       "brief": "Weapon or shield block. 3 variants.",
-      "acquired": false
+      "acquired": true
     },
     {
       "id": "sfx_player_hit",
@@ -351,6 +367,14 @@
       "title": "Player hit",
       "kind": "sfx",
       "brief": "Player takes damage. 3 variants.",
+      "acquired": false
+    },
+    {
+      "id": "sfx_cairn_light",
+      "group": "Sound effects",
+      "title": "Cairn lighting whoosh",
+      "kind": "sfx",
+      "brief": "Subtle soft whoosh as a cairn catches light: low airy rush with a faint warm ember crackle tail, 1.0 to 1.5 s, no impact, no pitch rise, sits under the ambience. Currently a generated placeholder (ProceduralWhoosh).",
       "acquired": false
     }
   ]

@@ -520,19 +520,19 @@
     ],
     [
      480,
-     270
+     230
     ],
     [
      430,
-     284
+     238
     ],
     [
      380,
-     282
+     248
     ],
     [
      330,
-     268
+     256
     ],
     [
      290,
@@ -599,19 +599,19 @@
     ],
     [
      480,
-     270
+     230
     ],
     [
      430,
-     284
+     238
     ],
     [
      380,
-     282
+     248
     ],
     [
      330,
-     268
+     256
     ],
     [
      290,
@@ -2015,6 +2015,29 @@
   },
   {
    "type": "path",
+   "role": "alt",
+   "path": [
+    [
+     14,
+     226
+    ],
+    [
+     38,
+     229.5
+    ],
+    [
+     62,
+     222.5
+    ],
+    [
+     84,
+     226
+    ]
+   ],
+   "width": 4
+  },
+  {
+   "type": "path",
    "role": "shortcut",
    "path": [
     [
@@ -2318,8 +2341,8 @@
     233
    ],
    "centre": [
-    125,
-    232
+    128.5,
+    233
    ]
   },
   {
@@ -2412,13 +2435,45 @@
    "kind": "spawn",
    "zone": "Z01",
    "at": [
-    100,
+    14,
     226
    ],
-   "clear": 16,
+   "clear": 12,
    "centre": [
-    100,
+    14,
     226
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "run-jump-1",
+   "kind": "run-obstacle",
+   "zone": "Z01",
+   "at": [
+    36,
+    229.2
+   ],
+   "verb": "jump",
+   "note": "fallen log, 0.6 m",
+   "centre": [
+    36,
+    229.2
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "run-jump-2",
+   "kind": "run-obstacle",
+   "zone": "Z01",
+   "at": [
+    88,
+    225.8
+   ],
+   "verb": "jump",
+   "note": "combo, log then two alders",
+   "centre": [
+    88,
+    225.8
    ]
   },
   {
@@ -2543,10 +2598,10 @@
    "type": "marker",
    "id": "deed-dying-pilgrim",
    "kind": "deed",
-   "zone": "Z01",
+   "zone": "Z02",
    "at": [
-    173.5,
-    218.7
+    236,
+    223.9
    ],
    "options": [
     "stay",
@@ -2554,8 +2609,8 @@
     "leave"
    ],
    "centre": [
-    173.5,
-    218.7
+    236,
+    223.9
    ]
   },
   {
@@ -2701,13 +2756,13 @@
    "kind": "fair-play-seed",
    "zone": "Z02",
    "at": [
-    330,
-    236
+    322,
+    236.9
    ],
-   "note": "a spring beside the dark river that never clouds; reads as blessed",
+   "note": "a clean spring at the road edge in plain sight; reads as blessed",
    "centre": [
-    330,
-    236
+    322,
+    236.9
    ]
   },
   {
@@ -2789,12 +2844,12 @@
    "kind": "waymark",
    "zone": "Z01",
    "at": [
-    170,
-    226
+    175.2,
+    214
    ],
    "centre": [
-    170,
-    226
+    175.2,
+    214
    ]
   },
   {
@@ -2851,6 +2906,20 @@
    "centre": [
     920.6,
     77
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "W4b",
+   "kind": "waymark",
+   "zone": "Z04",
+   "at": [
+    797,
+    114.5
+   ],
+   "centre": [
+    797,
+    114.5
    ]
   },
   {
