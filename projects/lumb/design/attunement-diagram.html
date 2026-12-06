@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumb Cause Cost Benefit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #14131a;
+  --panel: #1d1b26;
+  --text: #e6e3ea;
+  --muted: #9a96a6;
+  --still: #e3d79a;
+  --shade: #a58be8;
+  --clear: #8fc4bd;
+  --display: "Cormorant Garamond", Georgia, serif;
+  --body: "Source Sans 3", system-ui, sans-serif;
+}
+/* layout: premise strip, attunement grid ordered Shade / Clear / Still, zone matrix in the same order, who-pays band, then the colour reference image */
+html, body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); color-scheme: dark; }
+main { max-width: 1300px; margin: 0 auto; padding: 32px 16px 48px; }
+h1 { font-family: var(--display); font-weight: 600; font-size: 40px; margin: 0 0 8px; text-wrap: balance; }
+h2 { font-family: var(--display); font-weight: 600; font-size: 30px; margin: 40px 0 12px; text-wrap: balance; }
+p.lede { color: var(--muted); font-size: 18px; margin: 0 0 24px; max-width: 65ch; }
+.scroll { overflow-x: auto; }
+figure { margin: 0; }
+figure.graph { min-width: 1000px; }
+svg { width: 100%; height: auto; display: block; }
+img { width: 100%; height: auto; display: block; border: 1px solid var(--muted); }
+figcaption { color: var(--muted); font-size: 15px; margin-top: 16px; max-width: 75ch; }
+.box { fill: var(--panel); stroke-width: 1.5; }
+.sk { stroke: var(--still); } .sc { stroke: var(--shade); } .sr { stroke: var(--clear); } .ss { stroke: var(--muted); }
+.arrow { stroke: var(--muted); stroke-width: 2; fill: none; }
+.head { fill: var(--muted); font-size: 12px; letter-spacing: 0.1em; font-weight: 600; }
+.t { fill: var(--text); font-size: 15px; }
+.mid { fill: var(--muted); font-size: 16px; }
+.verb { font-family: var(--display); font-size: 30px; font-weight: 600; }
+.vk { fill: var(--still); } .vc { fill: var(--shade); } .vr { fill: var(--clear); }
+.strong { stroke-width: 3; }
+.weak { stroke-dasharray: 6 4; }
+.tb { fill: var(--text); font-size: 15px; font-weight: 600; }
+.sub { fill: var(--muted); font-size: 13px; }
+.band { fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.bt { fill: var(--text); font-size: 17px; }
+</style>
+</head>
+<body>
+<main>
+<h1>How Lumb works</h1>
+<p class="lede">A bargain nobody honoured pushes every region toward an extreme. Your deeds decide your attunement, and every attunement has a cause, a benefit and a cost.</p>
+<div class="scroll">
+<figure class="graph">
+<svg viewBox="0 0 1230 1150" role="img" aria-label="Premise: a broken bargain pushes decay onto the land and the drift pulls every region toward an extreme. Below, for the Shade, the Clear and the Still: what it is, the deeds that cause it, its benefit, its cost and how the world looks. A matrix shows an attunement resonates with the zone of the same name, gaining 15 percent, and is in dissonance with the opposite zone, losing 15 percent, while the Clear is level everywhere. What will you pay, and who pays for it?">
+<defs>
+<marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9a96a6"/></marker>
+</defs>
+
+<rect class="box ss" x="20" y="20" width="360" height="130" rx="6"/>
+<text class="head" x="36" y="48">THE BARGAIN</text>
+<text class="t" x="36" y="76">To survive a plague, the people of the</text>
+<text class="t" x="36" y="97">last great city bargained with the wilds:</text>
+<text class="t" x="36" y="118">carry the decay for one hundred years,</text>
+<text class="t" x="36" y="139">then the city takes it back.</text>
+<line class="arrow" x1="384" y1="85" x2="431" y2="85" marker-end="url(#am)"/>
+
+<rect class="box ss" x="435" y="20" width="360" height="130" rx="6"/>
+<text class="head" x="451" y="48">THE BROKEN TERM</text>
+<text class="t" x="451" y="76">The term ended. The ruler did not return</text>
+<text class="t" x="451" y="97">the debt and keeps extending it, to protect</text>
+<text class="t" x="451" y="118">someone they cannot lose. Each extension</text>
+<text class="t" x="451" y="139">pushes more decay onto the land.</text>
+<line class="arrow" x1="799" y1="85" x2="846" y2="85" marker-end="url(#am)"/>
+
+<rect class="box ss" x="850" y="20" width="360" height="130" rx="6"/>
+<text class="head" x="866" y="48">THE DRIFT</text>
+<text class="t" x="866" y="76">The slow pull of every region toward</text>
+<text class="t" x="866" y="97">an extreme. Decay pushed onto the land</text>
+<text class="t" x="866" y="118">makes places Shade. Still pockets form</text>
+<text class="t" x="866" y="139">where preserved things were pushed out.</text>
+
+<text class="mid" x="615" y="172" text-anchor="middle">You are a ragged pilgrim walking toward the Bastion, believing it is salvation. Your deeds decide your attunement.</text>
+<text class="mid" x="615" y="198" text-anchor="middle">A deed causes a shift: a sudden change whose cost lands somewhere else. Nothing is lost, only moved.</text>
+
+<text class="verb vc" x="320" y="240" text-anchor="middle">THE SHADE</text>
+<text class="verb vr" x="680" y="240" text-anchor="middle">THE CLEAR</text>
+<text class="verb vk" x="1040" y="240" text-anchor="middle">THE STILL</text>
+
+<text class="head" x="20" y="300">WHAT IT IS</text>
+<rect class="box sc" x="150" y="265" width="340" height="85" rx="6"/>
+<text class="t" x="166" y="299">Change that never stops: growth and</text>
+<text class="t" x="166" y="321">appetite, so nothing can hold.</text>
+<rect class="box sr" x="510" y="265" width="340" height="85" rx="6"/>
+<text class="t" x="526" y="299">The living middle: things can begin</text>
+<text class="t" x="526" y="321">and end, so life can continue.</text>
+<rect class="box sk" x="870" y="265" width="340" height="85" rx="6"/>
+<text class="t" x="886" y="299">Things kept past their time, so nothing</text>
+<text class="t" x="886" y="321">can heal, forget or leave.</text>
+
+<text class="head" x="20" y="395">CAUSE</text>
+<text class="head" x="20" y="413">DEEDS</text>
+<rect class="box sc" x="150" y="360" width="340" height="85" rx="6"/>
+<text class="t" x="166" y="394">Change: consuming, taking power from</text>
+<text class="t" x="166" y="416">the warped, breaking, embracing hunger.</text>
+<rect class="box sr" x="510" y="360" width="340" height="85" rx="6"/>
+<text class="t" x="526" y="394">Return: restoring, repaying, hard truths,</text>
+<text class="t" x="526" y="416">letting things end, accepting loss.</text>
+<rect class="box sk" x="870" y="360" width="340" height="85" rx="6"/>
+<text class="t" x="886" y="394">Keep: sealing, binding, preserving,</text>
+<text class="t" x="886" y="416">refusing change, holding to a promise.</text>
+
+<text class="head" x="20" y="505">+ BENEFIT</text>
+<rect class="box sc" x="150" y="455" width="340" height="85" rx="6"/>
+<text class="t" x="166" y="489">Speed, regeneration and</text>
+<text class="t" x="166" y="511">adaptive abilities.</text>
+<rect class="box sr" x="510" y="455" width="340" height="85" rx="6"/>
+<text class="t" x="526" y="479">Recovery and support: cleansing, sustain,</text>
+<text class="t" x="526" y="499">help for a co-op partner. Mend scars cost</text>
+<text class="t" x="526" y="519">half; afflictions last half as long.</text>
+<rect class="box sk" x="870" y="455" width="340" height="85" rx="6"/>
+<text class="t" x="886" y="489">Stronger defence and parry windows.</text>
+<text class="t" x="886" y="511">Wounds and memories hold.</text>
+
+<text class="head" x="20" y="600">− COST</text>
+<rect class="box sc" x="150" y="550" width="340" height="85" rx="6"/>
+<text class="t" x="166" y="584">Appetite and instability. The body</text>
+<text class="t" x="166" y="606">softens and the want grows.</text>
+<rect class="box sr" x="510" y="550" width="340" height="85" rx="6"/>
+<text class="t" x="526" y="584">Carries the scars: wounds stay,</text>
+<text class="t" x="526" y="606">healing is slow, mortality is real.</text>
+<rect class="box sk" x="870" y="550" width="340" height="85" rx="6"/>
+<text class="t" x="886" y="584">Cannot heal naturally or change.</text>
+<text class="t" x="886" y="606">Cannot forget or recover.</text>
+
+<text class="head" x="20" y="685">THE WORLD</text>
+<text class="head" x="20" y="703">SHOWS</text>
+<rect class="box sc" x="150" y="645" width="340" height="85" rx="6"/>
+<text class="t" x="166" y="679">Black film, drifting tendrils, black</text>
+<text class="t" x="166" y="701">smoke, soft smothering growth.</text>
+<rect class="box sr" x="510" y="645" width="340" height="85" rx="6"/>
+<text class="t" x="526" y="679">Clear water, normal but muted.</text>
+<rect class="box sk" x="870" y="645" width="340" height="85" rx="6"/>
+<text class="t" x="886" y="679">High contrast, saturated, surreal.</text>
+<text class="t" x="886" y="701">Ice, rigidity, frozen moments.</text>
+
+<text class="head" x="20" y="765">THE ZONE CHANGES THE ODDS</text>
+<text class="mid" x="20" y="790">An attunement resonates with the zone of the same name and is in dissonance with the opposite one. The drift and shifts change the zone under you.</text>
+<text class="head" x="150" y="820">IN THE SHADE</text>
+<text class="head" x="510" y="820">IN THE CLEAR</text>
+<text class="head" x="870" y="820">IN THE STILL</text>
+
+<text class="head vc" x="20" y="862">SHADE-ATTUNED</text>
+<rect class="box sc strong" x="150" y="830" width="340" height="54" rx="6"/>
+<text class="tb" x="166" y="853">▲ RESONANCE +15%</text>
+<text class="sub" x="166" y="872">Same zone: speed and regeneration rise</text>
+<rect class="box ss" x="510" y="830" width="340" height="54" rx="6"/>
+<text class="tb" x="526" y="853">NO EFFECT 0%</text>
+<text class="sub" x="526" y="872">Neither resonance nor dissonance</text>
+<rect class="box sc weak" x="870" y="830" width="340" height="54" rx="6"/>
+<text class="tb" x="886" y="853">▼ DISSONANCE −15%</text>
+<text class="sub" x="886" y="872">Opposite zone: perk lost, cost sharper</text>
+
+<text class="head vr" x="20" y="924">CLEAR-ATTUNED</text>
+<rect class="box sr" x="150" y="892" width="340" height="54" rx="6"/>
+<text class="tb" x="166" y="915">LEVEL 0%</text>
+<text class="sub" x="166" y="934">Same in every zone</text>
+<rect class="box sr" x="510" y="892" width="340" height="54" rx="6"/>
+<text class="tb" x="526" y="915">LEVEL 0%</text>
+<text class="sub" x="526" y="934">Same in every zone</text>
+<rect class="box sr" x="870" y="892" width="340" height="54" rx="6"/>
+<text class="tb" x="886" y="915">LEVEL 0%</text>
+<text class="sub" x="886" y="934">Same in every zone</text>
+
+<text class="head vk" x="20" y="986">STILL-ATTUNED</text>
+<rect class="box sk weak" x="150" y="954" width="340" height="54" rx="6"/>
+<text class="tb" x="166" y="977">▼ DISSONANCE −15%</text>
+<text class="sub" x="166" y="996">Opposite zone: perk lost, cost sharper</text>
+<rect class="box ss" x="510" y="954" width="340" height="54" rx="6"/>
+<text class="tb" x="526" y="977">NO EFFECT 0%</text>
+<text class="sub" x="526" y="996">Neither resonance nor dissonance</text>
+<rect class="box sk strong" x="870" y="954" width="340" height="54" rx="6"/>
+<text class="tb" x="886" y="977">▲ RESONANCE +15%</text>
+<text class="sub" x="886" y="996">Same zone: defence and parry rise</text>
+
+<rect class="band" x="20" y="1020" width="1190" height="110" rx="6"/>
+<text class="head" x="40" y="1046">WHAT WILL YOU PAY, AND WHO PAYS FOR IT?</text>
+<text class="bt" x="40" y="1072">The Still and the Shade each grant real power and a real cost. Both are traps you can read on your own body.</text>
+<text class="bt" x="40" y="1096">The Clear is level: no power spike, and scars and mortality. Restoring a region moves its imbalance</text>
+<text class="bt" x="40" y="1120">somewhere else, and you eventually learn where.</text>
+</svg>
+<figcaption>The Still and the Shade rise and fall. The Clear stays level. Neither extreme is good or evil. Choices are never labelled: the player sees consequences and reactions, and attunement shows on the body. Percentages are the most an attunement reaches, at its strongest stage, and are starting values to playtest.</figcaption>
+</figure>
+</div>
+
+<h2>The same place in each zone</h2>
+<figure>
+<img src="../concept_art/colour_studies_reference_001.jpg" width="1376" height="768" alt="Three painted panels of the same ruined gothic skyline. Left, the Shade: near-black with cold teal mist and a small fire. Middle, the Clear: muted grey and brown under a cloudy sky. Right, the Still: violet and magenta sky with golden haze.">
+<figcaption>Colour reference, left to right: the Shade, the Clear, the Still. Use it for mood and colour only. The figures are armoured fighters, not the ragged pilgrim.</figcaption>
+</figure>
+</main>
+</body>
+</html>

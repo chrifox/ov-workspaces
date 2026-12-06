@@ -1,0 +1,12 @@
+{
+  "build": "facepaint",
+  "source": {
+    "fbx": "B:/Users/confo/ov-workspace/projects/lumb/refs/characters/out/reproportioned/female/PlayerFemale.fbx",
+    "albedo": "B:/Users/confo/ov-workspace/projects/lumb/refs/characters/out/female/female_albedo.png"
+  },
+  "output": {
+    "dir": "B:/Users/confo/ov-workspace/projects/lumb/refs/characters/out/facepaint",
+    "name": "female_albedo.png"
+  },
+  "front": -1.0
+}

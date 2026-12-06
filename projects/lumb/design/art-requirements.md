@@ -41,7 +41,7 @@ Need: collapse hall; fault stairs (two parallel stairs and a rift bridge); the c
 Need: queue foot; the stilled line (sparse living among stilled, including the Ch2 pilgrim); tithe stalls and the clerk (four routes: pay, fight, speak, sneak); lower terrace hub; the forge and the smith (duel); high terrace vista (wall and glow only). Terrace water source. The Counter-Pilgrim near the front. Tithe mastiff, doves, mules. The apprentice's hammer.
 
 ### Ch7 The Bastion Gate (existing: bastion 4, gate 2)
-Need: gate court; keepsake hall (the kept memory); the Keeper's stair and the Keeper (person-boss with talk-down); the arch and the 'oh' complicity shot (citizens mirror the player's deeds and lean); warden hound pair; the single living dog; kept garden with no leaf litter. Gate banners redrawn without crosses. Ring diagram relabelled (no 'City of Ascent'). The Bastion is far north and off-map: key art must show distance, not proximity.
+Need: gate court; keepsake hall (the kept memory); the Keeper's stair and the Keeper (person-boss with talk-down); the arch and the 'oh' complicity shot (citizens mirror the player's deeds and attunement); warden hound pair; the single living dog; kept garden with no leaf litter. Gate banners redrawn without crosses. Ring diagram relabelled (no 'City of Ascent'). The Bastion is far north and off-map: key art must show distance, not proximity.
 
 ## 3. Cross-cutting requirements
 
@@ -52,8 +52,8 @@ Need: gate court; keepsake hall (the kept memory); the Keeper's stair and the Ke
 | Animals | The crow in the three states plus absent; the dog thread (cur, Counter-Pilgrim's dog, mastiff, living dog) |
 | Flora | Alder baseline plus the per-chapter list in creatures.md (state variants) |
 | Props | Shrine family per chapter (S1 to S6 in all states), keepsakes (pilgrim's token, guide's staff, apprentice's hammer, the child's toy), lookouts, shortcut gates, tithe table |
-| Pilgrim | Lean stage updates for Mend scars (the wound moved onto the body) |
-| UI | Mend (no charges, partner prompt, scar), lean stages, shrine rest, deed-less HUD |
+| Pilgrim | Attunement stage updates for Mend scars (the wound moved onto the body) |
+| UI | Mend (no charges, partner prompt, scar), attunement stages, shrine rest, deed-less HUD |
 | Maps | Per-chapter map SVG and scene.json for Ch2 to Ch7 (same pipeline as Ch1); overview map v2 with the Bastion off-map, the surface road and the elevation profile |
 | Key art | Bastion from afar (far north, glow only) and the full ring city (Ch6 vista and Ch7 'oh'); main menu background |
 | Menu vignette (Ch1) | 3D set for the main menu, see concept_art board scene main-menu-vignette and D-074: cairn, rocks, alder, dead trees, bracken and sedge tufts, ground patch, far plate; prefab Resources/MenuStage/Ch1_Vignette.prefab with anchors CharacterSpot, CrowPerch, CairnTop |

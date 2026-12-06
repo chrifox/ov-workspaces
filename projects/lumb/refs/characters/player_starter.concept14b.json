@@ -1,0 +1,661 @@
+{
+  "build": "garment",
+  "name": "PlayerStarter",
+  "bodies": {
+    "reference": "out/reproportioned/male/PlayerMale.fbx",
+    "others": [
+      "out/reproportioned/female/PlayerFemale.fbx"
+    ],
+    "suffixes": [
+      "_Female"
+    ]
+  },
+  "output": {
+    "dir": "out/starter"
+  },
+  "install": {
+    "fbx_dir": "../../../../../repos/lumb/Assets/Resources/Clothing",
+    "texture_dir": "../../../../../repos/lumb/Assets/Resources/Clothing/Fabrics"
+  },
+  "garments": [
+    {
+      "name": "StarterTrousers",
+      "fit": "loose",
+      "extent": 0.03,
+      "materials": [
+        {
+          "name": "Cloth"
+        },
+        {
+          "name": "Cord"
+        }
+      ],
+      "simulate": false,
+      "parts": [
+        {
+          "type": "loft",
+          "axis": [
+            "{side}UpLeg",
+            "{side}Leg"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "weights": [
+            "Hips",
+            "{side}UpLeg",
+            "{side}Leg"
+          ],
+          "s": [
+            0.04,
+            0.66
+          ],
+          "rows": 44,
+          "segments": 44,
+          "ease_ends": [
+            0.006,
+            0.012
+          ],
+          "bloom": {
+            "z": 0.33,
+            "span": 0.17,
+            "amp": 0.024,
+            "freq": 6,
+            "seed": 2
+          },
+          "wrinkle": [
+            {
+              "amp": 0.0035,
+              "freq": 6
+            },
+            {
+              "amp": 0.002,
+              "freq": 12,
+              "twist": 3.0
+            }
+          ],
+          "hem": {
+            "amp": 0.002,
+            "freq": 5,
+            "seed": 3
+          },
+          "lip": {
+            "amount": 0.006,
+            "rows": 3,
+            "end": "high"
+          },
+          "flare_end": "high",
+          "flare": 0.0
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "Hips",
+            "Spine",
+            "Spine1",
+            "Spine2",
+            "Neck"
+          ],
+          "z": [
+            0.47,
+            0.545
+          ],
+          "rows": 14,
+          "segments": 64,
+          "ease": 0.003,
+          "weights": [
+            "Hips",
+            "Spine"
+          ],
+          "wrinkle": [
+            {
+              "amp": 0.0012,
+              "freq": 9
+            }
+          ],
+          "lip": {
+            "amount": 0.002,
+            "rows": 2,
+            "end": "high"
+          }
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "Hips",
+            "Spine",
+            "Spine1",
+            "Spine2",
+            "Neck"
+          ],
+          "z": [
+            0.52,
+            0.54
+          ],
+          "rows": 3,
+          "segments": 64,
+          "ease": 0.012,
+          "weights": [
+            "Hips",
+            "Spine"
+          ],
+          "material": "Cord"
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "Hips",
+            "Spine",
+            "Spine1",
+            "Spine2",
+            "Neck"
+          ],
+          "z": [
+            0.46,
+            0.53
+          ],
+          "rows": 10,
+          "segments": 6,
+          "theta": [
+            264,
+            276
+          ],
+          "ease": 0.016,
+          "flare": 0.008,
+          "weights": [
+            "Hips",
+            "Spine"
+          ],
+          "material": "Cord"
+        }
+      ],
+      "drape_sim": {
+        "parts": [
+          0
+        ],
+        "pin_z": [
+          0.5,
+          0.44
+        ],
+        "compression": 4.0,
+        "shear": 8.0,
+        "bending": 0.45,
+        "tension": 15.0,
+        "frames": 60,
+        "quality": 8,
+        "relax": false
+      }
+    },
+    {
+      "name": "StarterVest",
+      "fit": "loose",
+      "extent": 0.032,
+      "materials": [
+        {
+          "name": "Cloth"
+        },
+        {
+          "name": "Sash"
+        },
+        {
+          "name": "Tail"
+        }
+      ],
+      "simulate": false,
+      "thickness": 0.0012,
+      "parts": [
+        {
+          "type": "loft",
+          "axis": [
+            "Hips",
+            "Spine",
+            "Spine1",
+            "Spine2",
+            "Neck"
+          ],
+          "z": [
+            0.47,
+            0.835
+          ],
+          "rows": 56,
+          "segments": 64,
+          "ease_ends": [
+            0.026,
+            0.02
+          ],
+          "cap": {
+            "bone": "mixamorig:LeftArm",
+            "extra": 0.01,
+            "z": [
+              0.74,
+              0.88
+            ],
+            "slope": 0.8
+          },
+          "neck_v": {
+            "depth": 0.07,
+            "angle": 30
+          },
+          "wrinkle": [
+            {
+              "amp": 0.0022,
+              "freq": 8
+            },
+            {
+              "amp": 0.0012,
+              "freq": 15,
+              "twist": 3.0
+            }
+          ],
+          "lip": {
+            "amount": 0.008,
+            "rows": 3,
+            "end": "low"
+          },
+          "smooth": 8,
+          "hem": {
+            "amp": 0.004,
+            "freq": 4,
+            "seed": 5
+          },
+          "flare": 0.008,
+          "shoulder_blend": {
+            "radius": 0.09,
+            "amount": 0.6,
+            "arm": 0.7
+          },
+          "cinch": {
+            "z": 0.575,
+            "span": 0.04,
+            "amount": 0.022
+          }
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "Hips",
+            "Spine",
+            "Spine1",
+            "Spine2",
+            "Neck"
+          ],
+          "z": [
+            0.55,
+            0.595
+          ],
+          "rows": 6,
+          "segments": 64,
+          "ease": 0.04,
+          "material": "Sash",
+          "over": 0,
+          "lift": 0.01
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "Hips",
+            "Spine",
+            "Spine1",
+            "Spine2",
+            "Neck"
+          ],
+          "z": [
+            0.545,
+            0.6
+          ],
+          "rows": 6,
+          "segments": 10,
+          "theta": [
+            266,
+            280
+          ],
+          "ease": 0.04,
+          "material": "Sash",
+          "over": 0,
+          "lift": 0.03
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "Hips",
+            "Spine",
+            "Spine1",
+            "Spine2",
+            "Neck"
+          ],
+          "z": [
+            0.42,
+            0.56
+          ],
+          "rows": 14,
+          "segments": 6,
+          "theta": [
+            246,
+            262
+          ],
+          "ease": 0.04,
+          "flare": 0.008,
+          "material": "Tail",
+          "over": 0,
+          "lift": 0.016
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "Hips",
+            "Spine",
+            "Spine1",
+            "Spine2",
+            "Neck"
+          ],
+          "z": [
+            0.42,
+            0.56
+          ],
+          "rows": 14,
+          "segments": 6,
+          "theta": [
+            284,
+            300
+          ],
+          "ease": 0.04,
+          "flare": 0.008,
+          "material": "Tail",
+          "over": 0,
+          "lift": 0.016
+        }
+      ],
+      "variants": {
+        "_Female": {
+          "parts": {
+            "0": {
+              "ease_ends": [
+                0.03,
+                0.008
+              ],
+              "cap": {
+                "extra": -0.004,
+                "slope": 0.9
+              },
+              "cinch": {
+                "amount": 0.03,
+                "span": 0.05
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "StarterWraps",
+      "fit": "tight",
+      "parts": [
+        {
+          "type": "spiral",
+          "axis": [
+            "{side}ForeArm",
+            "{side}Hand"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "s": [
+            0.3,
+            0.9
+          ],
+          "turns": 8,
+          "width": 0.02,
+          "ease": 0.004
+        }
+      ]
+    },
+    {
+      "name": "StarterBoots",
+      "fit": "tight",
+      "materials": [
+        {
+          "name": "Sole"
+        },
+        {
+          "name": "Cord"
+        },
+        {
+          "name": "Cloth"
+        }
+      ],
+      "parts": [
+        {
+          "type": "sole",
+          "axis": [
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "weights": [
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "material": "Sole",
+          "top": 0.012,
+          "ease": 0.004
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "weights": [
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "s": [
+            0.18,
+            0.3
+          ],
+          "rows": 3,
+          "segments": 24,
+          "ease": 0.01,
+          "reach": 0.1,
+          "material": "Cord"
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "weights": [
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "s": [
+            0.55,
+            0.68
+          ],
+          "rows": 3,
+          "segments": 24,
+          "ease": 0.01,
+          "reach": 0.1,
+          "material": "Cord"
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "{side}Leg",
+            "{side}Foot"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "weights": [
+            "{side}Leg",
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "s": [
+            0.1,
+            0.55
+          ],
+          "rows": 24,
+          "segments": 40,
+          "ease": 0.005,
+          "material": "Cloth",
+          "wrinkle": [
+            {
+              "amp": 0.0018,
+              "freq": 4,
+              "twist": 5.0
+            }
+          ],
+          "lip": {
+            "amount": 0.004,
+            "rows": 2,
+            "end": "low"
+          }
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "{side}Leg",
+            "{side}Foot"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "weights": [
+            "{side}Leg",
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "s": [
+            0.56,
+            0.62
+          ],
+          "rows": 3,
+          "segments": 24,
+          "ease": 0.01,
+          "material": "Cord"
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "{side}Leg",
+            "{side}Foot"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "weights": [
+            "{side}Leg",
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "s": [
+            0.08,
+            0.11
+          ],
+          "rows": 3,
+          "segments": 40,
+          "ease": 0.009,
+          "material": "Cord"
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "{side}Leg",
+            "{side}Foot"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "weights": [
+            "{side}Leg",
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "s": [
+            0.3,
+            0.33
+          ],
+          "rows": 3,
+          "segments": 40,
+          "ease": 0.009,
+          "material": "Cord"
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "{side}Leg",
+            "{side}Foot"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "weights": [
+            "{side}Leg",
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "s": [
+            0.52,
+            0.55
+          ],
+          "rows": 3,
+          "segments": 40,
+          "ease": 0.009,
+          "material": "Cord"
+        }
+      ],
+      "extent": 0.01
+    }
+  ],
+  "fabrics": [
+    {
+      "name": "linen",
+      "kind": "weave",
+      "seed": 3
+    },
+    {
+      "name": "wrap",
+      "kind": "wrap",
+      "seed": 4
+    },
+    {
+      "name": "leather",
+      "kind": "leather",
+      "seed": 5
+    },
+    {
+      "name": "rope",
+      "kind": "rope",
+      "seed": 6
+    },
+    {
+      "name": "cotton",
+      "kind": "fine",
+      "seed": 9
+    }
+  ],
+  "limits": {
+    "inside_fraction": 0.04
+  }
+}

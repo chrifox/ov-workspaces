@@ -1,0 +1,208 @@
+{
+  "build": "garment",
+  "name": "PlayerStarter",
+  "bodies": {
+    "reference": "out/reproportioned/male/PlayerMale.fbx",
+    "others": []
+  },
+  "output": {
+    "dir": "out/boot_test"
+  },
+  "garments": [
+    {
+      "name": "StarterBoots",
+      "fit": "tight",
+      "materials": [
+        {
+          "name": "Cloth"
+        },
+        {
+          "name": "Cord"
+        },
+        {
+          "name": "Sole"
+        }
+      ],
+      "parts": [
+        {
+          "type": "loft",
+          "axis": [
+            "{side}Leg",
+            "{side}Foot"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "weights": [
+            "{side}Leg",
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "s": [
+            0.3,
+            0.78
+          ],
+          "rows": 28,
+          "segments": 40,
+          "ease": 0.004,
+          "material": "Sole",
+          "wrinkle": {
+            "amp": 0.0015,
+            "freq": 6
+          },
+          "lip": {
+            "amount": 0.004,
+            "rows": 3,
+            "end": "low"
+          }
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "weights": [
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "s": [
+            0.0,
+            0.9
+          ],
+          "rows": 22,
+          "segments": 32,
+          "ease": 0.006,
+          "material": "Sole",
+          "wrinkle": {
+            "amp": 0.001,
+            "freq": 5
+          },
+          "flare": -0.02,
+          "flare_end": "high"
+        },
+        {
+          "type": "spiral",
+          "axis": [
+            "{side}Leg",
+            "{side}Foot"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "weights": [
+            "{side}Leg",
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "s": [
+            0.34,
+            0.76
+          ],
+          "turns": 5,
+          "width": 0.016,
+          "ease": 0.006,
+          "material": "Cloth"
+        },
+        {
+          "type": "spiral",
+          "axis": [
+            "{side}Leg",
+            "{side}Foot"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "weights": [
+            "{side}Leg",
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "s": [
+            0.14,
+            0.36
+          ],
+          "turns": 3,
+          "width": 0.035,
+          "ease": 0.006,
+          "material": "Cloth"
+        },
+        {
+          "type": "sole",
+          "axis": [
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "weights": [
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "material": "Sole",
+          "top": 0.022,
+          "ease": 0.006
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "weights": [
+            "{side}Foot",
+            "{side}ToeBase"
+          ],
+          "s": [
+            0.55,
+            0.68
+          ],
+          "rows": 3,
+          "segments": 24,
+          "ease": 0.01,
+          "reach": 0.1,
+          "material": "Cord"
+        }
+      ],
+      "extent": 0.01
+    }
+  ],
+  "fabrics": [
+    {
+      "name": "linen",
+      "kind": "weave",
+      "seed": 3
+    },
+    {
+      "name": "wrap",
+      "kind": "wrap",
+      "seed": 4
+    },
+    {
+      "name": "leather",
+      "kind": "leather",
+      "seed": 5
+    },
+    {
+      "name": "rope",
+      "kind": "rope",
+      "seed": 6
+    }
+  ],
+  "limits": {
+    "inside_fraction": 0.04
+  }
+}

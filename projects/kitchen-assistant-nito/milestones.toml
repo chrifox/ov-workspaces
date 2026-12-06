@@ -1,0 +1,16 @@
+[M-001]
+title    = "Review hardening and improvements"
+goal     = "Fix security, correctness, performance, accessibility, testing and maintainability findings from the full project review, then close key feature gaps"
+status   = "shipped"
+version  = "v0.0.1"
+shipped  = "2026-12-05"
+criteria = ["Security and data-integrity tickets landed first", "All review tickets done or consciously dropped"]
+
+[M-002]
+title    = "Second-round fixes and polish"
+goal     = "Fix security, deploy and test gaps found in the second review of v0.0.1, then polish UX and add the meal planner"
+status   = "shipped"
+version  = "v0.0.2"
+shipped  = "2026-12-05"
+criteria = ["Deploy and security tickets (migrations, credits, email_verified, CSP, share links) landed first", "All second-round tickets done or consciously dropped"]
+

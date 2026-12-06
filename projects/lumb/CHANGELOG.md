@@ -1,5 +1,43 @@
 # Changelog
 
+## v0.6.12: Ch2 The Climb: code scaffold from design (2026-12-05)
+Ch2 zones, objectives, deeds, boss logic and the climb verb exist as tested code driven by design/ch2-climb.md, ready for scene and art work.
+
+- T-603 Herd-Mother boss logic: phases, brood spawns, restore, kill, skip
+- T-604 Climb verb: grip and vertical traversal rules as tested code
+- T-605 Ch2 data: zones, objectives, deeds and callbacks as tested code
+
+## v0.6.11: Ch1 AA polish: fully polished playable demo (2026-12-05)
+Chapter 1 plays start to finish at AA standard: readable, performant, audio and visuals complete, no rough edges.
+
+- T-602 Ch1 load time and chapter streaming review
+- T-585 Ch1 perf pass: draw calls, tree LOD, fog and shadow cost
+- T-586 Ch1 props audit: spacing, floating and clipping in dressing and scatter
+- T-587 Ch1 audio completion: Shade snarl, stone scrape, ambience wiring
+- T-588 Ch1 readability pass: HUD, prompts, text and onboarding clarity
+- T-589 Ch1 robustness: death, retry, restart and edge-case flows
+- T-590 Refactor oversized Ch1 files flagged by health guard
+- T-591 Save and load tests: mid-chapter state for one and two players
+- T-592 Co-op follow-ups: drag resume, ending owner, primary-player reads
+- T-593 Whole-game allocation and Update-loop audit outside Ch1
+- T-595 Ch1 accessibility: subtitles, hold-or-toggle, colour-safe cues
+- T-596 Split/simplify worst-scoring Assets/Game files; behaviour unchanged, tests green
+- T-597 Ch1 combat fairness review: Shade and boss timings, damage and stamina tables
+- T-598 Co-op camera edge cases: lock-on, collision and cutscene cameras in split-screen
+- T-599 Test coverage gaps in Ch1 and co-op: list and fill the largest
+- T-600 Per-player input glyphs and pad disconnect messaging
+- T-601 Co-op join and leave polish in menu and in game
+
+## v0.6.10: Local co-op: two players on one screen (2026-12-05)
+Two players can play Chapter 1 together on one machine with split-screen, per-player input, HUD, saves and shared encounters, without changing single-player behaviour.
+
+- T-579 Co-op 2: spawn a second player in Ch1
+- T-580 Co-op 5: menus, saves and shrine rest for two players
+- T-581 Co-op 6: finish Ch1 with two players
+- T-583 Co-op 3: split-screen cameras and per-player HUD
+- T-584 Co-op 4: enemies, Tana and encounters react to both players
+- T-578 Co-op 1: per-player input source and joined devices
+
 ## v0.6.9: Ch1 human work: art, audio, decisions, playtest and submission (2026-12-03)
 Everything only the author can do to make Ch1 finished and submitted. Four tickets, done in order: A supply assets, B decide and tune, C playtest and build, D rights and application. Fellowship submit 2026-12-17.
 

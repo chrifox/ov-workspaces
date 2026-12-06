@@ -126,3 +126,35 @@ version  = "v0.6.9"
 shipped  = "2026-12-03"
 criteria = ["Every Ch1 audio file, mesh, NPC model and clip exists, is wired and has a recorded source and licence", "The intro wording, body marks and look are tuned by eye and the Ch1 board shots are done", "Ch1 is played end to end, scored, built standalone and passes a clean-PC run", "The video is cut and the application is submitted on 2026-12-17"]
 
+[M-017]
+title    = "Local co-op: two players on one screen"
+goal     = "Two players can play Chapter 1 together on one machine with split-screen, per-player input, HUD, saves and shared encounters, without changing single-player behaviour."
+status   = "shipped"
+version  = "v0.6.10"
+shipped  = "2026-12-05"
+criteria = ["With one player nothing changes: single-player input, camera, HUD, saves and the opening behave as before", "A second player joined in the main menu spawns in Ch1 with their own character, split-screen camera and HUD", "P1 can use keyboard and mouse or a pad and P2 a pad, or P2 on keyboard when P1 is on a pad, for testing", "Enemies, the Shade ghoul and Tana react to both players; a dead player respawns at the shrine", "Both players can finish Ch1 together and each saves to their own slot"]
+
+[M-018]
+title    = "Ch1 AA polish: fully polished playable demo"
+goal     = "Chapter 1 plays start to finish at AA standard: readable, performant, audio and visuals complete, no rough edges."
+status   = "shipped"
+version  = "v0.6.11"
+shipped  = "2026-12-05"
+criteria = ["Ch1 holds the target frame rate on the reference machine in the busiest areas", "Opening, road, boss and ending have complete audio and no placeholder visuals", "Hand-placed props and scatter follow the spacing rules and nothing floats or clips"]
+
+[M-019]
+title    = "Ch2 The Climb: code scaffold from design"
+goal     = "Ch2 zones, objectives, deeds, boss logic and the climb verb exist as tested code driven by design/ch2-climb.md, ready for scene and art work."
+status   = "shipped"
+version  = "v0.6.12"
+shipped  = "2026-12-05"
+criteria = ["Zone, objective, deed and callback data for Ch2 match design/ch2-climb.md and are covered by tests", "The Herd-Mother fight logic (phases, brood, restore, kill, skip) is tested without a scene", "The climb verb rules are tested without a scene"]
+
+[M-020]
+title    = "Ch1 music and audio mood"
+goal     = "Chapter 1 has proven-rights music, beds and effects that carry its tension and emotion, with silence used as a tool, ready before the 2026-12-13 freeze."
+status   = "active"
+version  = ""
+shipped  = ""
+criteria = ["Every music, bed and effect file shipped has a source, licence and proof row in Docs/RIGHTS.md and AUDIO_CREDITS.txt", "Road, tension, boss, menu, end sting and dead-ring drone cues play in their states and missing optional clips stay silent without errors", "Music ducks under hits, goes silent before the boss, at the dying pilgrim, remains ring, restore-or-kill choice and death; the tension layer does not flicker"]
+

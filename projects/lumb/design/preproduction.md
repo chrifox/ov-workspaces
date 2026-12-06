@@ -17,7 +17,7 @@ Each phase ends in a gate. Do not start the next phase until the gate is met.
 | 0. Identity | Lock the one-line pitch, the core question, the tone words and the three-episode shape. Done in `design/concept.md`. | You can describe the game in two sentences to a stranger and they ask a follow-up question, not "what is it?" |
 | 1. Look | Concept art round 1: three key pieces (brief A, B, I below). Pick a direction. | One image makes you say "that is the game". Palette and lighting rules written from it. |
 | 2. Story on paper | Storyboard and script for the Roadside and the end of Episode 1. Play-through on paper with two players. | The first restore-or-kill choice reads clearly at storyboard level and the turn lands emotionally. |
-| 3. Concept art round 2 | Characters, lean stages, creature families, the Roadside and settlement, the first light region (briefs C to H). | Visual bible: palette, silhouettes, material language, lean stages, light versus dark rules. |
+| 3. Concept art round 2 | Characters, attunement stages, creature families, the Roadside and settlement, the first light region (briefs C to H). | Visual bible: palette, silhouettes, material language, attunement stages, light versus dark rules. |
 | 4. Design spec | One-page spec for the Roadside (beats, encounters, teaching order, the guide fight, the choice and its consequences), plus a list of what existing systems must change. | Spec reviewed. Code rework list agreed. |
 | 5. Greybox and rework | Code changes (attunement from deeds, remove alignment meter, deed log, two-player skeleton), Roadside greybox. | Playable greybox where the first choice visibly changes the player and the next scene. |
 | 6. Vertical slice | Art pass on the Roadside, guide fight, settlement, the first waymark shrine and lookout. | A 20 to 30 minute slice that shows the core question. |
@@ -28,7 +28,7 @@ Risks to watch:
 - **Light looks good, dark looks bad.** If the light version of a place is better to look at, the reveal does not hurt. Light must be genuinely beautiful and genuinely wrong.
 - **Dark reads as generic evil.** It must read as hunger and change, with signs of life adapting.
 - **Tone drifting back toward dreamlike wonder.** Wonder is rare. Test every image: is the world heavy first?
-- **Two-player visuals.** Two pilgrims on screen at once with different leans must still read clearly.
+- **Two-player visuals.** Two pilgrims on screen at once with different attunements must still read clearly.
 
 ---
 
@@ -171,7 +171,7 @@ Shared direction: heavy, weathered, serious. Lighting does the work. Wonder is r
 **Subject:** a stretch of the pilgrim road with a cairn and a lantern post, a stream and a leaning tree. Draw it three times from the same camera: dark, balanced, light.
 **Dark:** black film, drifting tendrils, soft smothering growth, wet low sound implied, warm pools of life where things adapt.
 **Balanced:** clear water, muted ordinary colour, scars and wear, a place that can end.
-**Light:** high contrast, saturated, surreal, crystalline rigid growth, still water, hanging dust, a person standing very still. It must be the most beautiful of the three, and unsettling on second look.
+**Light:** high contrast, saturated, surreal, icy rigid growth, still water, hanging dust, a person standing very still. It must be the most beautiful of the three, and unsettling on second look.
 **Must show:** same composition across all three so the difference is the point.
 **Avoid:** dark as a monster lair, light as a heavenly glow.
 
@@ -202,11 +202,11 @@ Shared direction: heavy, weathered, serious. Lighting does the work. Wonder is r
 **Mood:** awe first, dread second. The viewer should want to enter and then not.
 **Must show:** both the beauty and one wrong detail that is not obvious at first.
 
-### Brief E: The pilgrim and the lean stages
+### Brief E: The pilgrim and the attunement stages
 **Objective:** define the starting character and how deeds show on the body.
-**Subject:** a ragged pilgrim in a turnaround (front, side, back) and a progression sheet: balance, light and shadow, each at three stages (early, marked, deep).
-**Light stages:** pale, rigid, crystalline skin and fabric that does not move, stillness, held eyes, wounds that do not close.
-**Shadow stages:** soft, spreading dark marks, loosening posture, hunger in the face, fabric and hair that drift.
+**Subject:** a ragged pilgrim in a turnaround (front, side, back) and a progression sheet: balance, light and shade, each at three stages (early, marked, deep).
+**Light stages:** pale, rigid, icy skin and fabric that does not move, stillness, held eyes, wounds that do not close.
+**Shade stages:** soft, spreading dark marks, loosening posture, hunger in the face, fabric and hair that drift.
 **Balance:** scars and wear, no extra glow, a body that has been through things.
 **Must show:** two different pilgrims side by side (for co-op) at different stages, to check readability.
 **Avoid:** class stereotypes, a hero silhouette, glowing armour.
@@ -226,7 +226,7 @@ Shared direction: heavy, weathered, serious. Lighting does the work. Wonder is r
 ### Brief H: Creature families
 **Objective:** define how creatures read at a glance.
 **Subject:** silhouette sheets for the two families.
-**Light creatures:** repeat, rigid, tireless, symmetrical, crystalline, guardians in loops.
+**Light creatures:** repeat, rigid, tireless, symmetrical, icy, guardians in loops.
 **Dark creatures:** change, ravenous, swarming, asymmetric, soft, mutating.
 **Must show:** both read in silhouette at game camera distance, and are animals and land-life (the human weight sits with named bosses).
 

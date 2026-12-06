@@ -15,7 +15,7 @@ A grounded, atmospheric 2D background for the vertical slice title screen. It si
 ## Mood and lighting
 
 - Lonely wonder. Lighting does the heavy lifting: a single strong light shaft, or a pool of pale light on still water, cuts through the dark.
-- Light and shadow are neither good nor evil. Do not paint the dark as menacing or the light as holy. The dark imbalance is black film on surfaces, drifting tendrils and slow black smoke, shown as strange and quiet.
+- Light and shade are neither good nor evil. Do not paint the dark as menacing or the light as holy. The dark imbalance is black film on surfaces, drifting tendrils and slow black smoke, shown as strange and quiet.
 - Semi-realistic stylised materials, not photoreal. No lanterns, no dying-light imagery.
 - Palette (undecided project-wide, so propose within this): muted, near-black blue-slate and cold stone, black film accents, clear water in muted tones. One restrained accent: a pale cool or faint warm shaft. Avoid heroic golden-hour light and clean saturated fantasy colour.
 - Rim light: the shaft or water glow is placed to the right and behind or above the character stage, so it motivates a subtle rim light on the character's shoulders and head to separate their silhouette from the background.
@@ -31,7 +31,7 @@ A grounded, atmospheric 2D background for the vertical slice title screen. It si
 
 ## Alternate tone: grimdark, as supplied
 
-Kept for comparison. It departs from VISION.md (lonely wonder, mythic and dreamlike but grounded; light and shadow neither good nor evil), so the section above is the brief to use.
+Kept for comparison. It departs from VISION.md (lonely wonder, mythic and dreamlike but grounded; light and shade neither good nor evil), so the section above is the brief to use.
 
 ### 1. Objective
 
