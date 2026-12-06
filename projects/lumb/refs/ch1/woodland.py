@@ -35,12 +35,86 @@ LOG_ROAD_CLEAR = 4.5
 LOG_RUN_CLEAR = 5.0
 LOG_TREE_CLEAR = 2.5
 LOG_HALF_LENGTH = 4.5
-COVER_PER_TREE = (3, 7)
+COVER_PER_TREE = (4, 9)
 COVER_REACH = (2.0, 7.0)
 COVER_ROAD_CLEAR = 3.0
 COVER_RUN_CLEAR = 3.0
 COVER_S1_CLEAR = 4.5
-COVER_SCALE = (1.6, 2.8)
+COVER_SCALE = (1.0, 1.9)
+COVER_KINDS = ("bracken", "bracken", "sedge", "sedge", "shrub")
+DAMP_THRESHOLD = 0.5
+DAMP_SEED = 91.7
+SHADE_SHRUB_KEEP = 0.1
+KIND_SCALE = {"bracken": (0.8, 1.5), "sedge": (0.9, 1.6), "shrub": (1.4, 2.4), "bramble": (1.2, 2.2), "nettle": (0.9, 1.6), "horsetail": (1.0, 1.8), "iris": (1.1, 1.9), "meadowsweet": (1.2, 2.0)}
+BANK_SKIP = 0.35
+
+BANK_STEP = 5.0
+BANK_BEYOND_WATER = (-0.5, 1.5)
+BANK_CLUMP = (3, 5)
+BANK_SPREAD = 1.3
+BANK_SCALE = (1.1, 2.0)
+BANK_ROAD_CLEAR = 3.0
+BANK_EDGE_CLEAR = 3.0
+CLUMP_SCALE = 8.0
+CLUMP_KEEP = 0.35
+LITTER_PER_TREE = (4, 7)
+LITTER_REACH = (1.2, 5.0)
+LITTER_SCALE = (1.2, 2.0)
+SCALE_SKEW = 1.6
+SATELLITES = (1, 3)
+SATELLITE_REACH = (1.0, 2.0)
+SATELLITE_SHARE = (0.6, 0.9)
+SATELLITE_KINDS = ("bracken", "sedge", "shrub", "bramble", "cattail", "iris", "horsetail", "nettle", "meadowsweet")
+BANK_MIX = (("cattail", 0.6), ("iris", 0.25), ("meadowsweet", 0.15))
+BANK_INNER = {"cattail": (-0.5, 1.5), "iris": (-0.8, 0.6), "meadowsweet": (2.0, 5.0)}
+SPRING_ID = "seed-clean-spring"
+SPRING_RING = (1.2, 4.0)
+SPRING_COUNT = 14
+SPRING_KINDS = ("iris", "horsetail", "horsetail", "sedge")
+HORSETAIL_DAMP = 0.62
+FUNGUS_PER_LOG = (2, 4)
+FUNGUS_REACH = 1.4
+FUNGUS_SCALE = (0.8, 1.4)
+SATELLITE_EDGE_CLEAR = 1.5
+VERGE_STEP = 3.5
+VERGE_OFFSET = (3.5, 7.0)
+VERGE_KINDS = ("bramble", "bramble", "bramble", "shrub", "shrub", "sedge", "nettle", "nettle", "horsetail")
+
+
+def damp(p):
+    return clump_noise((p[0] + DAMP_SEED, p[1] - DAMP_SEED))
+
+
+def cover_kind(p, rng):
+    kind = rng.choice(COVER_KINDS)
+    if kind == "sedge" and damp(p) < DAMP_THRESHOLD:
+        kind = "bracken"
+    if kind == "shrub" and rng.random() > SHADE_SHRUB_KEEP:
+        return None
+    return kind
+
+
+def kind_scale(kind, rng):
+    return skewed(rng, KIND_SCALE.get(kind, COVER_SCALE))
+
+
+def skewed(rng, span):
+    return round(span[0] + (span[1] - span[0]) * rng.random() ** SCALE_SKEW, 2)
+
+
+def lattice(ix, iy):
+    n = math.sin(ix * 127.1 + iy * 311.7) * 43758.5453
+    return n - math.floor(n)
+
+
+def clump_noise(p):
+    x, y = p[0] / CLUMP_SCALE, p[1] / CLUMP_SCALE
+    ix, iy = math.floor(x), math.floor(y)
+    fx, fy = x - ix, y - iy
+    fx, fy = fx * fx * (3 - 2 * fx), fy * fy * (3 - 2 * fy)
+    top = lattice(ix, iy) * (1 - fx) + lattice(ix + 1, iy) * fx
+    bottom = lattice(ix, iy + 1) * (1 - fx) + lattice(ix + 1, iy + 1) * fx
+    return top * (1 - fy) + bottom * fy
 
 
 def seg_dist(p, a, b):
@@ -157,8 +231,123 @@ def place_cover(world, trees, rng):
                 continue
             if math.dist(p, world.s1) < COVER_S1_CLEAR or any(math.dist(p, m) < 2.5 for m in world.markers):
                 continue
-            cover.append({"zone": ZONE, "kind": rng.choice(("bracken", "bracken", "sedge")), "at": list(p), "yaw": rng.randrange(360), "scale": round(rng.uniform(*COVER_SCALE), 2)})
+            if clump_noise(p) < CLUMP_KEEP:
+                continue
+            kind = cover_kind(p, rng)
+            if kind is not None:
+                cover.append({"zone": ZONE, "kind": kind, "at": list(p), "yaw": rng.randrange(360), "scale": kind_scale(kind, rng)})
     return cover
+
+
+def place_litter(world, trees, rng):
+    litter = []
+    for t in trees:
+        for _ in range(rng.randint(*LITTER_PER_TREE)):
+            ang, reach = rng.uniform(0, math.tau), rng.uniform(*LITTER_REACH)
+            p = (round(t["at"][0] + math.cos(ang) * reach, 1), round(t["at"][1] + math.sin(ang) * reach, 1))
+            if not world.inside_zone(p) or world.road(p) < COVER_ROAD_CLEAR or world.run_line(p) < COVER_RUN_CLEAR:
+                continue
+            if any(math.dist(p, m) < 2.5 for m in world.markers):
+                continue
+            litter.append({"zone": ZONE, "kind": "litter", "at": list(p), "yaw": rng.randrange(360), "scale": skewed(rng, LITTER_SCALE)})
+    return litter
+
+
+def place_verge(world, rng):
+    verge = []
+    for road in world.roads:
+        for a, b in zip(road, road[1:]):
+            length = math.dist(a, b)
+            if length == 0:
+                continue
+            nx, ny = (b[1] - a[1]) / length, (a[0] - b[0]) / length
+            for i in range(int(length // VERGE_STEP)):
+                t = (i + rng.random()) * VERGE_STEP / length
+                off = rng.choice((-1, 1)) * rng.uniform(*VERGE_OFFSET)
+                p = (round(a[0] + (b[0] - a[0]) * t + nx * off, 1), round(a[1] + (b[1] - a[1]) * t + ny * off, 1))
+                if not world.inside_zone(p) or world.road(p) < COVER_ROAD_CLEAR or world.run_line(p) < COVER_RUN_CLEAR or clump_noise(p) < CLUMP_KEEP:
+                    continue
+                if math.dist(p, world.s1) < COVER_S1_CLEAR or any(math.dist(p, m) < 2.5 for m in world.markers):
+                    continue
+                kind = rng.choice(VERGE_KINDS)
+                if kind == "sedge" and damp(p) < DAMP_THRESHOLD or kind == "horsetail" and damp(p) < HORSETAIL_DAMP:
+                    continue
+                verge.append({"zone": ZONE, "kind": kind, "at": list(p), "yaw": rng.randrange(360), "scale": kind_scale(kind, rng)})
+    return verge
+
+
+def edge_dist(p, outline):
+    return min(seg_dist(p, outline[i], outline[(i + 1) % len(outline)]) for i in range(len(outline)))
+
+
+def place_spring(scene, world, rng):
+    spring = next((f for f in scene["features"] if f.get("id") == SPRING_ID), None)
+    if spring is None:
+        return []
+    zone, centre = spring["zone"], spring["at"]
+    plants = []
+    for _ in range(SPRING_COUNT):
+        ang, reach = rng.uniform(0, math.tau), rng.uniform(*SPRING_RING)
+        p = (round(centre[0] + math.cos(ang) * reach, 1), round(centre[1] + math.sin(ang) * reach, 1))
+        if world.road(p) < BANK_ROAD_CLEAR:
+            continue
+        kind = rng.choice(SPRING_KINDS)
+        plants.append({"zone": zone, "kind": kind, "at": list(p), "yaw": rng.randrange(360), "scale": kind_scale(kind, rng)})
+    return plants
+
+
+def place_fungi(props, rng):
+    fungi = []
+    for log in (p for p in props if p["kind"] in ("log", "deadwood")):
+        for _ in range(rng.randint(*FUNGUS_PER_LOG)):
+            ang = rng.uniform(0, math.tau)
+            p = (round(log["at"][0] + math.cos(ang) * FUNGUS_REACH, 1), round(log["at"][1] + math.sin(ang) * FUNGUS_REACH, 1))
+            fungi.append({"zone": log["zone"], "kind": "fungus", "at": list(p), "yaw": rng.randrange(360), "scale": skewed(rng, FUNGUS_SCALE)})
+    return fungi
+
+
+def place_bank(scene, world, rng):
+    zones = [(z["id"], [tuple(p) for p in z["outline"]]) for z in scene["zones"]]
+    stream = next(f for f in scene["features"] if f["type"] == "stream")
+    river, half_width = stream["path"], stream["width"] / 2
+    bank = []
+    for a, b in zip(river, river[1:]):
+        length = math.dist(a, b)
+        nx, ny = (b[1] - a[1]) / length, (a[0] - b[0]) / length
+        for i in range(int(length // BANK_STEP)):
+            t = (i + rng.random()) * BANK_STEP / length
+            kind = rng.choices([k for k, _ in BANK_MIX], [w for _, w in BANK_MIX])[0]
+            side = rng.choice((-1, 1)) * (half_width + rng.uniform(*BANK_INNER[kind]))
+            centre = (a[0] + (b[0] - a[0]) * t + nx * side, a[1] + (b[1] - a[1]) * t + ny * side)
+            zone = next((zid for zid, outline in zones if inside(centre, outline) and edge_dist(centre, outline) >= BANK_EDGE_CLEAR), None)
+            if zone is None or rng.random() < BANK_SKIP:
+                continue
+            for _ in range(rng.randint(*BANK_CLUMP)):
+                p = (round(centre[0] + rng.uniform(-BANK_SPREAD, BANK_SPREAD), 1), round(centre[1] + rng.uniform(-BANK_SPREAD, BANK_SPREAD), 1))
+                if world.road(p) < BANK_ROAD_CLEAR or any(math.dist(p, m) < 2.5 for m in world.markers):
+                    continue
+                bank.append({"zone": zone, "kind": kind, "at": list(p), "yaw": rng.randrange(360), "scale": kind_scale(kind, rng) if kind != "cattail" else skewed(rng, BANK_SCALE)})
+    return bank
+
+
+def add_satellites(scene, world, plants, rng):
+    zones = {z["id"]: [tuple(p) for p in z["outline"]] for z in scene["zones"]}
+    children = []
+    for parent in plants:
+        if parent["kind"] not in SATELLITE_KINDS:
+            continue
+        for _ in range(rng.randint(*SATELLITES)):
+            ang, reach = rng.uniform(0, math.tau), rng.uniform(*SATELLITE_REACH)
+            p = (round(parent["at"][0] + math.cos(ang) * reach, 1), round(parent["at"][1] + math.sin(ang) * reach, 1))
+            outline = zones[parent["zone"]]
+            if not inside(p, outline) or edge_dist(p, outline) < SATELLITE_EDGE_CLEAR or world.road(p) < COVER_ROAD_CLEAR - 0.5:
+                continue
+            if parent["zone"] == ZONE and world.run_line(p) < COVER_RUN_CLEAR:
+                continue
+            if any(math.dist(p, m) < 2.5 for m in world.markers):
+                continue
+            children.append(dict(parent, at=list(p), yaw=rng.randrange(360), scale=round(parent["scale"] * rng.uniform(*SATELLITE_SHARE), 2)))
+    return children
 
 
 def main():
@@ -170,7 +359,10 @@ def main():
     trees = place_trees(world, rng)
     trees += [{"zone": ZONE, "kind": "alder", "at": list(at), "yaw": 0, "scale": RUN_TREE_SCALE} for at in RUN_TREES]
     around = trees + [{"at": d["at"], "scale": d["scale"]} for d in world.dressed]
-    props = trees + place_logs(world, around, rng) + place_cover(world, around, rng)
+    plants = place_cover(world, around, rng) + place_verge(world, rng) + place_bank(scene, world, rng)
+    plants += place_spring(scene, world, rng)
+    props = trees + place_logs(world, around, rng) + plants + add_satellites(scene, world, plants, rng) + place_litter(world, around, rng)
+    props += place_fungi(props, rng)
     json.dump({"props": props}, open(sys.argv[4], "w"), indent=1)
     print(len(trees), "trees", len(props), "props")
 

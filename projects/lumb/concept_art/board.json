@@ -3315,9 +3315,16 @@
         },
         {
           "label": "Chapter obelisk (monument, needs own model)",
-          "status": "needed",
+          "status": "approved",
           "brief": "The chapter obelisk, roughly 30m tall made of an unnatural dark stone, seen from the road as a landmark through fog. Strangely straight, one colossal weathered standing stone with a slight lean and a broken top, a wide rubble apron at its base. Arrows and scratch marks only low down where a hand can reach, the upper face left bare and worn by weather. No lanterns, no inscriptions, no ornament. Orthographic front, side and back at the same scale, with a scale panel showing a 1.8 m figure beside it.",
+          "image": "objects_waymark_obelisk_005.png",
           "profile": "model-ref"
+        },
+        {
+          "label": "Chapter obelisk (monument, needs own model) 002",
+          "status": "rejected",
+          "brief": "",
+          "image": "objects_waymark_obelisk_004.png"
         }
       ]
     },
@@ -3330,8 +3337,9 @@
       "shots": [
         {
           "label": "Fallen logs and stump",
-          "status": "needed",
+          "status": "approved",
           "brief": "A prop sheet on a neutral grey backdrop: a snapped stump with splintered top about 1.5 m tall, and two fallen logs (one whole with root plate, one broken in half) with bark peeling and grey bleached wood, in the same wood as the approved dead trees. Front and side of each plus a bark and broken-wood close-up. Balanced state, plain and natural; no black growth or ice yet.",
+          "image": "objects_ch1_trees_deadwood_001.png",
           "profile": "model-ref"
         },
         {
@@ -3374,8 +3382,9 @@
       "shots": [
         {
           "label": "Reeds, bramble and fern",
-          "status": "needed",
+          "status": "approved",
           "brief": "A plant sheet on a neutral grey backdrop: a taller river reed clump (about 1.2 m), a low bramble or gorse shrub (about 1 m) and a fern, in the same dull dusk greens and dry brown as the approved bracken and sedge tufts. Front and side of each plus a leaf close-up. Balanced state, plain and natural.",
+          "image": "objects_ch1_understory_001.png",
           "profile": "model-ref"
         },
         {

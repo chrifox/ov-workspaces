@@ -1,0 +1,313 @@
+{
+  "build": "plant",
+  "seed": 7,
+  "output": {
+    "dir": "out/ch1_tufts"
+  },
+  "tuft_sheet": {
+    "cells": [
+      {
+        "plant": "Ch1_Bracken",
+        "image": "source/understory/tuft_sheet.png",
+        "box": [
+          30,
+          40,
+          370,
+          330
+        ]
+      },
+      {
+        "plant": "Ch1_Bracken_B",
+        "image": "source/understory/tuft_sheet.png",
+        "box": [
+          415,
+          50,
+          585,
+          325
+        ]
+      },
+      {
+        "plant": "Ch1_Bracken_C",
+        "image": "source/understory/tuft_sheet.png",
+        "box": [
+          655,
+          45,
+          995,
+          325
+        ]
+      },
+      {
+        "plant": "Ch1_Sedge",
+        "image": "source/understory/tuft_sheet.png",
+        "box": [
+          30,
+          505,
+          365,
+          830
+        ]
+      },
+      {
+        "plant": "Ch1_Sedge_B",
+        "image": "source/understory/tuft_sheet.png",
+        "box": [
+          395,
+          515,
+          585,
+          820
+        ]
+      },
+      {
+        "plant": "Ch1_Sedge_C",
+        "image": "source/understory/tuft_sheet.png",
+        "box": [
+          655,
+          505,
+          965,
+          825
+        ]
+      },
+      {
+        "plant": "Ch1_Cattail",
+        "image": "source/understory/understory_ref.png",
+        "box": [
+          55,
+          35,
+          460,
+          480
+        ]
+      },
+      {
+        "plant": "Ch1_Cattail_B",
+        "image": "source/understory/understory_ref.png",
+        "box": [
+          545,
+          35,
+          760,
+          480
+        ]
+      },
+      {
+        "plant": "Ch1_Shrub",
+        "image": "source/understory/understory_ref.png",
+        "box": [
+          30,
+          505,
+          485,
+          760
+        ]
+      },
+      {
+        "plant": "Ch1_Shrub_B",
+        "image": "source/understory/understory_ref.png",
+        "box": [
+          525,
+          505,
+          775,
+          760
+        ]
+      },
+      {
+        "plant": "Ch1_Fern",
+        "image": "source/understory/understory_ref.png",
+        "box": [
+          50,
+          785,
+          480,
+          1000
+        ]
+      },
+      {
+        "plant": "Ch1_Fern_B",
+        "image": "source/understory/understory_ref.png",
+        "box": [
+          520,
+          785,
+          780,
+          1000
+        ]
+      },
+      {
+        "plant": "Ch1_Bramble",
+        "image": "source/understory/understory_ref.png",
+        "box": [
+          810,
+          535,
+          1000,
+          760
+        ]
+      },
+      {
+        "plant": "Ch1_Litter",
+        "image": "source/understory/understory_ref.png",
+        "box": [
+          845,
+          785,
+          960,
+          1000
+        ]
+      },
+      {
+        "plant": "Ch1_Litter_B",
+        "image": "source/understory/understory_ref.png",
+        "box": [
+          862,
+          45,
+          918,
+          480
+        ]
+      },
+      {
+        "plant": "Ch1_Iris",
+        "procedural": "iris"
+      },
+      {
+        "plant": "Ch1_Horsetail",
+        "procedural": "horsetail"
+      },
+      {
+        "plant": "Ch1_Meadowsweet",
+        "procedural": "meadowsweet"
+      },
+      {
+        "plant": "Ch1_Nettle",
+        "procedural": "nettle"
+      },
+      {
+        "plant": "Ch1_Fungus",
+        "procedural": "fungus"
+      }
+    ]
+  },
+  "plants": [
+    {
+      "name": "Ch1_Bracken",
+      "kind": "tuft",
+      "seed": 3,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Bracken_B",
+      "kind": "tuft",
+      "seed": 4,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Bracken_C",
+      "kind": "tuft",
+      "seed": 5,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Sedge",
+      "kind": "tuft",
+      "seed": 6,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Sedge_B",
+      "kind": "tuft",
+      "seed": 7,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Sedge_C",
+      "kind": "tuft",
+      "seed": 8,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Cattail",
+      "kind": "tuft",
+      "seed": 9,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Cattail_B",
+      "kind": "tuft",
+      "seed": 10,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Shrub",
+      "kind": "tuft",
+      "seed": 11,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Shrub_B",
+      "kind": "tuft",
+      "seed": 12,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Fern",
+      "kind": "tuft",
+      "seed": 13,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Fern_B",
+      "kind": "tuft",
+      "seed": 14,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Bramble",
+      "kind": "tuft",
+      "seed": 15,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Litter",
+      "kind": "tuft",
+      "seed": 16,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Litter_B",
+      "kind": "tuft",
+      "seed": 20,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Iris",
+      "kind": "tuft",
+      "seed": 21,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Horsetail",
+      "kind": "tuft",
+      "seed": 22,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Meadowsweet",
+      "kind": "tuft",
+      "seed": 23,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Nettle",
+      "kind": "tuft",
+      "seed": 24,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Fungus",
+      "kind": "tuft",
+      "seed": 25,
+      "tris": 200
+    },
+    {
+      "name": "Ch1_Bramble_B",
+      "kind": "tuft",
+      "seed": 26,
+      "tris": 200
+    }
+  ],
+  "install": {
+    "fbx_dir": "B:/Users/confo/repos/lumb/Assets/Art/MenuVignette/Models",
+    "texture_dir": "B:/Users/confo/repos/lumb/Assets/Art/MenuVignette/Textures"
+  }
+}
