@@ -43,7 +43,7 @@ Status: working draft, updated 2026-12-02 (D-063). Builds on `concept.md` (premi
 - Pacing: the Ch3 turn lands at about 43%, so Ch4 and 5 keep small light-wrongness cues (stilled water pockets, repeating creatures).
 - Geology: a soluble layer under the sandstone caprock. Dark is accelerated erosion and karst (arches failing); light is an arrested process, drawn as a stillness gradient (wind, cloud, sound, erosion, frozen sun) in the map key. Time of day: dusk in Ch1, dusk deepening to night up the Ch2 climb, first light at Ch3, timeless caves, then a low, still, golden late afternoon in Ch6-7 (a sun that never sets; D-062). The soluble layer name and the Ch6 terrace water are still to be written.
 - Ch3 reading: the arches are failing because Ch3's erosion runs dark, while the valley beyond them is the first light pocket, so the chapter holds both imbalances. The fall happens on the dark side.
-- States: two authored variants per chapter plus a modelled overlay layer, not a lighting-only tint. Each state adds physical extrusions and props: mushrooms, crystal, rot, corruption, veins of light and dark, fog (D-050).
+- States: two authored variants per chapter plus a modelled overlay layer, not a lighting-only tint. Each state adds physical extrusions and props: mushrooms, ice, rot, corruption, veins of light and dark, fog (D-050).
 - Map v2 (story.md end) measures Ch1 980 m, Ch2 1.0 km, Ch3 1.1 km, Ch4 0.84 km, Ch5 0.86 km, Ch6 1.8 km and Ch7 1.0 km. Ch1 relief is done. Ch6 is the long one against its 2-3 h budget; the terraces sit above the rim so p6 has a look-down. Ch7 stays short on purpose (one district).
 
 ### The "oh" (D-062)
@@ -60,12 +60,12 @@ The Bastion is the largest risk. Game 1 shows one district and a vista, not a fu
 
 ### Chapter 1 and backstory notes (D-062, D-063)
 
-- **Demo rules (D-063).** The lean model is unchanged: restore = return (balance), kill = change (dark), skip = skip. Ch1 has no keep (light) deed by design, so no light lean is reachable until Ch3 and the light valley lands as a real temptation. The fellowship video shows light with a dev-only state toggle. The dying pilgrim's token and the guide's staff are stat-less keepsakes; a real temptation buff for change deeds is a later design. Rejected: opposite-pull (restoring dark leans light), because it removes the Ch3 surprise and contradicts return = balance.
+- **Demo rules (D-063).** The attunement model is unchanged: restore = return (balance), kill = change (dark), skip = skip. Ch1 has no keep (light) deed by design, so no light attunement is reachable until Ch3 and the light valley lands as a real temptation. The fellowship video shows light with a dev-only state toggle. The dying pilgrim's token and the guide's staff are stat-less keepsakes; a real temptation buff for change deeds is a later design. Rejected: opposite-pull (restoring dark leans light), because it removes the Ch3 surprise and contradicts return = balance.
 
 - **Geography.** The valley closes at a sheer cliff face. The guide boss is fought at the cliff foot (Z05) and the trail up the cliff is Ch2. The Ch1 map has no cliff edge.
 - **Why the guide corrupts and the player does not.** The guide has walked this road many times leading pilgrims, and each trip left a mark hidden under their wraps. The dark rouses those old marks, so the corruption rises with the road. The player is on a first walk and carries none.
 - **The guide.** A woman in her mid-to-late 30s, tall and weary, in a ragged hooded travelling cloak with a wooden staff. Early dev uses the player rig (female) as her model and the same rigs, male or female, for every NPC until separate assets replace them.
-- **The Shade.** The creature in the opening is a Shade, a person the dark has finished. Tana becomes one if her corruption keeps running, so the first fight shows where she is headed. See `creatures.md`.
+- **The Shade ghoul.** The creature in the opening is a Shade ghoul, a person the dark has finished. Tana becomes one if her corruption keeps running, so the first fight shows where she is headed. See `creatures.md`.
 - **Restoring the guide.** The black sinks into the ground and, drawn upslope by the drift (D-065), surfaces as a dark seep in Ch4. Ch4 and Ch5 show where it went (the aquifer swells with dark drift).
 - **Skipping the guide.** The player leaves the boss kneeling at the cliff foot and climbs without choosing. Later pilgrims say someone kneels at the cliff foot and says they are waiting for you. It is its own callback state beside restored and killed.
 - **Fair-play seeds in Ch1 and Ch2.** Z02: a spring beside the dark river that never clouds. Z04: one of the dead whose hand shows no age, lying peacefully among the others. Ch2 lookout shrine: a pilgrim sitting very still who answers only "rest here". All read as blessed on the first walk.
@@ -75,21 +75,21 @@ The Bastion is the largest risk. Game 1 shows one district and a vista, not a fu
 
 ## 4. Power from light and dark
 
-Neither lean is good or evil. Each changes how the player fights rather than adding a bigger number. Gear stays flat power.
+Neither attunement is good or evil. Each changes how the player fights rather than adding a bigger number. Gear stays flat power.
 
-| Lean | Deed type | Feel | Cost |
+| Attunement | Deed type | Feel | Cost |
 |---|---|---|---|
 | Light (keeping) | keep | Firm and reliable: wider parry windows, committed attacks that cannot be interrupted, gear that does not wear, wounds that do not open. | Rigid: fewer ways to adapt, no mid-move changes, poor healing. |
-| Dark (changing) | change | Fluid and growing: cancels, dashes, damage that builds across a fight, drain, flexible gear. | Unreliable: variance, hunger, your own form drifting. |
-| Balance (returning) | return | Recovery and support: cleansing, sustain, help for a co-op partner. | None, but lower peaks. |
+| Shade (changing) | change | Fluid and growing: cancels, dashes, damage that builds across a fight, regeneration, flexible gear. | Unreliable: variance, hunger, your own form drifting. |
+| Balance (returning) | return | Recovery and support: cleansing, sustain, help for a co-op partner; Mend scars cost half and afflictions last half as long. | Scars, slow healing, mortality. Steady in every zone: no peaks and no valleys (D-086). |
 
-Zone matching: a lean is strongest in a matching zone and costs more in a mismatched one. Because the zone drifts, a pure build gets caught out when it flips. This is the "character in the zone" case in the concept art.
+Zone matching: an attunement is strongest in a matching zone and costs more in a mismatched one. Because the zone drifts, a pure build gets caught out when it flips. This is the "character in the zone" case in the concept art.
 
 ## 5. Waymark shrines (waypoints)
 
 - Pilgrims made them themselves. Each pilgrim leaves something as a mark of their journey to the Bastion: a pile of stones, or small objects added to the pile. They are not lanterns and not built by the city.
 - Resting at a shrine saves, restores the player and resets nearby enemies.
-- The pile changes with the zone state so it can be read at a glance. Candidates, to be decided with art: balanced is dry and worn, light is fused and crystalline, dark is overgrown with black film.
+- The pile changes with the zone state so it can be read at a glance. Candidates, to be decided with art: balanced is dry and worn, light is fused and icy, dark is overgrown with black film.
 - Optional, prototype only: each rest nudges the balance, so frequent resting speeds up the drift.
 - Count: 4-6 per chapter, about 30-40 in total. Rules: one at each chapter start, one close before every boss, one at each major branch or shortcut. Shortcuts unlock from the far side of a shrine and connect back to earlier shrines.
 - Death: gear is never lost. There is no currency drop. In co-op a partner can revive; if both die, both return to the last shrine.
@@ -104,7 +104,7 @@ Rules:
 - Options are keep, change, return or skip. Skip is always valid, because speedrunners will walk past people.
 - Every chapter has at least one deed, ideally several, including small actions, so the player drives the story. Ch4, Ch5 and the Ch2 settlement need fuller rows; they are drafted separately (D-050).
 - Co-op: each player's vote is recorded separately. NPCs can refer to both.
-- No alignment meter and no respec of the lean. See D-047.
+- No alignment meter and no respec of attunement. See D-047.
 
 | Chapter | Choice | Options | Immediate | Callback |
 |---|---|---|---|---|
@@ -223,7 +223,7 @@ Details are in `creatures.md`. Concept art and storyboard requirements are in `a
 4. One dog thread across Ch1, the Counter-Pilgrim, Ch6 and Ch7. The crow is the signature animal and shrine witness.
 5. Wild game is ambient; only warped versions are enemies.
 6. Ch1 forest is one dominant species, alder.
-7. **Mend returns** as a starting ability and amends D-059. It has no charges (no flask model). It moves the wound: it passes the hurt to the nearest living thing, to the co-op partner (no consent, but limited), or to a visible scar on the player's own body. Stamina and a cooldown pace it, and each use is a recorded deed. It can never heal by draining enemies, since that would make the game too easy and remove the cost.
+7. **Mend returns** as a starting ability and amends D-059. It has no charges (no flask model). It moves the wound: it passes the hurt to the nearest living thing, to the co-op partner (limited; opt-in since D-091), or to a visible scar on the player's own body. Stamina and a cooldown pace it, and each use is a recorded deed. It can never heal by draining enemies, since that would make the game too easy and remove the cost.
 
 ## Map v2 (2026-12-02)
 

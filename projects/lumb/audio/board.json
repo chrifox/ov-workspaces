@@ -1,0 +1,357 @@
+{
+  "preprompt": "dark fantasy score, desolate, bleak, mournful, sparse, slow, dry, close-miked, bow noise, D minor, instrumental",
+  "exclude": "vocals, choir, pop, EDM, upbeat, guitar solo, lyrics, drums, percussion, taiko, risers, impacts, cinematic trailer, epic, uplifting, hopeful, synth",
+  "steps": [
+    "Suno: Create, switch to Advanced (not Simple). Use the same model (newest, v6 today) for every cue; never switch mid-set.",
+    "Lyrics: leave empty and turn Instrumental on.",
+    "Styles: paste the cue's Copy Suno prompt (preprompt plus brief). Bare cues (drones) paste the brief only.",
+    "More Options: paste Copy exclude into Exclude styles (drones also add: melody, chords, rhythm). Set Weirdness and Style Influence to the numbers shown on the cue.",
+    "Song Title: the cue id (for example music_ch1_ambient). Save to the Lumb workspace.",
+    "Click Create twice for 4 clips. Audition in the browser and reject on: a rising line or major lift, lush vibrato cello, drums or risers, genre clichés (choir, harp, bells, brass), a heard loop seam. Download WAV for the keeper only.",
+    "Change one thing at a time between attempts and note it in proof-log.csv with the song link, plan, date and prompt."
+  ],
+  "cues": [
+    {
+      "id": "have_ambience_loop",
+      "group": "Already in the game",
+      "title": "Ambience loop",
+      "kind": "sfx",
+      "brief": "ambience_loop.wav",
+      "acquired": true
+    },
+    {
+      "id": "have_arrow",
+      "group": "Already in the game",
+      "title": "Arrow release and impact",
+      "kind": "sfx",
+      "brief": "arrow_release.wav, arrow_impact.wav",
+      "acquired": true
+    },
+    {
+      "id": "have_bell_toll",
+      "group": "Already in the game",
+      "title": "Bell toll",
+      "kind": "sfx",
+      "brief": "bell_toll.wav",
+      "acquired": true
+    },
+    {
+      "id": "have_boss_enter",
+      "group": "Already in the game",
+      "title": "Boss enter",
+      "kind": "sfx",
+      "brief": "boss_enter.wav",
+      "acquired": true
+    },
+    {
+      "id": "have_footsteps_dirt",
+      "group": "Already in the game",
+      "title": "Dirt footsteps",
+      "kind": "sfx",
+      "brief": "footstep_dirt_1..5.wav",
+      "acquired": true
+    },
+    {
+      "id": "have_footsteps_stone",
+      "group": "Already in the game",
+      "title": "Stone footsteps",
+      "kind": "sfx",
+      "brief": "footstep_stone_1..6.wav",
+      "acquired": true
+    },
+    {
+      "id": "have_heartbeat",
+      "group": "Already in the game",
+      "title": "Heartbeat",
+      "kind": "sfx",
+      "brief": "heartbeat.mp3",
+      "acquired": true
+    },
+    {
+      "id": "have_jump",
+      "group": "Already in the game",
+      "title": "Jump start and land",
+      "kind": "sfx",
+      "brief": "jump_start.wav, jump_land.wav",
+      "acquired": true
+    },
+    {
+      "id": "have_menu_sfx",
+      "group": "Already in the game",
+      "title": "Menu click, back, confirm",
+      "kind": "sfx",
+      "brief": "menu_click.mp3, menu_back.mp3, menu_confirm.mp3",
+      "acquired": true
+    },
+    {
+      "id": "have_parry",
+      "group": "Already in the game",
+      "title": "Parry",
+      "kind": "sfx",
+      "brief": "parry.mp3",
+      "acquired": true
+    },
+    {
+      "id": "have_restore",
+      "group": "Already in the game",
+      "title": "Restore",
+      "kind": "sfx",
+      "brief": "restore.wav",
+      "acquired": true
+    },
+    {
+      "id": "have_scruff",
+      "group": "Already in the game",
+      "title": "Scruff barks and growl",
+      "kind": "sfx",
+      "brief": "scruff_bark.wav, _2, _3, scruff_growl.wav",
+      "acquired": true
+    },
+    {
+      "id": "have_spider",
+      "group": "Already in the game",
+      "title": "Spider chitter, hurt, death",
+      "kind": "sfx",
+      "brief": "spider_chitter.ogg, spider_hurt.mp3, spider_death.mp3",
+      "acquired": true
+    },
+    {
+      "id": "have_sword_swing",
+      "group": "Already in the game",
+      "title": "Sword swing",
+      "kind": "sfx",
+      "brief": "sword_swing.mp3",
+      "acquired": true
+    },
+    {
+      "id": "have_take_item",
+      "group": "Already in the game",
+      "title": "Take item",
+      "kind": "sfx",
+      "brief": "take_item.wav",
+      "acquired": true
+    },
+    {
+      "id": "have_tana",
+      "group": "Already in the game",
+      "title": "Tana pain breathing and scream",
+      "kind": "sfx",
+      "brief": "tana_pain_breathing.mp3, tana_scream.wav",
+      "acquired": true
+    },
+    {
+      "id": "have_water_splash",
+      "group": "Already in the game",
+      "title": "Water splash",
+      "kind": "sfx",
+      "brief": "water_splash.wav",
+      "acquired": true
+    },
+    {
+      "id": "have_main_menu",
+      "group": "Already in the game",
+      "title": "Main menu track (placeholder)",
+      "kind": "music",
+      "brief": "main_menu.mp3. To be replaced by the menu loop cue.",
+      "acquired": true
+    },
+    {
+      "id": "have_submerged",
+      "group": "Already in the game",
+      "title": "Boss track (placeholder)",
+      "kind": "music",
+      "brief": "submerged.wav. To be replaced by the boss loop cue.",
+      "acquired": true
+    },
+    {
+      "id": "music_ch1_ambient",
+      "group": "Music (Suno)",
+      "title": "Ch1 road theme",
+      "kind": "music",
+      "brief": "solo cello, low strings, hollow open fifths, plain descending four-note phrase, long-long-short-long, repeated with small variations, steady, flat dynamics, 55 bpm, beatless",
+      "acquired": true,
+      "weirdness": 40,
+      "influence": 70
+    },
+    {
+      "id": "music_ch1_tension",
+      "group": "Music (Suno)",
+      "title": "Ch1 tension",
+      "kind": "music",
+      "brief": "low sustained string pulse, cold detuned bowed metal, microtonal dissonance, cello phrase slightly flat and wavering, unresolved, flat dynamics, beatless, unmetered",
+      "acquired": true,
+      "weirdness": 50,
+      "influence": 75
+    },
+    {
+      "id": "music_boss",
+      "group": "Music (Suno)",
+      "title": "Boss loop (replaces submerged.wav)",
+      "kind": "music",
+      "brief": "low cello and double bass ostinato, repeating two-bar pattern, relentless, marcato bowing, dry steady pulse, 78 bpm, broken fragments of a descending cello phrase, flat dynamics",
+      "acquired": true,
+      "weirdness": 45,
+      "influence": 70
+    },
+    {
+      "id": "music_menu",
+      "group": "Music (Suno)",
+      "title": "Menu loop (replaces main_menu.mp3)",
+      "kind": "music",
+      "brief": "felt-muted upright piano, low register, brooding, long silence between notes, one descending four-note phrase per line, low cello drone beneath, 55 bpm, beatless, not lullaby",
+      "acquired": true,
+      "weirdness": 40,
+      "influence": 70
+    },
+    {
+      "id": "guide_corruption_1",
+      "group": "Music (Suno)",
+      "title": "Guide corruption, layer 1",
+      "kind": "music",
+      "brief": "dark ambient drone, sub bass, slow tremolo, static, minimal, evolving slowly, beatless, atmospheric (add to Exclude: melody, chords, rhythm)",
+      "acquired": true,
+      "bare": true,
+      "weirdness": 30,
+      "influence": 80
+    },
+    {
+      "id": "guide_corruption_2",
+      "group": "Music (Suno)",
+      "title": "Guide corruption, layer 2",
+      "kind": "music",
+      "brief": "dark ambient drone, bowed glass harmonics, shimmering, static, minimal, evolving slowly, beatless, atmospheric (add to Exclude: melody, chords, rhythm)",
+      "acquired": true,
+      "bare": true,
+      "weirdness": 30,
+      "influence": 80
+    },
+    {
+      "id": "amb_tone",
+      "group": "Ambient beds",
+      "title": "Dead-ring / dark bed (amb_tone)",
+      "kind": "music",
+      "brief": "dark ambient drone, single sustained low note, static, minimal, very still, beatless, atmospheric (add to Exclude: melody, chords, rhythm)",
+      "acquired": true,
+      "bare": true,
+      "weirdness": 30,
+      "influence": 80
+    },
+    {
+      "id": "sting_ch1_end",
+      "group": "Stingers (Suno)",
+      "title": "Ch1 end card sting",
+      "kind": "music",
+      "brief": "single dark chord, low strings and bowed metal, long decay, unresolved, dry, close-miked. Trim to 8-15 s.",
+      "acquired": false,
+      "weirdness": 35,
+      "influence": 70
+    },
+    {
+      "id": "sting_death",
+      "group": "Stingers (Suno)",
+      "title": "Death stinger",
+      "kind": "music",
+      "brief": "OPTIONAL, skip for the demo. A single short dark chord played once, quick decay, no melody, no drums. Trim to 3-8 s.",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sting_success",
+      "group": "Stingers (Suno)",
+      "title": "Success stinger",
+      "kind": "music",
+      "brief": "OPTIONAL, skip for the demo. A single short dark chord played once, quick decay, no melody, no drums. Trim to 3-8 s.",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sting_failure",
+      "group": "Stingers (Suno)",
+      "title": "Failure stinger",
+      "kind": "music",
+      "brief": "OPTIONAL, skip for the demo. A single short dark chord played once, quick decay, no melody, no drums. Trim to 3-8 s.",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "amb_wind",
+      "group": "Ambient beds",
+      "title": "Wind bed (amb_wind)",
+      "kind": "sfx",
+      "brief": "Road river and thin wind. Loop. Not Suno: SFX tool or Freesound with proof row.",
+      "acquired": false
+    },
+    {
+      "id": "amb_birds",
+      "group": "Ambient beds",
+      "title": "Birds bed (amb_birds)",
+      "kind": "sfx",
+      "brief": "Thin birdsong for the road. Loop. Not Suno. None in the dead ring.",
+      "acquired": false
+    },
+    {
+      "id": "amb_murmur",
+      "group": "Ambient beds",
+      "title": "Murmur bed (amb_murmur)",
+      "kind": "sfx",
+      "brief": "Waystation creak, drip, murmur. Loop. Not Suno.",
+      "acquired": false
+    },
+    {
+      "id": "amb_crows",
+      "group": "Ambient beds",
+      "title": "Crows bed (amb_crows)",
+      "kind": "sfx",
+      "brief": "Distant crows. Loop. Not Suno.",
+      "acquired": false
+    },
+    {
+      "id": "sfx_impact",
+      "group": "Sound effects",
+      "title": "Impact",
+      "kind": "sfx",
+      "brief": "Heavy cloth-and-flesh thump, 60-80 Hz body, short wet crack, 0.3 s. 3 variants (name, name_2, name_3).",
+      "acquired": false
+    },
+    {
+      "id": "sfx_dodge",
+      "group": "Sound effects",
+      "title": "Dodge",
+      "kind": "sfx",
+      "brief": "Cloth whoosh, leather creak. 3 variants.",
+      "acquired": false
+    },
+    {
+      "id": "sfx_death",
+      "group": "Sound effects",
+      "title": "Death",
+      "kind": "sfx",
+      "brief": "Player death hit. 3 variants.",
+      "acquired": false
+    },
+    {
+      "id": "sfx_water_footsteps",
+      "group": "Sound effects",
+      "title": "Water footsteps",
+      "kind": "sfx",
+      "brief": "Boot in shallow river, gritty, 0.4 s. 3 variants.",
+      "acquired": false
+    },
+    {
+      "id": "sfx_block",
+      "group": "Sound effects",
+      "title": "Block",
+      "kind": "sfx",
+      "brief": "Weapon or shield block. 3 variants.",
+      "acquired": false
+    },
+    {
+      "id": "sfx_player_hit",
+      "group": "Sound effects",
+      "title": "Player hit",
+      "kind": "sfx",
+      "brief": "Player takes damage. 3 variants.",
+      "acquired": false
+    }
+  ]
+}

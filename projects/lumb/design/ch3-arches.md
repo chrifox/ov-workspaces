@@ -22,7 +22,7 @@ Person: the smith's apprentice (stilled). Counter-Pilgrim appears once more, war
 | Choice | Options | Immediate | Callback |
 |---|---|---|---|
 | The apprentice | restore, kill, skip | Zone state in the valley: restore thaws the valley edge, kill leaves a frozen scene broken. | The smith in Ch6 (four states). |
-| Accepting stillness | stay a while (keep), leave | A small keep deed; the valley offers rest. | Gear remembers; light lean cues in Ch6. |
+| Accepting stillness | stay a while (keep), leave | A small keep deed; the valley offers rest. | Gear remembers; light attunement cues in Ch6. |
 
 ## Notes
 
@@ -31,7 +31,7 @@ Person: the smith's apprentice (stilled). Counter-Pilgrim appears once more, war
 
 ## Review round 1 decisions (2026-12-02)
 
-- Owned verb: light and stillness. Light creatures and valley hazards are passed by standing still; the first light-lean puzzle uses the player's powers.
+- Owned verb: light and stillness. Light creatures and valley hazards are passed by standing still; the first light-attunement puzzle uses the player's powers.
 - Counter-Pilgrim appears older, near the Z03 safe ground loop, and warns about the drop. They know the guide's marks.
 - Apprentice: add a reason for leaving and a line the smith can echo (they wanted to find home). Mercy ending (kneeling or stilled in pain, no power taken) reads as return; taking power is change.
 - Callbacks: the smith reads at most 3 deeds (apprentice, settlement harvest, toy).

@@ -1,0 +1,267 @@
+{
+  "build": "garment",
+  "name": "PlayerStarter",
+  "bodies": {
+    "reference": "out/reproportioned/male/PlayerMale.fbx",
+    "others": [
+      "out/reproportioned/female/PlayerFemale.fbx"
+    ]
+  },
+  "output": {
+    "dir": "out/drape_test"
+  },
+  "garments": [
+    {
+      "name": "StarterTrousers",
+      "fit": "loose",
+      "extent": 0.03,
+      "materials": [
+        {
+          "name": "Cloth"
+        },
+        {
+          "name": "Cord"
+        },
+        {
+          "name": "Patch"
+        }
+      ],
+      "simulate": false,
+      "parts": [
+        {
+          "type": "loft",
+          "axis": [
+            "{side}UpLeg",
+            "{side}Leg"
+          ],
+          "sides": [
+            "Left",
+            "Right"
+          ],
+          "weights": [
+            "Hips",
+            "{side}UpLeg",
+            "{side}Leg"
+          ],
+          "s": [
+            0.03,
+            0.86
+          ],
+          "rows": 44,
+          "segments": 44,
+          "ease_ends": [
+            0.016,
+            0.006
+          ],
+          "bloom": {
+            "z": 0.3,
+            "span": 0.14,
+            "amp": 0.008,
+            "freq": 6,
+            "seed": 2
+          },
+          "wrinkle": [
+            {
+              "amp": 0.0035,
+              "freq": 6
+            },
+            {
+              "amp": 0.002,
+              "freq": 12,
+              "twist": 3.0
+            }
+          ],
+          "hem": {
+            "amp": 0.002,
+            "freq": 5,
+            "seed": 3
+          },
+          "lip": {
+            "amount": 0.006,
+            "rows": 3,
+            "end": "high"
+          },
+          "flare_end": "high",
+          "flare": -0.004
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "Hips",
+            "Spine",
+            "Spine1",
+            "Spine2",
+            "Neck"
+          ],
+          "z": [
+            0.44,
+            0.545
+          ],
+          "rows": 14,
+          "segments": 64,
+          "ease": 0.016,
+          "weights": [
+            "Hips",
+            "Spine"
+          ],
+          "wrinkle": [
+            {
+              "amp": 0.002,
+              "freq": 9
+            }
+          ],
+          "lip": {
+            "amount": 0.004,
+            "rows": 2,
+            "end": "high"
+          }
+        },
+        {
+          "type": "loft",
+          "axis": [
+            "{side}UpLeg",
+            "{side}Leg"
+          ],
+          "sides": [
+            "Left"
+          ],
+          "weights": [
+            "Hips",
+            "{side}UpLeg",
+            "{side}Leg"
+          ],
+          "s": [
+            0.34,
+            0.5
+          ],
+          "rows": 10,
+          "segments": 12,
+          "theta": [
+            206,
+            254
+          ],
+          "ease": 0.04,
+          "material": "Patch",
+          "over": 0,
+          "lift": 0.003
+        }
+      ],
+      "drape_sim": {
+        "parts": [
+          0
+        ],
+        "pin_z": [
+          0.5,
+          0.44
+        ],
+        "compression": 4.0,
+        "shear": 8.0,
+        "bending": 0.25,
+        "tension": 15.0,
+        "frames": 50,
+        "quality": 8,
+        "relax": false
+      }
+    },
+    {
+      "name": "StarterVest",
+      "fit": "loose",
+      "extent": 0.024,
+      "materials": [
+        {
+          "name": "Cloth"
+        }
+      ],
+      "simulate": false,
+      "thickness": 0.0012,
+      "parts": [
+        {
+          "type": "loft",
+          "axis": [
+            "Hips",
+            "Spine",
+            "Spine1",
+            "Spine2",
+            "Neck"
+          ],
+          "z": [
+            0.46,
+            0.835
+          ],
+          "rows": 56,
+          "segments": 64,
+          "ease_ends": [
+            0.045,
+            0.02
+          ],
+          "cap": {
+            "bone": "mixamorig:LeftArm",
+            "extra": 0.0,
+            "z": [
+              0.74,
+              0.88
+            ],
+            "slope": 0.5
+          },
+          "neck_v": {
+            "depth": 0.07,
+            "angle": 30
+          },
+          "wrinkle": [
+            {
+              "amp": 0.003,
+              "freq": 7
+            },
+            {
+              "amp": 0.0018,
+              "freq": 13,
+              "twist": 3.0
+            }
+          ],
+          "lip": {
+            "amount": 0.008,
+            "rows": 3,
+            "end": "low"
+          },
+          "smooth": 8,
+          "hem": {
+            "amp": 0.006,
+            "freq": 4,
+            "seed": 5
+          },
+          "flare": 0.006,
+          "shoulder_blend": {
+            "radius": 0.09,
+            "amount": 0.9,
+            "arm": 0.7
+          }
+        }
+      ]
+    }
+  ],
+  "fabrics": [
+    {
+      "name": "linen",
+      "kind": "weave",
+      "seed": 3
+    },
+    {
+      "name": "wrap",
+      "kind": "wrap",
+      "seed": 4
+    },
+    {
+      "name": "leather",
+      "kind": "leather",
+      "seed": 5
+    },
+    {
+      "name": "rope",
+      "kind": "rope",
+      "seed": 6
+    }
+  ],
+  "limits": {
+    "inside_fraction": 0.04
+  }
+}

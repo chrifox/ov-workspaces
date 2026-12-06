@@ -63,16 +63,16 @@
   <div class="states" id="states"></div>
 
   <h2>3. Character and environment</h2>
-  <p>The palettes above describe <strong>environments</strong>. The player's lean has its own look, carried on the body. The two are separate channels and they blend, so a light-leaning character can stand in a dark zone and the reverse. The palettes read most strongly on and around the characters.</p>
+  <p>The palettes above describe <strong>environments</strong>. The player's attunement has its own look, carried on the body. The two are separate channels and they blend, so a light-leaning character can stand in a dark zone and the reverse. The palettes read most strongly on and around the characters.</p>
 
   <h3>Blend rules</h3>
   <ul>
     <li><strong>Two channels.</strong> The character channel is the rim light, body marks, particles and a small personal aura. The environment channel is the sky, ambient light, fog, grade and surface overlays.</li>
     <li><strong>The character keeps its own colour in the thin layers</strong> (rim, marks, particles). The environment tints the shading, mid-tones and shadows on the character, so the character always sits in the world.</li>
-    <li><strong>The personal aura</strong> is a small radius that shifts nearby ground and props toward the character's lean. Strength scales with lean depth and it fades with distance, never popping. A balanced character has no aura.</li>
-    <li><strong>Matched and mismatched zones.</strong> In a zone that matches the character's lean, both intensify. In an opposite zone the aura fights the zone's grade and shows as a visible pocket of the character's palette inside the environment.</li>
-    <li><strong>Readability guarantee.</strong> In every combination the character's outline must separate from the background. Where the lean matches the zone (the case most at risk of blending), add a value step between the body and the scene.</li>
-    <li><strong>Two players</strong> each carry their own aura. When two characters stand close, their auras blend, and different leans can be read at a glance.</li>
+    <li><strong>The personal aura</strong> is a small radius that shifts nearby ground and props toward the character's attunement. Strength scales with attunement depth and it fades with distance, never popping. A balanced character has no aura.</li>
+    <li><strong>Matched and mismatched zones.</strong> In a zone that matches the character's attunement, both intensify. In an opposite zone the aura fights the zone's grade and shows as a visible pocket of the character's palette inside the environment.</li>
+    <li><strong>Readability guarantee.</strong> In every combination the character's outline must separate from the background. Where the attunement matches the zone (the case most at risk of blending), add a value step between the body and the scene.</li>
+    <li><strong>Two players</strong> each carry their own aura. When two characters stand close, their auras blend, and different attunements can be read at a glance.</li>
   </ul>
 
   <h3>Character by zone</h3>
@@ -81,14 +81,14 @@
     <thead><tr><th>Character</th><th>Dark zone</th><th>Balanced zone</th><th>Light zone</th></tr></thead>
     <tbody>
       <tr><td>Light-leaning</td><td>Glows against the dark. Warm pale rim and motes pop. The most readable pairing.</td><td>Warm rim in plain daylight. Looks unnaturally clean and still among ordinary things.</td><td>Matched. Risk of blending into the bright scene. Add a value step and keep a darker shadow side.</td></tr>
-      <tr><td>Shadow-leaning</td><td>Matched. Risk of merging with the black film. Rely on the pale horizon and a cold rim to keep the silhouette.</td><td>Dark marks and drifting smoke stand out against ordinary surroundings.</td><td>A dark, soft smear in a bright field. Highly readable and visibly out of place.</td></tr>
+      <tr><td>Shade-leaning</td><td>Matched. Risk of merging with the black film. Rely on the pale horizon and a cold rim to keep the silhouette.</td><td>Dark marks and drifting smoke stand out against ordinary surroundings.</td><td>A dark, soft smear in a bright field. Highly readable and visibly out of place.</td></tr>
       <tr><td>Balanced</td><td>A plain scarred figure against the film. Takes the environment's colour fully.</td><td>The cleanest, most ordinary read. No aura.</td><td>Looks ordinary next to the glow. This is the visual cost of balance and should feel like one.</td></tr>
     </tbody>
   </table>
   </div>
 
   <h3>Examples</h3>
-  <p>Flat-colour sketches, one row per character lean and one column per zone: dark, balanced, light. The environment tints the body's shading, while the rim light, marks, particles and aura belong to the character. Matched pairs (light in light, shadow in dark) add an outline value step so the figure still separates. These are illustrations of the rules, not final art.</p>
+  <p>Flat-colour sketches, one row per character attunement and one column per zone: dark, balanced, light. The environment tints the body's shading, while the rim light, marks, particles and aura belong to the character. Matched pairs (light in light, shade in dark) add an outline value step so the figure still separates. These are illustrations of the rules, not final art.</p>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
       <symbol id="ex-scene" viewBox="0 0 400 260">
@@ -160,7 +160,7 @@
   <h3>Silhouettes</h3>
   <ul>
     <li>Player, enemies and interactables must read by outline at game camera distance in all three states.</li>
-    <li>Light creatures: symmetrical, rigid, angular, crystalline. Dark creatures: asymmetric, soft, swarming, mutating. Balanced creatures: ordinary animals and land-life that tire, heal and die.</li>
+    <li>Light creatures: symmetrical, rigid, angular, icy. Dark creatures: asymmetric, soft, swarming, mutating. Balanced creatures: ordinary animals and land-life that tire, heal and die.</li>
     <li>Creatures are animals and land-life. Named bosses are people and carry the human weight.</li>
   </ul>
 
@@ -178,27 +178,27 @@
     <li>Distance is hazier and lighter in balanced, a lighter pale horizon in dark, and glowing in light.</li>
   </ul>
 
-  <h3>The player's lean on the body</h3>
+  <h3>The player's attunement on the body</h3>
   <div class="scroll">
   <table>
-    <thead><tr><th>Lean</th><th>Look</th></tr></thead>
+    <thead><tr><th>Attunement</th><th>Look</th></tr></thead>
     <tbody>
-      <tr><td>Light</td><td>Pale, rigid, crystalline skin and fabric that does not move. Stillness, held eyes, wounds that do not close. Warm pale rim light.</td></tr>
-      <tr><td>Shadow</td><td>Soft, spreading dark marks, loosening posture, hunger in the face, fabric and hair that drift. Cold dark rim light.</td></tr>
+      <tr><td>Light</td><td>Pale, rigid, icy skin and fabric that does not move. Stillness, held eyes, wounds that do not close. Warm pale rim light.</td></tr>
+      <tr><td>Shade</td><td>Soft, spreading dark marks, loosening posture, hunger in the face, fabric and hair that drift. Cold dark rim light.</td></tr>
       <tr><td>Balance</td><td>Scars and wear. No glow, no particles. The cleanest read.</td></tr>
     </tbody>
   </table>
   </div>
   <ul>
-    <li>Lean stages (early, marked, deep) are distinct steps on a few thresholds, not a smooth meter.</li>
-    <li>Two players on screen with different leans must still read clearly side by side.</li>
+    <li>Attunement stages (early, marked, deep) are distinct steps on a few thresholds, not a smooth meter.</li>
+    <li>Two players on screen with different attunements must still read clearly side by side.</li>
   </ul>
 
   <h3>Materials</h3>
   <ul>
     <li>Semi-realistic stylised materials. Not photoreal.</li>
-    <li>Modular environment pieces with imbalance overlays: black film for dark, crystalline growth and frozen detail for light.</li>
-    <li>Dark growth is soft and smothering. Light growth is rigid and crystalline.</li>
+    <li>Modular environment pieces with imbalance overlays: black film for dark, icy growth and frozen detail for light.</li>
+    <li>Dark growth is soft and smothering. Light growth is rigid and icy.</li>
   </ul>
 
   <h3>Gameplay readability</h3>
@@ -223,7 +223,7 @@
     <li>Does the light state tempt before it disturbs?</li>
     <li>Is there a warm or bright focal point (the Bastion or a lantern) that guides the eye?</li>
     <li>Does it keep the same silhouettes as the other two states of the same place?</li>
-    <li>If a character is shown, do their lean and the zone read as two separate channels, and does the outline still separate?</li>
+    <li>If a character is shown, do their attunement and the zone read as two separate channels, and does the outline still separate?</li>
     <li>Could a player play in it?</li>
   </ul>
 
@@ -232,8 +232,8 @@
     <li>Validate hex values in engine with real geometry, fog and post-processing.</li>
     <li>Decide whether the Bastion's glow hue shifts per state or stays constant.</li>
     <li>Decide how the transitional zone steps (between states) mix the palettes.</li>
-    <li>Tune the personal aura: radius, strength by lean depth, and how two players' auras overlap.</li>
-    <li>Paint real concept art for each character-by-zone pairing in section 3, starting with light-leaning in a dark zone and shadow-leaning in a light zone.</li>
+    <li>Tune the personal aura: radius, strength by attunement depth, and how two players' auras overlap.</li>
+    <li>Paint real concept art for each character-by-zone pairing in section 3, starting with light-leaning in a dark zone and shade-leaning in a light zone.</li>
     <li>Confirm the telegraph colour against all three palettes.</li>
     <li>Final names: the last city and the game title.</li>
   </ul>
@@ -260,8 +260,8 @@
     { key:"light", title:"Light", feel:"Beauty, silence, safety, a held breath.",
       structure:"Deep violet shadows against rose, gold and pearl. Saturated but controlled. Soft halo rings around the Bastion. Pearl road, icy cyan water.",
       light:"High contrast, warm gold from the horizon with cool violet shadow. Hanging dust points. Everything is lit and nothing moves.",
-      materials:"Crystalline, rigid growth, frozen detail, still water, hanging motes. A figure standing very still.",
-      accent:"Crystals in cyan, rose and gold. It must look gorgeous first and wrong on second look. Chosen reference: the ruined skyline with violet and magenta sky and golden haze (image_80e5be7e), with a paler, creamier haze at the horizon." }
+      materials:"Icy, rigid growth, frozen detail, still water, hanging motes. A figure standing very still.",
+      accent:"Ice in cyan, rose and gold. It must look gorgeous first and wrong on second look. Chosen reference: the ruined skyline with violet and magenta sky and golden haze (image_80e5be7e), with a paler, creamier haze at the horizon." }
   ];
   const root = document.getElementById("states");
   STATES.forEach(state => {
@@ -285,9 +285,9 @@
     { char:"light", env:"dark", title:"Light-leaning in a dark zone", note:"Glows against the dark. Warm pale rim and motes pop; the most readable pairing." },
     { char:"light", env:"bal", title:"Light-leaning in a balanced zone", note:"Warm rim in plain daylight. Looks unnaturally clean and still among ordinary things." },
     { char:"light", env:"light", title:"Light-leaning in a light zone", note:"Matched. Risk of blending into the bright scene, so the body gets a darker outline step." },
-    { char:"shadow", env:"dark", title:"Shadow-leaning in a dark zone", note:"Matched. Risk of merging with the film; a pale outline from the horizon keeps the silhouette." },
-    { char:"shadow", env:"bal", title:"Shadow-leaning in a balanced zone", note:"Dark marks and drifting smoke stand out against ordinary surroundings." },
-    { char:"shadow", env:"light", title:"Shadow-leaning in a light zone", note:"A dark, soft smear in a bright field. Highly readable and visibly out of place." },
+    { char:"shadow", env:"dark", title:"Shade-leaning in a dark zone", note:"Matched. Risk of merging with the film; a pale outline from the horizon keeps the silhouette." },
+    { char:"shadow", env:"bal", title:"Shade-leaning in a balanced zone", note:"Dark marks and drifting smoke stand out against ordinary surroundings." },
+    { char:"shadow", env:"light", title:"Shade-leaning in a light zone", note:"A dark, soft smear in a bright field. Highly readable and visibly out of place." },
     { char:"balanced", env:"dark", title:"Balanced in a dark zone", note:"A plain scarred figure. Takes the environment's colour fully." },
     { char:"balanced", env:"bal", title:"Balanced in a balanced zone", note:"The cleanest, most ordinary read. No aura." },
     { char:"balanced", env:"light", title:"Balanced in a light zone", note:"Looks ordinary next to the glow: the visual cost of balance." }

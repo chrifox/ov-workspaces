@@ -25,7 +25,7 @@ People: the tithe clerk (Z03), the smith (Z06). Boss: the smith (duel). The stil
 
 ## Tithe row
 
-| Option | Lean | Effect | Callback |
+| Option | Attunement | Effect | Callback |
 |---|---|---|---|
 | Pay | keep | Keepsake and memory taken, safe passage. | Kept memory seen in Ch7. |
 | Fight | change | Guard fight; the city keeps something later. | Ch7 agent references the fight. |

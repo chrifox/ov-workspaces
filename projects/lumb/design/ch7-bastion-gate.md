@@ -17,7 +17,7 @@ Person: the Keeper of the Gate, the ruler's agent, a former pilgrim who took the
 
 ## Keeper
 
-Not a tyrant; believes they help. Fight phases test the lean the player carries. The ending follows the earlier deeds: lines for Ch1 guide, Ch3 apprentice, Ch2 settlement and the tithe are all referenced.
+Not a tyrant; believes they help. Fight phases test the attunement the player carries. The ending follows the earlier deeds: lines for Ch1 guide, Ch3 apprentice, Ch2 settlement and the tithe are all referenced.
 
 ## Callbacks to write
 
@@ -32,7 +32,7 @@ Not a tyrant; believes they help. Fight phases test the lean the player carries.
 
 ## Review round 1 decisions (2026-12-02)
 
-- Final shot is complicity. The standing citizens mirror the player's own deeds and lean, and the kept tithe memory is the player's own. The "oh" is that the player belongs to the Bastion.
+- Final shot is complicity. The standing citizens mirror the player's own deeds and attunement, and the kept tithe memory is the player's own. The "oh" is that the player belongs to the Bastion.
 - The Keeper reads at most 3 deeds: the guide, the apprentice, the tithe. Lines are modular.
 - Co-op: each player is read separately. The world resolves to the decisive actor.
 - The debt is finite and conserved. The child cannot live under any ending except "join", which keeps them by making the player a beneficiary. Make the Keeper's truth scene let the ruler grieve rather than only lose.

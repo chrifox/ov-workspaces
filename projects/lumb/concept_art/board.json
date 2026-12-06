@@ -34,7 +34,7 @@
         "name": "Light state (from balanced image)",
         "preprompt": "Style: Gritty grimdark fantasy oil painting, a loose rough painterly concept piece. Heavy impasto, thick visible brush strokes and palette-knife marks, rough canvas texture, painterly edges. Dramatic chiaroscuro, strong near-black silhouettes, epic scale and depth, atmospheric mist. Clear gameplay readability.\nNot a clean or smooth digital illustration, not flat, not vector, not cartoon, not storybook.\nThe world is lonely and sparse: mostly nature and empty land, few people, never crowds.\nYou are given an approved balanced-state concept image of a location. Redraw the same location as the LIGHT state, in the same painting style. Keep the camera, composition and landmarks recognisable: the shapes of the terrain, road and props stay the same. You may change content as well as colour, as described below. Output a single image with the same aspect ratio as the input.",
         "camera": "Same camera and framing as the input image.",
-        "expectations": "Light is stasis: things kept past their time, a held breath. It feels like beauty, silence and safety.\nLook: high contrast, saturated, surreal. Crystalline, rigid growth; frozen moments such as still water, hanging dust, objects that never fall, birds mid-flight. Nothing moves or decays. Creatures, if any, are rigid, symmetrical, angular, crystalline guardians that repeat; animals and land-life, never people.\nPalette: deep violet shadows, magenta and rose sky, warm golden-yellow haze, pearl-coloured ground.\nBeautiful first, wrong on second look (for example a person standing very still, a hand that has not decayed). Not holy or heavenly: no halo or angelic glow. Not pastel, not acid or toxic colours."
+        "expectations": "Light is stasis: things kept past their time, a held breath. It feels like beauty, silence and safety.\nLook: high contrast, saturated, surreal. Icy, rigid growth; frozen moments such as still water, hanging dust, objects that never fall, birds mid-flight. Nothing moves or decays. Creatures, if any, are rigid, symmetrical, angular, icy guardians that repeat; animals and land-life, never people.\nPalette: deep violet shadows, magenta and rose sky, warm golden-yellow haze, pearl-coloured ground.\nBeautiful first, wrong on second look (for example a person standing very still, a hand that has not decayed). Not holy or heavenly: no halo or angelic glow. Not pastel, not acid or toxic colours."
       },
       {
         "id": "ui",
@@ -55,7 +55,7 @@
         "name": "Light creature (from balanced sheet)",
         "preprompt": "Style: gritty grimdark fantasy oil painting, loose rough painterly concept piece, thick visible brush strokes, rough canvas texture. Not clean, smooth, flat, vector, cartoon or storybook.\nYou are given an approved BALANCED creature sheet. Redraw the same animal as the LIGHT variant, in the same painting style.\nKeep identical: the sheet layout (the same views, such as front and side), the pose, the camera and framing, the scale of each view, the species and its recognisable anatomy, and the plain neutral flat grey backdrop. Draw only the creature: no landscape, no ground scene, no mist, no props, no people, no text, and do not tint the backdrop.\nChange only what the brief describes. Stay grounded in a real animal: variants grow, swell, harden or freeze real body parts (eyes, horns, teeth, hide, feathers); never turn it into a demon, monster or machine. Output a single image with the same aspect ratio as the input.",
         "camera": "Same views, camera and framing as the input sheet, on flat neutral grey.",
-        "expectations": "Light is stasis: a held breath, kept past its time. The animal is rigid, symmetrical, angular and unnaturally still, as if preserved; it repeats the same motion.\nLook: crystalline or pearly hardening of hide, feathers or horns, frozen mid-motion pose details (a leap, a dive, a stare), hanging dust or crystal flecks, no sign of decay or wear. Beautiful first, wrong on second look. Colour: pearl-coloured body, deep violet shadows, a warm gold and rose accent on the creature only; saturated, not pastel, not acid.\nNot holy: no halo or angelic glow. The silhouette must stay readable and distinct from the balanced version. Show the specific changes in the brief, nothing generic."
+        "expectations": "Light is stasis: a held breath, kept past its time. The animal is rigid, symmetrical, angular and unnaturally still, as if preserved; it repeats the same motion.\nLook: icy or pearly hardening of hide, feathers or horns, frozen mid-motion pose details (a leap, a dive, a stare), hanging dust or ice flecks, no sign of decay or wear. Beautiful first, wrong on second look. Colour: pearl-coloured body, deep violet shadows, a warm gold and rose accent on the creature only; saturated, not pastel, not acid.\nNot holy: no halo or angelic glow. The silhouette must stay readable and distinct from the balanced version. Show the specific changes in the brief, nothing generic."
       },
       {
         "id": "model-ref",
@@ -81,7 +81,7 @@
     },
     {
       "title": "One world, three states",
-      "text": "Road, cairn, shrine, tree, cliffs and pilgrims keep their silhouettes in every state. Colour, light and an overlay layer of added props (growth, crystal, film, fog) change; the base shapes do not. State studies and key moments (the turn, the apprentice) may be drawn in their own state."
+      "text": "Road, cairn, shrine, tree, cliffs and pilgrims keep their silhouettes in every state. Colour, light and an overlay layer of added props (growth, ice, film, fog) change; the base shapes do not. State studies and key moments (the turn, the apprentice) may be drawn in their own state."
     },
     {
       "title": "Balanced is the plain reference",
@@ -1065,10 +1065,11 @@
       "shots": [
         {
           "label": "Z05 beat 1: Apprentice",
-          "status": "approved",
-          "brief": "Foreground: white flowers that do not bend.\nMidground: a worn smith's hammer lying in the stillness, further from the viewer, and a young person in a leather apron and plain clothes (no armour) standing near the edge of the valley, eyes open, unmoving, turned toward the pilgrims. The apprentice shows suggestive corruption, not total: a few dark veins creeping up one forearm and neck, one eye clouded, a small crystalline growth at the shoulder. They are still a person who could be saved, which is the restore, kill or skip choice.\nBackground: a still valley with a stream that does not flow, hanging dust and birds frozen in mid-air.\nLight: still, perfect light with no shadow movement.",
+          "status": "rejected",
+          "brief": "Foreground: white flowers that do not bend.\nMidground: a worn smith's hammer lying in the stillness, further from the viewer, and a young person in a leather apron and plain clothes (no armour) standing near the edge of the valley, eyes open, unmoving, turned toward the pilgrims. The apprentice shows suggestive corruption, not total: a few dark veins creeping up one forearm and neck, one eye clouded, a small icy growth at the shoulder. They are still a person who could be saved, which is the restore, kill or skip choice.\nBackground: a still valley with a stream that does not flow, hanging dust and birds frozen in mid-air.\nLight: still, perfect light with no shadow movement.",
           "image": "arches_apprentice_003.png",
-          "profile": "scene"
+          "profile": "scene",
+          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief."
         },
         {
           "label": "Z05 Apprentice 003",
@@ -1987,23 +1988,25 @@
     {
       "id": "pilgrim-light",
       "title": "Light",
-      "purpose": "The light state of the pilgrim, male and female: pale crystalline patches, starched cloth, thin warm rim light.",
+      "purpose": "The light state of the pilgrim, male and female: pale icy patches, starched cloth, thin warm rim light.",
       "round": "Round 2",
       "chapter": "characters",
       "shots": [
         {
           "label": "Light, male",
-          "status": "approved",
-          "brief": "the man from the approved starting design characters_pilgrim_003.png: same face, short dark hair, lean build, plain ragged cloth loincloth. T-pose, front, side and back views at the same scale, bare head, bare hands and feet, no cloak, hood, staff, props, gear or armour, on a plain flat neutral grey backdrop with no scenery. This pilgrim is touched by stillness: pale crystalline-looking patches on skin and cloth, a thin warm rim light, fabric that holds its shape too well, as if starched.",
+          "status": "rejected",
+          "brief": "the man from the approved starting design characters_pilgrim_003.png: same face, short dark hair, lean build, plain ragged cloth loincloth. T-pose, front, side and back views at the same scale, bare head, bare hands and feet, no cloak, hood, staff, props, gear or armour, on a plain flat neutral grey backdrop with no scenery. This pilgrim is touched by stillness: pale icy-looking patches on skin and cloth, a thin warm rim light, fabric that holds its shape too well, as if starched.",
           "image": "characters_pilgrim_013.png",
-          "profile": "sheet"
+          "profile": "sheet",
+          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief."
         },
         {
           "label": "Light, female",
-          "status": "approved",
-          "brief": "the woman from the approved starting design characters_pilgrim_004.png: same face, dark hair tied up, lean wiry build, ragged cloth wrap top and cloth briefs. T-pose, front, side and back views at the same scale, bare head, bare hands and feet, no cloak, hood, staff, props, gear or armour, on a plain flat neutral grey backdrop with no scenery. This pilgrim is touched by stillness: pale crystalline-looking patches on skin and cloth, a thin warm rim light, fabric that holds its shape too well, as if starched.",
+          "status": "rejected",
+          "brief": "the woman from the approved starting design characters_pilgrim_004.png: same face, dark hair tied up, lean wiry build, ragged cloth wrap top and cloth briefs. T-pose, front, side and back views at the same scale, bare head, bare hands and feet, no cloak, hood, staff, props, gear or armour, on a plain flat neutral grey backdrop with no scenery. This pilgrim is touched by stillness: pale icy-looking patches on skin and cloth, a thin warm rim light, fabric that holds its shape too well, as if starched.",
           "image": "characters_pilgrim_light_001.png",
-          "profile": "sheet"
+          "profile": "sheet",
+          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief."
         },
         {
           "label": "Light 002",
@@ -2237,10 +2240,11 @@
         },
         {
           "label": "Cur, the guide's dog, light",
-          "status": "approved",
-          "brief": "From the approved balanced sheet the balanced cur sheet (use once it is approved). Light cur: the same lean dog held rigid and perfectly symmetrical in a mid-lunge pose, coat combed hard into pearly crystalline strands, crystal flecks hanging near it, wounds and ribs unchanged but preserved, eyes fixed and glassy.\nRead: a strict repeating three-beat lunge pattern.",
+          "status": "rejected",
+          "brief": "From the approved balanced sheet the balanced cur sheet (use once it is approved). Light cur: the same lean dog held rigid and perfectly symmetrical in a mid-lunge pose, coat combed hard into pearly icy strands, ice flecks hanging near it, wounds and ribs unchanged but preserved, eyes fixed and glassy.\nRead: a strict repeating three-beat lunge pattern.",
           "image": "creatures_cr_ch1_007.png",
-          "profile": "creature-light"
+          "profile": "creature-light",
+          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief."
         },
         {
           "label": "Crow",
@@ -2264,10 +2268,11 @@
         },
         {
           "label": "Crow, light",
-          "status": "approved",
-          "brief": "From the approved balanced sheet characters_cast_late_005.png. Light crow: wings held angular and perfectly symmetrical in a frozen dive pose, feathers hardened to pearly crystalline plates, a few crystal flecks hanging in the air around it, eye fixed and glassy, no feather out of place.\nRead: a fixed loop dive; it repeats the same line every time.",
+          "status": "rejected",
+          "brief": "From the approved balanced sheet characters_cast_late_005.png. Light crow: wings held angular and perfectly symmetrical in a frozen dive pose, feathers hardened to pearly icy plates, a few ice flecks hanging in the air around it, eye fixed and glassy, no feather out of place.\nRead: a fixed loop dive; it repeats the same line every time.",
           "image": "creatures_cr_ch1_009.png",
-          "profile": "creature-light"
+          "profile": "creature-light",
+          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief."
         },
         {
           "label": "Dark stag",
@@ -2285,10 +2290,11 @@
         },
         {
           "label": "Stag, light",
-          "status": "approved",
-          "brief": "From the approved balanced sheet characters_cast_late_008.png. Light stag: a frozen standing stag. Perfectly still and symmetrical, antlers hardened into pearly crystalline branches, coat held like frost, one foreleg lifted mid-step and not moving, no breath, crystal flecks hanging around it, calm and beautiful but wrong.\nRead: a lone light elite that stands frozen and repeats a fixed charge once disturbed.",
+          "status": "rejected",
+          "brief": "From the approved balanced sheet characters_cast_late_008.png. Light stag: a frozen standing stag. Perfectly still and symmetrical, antlers hardened into pearly icy branches, coat held like frost, one foreleg lifted mid-step and not moving, no breath, ice flecks hanging around it, calm and beautiful but wrong.\nRead: a lone light elite that stands frozen and repeats a fixed charge once disturbed.",
           "image": "creatures_cr_ch1_012.png",
-          "profile": "creature-light"
+          "profile": "creature-light",
+          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief."
         },
         {
           "label": "Otter",
@@ -2325,10 +2331,11 @@
         },
         {
           "label": "River lamprey, light",
-          "status": "approved",
-          "brief": "From the approved balanced sheet characters_cast_late_007.png. Light lamprey: pearly crystalline plated body held perfectly rigid and symmetrical, a gold edge on the fins, crystal flecks around it.\nRead: still in clear water.",
+          "status": "rejected",
+          "brief": "From the approved balanced sheet characters_cast_late_007.png. Light lamprey: pearly icy plated body held perfectly rigid and symmetrical, a gold edge on the fins, ice flecks around it.\nRead: still in clear water.",
           "image": "creatures_cr_ch1_004.png",
-          "profile": "creature-light"
+          "profile": "creature-light",
+          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief."
         },
         {
           "label": "Shade",
@@ -2413,7 +2420,7 @@
         {
           "label": "Frozen hare",
           "status": "needed",
-          "brief": "Four-legged stance, front and side view. A hare at rest, long ears raised, pale fur with a frost-like crystalline sheen at the tips.",
+          "brief": "Four-legged stance, front and side view. A hare at rest, long ears raised, pale fur with a frost-like icy sheen at the tips.",
           "profile": "sheet"
         },
         {
@@ -3161,8 +3168,9 @@
       "shots": [
         {
           "label": "Tithe table and tokens",
-          "status": "needed",
+          "status": "approved",
           "brief": "Foreground: a plain stone table with a bowl of surrendered keepsakes.\nMidground: a gatekeeper's hands taking a small object.\nBackground: the thin queue of pilgrims.\nLight: warm still glow from the gate.",
+          "image": "objects_tithe_table_001.png",
           "profile": "scene"
         }
       ]
@@ -3317,7 +3325,7 @@
         {
           "label": "Fallen logs and stump",
           "status": "needed",
-          "brief": "A prop sheet on a neutral grey backdrop: a snapped stump with splintered top about 1.5 m tall, and two fallen logs (one whole with root plate, one broken in half) with bark peeling and grey bleached wood, in the same wood as the approved dead trees. Front and side of each plus a bark and broken-wood close-up. Balanced state, plain and natural; no black growth or crystal yet.",
+          "brief": "A prop sheet on a neutral grey backdrop: a snapped stump with splintered top about 1.5 m tall, and two fallen logs (one whole with root plate, one broken in half) with bark peeling and grey bleached wood, in the same wood as the approved dead trees. Front and side of each plus a bark and broken-wood close-up. Balanced state, plain and natural; no black growth or ice yet.",
           "profile": "model-ref"
         },
         {
@@ -3403,8 +3411,9 @@
       "shots": [
         {
           "label": "Starter outfit",
-          "status": "needed",
-          "brief": "Dress the two approved starting pilgrims exactly as drawn (characters_pilgrim_003.png the man, characters_pilgrim_004.png the woman): same faces, hair, builds and scars, T-pose, front, side and back, on a neutral grey backdrop.\nWorn on both bodies: a plain cloth shirt (a rough sleeveless or short-sleeved tunic), plain cotton trousers, worn basic boots, hands wrapped in strips of cloth. Ragged, patched and stained, the same cloth as the loincloth and wraps already on the bodies. No armour, no emblems, no effects.\nAlso show, on both bodies, one layer on top: a ragged hooded travelling cloak (the hood up and down), as the pilgrims on the Ch1 chapter card wear it.\nDo not: change the bodies, add belts of pouches, bags or weapons here. Keep each layer easy to model separately (shirt, trousers, boots, wraps, cloak).",
+          "status": "draft",
+          "brief": "a plain cloth shirt (a rough sleeveless or short-sleeved tunic), plain cotton trousers, worn basic boots, hands wrapped in strips of cloth. Ragged, patched and stained, the same cloth as the loincloth and wraps already on the bodies. No armour, no emblems, no effects.\nAlso show, on both bodies, one layer on top: a ragged hooded travelling cloak (the hood up and down), as the pilgrims on the Ch1 chapter card wear it.\nDo not: add belts of pouches, bags or weapons here. Keep each layer easy to model separately (shirt, trousers, boots, wraps, cloak).",
+          "image": "equipment_starter_equipment_001.png",
           "profile": "sheet"
         },
         {

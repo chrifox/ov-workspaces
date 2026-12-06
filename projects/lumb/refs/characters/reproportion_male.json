@@ -1,0 +1,162 @@
+{
+  "build": "reproportion",
+  "rig_prefix": "mixamorig:",
+  "source": {
+    "fbx": "B:/Users/confo/ov-workspace/projects/lumb/refs/characters/out/male/PlayerMale.fbx"
+  },
+  "output": {
+    "dir": "B:/Users/confo/ov-workspace/projects/lumb/refs/characters/out/reproportioned/male",
+    "name": "PlayerMale"
+  },
+  "stature": 0.875,
+  "head_scale": 0.93,
+  "vertical": {
+    "Hips": 0.55,
+    "Spine": 0.6,
+    "Spine1": 0.665,
+    "Spine2": 0.725,
+    "LeftShoulder": 0.815,
+    "Neck": 0.84,
+    "Head": 0.895,
+    "LeftUpLeg": 0.52,
+    "LeftLeg": 0.284,
+    "LeftFoot": 0.048,
+    "LeftToeBase": 0.016,
+    "LeftArm": 0.805
+  },
+  "arms": {
+    "Arm": 0.095,
+    "ForeArm": 0.245,
+    "Hand": 0.343,
+    "band_below": 0.07,
+    "band_above": 0.06,
+    "girth_table": [
+      [
+        0.0,
+        0.08
+      ],
+      [
+        0.35,
+        0.12
+      ],
+      [
+        0.55,
+        0.08
+      ],
+      [
+        0.68,
+        0.11
+      ],
+      [
+        0.85,
+        0.1
+      ],
+      [
+        1.0,
+        0.08
+      ],
+      [
+        1.5,
+        0.1
+      ]
+    ]
+  },
+  "thigh": {
+    "girth": 0.08,
+    "z": [
+      0.3,
+      0.5
+    ]
+  },
+  "trapezius": 0.03,
+  "neck_girth": 0.03,
+  "pec": {
+    "gain": 0.2,
+    "z": [
+      [
+        0.6,
+        0.0
+      ],
+      [
+        0.7,
+        1.0
+      ],
+      [
+        0.78,
+        1.0
+      ],
+      [
+        0.86,
+        0.0
+      ]
+    ]
+  },
+  "smooth": {
+    "x": [
+      0.2,
+      0.29
+    ],
+    "iterations": 2,
+    "factor": 0.4
+  },
+  "smooth_pieces": [
+    {
+      "piece": "Head",
+      "z": [
+        0.83,
+        0.96
+      ],
+      "iterations": 2,
+      "factor": 0.35
+    },
+    {
+      "piece": "Torso",
+      "z": [
+        0.58,
+        0.68
+      ],
+      "iterations": 2,
+      "factor": 0.3
+    },
+    {
+      "piece": "Legs",
+      "z": [
+        0.14,
+        0.3
+      ],
+      "iterations": 2,
+      "factor": 0.3
+    }
+  ],
+  "jaw": {
+    "x": 0.06
+  },
+  "slim": {
+    "x": 0.09,
+    "z": [
+      [
+        0.56,
+        0.0
+      ],
+      [
+        0.62,
+        1.0
+      ],
+      [
+        0.78,
+        1.0
+      ],
+      [
+        0.84,
+        0.0
+      ]
+    ]
+  },
+  "hair": {
+    "albedo": "B:/Users/confo/ov-workspace/projects/lumb/refs/characters/out/male/male_albedo.png",
+    "spike_factor": 2.0,
+    "iterations": 12,
+    "factor": 0.5,
+    "min_island": 150
+  }
+}
