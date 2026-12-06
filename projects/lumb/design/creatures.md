@@ -103,3 +103,8 @@ Fair-play: in Ch5 the animals leave first. Nothing eats the dead in Ch1 Z04.
 - Telegraph sentence and sound cue per roster row.
 - Numbers: exact enemy count and placement per zone (done when each chapter map is built).
 - Whether the Ch7 living flower or dog is a hint of the balanced ending.
+
+
+## Wild boar (Ch1, added 2026-12-06)
+
+Replaces the cur; dogs are never hostile (Scruff is the dog thread). A feral boar, not a Shade monster. Behaviour: roots or sleeps at a fixed spot, never wanders. Tell: snort, hoof scrape, then head-low freeze of at least 1.5 s. Verb: one straight charge that turns slowly (dodge, shield, lock-on; the bow reveals the swap). Placements: Z01 lone boar after W1 (drawn by the blood trail), Z02 two optional sleepers, Z03 patrol boar and a sounder of three guarding the yard. Plan: `ch1-plan.md`.

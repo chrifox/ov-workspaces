@@ -1,0 +1,14 @@
+repo = '../repos/HiveTickets'
+branch = 'dev'
+
+[stack.main]
+kind      = "dotnet"
+dir       = "."
+lint      = "dotnet build --nologo"
+test      = "dotnet test --nologo"
+build     = "dotnet build --nologo"
+dead      = ""
+tests     = ["*Tests.cs", "**/*Tests/**"]
+manifests = ["*.csproj", "Directory.Packages.props", "packages.lock.json"]
+source    = [".cs"]
+seed      = ["obj", "bin"]

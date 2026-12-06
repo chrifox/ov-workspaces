@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.6.13: Ch1 music and audio mood (2026-12-06)
+Chapter 1 has proven-rights music, beds and effects that carry its tension and emotion, with silence used as a tool, ready before the 2026-12-13 freeze.
+
+- T-612 Ch1 music pack: import, wire and credit the six demo cues
+- T-616 Ch1 audio mood pass: silence, ducking, tension state, death and dead ring
+- T-621 Source Ch1 demo audio: music (Suno) and recorded effects, in priority order
+
 ## v0.6.12: Ch2 The Climb: code scaffold from design (2026-12-05)
 Ch2 zones, objectives, deeds, boss logic and the climb verb exist as tested code driven by design/ch2-climb.md, ready for scene and art work.
 
