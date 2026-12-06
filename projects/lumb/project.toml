@@ -2,10 +2,11 @@ repo = '../repos/lumb'
 branch = 'main'
 
 setup_skipped = ["vision", "goal"]
-autopilot = true
+autopilot = false
 auto_push = true
 plan_approval = false
 parallel = 2
+get_a_guy_in = true
 [stack.unity]
 kind      = "unity"
 dir       = "."
