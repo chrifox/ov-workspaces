@@ -1068,8 +1068,8 @@
           "status": "rejected",
           "brief": "Foreground: white flowers that do not bend.\nMidground: a worn smith's hammer lying in the stillness, further from the viewer, and a young person in a leather apron and plain clothes (no armour) standing near the edge of the valley, eyes open, unmoving, turned toward the pilgrims. The apprentice shows suggestive corruption, not total: a few dark veins creeping up one forearm and neck, one eye clouded, a small icy growth at the shoulder. They are still a person who could be saved, which is the restore, kill or skip choice.\nBackground: a still valley with a stream that does not flow, hanging dust and birds frozen in mid-air.\nLight: still, perfect light with no shadow movement.",
           "image": "arches_apprentice_003.png",
-          "profile": "scene",
-          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief."
+          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief.",
+          "profile": "scene"
         },
         {
           "label": "Z05 Apprentice 003",
@@ -1997,16 +1997,16 @@
           "status": "rejected",
           "brief": "the man from the approved starting design characters_pilgrim_003.png: same face, short dark hair, lean build, plain ragged cloth loincloth. T-pose, front, side and back views at the same scale, bare head, bare hands and feet, no cloak, hood, staff, props, gear or armour, on a plain flat neutral grey backdrop with no scenery. This pilgrim is touched by stillness: pale icy-looking patches on skin and cloth, a thin warm rim light, fabric that holds its shape too well, as if starched.",
           "image": "characters_pilgrim_013.png",
-          "profile": "sheet",
-          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief."
+          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief.",
+          "profile": "sheet"
         },
         {
           "label": "Light, female",
           "status": "rejected",
           "brief": "the woman from the approved starting design characters_pilgrim_004.png: same face, dark hair tied up, lean wiry build, ragged cloth wrap top and cloth briefs. T-pose, front, side and back views at the same scale, bare head, bare hands and feet, no cloak, hood, staff, props, gear or armour, on a plain flat neutral grey backdrop with no scenery. This pilgrim is touched by stillness: pale icy-looking patches on skin and cloth, a thin warm rim light, fabric that holds its shape too well, as if starched.",
           "image": "characters_pilgrim_light_001.png",
-          "profile": "sheet",
-          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief."
+          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief.",
+          "profile": "sheet"
         },
         {
           "label": "Light 002",
@@ -2243,8 +2243,8 @@
           "status": "rejected",
           "brief": "From the approved balanced sheet the balanced cur sheet (use once it is approved). Light cur: the same lean dog held rigid and perfectly symmetrical in a mid-lunge pose, coat combed hard into pearly icy strands, ice flecks hanging near it, wounds and ribs unchanged but preserved, eyes fixed and glassy.\nRead: a strict repeating three-beat lunge pattern.",
           "image": "creatures_cr_ch1_007.png",
-          "profile": "creature-light",
-          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief."
+          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief.",
+          "profile": "creature-light"
         },
         {
           "label": "Crow",
@@ -2271,8 +2271,8 @@
           "status": "rejected",
           "brief": "From the approved balanced sheet characters_cast_late_005.png. Light crow: wings held angular and perfectly symmetrical in a frozen dive pose, feathers hardened to pearly icy plates, a few ice flecks hanging in the air around it, eye fixed and glassy, no feather out of place.\nRead: a fixed loop dive; it repeats the same line every time.",
           "image": "creatures_cr_ch1_009.png",
-          "profile": "creature-light",
-          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief."
+          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief.",
+          "profile": "creature-light"
         },
         {
           "label": "Dark stag",
@@ -2293,8 +2293,8 @@
           "status": "rejected",
           "brief": "From the approved balanced sheet characters_cast_late_008.png. Light stag: a frozen standing stag. Perfectly still and symmetrical, antlers hardened into pearly icy branches, coat held like frost, one foreleg lifted mid-step and not moving, no breath, ice flecks hanging around it, calm and beautiful but wrong.\nRead: a lone light elite that stands frozen and repeats a fixed charge once disturbed.",
           "image": "creatures_cr_ch1_012.png",
-          "profile": "creature-light",
-          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief."
+          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief.",
+          "profile": "creature-light"
         },
         {
           "label": "Otter",
@@ -2334,8 +2334,8 @@
           "status": "rejected",
           "brief": "From the approved balanced sheet characters_cast_late_007.png. Light lamprey: pearly icy plated body held perfectly rigid and symmetrical, a gold edge on the fins, ice flecks around it.\nRead: still in clear water.",
           "image": "creatures_cr_ch1_004.png",
-          "profile": "creature-light",
-          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief."
+          "note": "Rejected 2026-12-06: the old crystalline look is retired (ice only). Regenerate from the updated brief.",
+          "profile": "creature-light"
         },
         {
           "label": "Shade",
@@ -3311,6 +3311,12 @@
           "status": "approved",
           "brief": "A flat sheet on a neutral grey backdrop of 12 separate hand-scratched arrow marks as they would be cut into stone: short and long shafts, single and double barbed heads, fresh pale cuts, old weathered cuts, one crossed out by later scratches. Each straight-on, evenly lit, spaced well apart, no stone detail around them except a little plain grey surface. Used as decals on the obelisk and on trail rocks and trees. Arrows only: no letters, no numbers, no symbols.",
           "image": "objects_waymark_obelisk_002.png",
+          "profile": "model-ref"
+        },
+        {
+          "label": "Chapter obelisk (monument, needs own model)",
+          "status": "needed",
+          "brief": "The chapter obelisk, roughly 30m tall made of an unnatural dark stone, seen from the road as a landmark through fog. Strangely straight, one colossal weathered standing stone with a slight lean and a broken top, a wide rubble apron at its base. Arrows and scratch marks only low down where a hand can reach, the upper face left bare and worn by weather. No lanterns, no inscriptions, no ornament. Orthographic front, side and back at the same scale, with a scale panel showing a 1.8 m figure beside it.",
           "profile": "model-ref"
         }
       ]

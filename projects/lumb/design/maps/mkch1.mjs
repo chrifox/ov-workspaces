@@ -36,9 +36,16 @@ const wander = (path, seed) => {
   return out;
 };
 const main = wander([[84, 226], [150, 216], [230, 224], [300, 230], [345, 226], [420, 212], [500, 196], [570, 186], [636, 180], [700, 166], [780, 126], [850, 104], [894, 92], [950, 74], [1004, 62], [1034, 58]], 1);
+const runPath = [[14, 226], [38, 229.5], [62, 222.5], [84, 226]];
+const runAt = (x) => {
+  const i = runPath.findIndex((b, k) => k > 0 && x <= b[0]);
+  const a = runPath[i - 1];
+  const b = runPath[i];
+  return [x, Math.round((a[1] + ((b[1] - a[1]) * (x - a[0])) / (b[0] - a[0])) * 10) / 10];
+};
 const alt = wander([[345, 226], [395, 190], [420, 150], [450, 112], [480, 96], [512, 72], [548, 100], [560, 140], [570, 186]], 2);
 const shortcut = wander([[894, 92], [880, 160], [820, 205], [740, 215], [690, 196], [700, 166]], 3);
-const river = [[900, 284], [850, 270], [830, 262], [770, 268], [710, 284], [650, 292], [590, 284], [530, 268], [480, 270], [430, 284], [380, 282], [330, 268], [290, 266], [250, 276], [200, 298], [140, 316], [70, 324], [-20, 326]];
+const river = [[900, 284], [850, 270], [830, 262], [770, 268], [710, 284], [650, 292], [590, 284], [530, 268], [480, 230], [430, 238], [380, 248], [330, 256], [290, 266], [250, 276], [200, 298], [140, 316], [70, 324], [-20, 326]];
 const cliffNorth = [[914, 40], [942, 18], [980, 14], [1008, 28], [1013, 42]];
 const cliffSouth = [[1018, 76], [1016, 96], [996, 126], [958, 138]];
 
@@ -140,6 +147,7 @@ const scene = {
     { type: "cliff", path: cliffSouth },
     { type: "path", role: "main", path: main, width: 4 },
     { type: "path", role: "alt", path: alt, width: 2.5 },
+    { type: "path", role: "alt", path: runPath, width: 4 },
     { type: "path", role: "shortcut", path: shortcut, width: 2 },
     { type: "building", kind: "ruin", centre: [640, 142], size: [50, 34, 5], yaw: 0, open: ["s"], label: "Waystation" },
     { type: "well", centre: [688, 200], radius: 3, label: "well" },
@@ -151,7 +159,9 @@ const scene = {
     { type: "shrine", id: "S5", n: 5, zone: "Z05", at: [930, 96] },
     { type: "lookout", id: "L-arches", zone: "Z06", at: [482, 46], sees: "Ch 3 arches, about 650 m north-north-west" },
     { type: "boss", id: "B-guide", zone: "Z05", at: [972, 60], label: "Guide (boss, restore or kill)" },
-    { type: "marker", id: "spawn", kind: "spawn", zone: "Z01", at: [100, 226], clear: 16 },
+    { type: "marker", id: "spawn", kind: "spawn", zone: "Z01", at: runAt(14), clear: 12 },
+    { type: "marker", id: "run-jump-1", kind: "run-obstacle", zone: "Z01", at: runAt(36), verb: "jump", note: "fallen log, 0.6 m" },
+    { type: "marker", id: "run-jump-2", kind: "run-obstacle", zone: "Z01", at: onRoad([88, 226]), verb: "jump", note: "combo, log then two alders" },
     { type: "marker", id: "O1", kind: "obelisk", zone: "Z06", at: [492, 62], height: 25, note: "chapter obelisk, a far landmark for bearings that stands above the treeline or cavern roof" },
     { type: "marker", id: "guide-start", kind: "guide-start", zone: "Z01", at: [133, 228.4], clear: 15 },
     { type: "marker", id: "opening-rise", kind: "blind-crest", zone: "Z01", at: [118, 226] },
@@ -160,7 +170,7 @@ const scene = {
     { type: "marker", id: "guide-staff", kind: "prop", zone: "Z01", at: [131.4, 226.4] },
     { type: "marker", id: "E-Z01-shade", kind: "encounter", zone: "Z01", at: [133.6, 227.2], count: 1, role: "scripted", aggro_radius: 24 },
     { type: "marker", id: "guide-gift", kind: "guide-gift", zone: "Z01", at: [129.5, 231.5] },
-    { type: "marker", id: "deed-dying-pilgrim", kind: "deed", zone: "Z01", at: onRoad([172, 222]), options: ["stay", "take-token", "leave"] },
+    { type: "marker", id: "deed-dying-pilgrim", kind: "deed", zone: "Z02", at: onRoad([236, 221.5]), options: ["stay", "take-token", "leave"] },
     { type: "marker", id: "arch-low", kind: "low-arch", zone: "Z01", at: onRoad([222, 226]), width: 6, yaw: 0 },
     { type: "marker", id: "E-Z02-sneak", kind: "encounter", zone: "Z02", at: [275, 221], count: 2, role: "weak", aggro_radius: 12, ambush: 1 },
     { type: "marker", id: "E-Z02", kind: "encounter", zone: "Z02", at: [390, 215], count: 2, role: "weak", aggro_radius: 22 },
@@ -168,13 +178,14 @@ const scene = {
     { type: "marker", id: "E-Z03-well", kind: "encounter", zone: "Z03", at: [700, 212], count: 2, role: "standard", aggro_radius: 20 },
     { type: "marker", id: "E-Z03-ruin", kind: "encounter", zone: "Z03", at: [648, 152], count: 2, role: "standard", aggro_radius: 20 },
     { type: "marker", id: "E-Z03-patrol", kind: "encounter", zone: "Z03", at: [540, 225], count: 1, role: "standard", aggro_radius: 20, patrol: [[540, 225], [600, 232], [660, 236], [715, 215]] },
-    { type: "marker", id: "seed-clean-spring", kind: "fair-play-seed", zone: "Z02", at: [330, 236], note: "a spring beside the dark river that never clouds; reads as blessed" },
+    { type: "marker", id: "seed-clean-spring", kind: "fair-play-seed", zone: "Z02", at: beside([330, 220], 11), note: "a clean spring at the road edge in plain sight; reads as blessed" },
     { type: "marker", id: "pilgrim-ruin", kind: "reacting-pilgrim", zone: "Z03", at: [626, 134] },
     { type: "marker", id: "guide-halt", kind: "guide-halt", zone: "Z04", at: [800, 104] },
     { type: "marker", id: "remains-ring", kind: "remains-ring", zone: "Z04", at: [800, 78], radius: 30 },
     { type: "marker", id: "seed-preserved-hand", kind: "fair-play-seed", zone: "Z04", at: [790, 86], note: "one of the dead whose hand shows no decay; reads as peaceful" },
     { type: "marker", id: "boss-arena", kind: "arena", zone: "Z05", at: [958, 76], radius: 30 },
     ...waymarkSpots.map((p, i) => ({ type: "marker", id: `W${i + 1}`, kind: "waymark", zone: `Z0${i + 1}`, at: beside(p, WAYMARK_SIDE) })),
+    { type: "marker", id: "W4b", kind: "waymark", zone: "Z04", at: beside([796, 112], WAYMARK_SIDE) },
     { type: "marker", id: "bastion-glow", kind: "sky-glow", at: [450, -800] },
   ],
 };
