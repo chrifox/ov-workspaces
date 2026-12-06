@@ -21,3 +21,13 @@ mine = true
 
 [ignore]
 paths = ["*.gen*"]
+
+[qa]
+enabled = false
+
+[qa.audit]
+enabled = true
+
+[qa.web]
+url = "http://localhost:8925/"
+storage_state = ".cache/auth/hiveweb.json"

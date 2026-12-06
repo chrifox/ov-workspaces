@@ -335,7 +335,7 @@
       "title": "Dodge",
       "kind": "sfx",
       "brief": "Cloth whoosh, leather creak. 3 variants.",
-      "acquired": false
+      "acquired": true
     },
     {
       "id": "sfx_death",
@@ -343,7 +343,7 @@
       "title": "Death",
       "kind": "sfx",
       "brief": "Player death hit. 3 variants.",
-      "acquired": false
+      "acquired": true
     },
     {
       "id": "sfx_water_footsteps",
@@ -351,7 +351,7 @@
       "title": "Water footsteps",
       "kind": "sfx",
       "brief": "Boot in shallow river, gritty, 0.4 s. 3 variants.",
-      "acquired": false
+      "acquired": true
     },
     {
       "id": "sfx_block",
@@ -367,7 +367,7 @@
       "title": "Player hit",
       "kind": "sfx",
       "brief": "Player takes damage. 3 variants.",
-      "acquired": false
+      "acquired": true
     },
     {
       "id": "sfx_cairn_light",
@@ -375,7 +375,232 @@
       "title": "Cairn lighting whoosh",
       "kind": "sfx",
       "brief": "Subtle soft whoosh as a cairn catches light: low airy rush with a faint warm ember crackle tail, 1.0 to 1.5 s, no impact, no pitch rise, sits under the ambience. Currently a generated placeholder (ProceduralWhoosh).",
-      "acquired": false
+      "acquired": true
+    },
+    {
+      "id": "sfx_boar_snort",
+      "group": "Sound effects",
+      "title": "Boar snort",
+      "kind": "sfx",
+      "brief": "Short wet nasal snort, 0.4 s, close-mic animal. Used as the first tell before a boar charge. CC0 preferred. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_boar_scrape",
+      "group": "Sound effects",
+      "title": "Boar hoof scrape",
+      "kind": "sfx",
+      "brief": "Hoof dragging dirt twice, 1 s. The tell before the charge (plays about 1.5 s before it). Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_boar_charge",
+      "group": "Sound effects",
+      "title": "Boar charge",
+      "kind": "sfx",
+      "brief": "Heavy fast hoofbeats on dirt plus a grunt, 1.5 s, building. One-shot at charge start. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_boar_squeal",
+      "group": "Sound effects",
+      "title": "Boar squeal hit",
+      "kind": "sfx",
+      "brief": "Short angry squeal on hit, 0.5 s. Not cute, not cartoonish. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_boar_death",
+      "group": "Sound effects",
+      "title": "Boar death",
+      "kind": "sfx",
+      "brief": "Low wheeze and collapse, 1.5 s. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_boar_sleep",
+      "group": "Sound effects",
+      "title": "Sleeping boar loop",
+      "kind": "sfx",
+      "brief": "Slow heavy snoring breath, 4 s loop, quiet. Gives the sneak tell in Z02. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_bow_draw",
+      "group": "Sound effects",
+      "title": "Bow draw",
+      "kind": "sfx",
+      "brief": "Wood creak and string stretch, 0.8 s, matches the draw time. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_weapon_swap",
+      "group": "Sound effects",
+      "title": "Weapon swap",
+      "kind": "sfx",
+      "brief": "Cloth and leather shift, a short sheathe or unsling, 0.4 s. Plays on the swap key. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_bloom_hit",
+      "group": "Sound effects",
+      "title": "Bloom shot",
+      "kind": "sfx",
+      "brief": "Wet soft pop with a faint chime when the glowing bloom is shot, 0.6 s. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_bloom_open",
+      "group": "Sound effects",
+      "title": "Growth gate opens",
+      "kind": "sfx",
+      "brief": "Black growth shrivelling and cracking apart, 2 s, ends in quiet. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_torch_snuff",
+      "group": "Sound effects",
+      "title": "Torch snuffed by arrow",
+      "kind": "sfx",
+      "brief": "Arrow thunk then a hiss of flame going out, 1 s. Plays when a lure torch is shot. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_pickup_keepsake",
+      "group": "Sound effects",
+      "title": "Keepsake pickup",
+      "kind": "sfx",
+      "brief": "Small soft cloth and metal handling sound, 0.6 s, no chime, no reward sound. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_letter",
+      "group": "Sound effects",
+      "title": "Letter read",
+      "kind": "sfx",
+      "brief": "Paper unfolding, 0.8 s. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_stone_scratch",
+      "group": "Sound effects",
+      "title": "Waymark stone read",
+      "kind": "sfx",
+      "brief": "Faint stone scrape as the scratched line is read, 0.5 s. Optional. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_ghoul_rasp",
+      "group": "Sound effects",
+      "title": "Ghoul wet rasp loop",
+      "kind": "sfx",
+      "brief": "Wet rasping breath loop, 3 s, hunched. The ghoul tell. Never a roar. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_ghoul_crack",
+      "group": "Sound effects",
+      "title": "Ghoul crouch and crack",
+      "kind": "sfx",
+      "brief": "Bones cracking as it crouches, 0.8 s, matches its telegraph. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_scruff_whine",
+      "group": "Sound effects",
+      "title": "Scruff whine",
+      "kind": "sfx",
+      "brief": "Dog whine, gentle, 1.5 s. Plays at the hollow invitation. Replaces a deleted clip. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_scruff_bark",
+      "group": "Sound effects",
+      "title": "Scruff bark",
+      "kind": "sfx",
+      "brief": "Single dog bark, medium, 0.5 s. Plays once at the hollow. Replaces a deleted clip. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_scar_drone",
+      "group": "Sound effects",
+      "title": "Cliff scar drone",
+      "kind": "sfx",
+      "brief": "Low unsettling drone, 8 s loop, faint, grows louder with proximity to Z05. Optional. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "amb_silence_bed",
+      "group": "Sound effects",
+      "title": "Z04 near-silence bed",
+      "kind": "sfx",
+      "brief": "Almost nothing: a faint room tone and one distant sound, 20 s loop, very quiet. The ring must feel hushed. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_boss_transform",
+      "group": "Sound effects",
+      "title": "Boss phase transform",
+      "kind": "sfx",
+      "brief": "Low wet tearing swell, 4 s, for the phase beat. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_boss_pulse",
+      "group": "Sound effects",
+      "title": "Boss pulse ring",
+      "kind": "sfx",
+      "brief": "Pressure thump with a rising whine, 1.4 s, matches the Pulse telegraph. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_boss_tendrils",
+      "group": "Sound effects",
+      "title": "Boss tendrils",
+      "kind": "sfx",
+      "brief": "Wet whips along the ground, 1.3 s, matches the telegraph. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_restore_drain",
+      "group": "Sound effects",
+      "title": "Restore: black drains",
+      "kind": "sfx",
+      "brief": "Dark sound draining down into the ground, 4 s, then quiet. Plays under the 3 s hold. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "sfx_kill_hush",
+      "group": "Sound effects",
+      "title": "Kill hush",
+      "kind": "sfx",
+      "brief": "One short dull thud, then total silence for 2 s. Not a sting. Ch1 expansion (T-659).",
+      "acquired": false,
+      "bare": true
     }
   ]
 }
