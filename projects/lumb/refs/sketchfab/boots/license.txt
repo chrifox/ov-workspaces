@@ -1,0 +1,11 @@
+Model Information:
+* title:	medieval leather boots
+* source:	https://sketchfab.com/3d-models/medieval-leather-boots-779167c08dba4e929b7b41df95945c04
+* author:	huaji1331 (https://sketchfab.com/huaji1331)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "medieval leather boots" (https://sketchfab.com/3d-models/medieval-leather-boots-779167c08dba4e929b7b41df95945c04) by huaji1331 (https://sketchfab.com/huaji1331) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

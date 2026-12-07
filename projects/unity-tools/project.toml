@@ -1,7 +1,7 @@
 repo = '../repos/unity-tools'
 branch = 'main'
 setup_skipped = ["vision", "goal"]
-group = "Go Board & AI project tooling"
+group = ""
 
 autopilot = false
 [stack.py]

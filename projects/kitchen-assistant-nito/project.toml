@@ -3,6 +3,11 @@ branch = 'dev'
 
 setup_skipped = ["vision", "goal"]
 autopilot = false
+get_a_guy_in = true
+versioning = true
+pr_review = false
+auto_push = true
+autopilot_plan_only = false
 [stack.web]
 kind      = "ts"
 dir       = "."
@@ -15,3 +20,27 @@ source    = [".ts", ".tsx"]
 
 [guards]
 max_unreviewed = 0
+
+max_file_lines = 400
+max_attempts = 3
+health_floor = 9.0
+health_target = 9.5
+[qa]
+enabled = false
+
+[qa.audit]
+enabled = true
+skip_labels = ["Delete account"]
+
+[qa.web]
+url = "http://localhost:5173/"
+max_pages = 40
+storage_state = ".cache/auth/web.json"
+
+[guards.default_budget]
+files = 12
+lines = 400
+
+[budgets]
+context = 8000
+brief = 500

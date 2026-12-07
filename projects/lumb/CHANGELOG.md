@@ -1,5 +1,39 @@
 # Changelog
 
+## v0.6.17: Ch1 expansion D: set pieces and secrets (2026-12-07)
+Optional set pieces and rewards give Ch1 replay value, by 2026-12-12.
+
+- T-676 Z06 stag elite with one mutation, deer marker using Ch1_Deer, knoll chest gear piece
+
+## v0.6.16: Ch1 expansion C: Z02 to Z04 variety and Remembrance (2026-12-07)
+Z02, Z03 and Z04 each test a different verb, with a river route choice, varied fights, ghoul deeds and the Remembrance deed, by 2026-12-11.
+
+- T-675 Z04 near-silence, 3 keepsake bodies deed, lone edge ghoul, lit torch at the arena edge
+
+## v0.6.15: Ch1 expansion B: road, Scruff and the opening choice (2026-12-07)
+Z01 and the start of Z02 show the full game's intent: a weapon choice, road storytelling, Scruff finding a secret, a first lock-on ambush and a visible boss landmark, by 2026-12-10.
+
+- T-661 Hook the 24 new cues to boar, bow, bloom, torch, hollow, ghoul and boss events
+- T-668 Z03 encounters from markers: patrol boar, 3-boar sounder, ghoul with shootable torch, ghoul deeds
+- T-669 Scruff leads to the off-road hollow; per-player lean-to cache; co-op ledge cache
+- T-670 First-actor-wins shared props with per-player records; camera frames both; 'Together.'
+- T-640 Start armed, bow gift at W1, bow friction, Z01 post-fight order
+- T-643 Ch1 Low Road and Z03/Z06 fights: Tana stages, scar, dressing, boars, ghoul, deer, stag, staff chest
+- T-667 Spawn the Z01 lone boar and Z02 sleeping boars from markers; shootable bloom gate
+- T-674 Road glimpses, 3 torch makes, W1-W5 scratched lines from data, waymark cards, flag check
+
+## v0.6.14: Ch1 expansion A: foundations and blockers (2026-12-07)
+The shared building blocks, co-op fixes and prerequisites exist so every later Ch1 beat can be built safely, by 2026-12-08.
+
+- T-635 Ch1 has no pickup spawner; caches and keepsakes must be per player and saved
+- T-636 Field fights are spiders only; add a wild boar and fix CoOpScale
+- T-637 Only a boss teleport exists, and it moves only the primary player
+- T-654 Keep boss numbers; phase 3 to 4 attacks; +0.2 s windup after 2 wipes; hit cancels restore
+- T-655 GuideLines.cs: per-zone urgency curve; rewrite lines that break her voice
+- T-662 Move/add/remove markers in mkch1.mjs for boars, hollow, scar, torches, bow gift; regenerate
+- T-663 Static 561-vertex boar to a Generic-rigged game creature with 6 clips; ask before Blender
+- T-666 Ch1 dev tools: per-beat teleports, deed and flag setter, save dump
+
 ## v0.6.13: Ch1 music and audio mood (2026-12-06)
 Chapter 1 has proven-rights music, beds and effects that carry its tension and emotion, with silence used as a tool, ready before the 2026-12-13 freeze.
 

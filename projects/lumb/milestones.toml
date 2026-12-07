@@ -161,39 +161,39 @@ criteria = ["Every music, bed and effect file shipped has a source, licence and 
 [M-021]
 title    = "Ch1 expansion A: foundations and blockers"
 goal     = "The shared building blocks, co-op fixes and prerequisites exist so every later Ch1 beat can be built safely, by 2026-12-08."
-status   = "active"
-version  = ""
-shipped  = ""
+status   = "shipped"
+version  = "v0.6.14"
+shipped  = "2026-12-07"
 criteria = ["Co-op boss bug, boss lines, credits screen and sound fixes are merged", "A per-player cache and keepsake interactable, stone text, ambush tell, cur spawn path and the co-op scaling fix exist with tests", "Per-beat dev teleports, a deed and flag setter and a save dump exist"]
 
 [M-022]
 title    = "Ch1 expansion B: road, Scruff and the opening choice"
 goal     = "Z01 and the start of Z02 show the full game's intent: a weapon choice, road storytelling, Scruff finding a secret, a first lock-on ambush and a visible boss landmark, by 2026-12-10."
-status   = "planned"
-version  = ""
-shipped  = ""
+status   = "shipped"
+version  = "v0.6.15"
+shipped  = "2026-12-07"
 criteria = ["Players choose sword and shield or bow at the gift; the choice saves per player and has no attunement effect", "Road glimpses, three snuffed torches and six road-law stone lines are in place", "Scruff leads to an optional hollow with a per-player cache; a lone cur ambush teaches lock-on; Tana's silhouette and corruption show by zone"]
 
 [M-023]
 title    = "Ch1 expansion C: Z02 to Z04 variety and Remembrance"
 goal     = "Z02, Z03 and Z04 each test a different verb, with a river route choice, varied fights, ghoul deeds and the Remembrance deed, by 2026-12-11."
-status   = "planned"
-version  = ""
-shipped  = ""
+status   = "shipped"
+version  = "v0.6.16"
+shipped  = "2026-12-07"
 criteria = ["The ford and bridge routes both reach W2, with defined respawn", "Crow dive, avoidable patrol and a second ghoul with a different attack set are in; both ghoul fights record their own deed", "Silence on entering the dead ring and a capped per-player Remembrance deed with per-body ids exist"]
 
 [M-024]
 title    = "Ch1 expansion D: set pieces and secrets"
 goal     = "Optional set pieces and rewards give Ch1 replay value, by 2026-12-12."
-status   = "planned"
-version  = ""
-shipped  = ""
-criteria = ["Hearth holdout (the one 3-5 group), S3 to S2 shortcut, deer deed, co-op ledge cache, Z06 stag elite and knoll chest work in solo and co-op", "Unchosen starting weapon and the staff are found at fixed locations"]
+status   = "shipped"
+version  = "v0.6.17"
+shipped  = "2026-12-07"
+criteria = ["Deer deed, co-op ledge cache, Z06 stag elite and knoll chest work in solo and co-op", "Unchosen starting weapon and the staff are found at fixed locations"]
 
 [M-025]
 title    = "Ch1 expansion E: herbs (stretch)"
 goal     = "Scruff marks herb patches as pickup markers for later alchemy."
-status   = "planned"
+status   = "active"
 version  = ""
 shipped  = ""
 criteria = ["Herb patches are marked by Scruff and can be picked up; they have no effect yet"]

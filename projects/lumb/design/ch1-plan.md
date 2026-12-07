@@ -29,7 +29,7 @@ Sources: 10-reviewer review, 9-expert proposal review, then a writer, game desig
 
 ## Z01 order
 
-Run (glimpses: cart, boot "One boot. The lace is still tied.", banner) -> ghoul fight and optional spare-or-kill deed (restore: Tana "Didn't think that could be done."; kill: "Fine. It's done.") -> settle -> shrine S1 (four lines) -> walk (equip is a single toast; journal cards wait for S2) -> W1 stone, bow gift, swap prompt -> boar (last beat). Hollow is optional off the road after the first rest (Scruff stops at the treeline, looks back, whines; gives up after 8 s; no glow, no marker).
+Run (glimpses: cart, boot "One boot. The lace is still tied.", banner) -> ghoul fight and optional spare-or-kill deed (restore: Tana "Huh."; kill: "Done.") -> settle -> shrine S1 (four lines) -> walk (equip is a single toast; journal cards wait for S2) -> W1 stone, bow gift, swap prompt -> boar (last beat). Hollow is optional off the road after the first rest (Scruff stops at the treeline, looks back, whines; gives up after 8 s; no glow, no marker).
 
 ## Boss: Tana (cliff foot, about 26 m arena, about 3 min)
 
@@ -38,16 +38,20 @@ Run (glimpses: cart, boot "One boot. The lace is still tied.", banner) -> ghoul 
 - Weapons: sword and shield carry the damage and parry Sweep and Overhead. Bow punishes the Tendrils and Pulse recovery; it cannot finish her.
 - Kneel at 1 HP, hitbox off. Nothing labelled: Restore = hold interact 3 s, exposed, cancelled by any hit; Kill = hold 1 s; Skip = walk 14 m away. First player to finish decides.
 - Co-op: her attacks hit every living player, she targets the nearest, wipe resets only when all are down. Retry from S5 (about 30 m); after 2 wipes windups lengthen 0.2 s silently.
-- Words: P1 "Back."; P2 "Not you. Not— go."; kneel "Now. Before it comes back."; kill "Quiet." (staff stays on the ground, no keepsake); skip "Scruff. Here."; restore: 4 s silence, then "Scruff." TruthLine cut from Ch1.
+- Words: P1 "Back."; P2 "Not you. Not— go."; kneel "Now."; kill "Quiet." (staff stays on the ground, no keepsake); skip "Scruff. Here."; restore: 4 s silence, then "Scruff." TruthLine cut from Ch1.
 - Ch2 carry: restore = sense truth, kill = sense life, skip = none; Ch2 switchback shows a kneeling figure on skip.
 
 ## Tana's urgency curve (draft)
 
-Z01 "Take it. I can't draw it any more." / Z02 "Drink if you like. That one is clean." / Z03 "Don't sit. Boots first, then go." / Z04 "Walk." / Z05 "Eyes front." / boss "Back."
+Z01 "Take it. I can't draw it any more." / Z02 (silent, D-121) / Z03 "Boots first." / Z04 "Walk." / Z05 "Eyes front." / boss "Back."
 
 ## Stones (draft; author edits in T-653)
 
-Carved name, arrows and metres, plain "Keep to the road.", then a scratched line: W1 "Someone was here." / W2 "It has kept others." / W3 "Rested. Left at first light." / W4 "It listens." / W4b "Ansel" then "I did. I'm still on it." / W5 "Count who it kept." No W6 line, no deed-varied lines. Unconfirmed and NOT written in: the writer's Ch7 payoff "Make the road keep to you".
+Carved name, arrows and metres, plain "Keep to the road.", then a scratched line: W1 "Someone was here." / W2 "It keeps." / W3 "Rested. Left at first light." / W4 "It listens." / W4b "Ansel" then "I did. I'm still on it." / W5 "Count who it kept." No W6 line, no deed-varied lines. Unconfirmed and NOT written in: the writer's Ch7 payoff "Make the road keep to you".
+
+## Keepsake lines (final, D-124)
+
+Bone Button "Off a coat. Not yours." / Pilgrim's Token "A pilgrim's token. Worn smooth." / Z04 trio "A bootlace, a whistle, a wooden horse."
 
 ## Co-op rules (T-657)
 
@@ -87,3 +91,11 @@ Yes, the Ch1 map changes. `mkch1.mjs` generates `ch1-low-road.scene.json` (never
 - Dependencies are wired: T-662 gates T-636, T-638, T-641, T-642, T-644, T-646, T-647, T-648, T-650, T-656; T-638 (encounter doc) lands last, after T-636, T-642, T-644, T-646, T-656; T-636 also waits for the boar model T-658; T-661 waits for T-659 and T-640.
 - All tickets T-635..T-662 are drafts (the board shows them as draft even where the ticket file says M-021). Check `ov board -p lumb` before starting: start by moving T-662 to ready, then T-635, T-640, T-654, T-655, T-657 (no dependencies) in M-021.
 - Human tickets to do in parallel: T-658 boar model, T-659 SFX picks, T-660 concept images, T-653 copy, T-631 provider terms.
+
+## Ticket merges by the Overseer (2026-12-07, autopilot on)
+
+The autopilot's Overseer merged tickets, so the ticket map above is out of date. Current: T-638 into T-636 (boar + CoOpScale + encounter list); T-642, T-644, T-648, T-656 into T-646 (Z01 boar, Z02 trough, Z03 fights, Z04 edge ghoul, hearth holdout); T-641, T-647, T-651, T-652 into T-657 (per-player props, co-op camera, Z04 silence and Remembrance, Scruff hollow, co-op ledge, herbs); T-664 (deer) into T-650. Open: T-652 herbs was a stretch goal and now sits inside T-657, so it must be built last or split back out if time is short.
+
+## Stall fix 2026-12-07 (flow keeper)
+
+Milestone gating plus the Overseer's chaining created deadlocks: T-636 (M-021) waited on T-639 (M-022), which waited for M-021 to finish; human tickets T-653, T-658, T-659, T-660, T-665 sat in M-021 so every later milestone waited for you; T-661 (M-021) depended on M-022 to M-024 tickets. Fixed by: T-636 depends on T-662 only; T-639 and T-663 no longer depend on the human tasks T-653 and T-658; the five human tickets have no milestone; T-661 moved to M-025 and no longer depends on T-630 or T-659 (it wires cues with silent fallbacks, clips arrive later). Rule going forward: a milestone must contain only worker tickets, and worker tickets must not depend on human tickets unless the work really cannot start without them.

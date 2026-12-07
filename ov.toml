@@ -8,7 +8,7 @@ run_budget_usd = 3
 max_turns = 20
 hidden_projects = ["hiveweb"]
 plan_parallel = 2
-groups = ["Hive", "Go Board & AI project tooling"]
+groups = ["Hive"]
 auto_resume_usage_limit = true
 
 [agent]
