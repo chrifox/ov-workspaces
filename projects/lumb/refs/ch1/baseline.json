@@ -1,7 +1,7 @@
 {
  "scene": "ch1-low-road.scene.json",
- "scene_sha256": "3412f268def7758e2dc0563f1c4e7a56eb997026f63539124539533f3e87a8ad",
+ "scene_sha256": "bd904c30460fbff08d5597b707fa03676ccff8c3846eb46be962149e167c5126",
  "triangles": 386244,
  "objects": 56,
- "note": "Sidecar identical to the shipped build apart from source and seconds; verified after the 2026-12-02 terrain_mesh changes (pools, gardens, traced markers)."
+ "note": "T-662: scene hash updated for the marker pass (boars, hollow, scar, torches, bow gift, ridge and hollow reliefs, shortcut path removed). Triangles and objects are from the previous terrain_mesh build and not re-measured."
 }

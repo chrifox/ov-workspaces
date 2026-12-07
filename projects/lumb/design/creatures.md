@@ -68,7 +68,7 @@ Ch1 enemies come from rows 1, 2, 3 and 16. Every row needs one telegraph sentenc
 
 | Ch | Balanced | Dark | Light |
 |---|---|---|---|
-| 1 Low Road | otter, heron, deer, crows on the dead, a lone feral dog | swollen many-eyed river things | a deer standing mid-step, the clean spring |
+| 1 Low Road | otter, heron, deer, crows on the dead, a lone wild boar (never a hostile dog) | swollen many-eyed river things | a deer standing mid-step, the clean spring |
 | 2 Climb | ibex, choughs, swifts, lammergeier | goat packs with growing horns (the Herd-Mother brood) | a bird hanging on the thermals, looping hunters |
 | 3 Arches | swallows, hawks, lizards, bats | burrowing eroding things | frozen swallows, a hare mid-leap, repeating raptors |
 | 4 Aquifer | blind cave fish, bats, salamanders, rats | swarming eel masses | still fish, bats frozen mid-flutter |

@@ -108,7 +108,7 @@ Rules:
 
 | Chapter | Choice | Options | Immediate | Callback |
 |---|---|---|---|---|
-| 1 | The dying pilgrim (Z01, first two minutes) | stay (return), take their token (change), leave (skip) | The guide reacts | Pilgrims and the guide remember it |
+| 1 | The dying pilgrim (Z02) | stay (return), take their token (change), leave (skip) | The guide reacts | Pilgrims and the guide remember it |
 | 1 | The guide, corrupted in real time | restore, kill, skip (leave her kneeling) | A body mark (restore: pale scarred arm and clear eyes; kill: dark vein, dim eyes, slight shadow; skip: none), a themed ability (see Boss abilities) and the valley seen in its new state from a look-back at the exit | Pilgrims further up speak of it; the Ch2 first-switchback lookout shows it |
 | 2 | The adapted settlement (772,522) | restore, leave, skip | Zone state around it | To be drafted |
 | 3 | The smith's apprentice | restore, kill, skip | Zone state in the Arches | The smith in chapter 6 |

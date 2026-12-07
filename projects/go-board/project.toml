@@ -5,7 +5,7 @@ setup_skipped = ["goal"]
 plan_approval = false
 autopilot = false
 auto_push = true
-group = "Go Board & AI project tooling"
+group = ""
 
 [stack.main]
 kind      = "go"

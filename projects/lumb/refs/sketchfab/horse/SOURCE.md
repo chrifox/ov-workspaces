@@ -1,0 +1,1 @@
+Toy - a little horse on wheels, Virtual Museums of Malopolska, CC0. 76.9k -> 7.7k tris, 0.14 m. Lumb: Ch1_ToyHorse.fbx + Textures/Ch1_ToyHorse_albedo.jpg (1024). Not wired: no wooden-horse keepsake exists in code yet.

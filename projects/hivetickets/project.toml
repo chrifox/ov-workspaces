@@ -1,6 +1,8 @@
 repo = '../repos/HiveTickets'
 branch = 'dev'
 
+group = "Hive"
+
 [stack.main]
 kind      = "dotnet"
 dir       = "."
