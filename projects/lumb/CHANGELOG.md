@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.7.0: Ch1 opening: Light Out and perception (2026-12-08)
+The Ch1 opening has a reason to run: Z00 toll-house escape with the torch choice, and enemy perception reads fairly.
+
+- T-688 Menu rework
+- T-689 In-game look match
+- T-684 Z00 map and set
+- T-685 Z00 director
+- T-686 Perception A
+
 ## v0.6.18: Ch1 expansion E: herbs (stretch) (2026-12-08)
 Scruff marks herb patches as pickup markers for later alchemy.
 
