@@ -7,3 +7,6 @@ ok
 7-expert review 2026-12-07 collated into VISION.md, ROADMAP.md, reviews/*.md; milestones M-003..M-008 planned
 Handed to overseer
 Addressed: addressed
+## FB-003 2026-12-08 99f3efba60932a000648bc374ba24a033606345b
+ok
+

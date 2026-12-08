@@ -198,3 +198,11 @@ version  = "v0.6.18"
 shipped  = "2026-12-08"
 criteria = ["Herb patches are marked by Scruff and can be picked up; they have no effect yet"]
 
+[M-026]
+title    = "Ch1 opening: Light Out and perception"
+goal     = "The Ch1 opening has a reason to run: Z00 toll-house escape with the torch choice, and enemy perception reads fairly."
+status   = "shipped"
+version  = "v0.7.0"
+shipped  = "2026-12-08"
+criteria = ["Z00 Light Out plays from the chapter card to the scream and hands off to the trimmed forest run in solo and co-op", "Enemy vision needs line of sight; sleepers and boars have readable tells"]
+

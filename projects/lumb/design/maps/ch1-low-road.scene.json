@@ -2221,13 +2221,79 @@
    "kind": "spawn",
    "zone": "Z01",
    "at": [
-    14,
-    226
+    26,
+    227.8
    ],
    "clear": 12,
    "centre": [
-    14,
-    226
+    26,
+    227.8
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "z00-spawn",
+   "kind": "z00-spawn",
+   "zone": "Z01",
+   "at": [
+    26,
+    227.8
+   ],
+   "centre": [
+    26,
+    227.8
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "z00-house",
+   "kind": "z00-house",
+   "zone": "Z01",
+   "at": [
+    26,
+    228
+   ],
+   "size": [
+    24,
+    16
+   ],
+   "door": [
+    38,
+    229.5
+   ],
+   "note": "roofless toll-house, plank walls, front door east, back gap south",
+   "centre": [
+    26,
+    228
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "z00-hearth",
+   "kind": "z00-hearth",
+   "zone": "Z01",
+   "at": [
+    31,
+    228.5
+   ],
+   "centre": [
+    31,
+    228.5
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "z00-exit",
+   "kind": "z00-exit",
+   "zone": "Z01",
+   "at": [
+    30,
+    236
+   ],
+   "note": "gap in the south wall leading round to the road east of the house",
+   "centre": [
+    30,
+    236
    ]
   },
   {
@@ -2236,14 +2302,14 @@
    "kind": "run-obstacle",
    "zone": "Z01",
    "at": [
-    36,
-    229.2
+    48,
+    226.6
    ],
    "verb": "jump",
    "note": "fallen log, 0.6 m",
    "centre": [
-    36,
-    229.2
+    48,
+    226.6
    ]
   },
   {

@@ -20,6 +20,7 @@ Sources: 10-reviewer review, 9-expert proposal review, then a writer, game desig
 
 | Zone | Main path | Enemy (purpose, tell, verb) | Optional | Teaches |
 |---|---|---|---|---|
+| Z00 (1) | Toll-house escape: smother the fire, optional second torch, Tana draws the ghoul away, scream | scripted ghoul shadow only | none | Hold interact, light draws the dark |
 | Z01 (4.5) | Run with road glimpses; ghoul fight; rest; walk; W1 stone and bow gift; boar | Ghoul hunts Tana, lured by her torch; tell: wet rasp, hunched sway, 0.8 s crouch and crack; verb dodge, block. Lone boar roots by the blood trail; tell: snort, scrape, 1.5 s head-low freeze; verb lock-on, dodge, swap | Scruff's hollow (lean-to, different-make snuffed torch, letter, Bone Button keepsake; per-player caches); ghoul spare-or-kill deed; crouch arch cache | Dodge, block, swap, lock-on |
 | Z02 (3) | Crouch arch; dying pilgrim deed; bloom gate; S2 rest; clean spring | NONE | Two sleeping boars (sneak, shoot or fight; more than 60 m before the spring, out of its sight) | Crouch, sneak, aimed shot |
 | Z03 (4.5) | W2; patrol boar; yard sounder of 3 boars (the one group); S3 rest; reacting pilgrim; ruin ghoul | Patrol boar: stealth pass, gap-closer. Sounder: guards the yard, shield and lock-on cycling, co-op adds exactly one. Ruin ghoul: lured by a burning torch, shoot the torch to snuff it | Waystation interior (boots, ledger), hearth holdout (T-648) | Pick-off, swap under pressure |
@@ -99,3 +100,7 @@ The autopilot's Overseer merged tickets, so the ticket map above is out of date.
 ## Stall fix 2026-12-07 (flow keeper)
 
 Milestone gating plus the Overseer's chaining created deadlocks: T-636 (M-021) waited on T-639 (M-022), which waited for M-021 to finish; human tickets T-653, T-658, T-659, T-660, T-665 sat in M-021 so every later milestone waited for you; T-661 (M-021) depended on M-022 to M-024 tickets. Fixed by: T-636 depends on T-662 only; T-639 and T-663 no longer depend on the human tasks T-653 and T-658; the five human tickets have no milestone; T-661 moved to M-025 and no longer depends on T-630 or T-659 (it wires cues with silent fallbacks, clips arrive later). Rule going forward: a milestone must contain only worker tickets, and worker tickets must not depend on human tickets unless the work really cannot start without them.
+
+## Z00 Light Out (2026-12-08)
+
+See `ch1-z00-light-out.md`. Milestone M-026, tickets T-684 (map and set), T-685 (director, after T-684), T-686 and T-687 (perception A then B, independent of Z00).
