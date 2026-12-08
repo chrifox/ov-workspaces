@@ -20,6 +20,11 @@ for m in meshes: m.select_set(True)
 bpy.context.view_layer.objects.active = meshes[0]
 bpy.ops.object.join()
 o = bpy.context.active_object; o.name = "Ch1_Nettle_Patch"
+for _ in range(6):
+    now = len(o.data.polygons)
+    if now <= 14000: break
+    md = o.modifiers.new("d", 'DECIMATE'); md.ratio = max(0.1, 13000 / now)
+    bpy.ops.object.modifier_apply(modifier="d")
 pts = [v.co for v in o.data.vertices]
 print("DIMS", [round(max(p[i] for p in pts) - min(p[i] for p in pts), 2) for i in range(3)], "tris", len(o.data.polygons), "mats", [m.name for m in o.data.materials])
 bpy.ops.object.select_all(action='SELECT')

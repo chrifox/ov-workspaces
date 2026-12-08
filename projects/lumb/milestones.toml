@@ -193,8 +193,8 @@ criteria = ["Deer deed, co-op ledge cache, Z06 stag elite and knoll chest work i
 [M-025]
 title    = "Ch1 expansion E: herbs (stretch)"
 goal     = "Scruff marks herb patches as pickup markers for later alchemy."
-status   = "active"
-version  = ""
-shipped  = ""
+status   = "shipped"
+version  = "v0.6.18"
+shipped  = "2026-12-08"
 criteria = ["Herb patches are marked by Scruff and can be picked up; they have no effect yet"]
 

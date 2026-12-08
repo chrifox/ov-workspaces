@@ -81,7 +81,7 @@ Fair-play: in Ch5 the animals leave first. Nothing eats the dead in Ch1 Z04.
 ## 6. Flora
 
 - **State language.** Dark: black film, soft smothering growth, vines that grab. Balanced: muted but seasonal (seed, litter, deadwood, new shoots) so mortality is visible. Light: icy, rigid, frost; a plant that never bends in wind marks light, a plant that moves without wind marks dark, balanced plants shed.
-- **Ch1 forest is one dominant species: alder, with willow along the river.** It is the baseline players learn; later chapters use different species so each reads as new. Clean spring watercress (Z02) stays green (blessed-looking seed).
+- **Ch1 forest is one dominant species: alder, with willow along the river.** It is the baseline players learn; later chapters use different species so each reads as new. Clean spring watercress (Z02) stays green (still spring, D-121).
 - **Healing is not a plant or a flask.** See Mend in `story.md` decisions.
 - **Light puzzles (Ch3).** Stand still and frost plants become climbable "stills".
 - **Do not include:** cheerful meadows, gathering or crafting loops, lush jungle, glowing mushrooms everywhere, evergreen forest that reads as Christmas, real-world sacred plants, unmarked poison, dense undergrowth everywhere (a handful of species per zone).

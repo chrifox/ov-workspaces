@@ -17,31 +17,31 @@ criteria = ["Deploy and security tickets (migrations, credits, email_verified, C
 [M-003]
 title    = "Foundations: safe, accessible, reproducible"
 goal     = "Reproducible schema, EU hosting, monitoring, accessibility fixes, marketplace frozen and import safe so the project can be exposed publicly"
-status   = "active"
-version  = ""
-shipped  = ""
+status   = "shipped"
+version  = "v0.0.3"
+shipped  = "2026-12-08"
 criteria = ["Schema applies from scratch in CI", "WCAG 2.2 AA colour and keyboard basics fixed", "Marketplace UI hidden and imports private"]
 
 [M-004]
 title    = "Swedish and EU legal and trust"
 goal     = "Privacy, terms, imprint, takedown and data export meet Swedish and EU law so ads and sign-ups are defensible"
-status   = "planned"
-version  = ""
-shipped  = ""
+status   = "shipped"
+version  = "v0.0.4"
+shipped  = "2026-12-08"
 criteria = ["Privacy and Terms cite EU/Swedish law", "Report-content and data export live", "Human legal and tax checks answered"]
 
 [M-005]
 title    = "Public, indexable Swedish site"
 goal     = "Prerendered public recipe pages in Swedish with sitemap, OG images and cookieless analytics so organic traffic can start"
-status   = "planned"
-version  = ""
-shipped  = ""
+status   = "shipped"
+version  = "v0.0.5"
+shipped  = "2026-12-08"
 criteria = ["Public recipe pages return full HTML with JSON-LD", "Swedish UI and cook-first Home", "Gate A metrics visible"]
 
 [M-006]
 title    = "Core utility: plan, list, cook"
 goal     = "Make the plan, shopping list and cook mode loop good enough to return to weekly, in Swedish units"
-status   = "planned"
+status   = "active"
 version  = ""
 shipped  = ""
 criteria = ["Structured ingredients with Swedish units", "Shopping list and planner v2 synced", "Cook mode v2 and first-win onboarding"]

@@ -1,41 +1,34 @@
 # kitchen-assistant-nito status
 
-## Now: M-003 Foundations: safe, accessible, reproducible
-2 of 10 tickets done.
+## Now: M-006 Core utility: plan, list, cook
+0 of 1 tickets done.
 
-Goal: Reproducible schema, EU hosting, monitoring, accessibility fixes, marketplace frozen and import safe so the project can be exposed publicly
+Goal: Make the plan, shopping list and cook mode loop good enough to return to weekly, in Swedish units
 
 Exit criteria:
-- Schema applies from scratch in CI
-- WCAG 2.2 AA colour and keyboard basics fixed
-- Marketplace UI hidden and imports private
+- Structured ingredients with Swedish units
+- Shopping list and planner v2 synced
+- Cook mode v2 and first-win onboarding
 
 Open:
-- T-069 [ready] WCAG 2.2 AA basics: colour tokens, one visible h1, skip link, nav labels, focus
-- T-071 [ready] Freeze marketplace: hide credits, likes, follows, Chefs
-- T-072 [ready] Import safety: private, non-purchasable, source badge
-- T-073 [draft] Add spend caps and an upgrade runbook for Vercel and Supabase
-- T-074 [ready] Monitoring and CI hardening
-- T-075 [ready] Human checks: secrets and branches
-- T-108 [ready] Human checks: Auth0 and Vercel sign-in setup
-- T-109 [ready] Recipes list 404 in local dev; fix it and cut redundant /api calls on load
+- T-095 [hold] Human checks: seed 60 original Swedish recipes
 
 ## Milestones
 - M-001 Review hardening and improvements: shipped v0.0.1 on 2026-12-05 (30/30)
 - M-002 Second-round fixes and polish: shipped v0.0.2 on 2026-12-05 (16/16)
-- M-003 Foundations: safe, accessible, reproducible: active (2/10)
-- M-004 Swedish and EU legal and trust: planned (0/5)
-- M-005 Public, indexable Swedish site: planned (0/6)
-- M-006 Core utility: plan, list, cook: planned (0/7)
-- M-007 Monetise (after Gate A): planned (0/2)
-- M-008 Premium and retention (after Gate B): planned (0/5)
+- M-003 Foundations: safe, accessible, reproducible: shipped v0.0.3 on 2026-12-08 (10/10)
+- M-004 Swedish and EU legal and trust: shipped v0.0.4 on 2026-12-08 (3/3)
+- M-005 Public, indexable Swedish site: shipped v0.0.5 on 2026-12-08 (10/12)
+- M-006 Core utility: plan, list, cook: active (0/1)
+- M-007 Monetise (after Gate A): planned (0/1)
+- M-008 Premium and retention (after Gate B): planned (0/3)
 
 ## Waiting for you
 0 tickets, 0 draft specs. Unassigned open tickets: 0.
 
 ## Recent decisions
-- D-013 2026-12-07 Auth0 audience is the project's own API https://api.nitoka.dev, never the Management API; the SPA calls getAccessTokenSilently() with no options. Reason: the Management audience caused Consent required and a failed sign-in.
-- D-014 2026-12-07 [T-073] Supabase project is in us-east-1 but EU is the target: migrate to a new Supabase project in eu-north-1 (Stockholm), then pin Vercel functions to arn1. Best practice is DB and functions colocated in the EU.
-- D-015 2026-12-07 [T-073] Supabase prod region is eu-west-1 (Ireland); pin Vercel functions to dub1, not arn1. Supersedes the eu-north-1/arn1 note.
 - D-016 2026-12-07 [T-112] New prod project is in eu-west-1 (Ireland); no staging project, local testing only.
 - D-017 2026-12-07 Single environment: prod only (Supabase eu-west-1, Vercel dub1), local testing via supabase start; no staging. Auth0 stays on the UK-region tenant nitoka-dev (tenant limit; region cannot change). Old us-east-1 Supabase project kept until about 2026-12-21 as rollback.
+- D-018 2026-12-08 Positioning: English-first with Swedish as a full second locale. English is the default and fallback; Swedish is chosen via localStorage or a Swedish navigator.language. Reason: the English-speaking audience is much larger, while Swedish home cooks stay a core target (amends D-005).
+- D-019 2026-12-08 Business plan review 2026-12-08 (market, legal/tax, economics reviewers; mostly unverified web estimates): D-018 English-first stands. Proposed amendments, owner to accept: (1) D-007 reorder to ads on public pages first (AdSense or Mediavine Journey), grocery affiliate only as an experiment after confirming approval and commission in Awin, Impact and Adtraction, premium after Gate B; (2) Gate C restated as about EUR 150 gross or EUR 100 net after about EUR 50 infra (about 7k sessions/month at English premium-network RPM, about 20k at AdSense), Gate B needs about 17k sessions for Raptive; (3) D-009 upgrade trigger becomes projected ad revenue above EUR 50/month (ROPA says Vercel Pro already on since 2026-12-08); (4) T-095 seed recipes become original English with Swedish translations, and add a metric/imperial toggle in M-006; (5) track session country and device from day one; (6) legal: UK representative decision and Ofcom Online Safety self-assessment, merchant of record or UK VAT before Premium outside the EU, region-aware consent (EU/UK opt-in, US opt-out and GPC), English ad and affiliate labels, DMCA agent, add Vercel analytics and CMP vendors to ROPA, extend T-106 with UK VAT, US nexus and UK representative; (7) differentiation vs Samsung Food and Paprika is weak, the claim to test is a free no-login planner with correct units and a simple mode.
+- D-020 2026-12-08 [T-076] T-076 no longer waits on T-106: write the imprint and operator sections with clearly marked placeholders (operator name, address, org number, contact email) and do not block on them. Tax, F-skatt, moms, DSA and copyright answers stay parked in T-106 until before ads or Premium; the site must not get real traffic or sign-ups until the placeholders are filled in.

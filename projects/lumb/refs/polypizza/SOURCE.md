@@ -40,5 +40,8 @@ The author finds the Quaternius and other Poly Pizza models too cartoony for the
 
 `fix_holes.py` closes holes in `Ch1_Rock_070.fbx` (95 open edges, 2 loops) and `Ch1_Rock_100.fbx` (5 open edges plus 2 non-manifold). Originals are in `rocks_orig/`. Both are now 0 boundary and 0 non-manifold edges, same dimensions. New faces use a flat UV (average of the neighbouring UVs). `Ch1_Rock_040` and `Ch1_Rock_150` were already clean. Rocks look Tripo-made: terms still unsaved (T-631).
 
+## Wall torch (2026-12-08, T-678)
+torch_wall (Quaternius, CC0 1.0) converted to Ch1_TorchWall.fbx (Body plus separate FlameMesh) in lumb Assets/Resources/Ch1/Props. No credit required.
+
 ## Letter scroll
 https://poly.pizza/m/MWGB9nxMIc "Scroll", Quaternius, CC0. 956 tris, beige paper + dark red seal. convert_static.py, 0.3 m long, lying flat. Lumb: Ch1_Letter.fbx, used by the hollow letter pickup. Alternatives left unused: Parchment IrjGNYRB3f, Scroll QDfuU9mE6V.

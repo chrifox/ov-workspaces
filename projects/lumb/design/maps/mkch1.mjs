@@ -189,7 +189,7 @@ const scene = {
     { type: "marker", id: "torch-z03-keeper", kind: "torch", zone: "Z03", at: [622, 130], lit: 0 },
     { type: "marker", id: "hearth", kind: "hearth", zone: "Z03", at: [634, 146] },
     { type: "marker", id: "E-Z03-patrol", kind: "encounter", zone: "Z03", at: [540, 225], count: 1, species: "boar", role: "standard", aggro_radius: 20, patrol: [[540, 225], [600, 232], [660, 236], [715, 215]] },
-    { type: "marker", id: "seed-clean-spring", kind: "fair-play-seed", zone: "Z02", at: beside([330, 220], 11), note: "a clean spring at the road edge in plain sight; reads as blessed" },
+    { type: "marker", id: "seed-clean-spring", kind: "fair-play-seed", zone: "Z02", at: beside([330, 220], 11), note: "a still spring at the road edge in plain sight: glass-still water, thin pale ice rim, black growth stops a pace from the basin" },
     { type: "marker", id: "pilgrim-ruin", kind: "reacting-pilgrim", zone: "Z03", at: [626, 134] },
     { type: "marker", id: "guide-halt", kind: "guide-halt", zone: "Z04", at: [800, 104] },
     { type: "marker", id: "remains-ring", kind: "remains-ring", zone: "Z04", at: [800, 78], radius: 30 },
