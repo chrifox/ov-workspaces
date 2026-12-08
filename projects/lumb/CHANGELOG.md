@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.6.18: Ch1 expansion E: herbs (stretch) (2026-12-08)
+Scruff marks herb patches as pickup markers for later alchemy.
+
+- T-678 Wall torch, cold campfire and standing torches from CC0 models
+- T-680 Download CC0 Poly Pizza torch and Poly Haven stone, nettle, stump, fern, rocks into refs
+
 ## v0.6.17: Ch1 expansion D: set pieces and secrets (2026-12-07)
 Optional set pieces and rewards give Ch1 replay value, by 2026-12-12.
 

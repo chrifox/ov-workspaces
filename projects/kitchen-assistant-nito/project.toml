@@ -7,7 +7,6 @@ get_a_guy_in = true
 versioning = true
 pr_review = false
 auto_push = true
-autopilot_plan_only = false
 [stack.web]
 kind      = "ts"
 dir       = "."

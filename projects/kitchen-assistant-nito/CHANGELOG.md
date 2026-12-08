@@ -1,5 +1,40 @@
 # Changelog
 
+## v0.0.5: Public, indexable Swedish site (2026-12-08)
+Prerendered public recipe pages in Swedish with sitemap, OG images and cookieless analytics so organic traffic can start
+
+- T-076 Rewrite Privacy Policy and Terms for EU and Swedish law
+- T-081 Prerender public recipe pages with JSON-LD and real 404s
+- T-084 Swedish-first i18n
+- T-088 Cook-first Home and creators page
+- T-090 Meal planner v2: synced calendar weeks and servings
+- T-093 Allergen, diet and meal-type tags with avoid filters
+- T-094 Simple mode for overwhelm
+- T-107 Structured ingredients, one shared parser, Swedish units
+- T-113 Make the Pixi food background look like real food, in light and dark mode
+- T-115 Default to English, Swedish on request
+
+## v0.0.4: Swedish and EU legal and trust (2026-12-08)
+Privacy, terms, imprint, takedown and data export meet Swedish and EU law so ads and sign-ups are defensible
+
+- T-078 Report-content and notice-and-action flow
+- T-079 Self-serve data export
+- T-080 Records of processing and vendor DPA pack
+
+## v0.0.3: Foundations: safe, accessible, reproducible (2026-12-08)
+Reproducible schema, EU hosting, monitoring, accessibility fixes, marketplace frozen and import safe so the project can be exposed publicly
+
+- T-069 WCAG 2.2 AA basics: colour tokens, one visible h1, skip link, nav labels, focus
+- T-071 Freeze marketplace: hide credits, likes, follows, Chefs
+- T-072 Import safety: private, non-purchasable, source badge
+- T-073 Add spend caps and an upgrade runbook for Vercel and Supabase
+- T-074 Monitoring and CI hardening
+- T-109 Recipes list 404 in local dev; fix it and cut redundant /api calls on load
+- T-067 Baseline schema migration and RLS audit
+- T-075 Human checks: secrets and branches
+- T-108 Human checks: Auth0 and Vercel sign-in setup
+- T-112 Migrate Supabase from us-east-1 to a new eu-west-1 project
+
 ## v0.0.2: Second-round fixes and polish (2026-12-05)
 Fix security, deploy and test gaps found in the second review of v0.0.1, then polish UX and add the meal planner
 

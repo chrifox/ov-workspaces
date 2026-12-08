@@ -6,17 +6,8 @@ Feel: Heavy and serious, with rare glimpses of wonder at key moments; lighting d
 Principles: Light and shade are both forms of surrender, neither good nor evil; corruption is bad for the world, not evil in intent; depth over breadth; replay value; gameplay over cutscenes; AA quality standard.
 Non-goals: No open world, no point-buy attunement, no alignment meter, no respec of attunement, no loot treadmill, no hidden protagonist past, no voiced protagonist, no photoreal art, no controllable or party companions in v1 (Ch1 has one scripted escort, the guide).
 
-## Now: M-025 Ch1 expansion E: herbs (stretch)
-0 of 2 tickets done.
-
-Goal: Scruff marks herb patches as pickup markers for later alchemy.
-
-Exit criteria:
-- Herb patches are marked by Scruff and can be picked up; they have no effect yet
-
-Open:
-- T-678 [waiting] Wall torch, cold campfire and standing torches from CC0 models
-- T-680 [ready] Download CC0 Poly Pizza torch and Poly Haven stone, nettle, stump, fern, rocks into refs
+## Now
+No active milestone.
 
 ## Milestones
 - M-001 Early prototype: shipped v0.1.0 on 2026-11-20 (7/7)
@@ -43,14 +34,14 @@ Open:
 - M-022 Ch1 expansion B: road, Scruff and the opening choice: shipped v0.6.15 on 2026-12-07 (8/8)
 - M-023 Ch1 expansion C: Z02 to Z04 variety and Remembrance: shipped v0.6.16 on 2026-12-07 (1/1)
 - M-024 Ch1 expansion D: set pieces and secrets: shipped v0.6.17 on 2026-12-07 (1/1)
-- M-025 Ch1 expansion E: herbs (stretch): active (0/2)
+- M-025 Ch1 expansion E: herbs (stretch): shipped v0.6.18 on 2026-12-08 (2/2)
 
 ## Waiting for you
-1 tickets, 0 draft specs. Unassigned open tickets: 8.
+0 tickets, 0 draft specs. Unassigned open tickets: 7.
 
 ## Recent decisions
-- D-126 2026-12-07 [T-653] Pilgrim's Token keepsake line is 'A pilgrim's token. Worn smooth.' (replaces 'Still warm.', which collided with the Still glossary term and hinted at the unspoken stasis cause). Amends D-124.
 - D-127 2026-12-07 [T-633] Unity Fellowship terms 2.1(c) 'made with the Unity Engine before March 1, 2028' is ambiguous (started, finished or released); Unity has no reachable contact route (unity.com/contact-us redirects to docs), so the question is unanswered. Plan to the strict reading: game finished and released by 2028-03-01, launch target 2028-02-15, do not plan early access around it counting. OPEN QUESTION to Unity if a route is found: does Early Access before the date satisfy 2.1(c), at submission and at payment? Amends D-068 which read it as 'made before that date' only.
 - D-128 2026-12-07 [T-633] Fellowship application choices: title 'lumb'; PC on Steam, console later if sales justify, public Ch1 demo; launch target 2028-02-15; price US$14.99, premium one price with Ch1 as free demo (episodic or paid Ch1 rejected after expert review: Ch1 is 20-30 min, splits wishlists and reviews); length stated as planned 9-14 h first playthrough; budget split art and animation 64%, audio 10%, co-op networking 8%, QA and tooling 6%, contingency 12% (Ch2 production folded into art); online co-op funded only as a Ch1 two-player prototype built by the author, local split-screen is the fallback; early access is an open option, see D-127.
 - D-129 2026-12-07 Moved all Claude-written markdown (design/, docs/, refs/ch1/rights-audio.md, 20 files incl. fellowship application and roadmap) out of the lumb repo into B:\Users\confo\repos\lumb-business. The lumb repo holds only what the game needs to work; planning, rights, business and design notes live in the workspace, not the repo. CLAUDE.md, README.md and Assets/Game/CONVENTIONS.md stay.
 - D-130 2026-12-07 Also moved .t619-summary.txt and .t622-summary.txt to lumb-business and removed the README Release section (its only link was the moved RELEASE_FREEZE.md). Open tickets now cite lumb-business/ paths for RIGHTS.md, rights-audit-ch1.md and fellowship-application.md.
+- D-131 2026-12-08 [T-678] T-680 is done (1k glTF assets and torch_wall already in workspace refs/polyhaven and refs/polypizza); lumb repo tree is clean, no uncommitted .meta files. Proceed.

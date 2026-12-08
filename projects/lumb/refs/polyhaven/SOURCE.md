@@ -13,6 +13,10 @@ All Poly Haven assets are CC0 1.0 (https://polyhaven.com/license). No credit nee
 
 Poly Haven has no cart, medieval torch, banner, tent, pack or period boots.
 
+## CC0 props (2026-12-08, T-678)
+
+stone_fire_pit, tree_stump_01 and fern_02 converted by tools/lumb-art/ch1_props_cc0.py into Assets/Resources/Ch1/Props (Ch1_FirePit, Ch1_Stump, Ch1_Fern). All CC0 1.0, no credit required.
+
 ## Nettle in lumb (2026-12-07)
 
 `refs/polypizza/convert_nettle.py` joins the 6 scanned plants into one clump (scaled 3.5x, about 0.8 m wide and 0.76 m tall, 31k tris) as `Ch1_Nettle.fbx`, with albedo and normal in `Assets/Resources/Ch1/Props/Textures`. `Ch1HerbPatch.BuildAll` uses it for every herb patch (Z02 and Z03); there is no other herb model yet. Roughness map not used.
