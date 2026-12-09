@@ -71,7 +71,7 @@
     752.5,
     -956.9
    ],
-   "title": "Ch7 The Bastion Gate"
+   "title": "Ch7 Kvarstad Gate"
   }
  ],
  "joins": [
@@ -146,7 +146,7 @@
    "kind": "sight",
    "from": "ch6:L-high-terrace",
    "to": "ch7:bastion-wall",
-   "label": "forward: the Bastion wall and glow"
+   "label": "forward: Kvarstad wall and glow"
   },
   {
    "kind": "sight",
@@ -163,7 +163,7 @@
   {
    "kind": "point",
    "at": "ch7:bastion-wall",
-   "label": "Bastion wall (far north)"
+   "label": "Kvarstad wall (far north)"
   },
   {
    "kind": "road",

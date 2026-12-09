@@ -6,10 +6,10 @@ Builds on `concept.md` (world, balance, ruler, player, co-op principles) and VIS
 
 ## 1. Shape of game 1
 
-- The player climbs a twisting pilgrim trail toward the Bastion. Ascending is the structure and the double meaning: the world is revealed in layers, and the pilgrim changes as they climb.
+- The player climbs a twisting pilgrim trail toward Kvarstad. Ascending is the structure and the double meaning: the world is revealed in layers, and the pilgrim changes as they climb.
 - Seven chapters. Ch1 is a short opener (about 20 to 30 minutes: a 1 km road and 8 to 9 enemies; D-063). Ch2 and Ch4 take about 1.5-2 hours, Ch3 and Ch6 about 2-3 hours, Ch5 about 1-1.5 hours and Ch7 about 1-2 hours, so about 9-14 hours for the story on a first run (D-065). Replay (builds from deeds, co-op, a drifting world, shortcuts) is where hundreds of hours come from, not length. Ch2 gets more loops and shortcuts instead of length.
-- Game 1 ends at the Bastion's gate with "oh": through the gate the player sees that the Bastion is not a fortress but a vast kept land, and the road runs on across it to the centre (D-062). It is the end of the game, not the end of the journey.
-- Pilgrim lore: the bargain was made about 150 years ago (a 100-year term, now two generations overdue; D-076). Later generations only know the promise ("the city takes it back when the term ends"), not the extensions, so they walk to the Bastion to collect what they were promised. The tithe is where they find the price (D-062).
+- Game 1 ends at Kvarstad's gate with "oh": through the gate the player sees that Kvarstad is not a fortress but a vast kept land, and the road runs on across it to the centre (D-062). It is the end of the game, not the end of the journey.
+- Pilgrim lore: the bargain was made about 150 years ago (a 100-year term, now two generations overdue; D-076). Later generations only know the promise ("the city takes it back when the term ends"), not the extensions, so they walk to Kvarstad to collect what they were promised. The tithe is where they find the price (D-062).
 - The player is a wanderer, never the ruler's replacement. The road must stay open for later games.
 
 ## 2. Space rules
@@ -21,7 +21,7 @@ Builds on `concept.md` (world, balance, ruler, player, co-op principles) and VIS
 - The drift is the slow pull of every region toward the extreme the ruler's extensions push. It never stops on its own. Deeds slow, redirect or speed it locally; time and resting speed it. It is the one cause behind rising water, failing arches and creeping black, and it is not a meter shown to the player (D-065; see `attunement-rules.md` section 5).
 - The world is lonely and sparse: mostly nature and empty land, a few people at a time, never crowds. The tithing queue is a thin line of living pilgrims; most of its length is stilled, preserved figures (D-050).
 - No path splits the party. Co-op needs players together, so routes can run in parallel but must rejoin.
-- The Bastion structure is not visible in chapters 1 to 5. Only a faint sky-glow on the horizon is. The Bastion is off-map, far north, about 2 km beyond the Ch3 trail, and a ridge hides the structure from the Ch3 trail; the glow is faint because it is far. Pilgrims talk about it, but the player first sees it at the tithing queue in chapter 6 (D-050, D-065).
+- Kvarstad structure is not visible in chapters 1 to 5. Only a faint sky-glow on the horizon is. Kvarstad is off-map, far north, about 2 km beyond the Ch3 trail, and a ridge hides the structure from the Ch3 trail; the glow is faint because it is far. Pilgrims talk about it, but the player first sees it at the tithing queue in chapter 6 (D-050, D-065).
 - A long surface road (the old road, about 1.9 km) branches from the pilgrim road near the Ch2 foot, runs round the south and east and reaches the queue foot without passing the arches. It is barred or collapsed for the player; the few living pilgrims and the Ch2 still pilgrim arrive by it. Ch5's crack shows it.
 - Each chapter has a lookout. Most look back at what the player crossed and what their deeds did to it. The Ch1 lookout (the optional arch knoll, Z06) looks forward at the arches instead. The Ch1 deed payoff is the first switchback of Ch2, which shows the whole low road in its new state (D-062). A shorter look-back at the Ch1 cliff-foot exit shows the valley in its new state (D-063). Lookouts are also added at the Ch4 cathedral, and the Ch5 crack lookout sits off the Ch2/Ch3 trail.
 - Time of day: none (D-097). Dark-corrupted zones have a fixed moon, light and balanced zones a fixed sun; the switch is abrupt.
@@ -37,7 +37,7 @@ Builds on `concept.md` (world, balance, ruler, player, co-op principles) and VIS
 | 4 | The Aquifer | Flooded caves below. Parallel routes that rejoin, no split. | The ferryman, stilled in a light water pocket. Boss or test. |
 | 5 | The Escape | The cave climbs toward the tithing queue. Set pieces: a rising-water chase, a collapsing section, a view of the queue overhead. Must not be a corridor. | Boss: the Drowned Surge (creature). |
 | 6 | The Tithe and the Terraces | The queue is a gauntlet: pay, sneak or fight through. Then the outer settlement, a hub where the smith lives. | The smith. Boss (duel). |
-| 7 | The Bastion | Small on purpose: the gate district only. One dense level, one last person to face, and a view beyond. | The Keeper of the Gate, the ruler's agent. Boss with a talk-down phase. |
+| 7 | Kvarstad | Small on purpose: the gate district only. One dense level, one last person to face, and a view beyond. | The Keeper of the Gate, the ruler's agent. Boss with a talk-down phase. |
 
 Chapter detail: `ch2-climb.md` to `ch7-bastion-gate.md`; Ch1 zones in `ch1-zones.md` and `ch1-plan.md`. Overview map shrines still need re-syncing with the chapter maps.
 
@@ -58,19 +58,19 @@ Chapter detail: `ch2-climb.md` to `ch7-bastion-gate.md`; Ch1 zones in `ch1-zones
 
 ### The "oh" (D-062)
 
-The Bastion is the whole ringed city, but the player only reaches ring 1. Seen from afar it is a warm walled city. Through the gate district's arch the player sees how big it really is: rings of kept streets and standing citizens, and a road that runs on across it toward the centre. The "oh" is scale and stillness, not a surprise gate. Game 1 stops in the gate district; later games carry the interior and the final choice. The ring layout is in `concept.md` section 1.3.
+Kvarstad is the whole ringed city, but the player only reaches ring 1. Seen from afar it is a warm walled city. Through the gate district's arch the player sees how big it really is: rings of kept streets and standing citizens, and a road that runs on across it toward the centre. The "oh" is scale and stillness, not a surprise gate. Game 1 stops in the gate district; later games carry the interior and the final choice. The ring layout is in `concept.md` section 1.3.
 
 - From the Ch6 terraces the player sees the wall and the glow only. The full ring city is the Ch6 vista and key art, not a Ch1 to 5 view.
-- The Bastion as a trap that holds pilgrims still, and as the place where the bargain's cost is collected, can still be revealed inside.
+- Kvarstad as a trap that holds pilgrims still, and as the place where the bargain's cost is collected, can still be revealed inside.
 - The Ch7 final shot is complicity, not spectacle: the standing citizens mirror the player's deeds and attunement, and the kept tithe memory is the player's own (D-064).
 
 ### Scope note
 
-The Bastion is the largest risk. Game 1 shows one district and a vista, not a full city. Everything beyond the vista is future work.
+Kvarstad is the largest risk. Game 1 shows one district and a vista, not a full city. Everything beyond the vista is future work.
 
 ### Chapter 1 and backstory notes (D-062, D-063, D-139)
 
-- **Opening (D-139).** Ch1 opens in the shelter Ember House at night and follows "follow the light": Tana lights a torch on purpose as a decoy, smothers the hearth, says "Stay.", and walks the ghoul away; her light drops, a scream, the pilgrims run to the cairn. There is no player torch. The beat sheet, lines and the first Draw at the cairn ghoul are in `coop-story-plan-final.md` sections 5 and 6. Zones: `ch1-zones.md`; plan and stones: `ch1-plan.md`.
+- **Opening (D-139).** Ch1 opens in the shelter the Snett at night and follows "follow the light": Tana lights a torch on purpose as a decoy, smothers the hearth, says "Stay.", and walks the ghoul away; her light drops, a scream, the pilgrims run to the cairn. There is no player torch. The beat sheet, lines and the first Draw at the cairn ghoul are in `coop-story-plan-final.md` sections 5 and 6. Zones: `ch1-zones.md`; plan and stones: `ch1-plan.md`.
 - **Attunement in Ch1 (D-063, D-139).** Restore = return (balance), absorb = change (shade), leave = skip. Ch1 has no keep (light) deed by design, so no light attunement is reachable until Ch3 and the light valley lands as a real temptation (Keep is a Ch3+ world deed at an object, never a button). The dying pilgrim's keepsake is stat-less; a real temptation buff for change deeds is a later design. There is no opposite-pull (restoring dark does not lean light).
 - **Geography.** The valley closes at a sheer cliff face. The guide boss is fought at the cliff foot (Z05) and the trail up the cliff is Ch2. The Ch1 map has no cliff edge.
 - **Why the guide corrupts and the player does not.** The guide has walked this road many times leading pilgrims, and each trip left a mark hidden under her wraps. The dark rouses those old marks, so the corruption rises with the road. The player is on a first walk and carries none.
@@ -85,7 +85,7 @@ The Bastion is the largest risk. Game 1 shows one district and a vista, not a fu
 - **Restoring versus extending (D-064, D-122).** Restoring is known road lore but rare and costly; pilgrims have heard of it, few can do it, and the transfer is always shown and its destination learned. The ruler's extending is the same transfer at city scale without consent or visibility. The player is not unique; they choose to do it.
 - **Mercy and appetite (D-064).** Told apart by method: ending someone who is kneeling and in pain without taking their power is return. Taking power is change.
 - **The debt (D-064).** Finite and conserved. The child cannot live under any ending except "join".
-- **The Counter-Pilgrim (D-064).** Someone the guide once led who turned back at the cliff and survived. They appear in Ch2, 3, 4 (as a sign, not a person) and 6, older each time, and give the middle chapters a human thread. They are Ansel, Tana's first pilgrim (D-139; working name).
+- **The Counter-Pilgrim (D-064).** Someone the guide once led who turned back at the cliff and survived. They appear in Ch2, 3, 4 (as a sign, not a person) and 6, older each time, and give the middle chapters a human thread. They are Ansel, Tana's first pilgrim (D-139).
 - **The Ch2 settlement restore (D-064).** It hurts a named family (the elder's household), who return thinner in Ch6, so "who pays" is a real dilemma.
 
 ## 4. Power from light and dark
@@ -102,7 +102,7 @@ Zone matching: an attunement is strongest in a matching zone and costs more in a
 
 ## 5. Waymark shrines (waypoints)
 
-- Pilgrims made them themselves. Each pilgrim leaves something as a mark of their journey to the Bastion: a pile of stones, or small objects added to the pile. They are not lanterns and not built by the city.
+- Pilgrims made them themselves. Each pilgrim leaves something as a mark of their journey to Kvarstad: a pile of stones, or small objects added to the pile. They are not lanterns and not built by the city.
 - Resting at a shrine saves, restores the player and resets nearby enemies.
 - The pile changes with the zone state so it can be read at a glance. Candidates, to be decided with art: balanced is dry and worn, light is fused and icy, dark is overgrown with black film. Cairn light rules (dark until the first Draw, repels ghouls): `coop-story-plan-final.md` sections 8 and 9.
 - Optional, prototype only: each rest nudges the balance, so frequent resting speeds up the drift (confirm after play, D-050).
@@ -132,7 +132,7 @@ Rules:
 | 2 | The adapted settlement (772,522) | restore, leave, skip | Zone state around it | To be drafted |
 | 3 | The smith's apprentice | Restore, Absorb, Leave | Zone state in the Arches | The smith in chapter 6 |
 | 6 | The smith's reaction and duel | four states: apprentice restored, apprentice absorbed, never met, the two players chose differently | Gear and quests offered; the duel is offered, or forced when the apprentice was absorbed | Written lines for all four states |
-| 6 | The tithe | pay, fight, speak, sneak | Which route and what is owed | The city keeps a keepsake and the memory tied to it. Pay=keep, fight=change, speak (tell the gatekeeper the truth)=return, sneak=skip. The kept memory is seen again in the Bastion in chapter 7 |
+| 6 | The tithe | pay, fight, speak, sneak | Which route and what is owed | The city keeps a keepsake and the memory tied to it. Pay=keep, fight=change, speak (tell the gatekeeper the truth)=return, sneak=skip. The kept memory is seen again in Kvarstad in chapter 7 |
 | 4 | The ferryman | Restore, Absorb, Leave, keep the loop | Route and water state | Ch5 water level; the smith asks about the toy |
 | 4 | The child's toy | take, leave, return to a shrine | Return is a balance deed | The smith explains the child in Ch6 |
 | 5 | The Drowned Surge; the trapped pilgrim | Restore, Absorb, Leave; free, take supplies, leave | Water level; the pilgrim appears on the Ch6 queue | Queue rumours of the aquifer |
@@ -146,7 +146,7 @@ A landmark is only promised if the player reaches it later. Each one must serve 
 | Candidate | Seen from | Reached in | Purpose |
 |---|---|---|---|
 | The rocky arches | Chapter 1 | Chapter 3 | A promise the player can plan toward |
-| The Bastion | Not visible early. First seen at the tithing queue in chapter 6 | Chapter 7 | Held back so that arriving lands as "oh". Pilgrims know of it but the player does not see it |
+| Kvarstad | Not visible early. First seen at the tithing queue in chapter 6 | Chapter 7 | Held back so that arriving lands as "oh". Pilgrims know of it but the player does not see it |
 | Light shafts from the aquifer | Chapter 3 | Chapter 4 | Foreshadow the fall and the route below |
 | The tithing queue | Chapter 4 or 5 | Chapter 6 | Show the goal before the player can enter it |
 | Chapter obelisk (markers O1 to O7, one per chapter) | Along each chapter's route | The same chapter | A tall stone that clears the treeline or cavern roof so the player can get their bearings; each has its own top so they are told apart; placed on high ground or in a clearing off the main path, 14 to 45 m from it |
@@ -168,7 +168,7 @@ The game opens on action, with no lore cards. The old 11 intro cards' lore is ke
 | 6, 7 (term overdue) | The term ended and was extended | The Ch2 settlement elder, the Counter-Pilgrim (Ch3 and Ch4), the smith (Ch6) and the tithe | Ch2 to Ch6 |
 | 10 | "Someone always pays" | The first Restore (the dark moves into the land) and the Counter-Pilgrim; Mend moves a wound | Ch1 to Ch2 |
 | 11 | "Keep to the road." | Tana's refrain (a plan line), stone inscriptions, and its return in Ch7 | Ch1 and Ch7 |
-| 12 (optional) | "THE ROAD LIGHTS FOR ONE WHO CAN DRAW." | The Ember House lintel; Road Lore entry at the S1 light-up | Ch1 |
+| 12 (optional) | "THE ROAD LIGHTS FOR ONE WHO CAN DRAW." | The Snett lintel; Road Lore entry at the S1 light-up | Ch1 |
 
 Cards 6 and 7 are not told early: later generations only know the promise, and the player finds the price at the tithe (D-062).
 
@@ -176,11 +176,11 @@ Cards 6 and 7 are not told early: later generations only know the promise, and t
 
 - Chapters 2 and 5 have creature guardians (the Herd-Mother and the Drowned Surge) whose attack sets are still to design.
 - Ch7: the Keeper of the Gate is a person-boss with a talk-down phase (ch7-bastion-gate.md). The fight itself is still to design.
-- Name of the ruler's child (placeholder).
+- The ruler's child stays unnamed until the game needs the name (D-145).
 - Telegraph sentences for each creature in creatures.md.
 - Drift in-chapter: resting nudges the balance. Confirm after play (D-050).
 - Co-op: which player gets Scruff after Restore (D-077 as amended 2026-12-09: take him only after Restore, no kill option).
-- Final name for the Bastion and the game title.
+- Final name for Kvarstad and the game title.
 - On the maps (as of 2026-12-02, unverified since): spawn markers; Ch4 and Ch5 encounter counts should drop to about 8-10 for their length; the ridge and the rest of the old road are schematic; the Ch2 chimney shortcut opens from S5, not S4; the Ch3 fall hole is the last shrine S5 and the apprentice sits in the loop.
 
 ## 9. Concept art to redo or add (D-062)
@@ -193,9 +193,9 @@ NEW ART means a new or redrawn image is needed. On the board (`concept_art/board
 4. **Waystation, balanced reference:** NEW ART. Only the dark shot exists.
 5. **Ch3 apprentice:** NEW ART. The image shows armour, moving birds and a flowing stream; redraw in a leather apron, stilled, with hanging dust and frozen birds.
 6. **Gate arch:** NEW ART. Remove the cross on the banners (real-world symbol) and keep the crowd small.
-7. **Bastion ring diagram:** NEW ART or relabel. Remove the invented name "The City of Ascent" (`bastion_002`).
+7. **Kvarstad ring diagram:** NEW ART or relabel. Remove the invented name "The City of Ascent" (`bastion_002`).
 8. **Tithe queue:** NEW ART. Add stilled figures standing in the line.
 9. **Fair-play seeds:** NEW ART for the Z02 spring, the preserved hand (Z04) and the still pilgrim at the Ch2 lookout.
-10. **Main menu background:** NEW ART against the updated brief (Bastion glow as the distant focal point).
+10. **Main menu background:** NEW ART against the updated brief (Kvarstad glow as the distant focal point).
 
 Smaller: `low_road_shrine_001` has an unexplained tower silhouette; `arch_knoll_002` is fine as an arches-ahead view, but its brief was rewritten to match.

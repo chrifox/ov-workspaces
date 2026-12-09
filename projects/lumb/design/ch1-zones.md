@@ -17,7 +17,7 @@ Zone names are carried by waymark stones, not by an automatic card. Route order:
 
 | Zone | Min | Main path | Enemy (purpose, tell, verb) | Optional | Teaches |
 |---|---|---|---|---|---|
-| Z00 | 1 | Ember House: Tana's decoy, smother, light-drop, scream (`coop-story-plan-final.md` section 5 rows 1-9) | scripted ghoul shadow and hand only | none | Hold Interact, sprint |
+| Z00 | 1 | The Snett: Tana's decoy, smother, light-drop, scream (`coop-story-plan-final.md` section 5 rows 1-9) | scripted ghoul shadow and hand only | none | Hold Interact, sprint |
 | Z01 | 4.5 | Run with road glimpses; ghoul fight and the first Draw; S1 rest; walk; W1 stone and bow; boar | Ghoul hunts Tana, lured by her torch; tell: wet rasp, hunched sway, 0.8 s crouch and crack; verb dodge, block. Lone boar roots by the blood trail; tell: snort, scrape, 1.5 s head-low freeze; verb lock-on, dodge, swap | Scruff's hollow (per-player caches); crouch arch cache | Dodge, block, the Draw, swap, lock-on |
 | Z02 | 3 | Crouch arch; dying pilgrim deed; bloom gate; S2 rest; clean spring | NONE | Two sleeping boars (sneak, shoot or fight; more than 60 m before the spring, out of its sight) | Crouch, sneak, aimed shot |
 | Z03 | 4.5 | W2; patrol boar; yard sounder of 3 boars (the one group); S3 rest; reacting pilgrim (Orrin Pell); ruin ghoul | Patrol boar: stealth pass, gap-closer. Sounder: guards the yard, shield and lock-on cycling, co-op adds exactly one. Ruin ghoul: lured by a burning torch, shoot the torch to snuff it; kill only, no kneel | Waystation interior (boots, ledger), hearth holdout | Pick-off, swap under pressure |
@@ -27,7 +27,7 @@ Zone names are carried by waymark stones, not by an automatic card. Route order:
 
 ## Z01 Road start
 
-- Entry: the Ember House (Z00), spawn marker `z00-spawn` at about x=26 inside the house (house spans x 14 to 38 on the run path). Exit: link to Z02 at about (196,221).
+- Entry: the Snett (Z00), spawn marker `z00-spawn` at about x=26 inside the house (house spans x 14 to 38 on the run path). Exit: link to Z02 at about (196,221).
 - Shrine: S1 at the opening cairn, about (130,226).
 - Variants: dark and balanced. The only zone change is S1 (balanced: dry, worn stones; dark: black film on the pile). The deed does not change the zone, only the guide's reaction.
 
@@ -35,7 +35,7 @@ Zone names are carried by waymark stones, not by an automatic card. Route order:
 |---|---|---|---|---|
 | 1 | Card | Chapter card over black, no scream: wind, a coal ticking, Scruff breathing. No lore, no start menu | Chapter card (`low_road_area`) | approved |
 | 2 | Z00 and forest run | Z00 is `coop-story-plan-final.md` section 5 rows 1-9. The forest run (rows 10-11) is trimmed to three obstacles: the first fallen log (2b), the tree fall (2d) and the blind crest (2f); no weave drill, no combo, no second scream. Sprint speed 5.5 m/s; the rise is at (118,226). Beats 2b, 2d, 2f below | Boots on the road | new |
-| 2b | Run: jump | First fallen log (0.6 m, `JumpClearance.WallHeight`, marker `run-jump-1`) lies across the whole road, east of the Ember House. Prompt Jump 0.8 s before contact. Clipping it costs a stumble, it never blocks | Fallen log across the road | new |
+| 2b | Run: jump | First fallen log (0.6 m, `JumpClearance.WallHeight`, marker `run-jump-1`) lies across the whole road, east of the Snett. Prompt Jump 0.8 s before contact. Clipping it costs a stumble, it never blocks | Fallen log across the road | new |
 | 2d | Run: dodge | A rotted tree snaps loose beside the road with a 0.8 s crack and dust telegraph, then crashes across it, falling behind the player (built: `OpeningTreeFall`, crack then fall sound, camera thud). It is a set piece, not a hazard. Same 0.8 s telegraph the ghoul uses, so the fight's first read is already learned | Tree falling across the road | new |
 | 2f | Run: crest | Trees thin, the road climbs (x 100 to 118). The rise is a blind crest: terrain hides the scene until about 1.5 s before arrival. Then the player sees Tana pinned at a dark moonlit cairn, ghoul astride, Scruff harrying the creature. Tana's dropped staff lies near; her snuffed torch smokes on the road. Control stays with the player | Pinned at the tree | new |
 | 3 | Fight | The player has sword and shield (no sword pull). Contextual prompts only: Attack on the grab and Dodge on the first telegraph. The Shade ghoul aims its first telegraph and strike at Tana until the player's first weapon action or 3 s. It telegraphs 0.8 s and strikes for about 20% of max HP. As the player arrives it rakes Tana's wrapped arm, the arm that hides her old marks, and the wound is darker than it should be (a second rake lands if the player stalls). The stakes are real: the player can die, and if Tana's grip runs out she goes down, which reads as slipping, not dying. Either failure is a 0.3 s cut to black and a reset in 2 to 3 s: the zone stays loaded, a snapshot is taken when the fight starts, and the creature, Tana's grip and the player position all reset. The retry starts at the rise with the scream and snarl audio, without the card. After two failures the fight eases silently. Tana never dies for good, since she is the Ch1 boss. The staff is a stat-less keepsake (D-063) and stays Tana's. The fight ends at the kneel and the first Draw (`coop-story-plan-final.md` section 6). The ghoul uses its Bite clip while feeding and as its alternate attack. Tana's health bar is hidden until the fight starts, then shows already at 80% (knocked down) and falls with her grip while the ghoul bites | Sword in the cairn | new |
@@ -129,7 +129,7 @@ The look-back is short and local; the full payoff view is the first Ch2 switchba
 | 1 | Teach | A knoll with a stone arch off the main path | Arch knoll (`low_road_arch_knoll_001`) | approved |
 | 2 | Encounter | One dark stag elite at (470,62), one telegraphed mutation; no Draw on the stag; deer deed and knoll chest are optional | Combat scenario | see Open |
 | 3 | Shrine | S4 | Waymark shrine | approved (reuse) |
-| 4 | Lookout | A view forward to the Ch3 arches, about 650 m north-north-west, plus the faint Bastion glow on the horizon | Lookout: the arches ahead (`low_road_arch_knoll_002`) | approved |
+| 4 | Lookout | A view forward to the Ch3 arches, about 650 m north-north-west, plus the faint Kvarstad glow on the horizon | Lookout: the arches ahead (`low_road_arch_knoll_002`) | approved |
 
 ## Ch1 shots still missing
 

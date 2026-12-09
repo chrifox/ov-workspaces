@@ -2,11 +2,11 @@
 
 Status: current as of 2026-12-09
 
-Fixed by the author (2026-12-09): the Draw, Hale and Wynn, Sallow and the tally stick, Ember House, cairn light rules, the restored and absorbed ghoul, the power economy, solo pick and co-op must-differ. This plan never reopens them. Numbers are [guess]. Anything new is marked PROPOSAL. Freeze 12-14, submit 12-17.
+Fixed by the author (2026-12-09): the Draw, Elias and Alma, Bleklund and the tally stick, the Snett, cairn light rules, the restored and absorbed ghoul, the power economy, solo pick and co-op must-differ. This plan never reopens them. Numbers are [guess]. Anything new is marked PROPOSAL. Freeze 12-14, submit 12-17.
 
 ## 0. Executive summary
 
-**Premise.** A war ended in plague. The last city bargained: the wilds bear the decay for 100 years, then the city takes it back. The term is long over and the city kept extending it. Settlements that bear the decay send pilgrims. Two silent pilgrims, Hale and Wynn, walk from Sallow with a guide, Tana, who has walked seven pilgrim parties to the cliff foot. Question: what will you pay, and who pays for it? Co-op is core, solo is complete.
+**Premise.** A war ended in plague. The last city bargained: the wilds bear the decay for 100 years, then the city takes it back. The term is long over and the city kept extending it. Settlements that bear the decay send pilgrims. Two silent pilgrims, Elias and Alma, walk from Bleklund with a guide, Tana, who has walked seven pilgrim parties to the cliff foot. Question: what will you pay, and who pays for it? Co-op is core, solo is complete.
 
 **The Draw in 6 lines.**
 1. The pilgrim's one otherworldly power: handle the dark in a KNEELING corrupted person (a ghoul after a stance break, Tana at 1 HP). Nothing else.
@@ -17,8 +17,8 @@ Fixed by the author (2026-12-09): the Draw, Hale and Wynn, Sallow and the tally 
 6. Cairns light only after the first Draw: ghouls flee teal light, torch fire draws them.
 
 **Ch1 opening in 8 lines.**
-1. Ember House, night. Tana at the hearth; each pilgrim's tally stick lies by their bedroll.
-2. "Hale. Up. Quiet." (2P: "Hale. Wynn. Up. Quiet.")
+1. the Snett, night. Tana at the hearth; each pilgrim's tally stick lies by their bedroll.
+2. "Elias. Up. Quiet." (2P: "Elias. Alma. Up. Quiet.")
 3. Scruff stares at the fire, then a plank gap; a hand shifts behind it.
 4. Tana lights a torch ON PURPOSE as a decoy, smothers the hearth, says "Stay.", walks the ghoul away.
 5. Pilgrims take their kit (hold Interact), wait in the blue dark. Her light shrinks and goes out. Silence, sprint unlocks, a scream.
@@ -26,7 +26,7 @@ Fixed by the author (2026-12-09): the Draw, Hale and Wynn, Sallow and the tally 
 7. First Draw. The cairn lights teal. "Cairns don't do that."
 8. S1 rest, then Low Road: the guide who never points, only reacts.
 
-**Ships by 12-14 (Tier A).** Z00 to cliff foot solo and co-op; Draws at the Z01 ghoul and the Tana boss only; teal cairn light, repel; DrawState; vein/scar; restored/absorbed ghoul props; tally stick; Hale/Wynn marks and pick; 28 spoken lines. **Cut first, in order:** Z02/Z03/Z04 Draws (already Tier B), Z06 knoll, ice-white light-area cairn and frost, ghoul flinch/freeze polish (repel cosmetic), shared claimed camera, vein shader to a tint, Hale bedroll and Wynn mantle, boss Draw (boss stays as built), last of all the Z01 kneel Draw (plain ghoul death, trigger lights cairn).
+**Ships by 12-14 (Tier A).** Z00 to cliff foot solo and co-op; Draws at the Z01 ghoul and the Tana boss only; teal cairn light, repel; DrawState; vein/scar; restored/absorbed ghoul props; tally stick; Elias/Alma marks and pick; 28 spoken lines. **Cut first, in order:** Z02/Z03/Z04 Draws (already Tier B), Z06 knoll, ice-white light-area cairn and frost, ghoul flinch/freeze polish (repel cosmetic), shared claimed camera, vein shader to a tint, Elias bedroll and Alma mantle, boss Draw (boss stays as built), last of all the Z01 kneel Draw (plain ghoul death, trigger lights cairn).
 
 ### AUTHOR DECISIONS (ranked, max 10)
 
@@ -47,7 +47,7 @@ Defaulted, not asking: Road Lore entry 12 (add if a worker has an hour; whether 
 
 ## 1. Story spine and origin
 
-**Origin is one object.** Sallow, a dozen-house river village, sends one pilgrim "in a good year, two in a bad". Nobody says so. The tally stick (alder rod, SALLOW branded): inspect view (2 s) shows one DEEP crossed notch (year 100, "due") and about 50 shallower notches in another hand. Item text: "Half a tally. The city keeps the other." concept.md:100 becomes "no secret past: origin is shown by an object, never narrated". No reason-for-walking line, ever.
+**Origin is one object.** Bleklund, a dozen-house river village, sends one pilgrim "in a good year, two in a bad". Nobody says so. The tally stick (alder rod, SALLOW branded): inspect view (2 s) shows one DEEP crossed notch (year 100, "due") and about 50 shallower notches in another hand. Item text: "Half a tally. The city keeps the other." concept.md:100 becomes "no secret past: origin is shown by an object, never narrated". No reason-for-walking line, ever.
 
 | | 1P | 2P |
 |---|---|---|
@@ -71,7 +71,7 @@ Defaulted, not asking: Road Lore entry 12 (add if a worker has an hour; whether 
 
 Silent, unvoiced, existing rigs. No creator, no MetaHuman, no faces in close-up. They are not kin and not strangers; the couch supplies the bond. They play identically: any mechanical difference implies a class.
 
-| | Hale (male rig) | Wynn (female rig) |
+| | Elias (male rig) | Alma (female rig) |
 |---|---|---|
 | Accent (3 surfaces) | rust-orange sash, wraps, strap | deeper blue-teal ~2F6F8F, NOT cairn teal 7FD6C8 |
 | Silhouette | bedroll, round shoulders, wide stance | short hooded mantle, narrower |
@@ -82,17 +82,17 @@ Silent, unvoiced, existing rigs. No creator, no MetaHuman, no faces in close-up.
 
 | Beat | 1P | 2P |
 |---|---|---|
-| 1 Wake | "Hale. Up. Quiet." | "Hale. Wynn. Up. Quiet." |
-| 2 Boss kneel | "Hale. Now." | "Hale. Wynn. Now." (nobody singled out) |
+| 1 Wake | "Elias. Up. Quiet." | "Elias. Alma. Up. Quiet." |
+| 2 Boss kneel | "Elias. Now." | "Elias. Alma. Now." (nobody singled out) |
 | 3 Boss resolved | Restore or Tana keeps guiding: name at the cliff foot. Absorb: her last word is the name (replaces "Quiet."), cliff foot silent. Leave: dropped | both names, one breath |
 
-**Pick rule.** Solo: one-button Hale or Wynn at the title, Hale default. Co-op: P2's picker shows the taken rig greyed and pre-selects the other; first confirm locks. Slot no longer implies gender. Late join: P2 enters as the other pilgrim, one wordless gesture from Tana. Fallback if the join flow is not rig-aware by 12-12: solo picker only, co-op by slot.
+**Pick rule.** Solo: one-button Elias or Alma at the title, Elias default. Co-op: P2's picker shows the taken rig greyed and pre-selects the other; first confirm locks. Slot no longer implies gender. Late join: P2 enters as the other pilgrim, one wordless gesture from Tana. Fallback if the join flow is not rig-aware by 12-12: solo picker only, co-op by slot.
 
 **Marks, on the drawing arm.** Scar: one pale raised line (cap 2), cleared at a rest or by a restore. Vein: dark thread from the palm, one segment per absorb, never cleared, neutral black-blue (not accent). Restore leaves no mark. Two players who chose differently look different at 40 m. Posture only: both Draws share one gesture (section 8); a partner who does not Draw turns and lowers the head.
 
 ## 3. World, folklore, home
 
-- **Sallow** remembered, never visited. **Ember House** (five generations old, one hearth "so the road is never cold at its start"). Fire was safe three generations; the dark learned to want hearths in the last two, the same fifty years as the extra notches.
+- **Bleklund** remembered, never visited. **The Snett** (five generations old, one hearth "so the road is never cold at its start"). Fire was safe three generations; the dark learned to want hearths in the last two, the same fifty years as the extra notches.
 - **Lintel** (the only place the saying is read before the fight): Tana's newest scratch, deepest; under it, an older hand: `THE ROAD LIGHTS FOR ONE WHO CAN DRAW.` A half-pay token on her belt, no more.
 - **Folklore:** a pilgrim "with the draw"; cairns light for it. Tana knows the road folklore but no cairn ever lit in all her trips.
 - **Saying rule:** read, never lectured. Tana never says "draw" except the W1 bow line (the free pun). Optional Road Lore entry 12 at the S1 light-up.
@@ -101,13 +101,13 @@ Silent, unvoiced, existing rigs. No creator, no MetaHuman, no faces in close-up.
 - **Act 1 misread (spoiler guard):** the player concludes light is safe and good. Allowed in Ch1: "lights for", "repels", "it listens", W2 "It keeps." Forbidden: safe, holy, blessed, any NPC praising the light or a restore, frost, held tone. Ch3 completes the saying: "WHAT IT LIGHTS, IT KEEPS."
 - **Roster (demo):** Tana, Scruff, the lost pilgrim, Ansel stone, Z02 dying pilgrim (all silent), Orrin Pell (Z03).
 
-**The button chain (one object).** Ember House plank hand: coat with its lowest button missing, a loose thread. Z00 ghoul: same coat, the gap, a closed fist. Restored: the hand opens, the button in his palm, Tana closes his fingers over it, player takes it free (item "Bone Button", "Off a coat. Not yours."). Absorbed: fist stays closed, coat crumbles, no button. Single source: the restored ghoul. Not on the lintel, not in the hollow.
+**The button chain (one object).** the Snett plank hand: coat with its lowest button missing, a loose thread. Z00 ghoul: same coat, the gap, a closed fist. Restored: the hand opens, the button in his palm, Tana closes his fingers over it, player takes it free (item "Bone Button", "Off a coat. Not yours."). Absorbed: fist stays closed, coat crumbles, no button. Single source: the restored ghoul. Not on the lintel, not in the hollow.
 
 ## 4. Tana and Scruff
 
 Tana, mid-late 30s: tired, exact, never noble. Her skill is walking pilgrims to the cliff foot; every walk costs her a mark. Seven earlier trips = seven dark rings under her left wraps = seven notches on her own stick; the wrap tears at S1 and the player counts the rings (the only exposition). The eighth notch is cut at W1. Ansel, her first, is on the W4b stone.
 
-**Voice (hard).** Max 6 words in Z00/Z01, 4 from Z03. Fragments. States cost, not feeling. Never thanks, explains, apologises, asks, says "why", "we", names the Bastion, or gives a direction. Silence is a line (Z02). Lines play once for the pair, gaze to the nearer, subtitled, min 2.0 s. Lines are about 28 in total; see section 5.
+**Voice (hard).** Max 6 words in Z00/Z01, 4 from Z03. Fragments. States cost, not feeling. Never thanks, explains, apologises, asks, says "why", "we", names Kvarstad, or gives a direction. Silence is a line (Z02). Lines play once for the pair, gaze to the nearer, subtitled, min 2.0 s. Lines are about 28 in total; see section 5.
 
 **Reactions to the first Draw (body, not words).**
 
@@ -122,7 +122,7 @@ No "Huh." or "Done." at Z01 (amends D-122); the first thing she says is the cair
 
 **Corruption by zone (main path only, never time):** Z01 raked left arm; Z02 hand shakes, will not touch river; Z03 left hand curls, falls 6-8 m behind; Z04 neck veins; Z05 shadow lags; boss transform. **Scruff:** stares at what draws the dark before players see it, never leaves her before the boss ending, never targetable; both players down: one bark, retry at the settle point. **She withholds** the counts and that the first ghoul is a pilgrim she led.
 
-**Boss (GuideBoss untouched).** Kneels at 1 HP. "Hale. Now." Restore: the black runs from her left arm into the ground, arm clears, one pale ring stays (the eighth), 4 s silence, "Scruff." Scruff then goes to the players: a prompt lets a player take him (D-077, amended 2026-12-09: Restore only, no kill option; a taken dog follows through the Ch1 demo with no combat). Absorb: she ends, last word the name, coat and staff stay, Scruff lies on her and is scared of the player (he cannot be taken). Leave: walk 14 m, "Scruff. Here.", she stays kneeling.
+**Boss (GuideBoss untouched).** Kneels at 1 HP. "Elias. Now." Restore: the black runs from her left arm into the ground, arm clears, one pale ring stays (the eighth), 4 s silence, "Scruff." Scruff then goes to the players: a prompt lets a player take him (D-077, amended 2026-12-09: Restore only, no kill option; a taken dog follows through the Ch1 demo with no combat). Absorb: she ends, last word the name, coat and staff stay, Scruff lies on her and is scared of the player (he cannot be taken). Leave: walk 14 m, "Scruff. Here.", she stays kneeling.
 
 ## 5. Chapter 1 beat sheet and script (A: Z00 to S1, B: S1 to boss and look-back)
 
@@ -131,7 +131,7 @@ Protagonists never speak. Every line max 6 words. **Spoken-line cap: 30 for all 
 | # | Time | Beat | Action and exact lines | 1P | 2P |
 |---|---|---|---|---|---|
 | 1 | 0:05 | Fade in | Tana rewraps her arm, Scruff on her boot. Stick inspect: deep notch plus ~50 | one bedroll | two bedrolls; grains match |
-| 2 | 0:12 | Wake | Pilgrim sits, turns to hearth. "Hale. Up. Quiet." | one name | "Hale. Wynn. Up. Quiet." (name 1) |
+| 2 | 0:12 | Wake | Pilgrim sits, turns to hearth. "Elias. Up. Quiet." | one name | "Elias. Alma. Up. Quiet." (name 1) |
 | 3 | 0:18 | Tell | Scruff stares at fire, then a plank gap; pale hand shifts. No line | same | same |
 | 4 | 0:22 | Decoy | Tana lights a torch on purpose, holds it to the gap. No line | looks at the one | one shot |
 | 5 | 0:28 | Smother | Tana buries the hearth; room goes moon blue. No player verb | same | same |
@@ -157,7 +157,7 @@ Protagonists never speak. Every line max 6 words. **Spoken-line cap: 30 for all 
 | 25 | | Z04 | Three bodies (bootlace, whistle, wooden horse), take or leave. No cairn. "Walk." Veins at her neck; Scruff lies down | halt shared | each takes own |
 | 26 | | Z06 (cut first, +4 min) | Skyline arch, knoll, S4. "That's not the road." (once if breaking off), "Seen it?" on return. No Draw on the stag | | |
 | 27 | | Z05, S5 | "Eyes front." At S5 she stops at the ring edge, grinds out her torch, sits last. "Stay ahead of me from here." One-frame look-back. S5 clears scar, keeps pips | rest | both rest on own prompts |
-| 28 | | Boss | Phase barks to Scruff: "Back." / "Not you. Not-- go." Kneel at 1 HP: "Hale. Now." (2P both names). Restore, absorb or Leave as section 4 | | |
+| 28 | | Boss | Phase barks to Scruff: "Back." / "Not you. Not-- go." Kneel at 1 HP: "Elias. Now." (2P both names). Restore, absorb or Leave as section 4 | | |
 | 29 | | Cliff foot, look-back (6 s, skippable after 1 s, one shared viewport) | Chain of teal cairns down the valley; restore rings wide, absorb narrow. Restore: cliff scar one band thicker, faint stain at the Z02 river, a warm point at S5 (optional); name beat 3. Absorb: rings narrow, new vein in the foreground, Scruff sits by the coat and staff. Mixed: absorb result, one vein hand and one clean hand. Leave: kneeling black figure and a dog, light gutters | | |
 
 **Orrin Pell (Tier A, one line, reads the Z02 deed):** stay "You stayed with him. It costs."; take "Took his stick. Fair."; leave "Left him. The road does that."; 2P differing "One stayed. One didn't."
@@ -275,7 +275,7 @@ Both Draws use the same Mesh2Motion gesture, Spell_Simple Enter, Idle, Exit (sta
 
 | # | Verb | Where | 2P |
 |---|---|---|---|
-| 1 | Move, look | Ember House | same |
+| 1 | Move, look | The Snett | same |
 | 2 | Hold Interact (take kit) | bedroll | own bedroll |
 | 3 | Sprint | light-drop | same |
 | 4 | Block | Slash windup | per player |
@@ -312,9 +312,9 @@ Tint, decal, prop, material state or particle on existing models. No new bodies,
 | 9 | Residue and crumbling coat | 0.5 d | cut 5 |
 | 10 | Tally stick and inspect | 0.5 d | cut 7 (text only) |
 | 11 | Scruff: existing dog, behaviours only, no new model | 0.25 d | never |
-| 12 | Wynn mantle | 0.5 d | cut 2 |
-| 13 | Hale bedroll (ask first, one Blender run) | 0.5 d | cut 1 |
-| 14 | AUTHOR: fixed Hale and Wynn character models, concept art, unity-tools updates (asset ticket T-703; character docs T-702) | large | never |
+| 12 | Alma mantle | 0.5 d | cut 2 |
+| 13 | Elias bedroll (ask first, one Blender run) | 0.5 d | cut 1 |
+| 14 | AUTHOR: fixed Elias and Alma character models, concept art, unity-tools updates (asset ticket T-703; character docs T-702) | large | never |
 
 The never-set is about 5.0 d against 5 working days: start 12-09. Deferred: MetaHuman, new bodies, garment tuning, facial animation, ice-white cairn, frost, Ch2 silhouette, stage-2/3 attunement art.
 
@@ -350,7 +350,7 @@ Bottleneck is author attention. Conflicts are with shipped T-684/685/686; percep
 | 6 | Ghoul tuning and counts | solo one ghoul, co-op +60%; slam 6-10 m; one attack table | none |
 | 7 | First Draw beat | restored: wake, sit, button; absorbed: residue, coat; cairn; dry line | 4, 5 |
 | 8 | Tana script as data | 28 lines, 3 name beats, cooldowns, variants | 3 |
-| 9 | Tally stick | text, inspect, brand, solo and co-op variants, Ember House rename, Ansel stone | 1 |
+| 9 | Tally stick | text, inspect, brand, solo and co-op variants, the Snett rename, Ansel stone | 1 |
 | 10 | Staging and look | grade, moon rim, accents, look-back valley, optional S1 claim | 2, 3 |
 | 11 | Boss Draw | restore and absorb at the kneel through DrawState, co-op split | 4, 7 |
 | 12 | Power glue | pip strike x2 plus stagger, half-pip x1.5, scar debit, rest clears scar except S1, vein persists | 4 |

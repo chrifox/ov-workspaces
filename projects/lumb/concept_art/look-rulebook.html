@@ -56,7 +56,7 @@
   <div class="rule"><p><strong>1. Heavy first.</strong> The world is weighty, weathered and serious. Wonder is rare and always costs something.</p></div>
   <div class="rule"><p><strong>2. Readability beats mood.</strong> A scene can be grim and still must be playable. Use layered value, shadow shape and silhouette to keep things readable, never a blanket darkening.</p></div>
   <div class="rule"><p><strong>3. Light and dark are both beautiful and both wrong.</strong> Neither is the good side. Light tempts before it disturbs; dark disturbs before the player sees it is alive.</p></div>
-  <div class="rule"><p><strong>4. One world, three states.</strong> The same shapes (road, cairn, lantern post, tree, the Bastion, pilgrims) keep their silhouettes in every state. Colour and light change; geometry does not.</p></div>
+  <div class="rule"><p><strong>4. One world, three states.</strong> The same shapes (road, cairn, lantern post, tree, Kvarstad, pilgrims) keep their silhouettes in every state. Colour and light change; geometry does not.</p></div>
   <div class="rule"><p><strong>5. Balanced is the plain reference.</strong> It looks like an ordinary, gritty place. Dark and light are departures from it.</p></div>
 
   <h2>2. The three environment states</h2>
@@ -164,7 +164,7 @@
     <li>Creatures are animals and land-life. Named bosses are people and carry the human weight.</li>
   </ul>
 
-  <h3>The Bastion</h3>
+  <h3>Kvarstad</h3>
   <ul>
     <li>Always a ringed silhouette on the horizon, brighter and stiller toward the centre.</li>
     <li>Its glow is the brightest or warmest point in any outdoor frame where it is visible. Decide per state whether the glow shifts hue (study: pale cold in dark, dusty warm in balanced, gold in light) and keep it consistent within a state.</li>
@@ -212,7 +212,7 @@
   <div class="rule never"><p><strong>Dark</strong> must never look like a generic monster lair, pure black-out, or simply evil. It looks hungry, changing and alive, with signs of adapted life.</p></div>
   <div class="rule never"><p><strong>Light</strong> must never look like a heavenly glow or a holy cure. It looks beautiful, still and slightly too perfect: nothing moves, nothing decays. It must also never be sickly or toxic in colour (no acid green) because it has to tempt first.</p></div>
   <div class="rule never"><p><strong>Balanced</strong> must never look like a reward state, a clean paradise, or a bland placeholder. It looks worn, mortal and plain.</p></div>
-  <div class="rule never"><p><strong>The Bastion</strong> must never look like a villain's fortress.</p></div>
+  <div class="rule never"><p><strong>Kvarstad</strong> must never look like a villain's fortress.</p></div>
   <div class="rule never"><p><strong>Any state</strong> must never lose silhouette readability for mood, or use real-world brand or game imagery as a reference in a brief.</p></div>
 
   <h2>6. Checklist for judging a piece of concept art</h2>
@@ -221,7 +221,7 @@
     <li>Do the foreground shapes read by outline at game camera distance?</li>
     <li>Is the state clearly dark, balanced or light without a caption?</li>
     <li>Does the light state tempt before it disturbs?</li>
-    <li>Is there a warm or bright focal point (the Bastion or a lantern) that guides the eye?</li>
+    <li>Is there a warm or bright focal point (Kvarstad or a lantern) that guides the eye?</li>
     <li>Does it keep the same silhouettes as the other two states of the same place?</li>
     <li>If a character is shown, do their attunement and the zone read as two separate channels, and does the outline still separate?</li>
     <li>Could a player play in it?</li>
@@ -230,7 +230,7 @@
   <h2>7. Open items</h2>
   <ul>
     <li>Validate hex values in engine with real geometry, fog and post-processing.</li>
-    <li>Decide whether the Bastion's glow hue shifts per state or stays constant.</li>
+    <li>Decide whether Kvarstad's glow hue shifts per state or stays constant.</li>
     <li>Decide how the transitional zone steps (between states) mix the palettes.</li>
     <li>Tune the personal aura: radius, strength by attunement depth, and how two players' auras overlap.</li>
     <li>Paint real concept art for each character-by-zone pairing in section 3, starting with light-leaning in a dark zone and shade-leaning in a light zone.</li>
@@ -245,7 +245,7 @@
     balanced: { sky1:"#5d6468", sky2:"#7a8083", sky3:"#b2a68e", glow:"#d3c19b", far:"#7e7a6e", mid:"#5f6657", ground:"#4a4f3c", road:"#7a6a52", water:"#6f7e82", shape:"#2c2a22", rim:"#b0aa9a" },
     light: { sky1:"#4a3590", sky2:"#9a6ad8", sky3:"#ffb0c8", glow:"#ffe27a", far:"#2a1d5c", mid:"#4a3a8c", ground:"#2c2260", road:"#f4e6c8", water:"#7fd6ff", shape:"#1d1546", rim:"#fff3b0" }
   };
-  const LABELS = { sky1:"Sky", sky2:"Band", sky3:"Horizon", glow:"Glow", far:"Bastion", mid:"Ridge", ground:"Ground", road:"Road", water:"Water", shape:"Shapes", rim:"Rim" };
+  const LABELS = { sky1:"Sky", sky2:"Band", sky3:"Horizon", glow:"Glow", far:"Kvarstad", mid:"Ridge", ground:"Ground", road:"Road", water:"Water", shape:"Shapes", rim:"Rim" };
   const STATES = [
     { key:"dark", title:"Dark", feel:"Pressure, hunger, creeping wrongness.",
       structure:"Pale cold horizon over teal mid-tones. Dark shapes in front, separated by a value step and a thin cold rim. Never black-out.",
@@ -258,7 +258,7 @@
       materials:"Weathered stone, mud, scrub, wood. Wear and scars. No glow, no particles.",
       accent:"Puddles and scuffs are subtle cool-grey marks." },
     { key:"light", title:"Light", feel:"Beauty, silence, safety, a held breath.",
-      structure:"Deep violet shadows against rose, gold and pearl. Saturated but controlled. Soft halo rings around the Bastion. Pearl road, icy cyan water.",
+      structure:"Deep violet shadows against rose, gold and pearl. Saturated but controlled. Soft halo rings around Kvarstad. Pearl road, icy cyan water.",
       light:"High contrast, warm gold from the horizon with cool violet shadow. Hanging dust points. Everything is lit and nothing moves.",
       materials:"Icy, rigid growth, frozen detail, still water, hanging motes. A figure standing very still.",
       accent:"Ice in cyan, rose and gold. It must look gorgeous first and wrong on second look. Chosen reference: the ruined skyline with violet and magenta sky and golden haze (image_80e5be7e), with a paler, creamier haze at the horizon." }

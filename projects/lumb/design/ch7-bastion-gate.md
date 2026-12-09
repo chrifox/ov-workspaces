@@ -1,8 +1,8 @@
-# Ch7: The Bastion Gate
+# Ch7: Kvarstad Gate
 
 Status: current as of 2026-12-09
 
-Target 1-2 h, 1.04 km (D-067), small on purpose: the gate district only (ring 1; one dense level). The sun does not move here (frozen sun, the light-side stillness cue; D-062, D-097). Map: `maps/ch7-bastion-gate.scene.json` (authoritative for shrine and encounter positions); overview ellipse c(330,150) rx215 ry88 rot-4. The Bastion is off-map, far north, and the ring city is not drawn in the overview. 3 shrines, 1 lookout (L-arch, Z04), obelisk O7 in Z01 (D-082). Uses garden, topiary and stair features (terrain build support not yet checked).
+Target 1-2 h, 1.04 km (D-067), small on purpose: the gate district only (ring 1; one dense level). The sun does not move here (frozen sun, the light-side stillness cue; D-062, D-097). Map: `maps/ch7-bastion-gate.scene.json` (authoritative for shrine and encounter positions); overview ellipse c(330,150) rx215 ry88 rot-4. Kvarstad is off-map, far north, and the ring city is not drawn in the overview. 3 shrines, 1 lookout (L-arch, Z04), obelisk O7 in Z01 (D-082). Uses garden, topiary and stair features (terrain build support not yet checked).
 
 Purpose: arrive and say "oh". One dense level and one last person to face, then the view through the arch: rings of kept streets and standing citizens, and a road that runs on to the centre. Game 1 ends here.
 
@@ -21,7 +21,7 @@ Person: the Keeper of the Gate, the ruler's agent, a former pilgrim who took the
 
 Not a tyrant; believes they help. Fight phases test the attunement the player carries. The ending follows the earlier deeds: the Keeper reads at most 3 deeds, the guide, the apprentice and the tithe, in modular lines. Co-op: each player is read separately; the world resolves to the decisive actor.
 
-The final shot is complicity: the standing citizens mirror the player's deeds and attunement, and the kept tithe memory is the player's own. The "oh" is that the player belongs to the Bastion (D-064 #5).
+The final shot is complicity: the standing citizens mirror the player's deeds and attunement, and the kept tithe memory is the player's own. The "oh" is that the player belongs to Kvarstad (D-064 #5).
 
 The debt is finite and conserved. The child cannot live under any ending except "join", which keeps them by making the player a beneficiary (D-064 #11). The Keeper's truth scene lets the ruler grieve rather than only lose.
 

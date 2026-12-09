@@ -25,14 +25,14 @@ Beats, lines and timings: `coop-story-plan-final.md` section 5 rows 1-11. Zone a
 
 Rules kept: protagonist silent, no thoughts on screen. No lore. Tana dry, never thanks or explains, never dies for good. Scruff never hostile. No new enemy: the ghoul is the existing creature (player text says "ghoul", never "the Shade" alone). Player already has sword and shield. No fail state, no stealth verb. No player torch; Tana is the only light owner.
 
-Setting: Ember House, plank walls with gaps, a front door onto the road (east). Fixed low shoulder camera inside; cold moon light through the planks so the room is never fully unreadable.
+Setting: the Snett, plank walls with gaps, a front door onto the road (east). Fixed low shoulder camera inside; cold moon light through the planks so the room is never fully unreadable.
 
 Fair-play seeds: the ghoul is a person the dark has finished: only a shadow and the hand and sleeve in the plank gap (the missing lowest button pays off the Bone Button, chain in `coop-story-plan-final.md` section 3). No boots, no inspection text. The hand on the plank is NOT warm and is never an echo of the Z04 unaged hand; do not touch or inspect it.
 
 Build notes:
 - Z00 hooks into `Ch1Launch.Start` after `IntroCards` and before `FaceOpening`; skipped when a Continue save exists (as the opening already does).
 - Player starts inside at about x=26 (marker `z00-spawn`); markers `z00-hearth`, `z00-exit`, `z00-spawn`. `OpeningObstacles.RunStartMap` and `RunHeadingMap` read the marker. The first log (`run-jump-1`) sits east of the house.
-- Death or reload during Z00 restores to the Ember House start (`Ch1Level` spawn and respawn, `Ch1OpeningFight` snapshot pattern).
+- Death or reload during Z00 restores to the Snett start (`Ch1Level` spawn and respawn, `Ch1OpeningFight` snapshot pattern).
 - The trimmed run removes `OpeningWeave` use, the combo obstacle and their `OpeningRunMathTests`; keep `OpeningTreeFall`. Update `PlayerForcedSprintTests`, `Ch1LaunchTests` and `Ch1SceneTests` if they break.
 - Reuse: `DeathOverlay`, `Ch1OffRoadFog`, `GuideFollower`, `OpeningTreeFall`, `Ch1Level` spawn. `Z00Director.cs` exists and is edited, not rewritten.
 - Scene data: `mkch1.mjs` generates `design/maps/ch1-low-road.scene.json` (never hand-edit); `Assets/Resources/Ch1/ch1.scene.json` is a copy and `Ch1SceneLoader` reads markers generically by kind. `plan_svg.py` silently ignores unknown marker kinds until unity-tools T-010 lands, so new markers do not show on the plan map.

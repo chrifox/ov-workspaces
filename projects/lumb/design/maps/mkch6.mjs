@@ -82,7 +82,7 @@ const scene = {
   defaults: { door_width: 5.0, corridor_height: 5.0, max_ramp_grade: 0.4, max_ramp_length: 120.0 },
   zones,
   links,
-  exits: [{ ...exit, width: 8, elevation: 400, label: "Ch 7 The Bastion Gate" }],
+  exits: [{ ...exit, width: 8, elevation: 400, label: "Ch 7 Kvarstad Gate" }],
   features: [
     relief([[50, 900], [60, 640], [60, 300], [70, 100]], 60, 8),
     relief([[420, 860], [430, 560], [420, 300]], 60, 10),
@@ -114,7 +114,7 @@ const scene = {
     hut([258, 340], [12, 8, 3], "Vendors"),
     hut([228, 420], [10, 7, 3], "Hut"),
     { type: "building", kind: "ruin", centre: [270, 232], size: [24, 16, 5], yaw: 0, open: ["s"], label: "Forge" },
-    { type: "lookout", id: "L-high-terrace", zone: "Z07", at: [300, 72], sees: "the Bastion wall and glow far north; the arches seen again from above" },
+    { type: "lookout", id: "L-high-terrace", zone: "Z07", at: [300, 72], sees: "Kvarstad wall and glow far north; the arches seen again from above" },
     { type: "boss", id: "B-smith", zone: "Z06", at: [262, 246], label: "The smith (duel: offered, or forced if the apprentice was killed)" },
     { type: "shrine", id: "S1", n: 1, zone: "Z01", at: [118, 920] },
     { type: "shrine", id: "S2", n: 2, zone: "Z02", at: [240, 770] },

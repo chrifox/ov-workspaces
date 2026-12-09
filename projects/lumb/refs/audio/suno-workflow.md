@@ -17,7 +17,7 @@ One 4-note falling phrase on solo cello (D-A-F-E), reused in every music cue and
 - Clean: `solo cello, four-note falling motif, plain, sad, human, no vibrato exaggeration` (road, menu)
 - Detuned: same, `detuned, bowed metal shimmer` (mid chapter, tension)
 - Fragmented: same, `broken, fragments over a low ostinato` (boss)
-- Ending glimpse (Bastion sky-glow only): a single held major third, no choir elsewhere.
+- Ending glimpse (Kvarstad sky-glow only): a single held major third, no choir elsewhere.
 Silence is part of the score: no music in the cold open, at the dying pilgrim, at the remains ring, at the restore-or-kill choice, or in the dead ring (T-616).
 
 ## Cue sheet

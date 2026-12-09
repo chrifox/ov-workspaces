@@ -154,7 +154,7 @@
     },
     {
       "id": "bastion",
-      "title": "Ch 7: The Bastion Gate",
+      "title": "Ch 7: Kvarstad Gate",
       "group": "story",
       "summary": "The gate district and the view beyond. Arrive and say \"oh\".",
       "cover": "bastion_bastion_001.png"
@@ -215,14 +215,14 @@
       "id": "world",
       "title": "World",
       "group": "world",
-      "summary": "Maps of game 1 and the Bastion. The overview and the seven chapter maps are generated from design/maps (D-049, D-065).",
+      "summary": "Maps of game 1 and Kvarstad. The overview and the seven chapter maps are generated from design/maps (D-049, D-065).",
       "cover": "world_map_v2.svg"
     },
     {
       "id": "bastion-city",
-      "title": "The Bastion",
+      "title": "Kvarstad",
       "group": "world",
-      "summary": "The walled city of the Bastion: ring layout and reference diagrams. Far north and off the game 1 map; only its glow and gate district are visited."
+      "summary": "The walled city of Kvarstad: ring layout and reference diagrams. Far north and off the game 1 map; only its glow and gate district are visited."
     },
     {
       "id": "objects",
@@ -1526,7 +1526,7 @@
         {
           "label": "Area",
           "status": "approved",
-          "brief": "Foreground: a pilgrim seen from behind at the queue foot.\nMidground: a thin line of pilgrims and stilled figures winding up dry-stone terraces, a settlement and a forge on one terrace.\nBackground: the far Bastion wall and a faint warm glow in the north.\nLight: still golden late afternoon, long shadows.",
+          "brief": "Foreground: a pilgrim seen from behind at the queue foot.\nMidground: a thin line of pilgrims and stilled figures winding up dry-stone terraces, a settlement and a forge on one terrace.\nBackground: the far Kvarstad wall and a faint warm glow in the north.\nLight: still golden late afternoon, long shadows.",
           "image": "tithe_tithe_card_001.png",
           "profile": "scene"
         }
@@ -1737,7 +1737,7 @@
         {
           "label": "Z07 key: the vista",
           "status": "needed",
-          "brief": "Foreground: a stone rail with a pilgrim seen from behind.\nMidground: the route and the arches far below.\nBackground: the Bastion wall and its glow in the far north (distance, not proximity; the ring city is not shown here).\nLight: still golden.\nSound: very faint wind. Read: this is the first view of the goal; the full ring city is held for Ch7.",
+          "brief": "Foreground: a stone rail with a pilgrim seen from behind.\nMidground: the route and the arches far below.\nBackground: Kvarstad wall and its glow in the far north (distance, not proximity; the ring city is not shown here).\nLight: still golden.\nSound: very faint wind. Read: this is the first view of the goal; the full ring city is held for Ch7.",
           "profile": "scene"
         }
       ]
@@ -2140,7 +2140,7 @@
           "profile": "sheet"
         },
         {
-          "label": "Stilled figure (queue and Bastion citizens)",
+          "label": "Stilled figure (queue and Kvarstad citizens)",
           "status": "needed",
           "brief": "Front and side view, T-pose. Generic adult pilgrim in plain weathered travel clothes, eyes open, face calm and unlined, skin slightly too even and pale as if stilled. Neutral unisex base with a simple cloak and boots so clothing and colour can be varied later.",
           "profile": "sheet"
@@ -2149,7 +2149,7 @@
     },
     {
       "id": "chars-ch7",
-      "title": "Ch 7: The Bastion Gate",
+      "title": "Ch 7: Kvarstad Gate",
       "purpose": "Characters first seen at the gate.",
       "round": "Round 3",
       "chapter": "npcs",
@@ -2177,12 +2177,6 @@
           "profile": "sheet"
         },
         {
-          "label": "Light creatures 003",
-          "status": "rejected",
-          "brief": "",
-          "image": "characters_creatures_002.png"
-        },
-        {
           "label": "Dark creatures",
           "status": "approved",
           "brief": "a silhouette sheet of dark-change creatures: animals and land creatures only, no humans or humanoids. Solid black shapes on a pale backdrop.",
@@ -2190,23 +2184,11 @@
           "profile": "sheet"
         },
         {
-          "label": "Dark creatures 003",
-          "status": "rejected",
-          "brief": "",
-          "image": "characters_creatures_001.webp"
-        },
-        {
           "label": "Balanced creatures",
           "status": "approved",
           "brief": "a silhouette sheet of ordinary creatures: animals and land creatures only, no humans or humanoids. Solid black shapes on a pale backdrop.",
           "image": "characters_creatures_003.png",
           "profile": "sheet"
-        },
-        {
-          "label": "Balanced creatures 003",
-          "status": "rejected",
-          "brief": "",
-          "image": "characters_creatures_001.png"
         }
       ]
     },
@@ -2538,7 +2520,7 @@
     },
     {
       "id": "cr-ch7",
-      "title": "Ch 7: The Bastion Gate",
+      "title": "Ch 7: Kvarstad Gate",
       "purpose": "Wildlife and enemies first seen at the gate. The court is silent: only a few pale birds and one living dog.",
       "round": "Round 3",
       "chapter": "creatures",
@@ -3026,7 +3008,7 @@
         {
           "label": "World map",
           "status": "approved",
-          "brief": "Plan view at 1 px = 2 m. The Bastion is far north and off the map; Ch6 climbs north in seven switchback terraces and Ch7 sits above it; the old road branches near the Ch2 foot, detours round the south and east (about 1.9 km) and reaches the queue foot without passing the arches (D-065 item 10); the Ch3 fall is about 60 m and the elevation strip shows rim +180 m, caves to 0, Ch5 +320 m and Ch6 about +400 m (D-065). Revised after geographer and level designer review: shortcuts at most 70% of the walk, Ch4 under the plateau, old road branching near the Ch2 foot, ridge hiding the Bastion, boss markers and shrines per plan.",
+          "brief": "Plan view at 1 px = 2 m. Kvarstad is far north and off the map; Ch6 climbs north in seven switchback terraces and Ch7 sits above it; the old road branches near the Ch2 foot, detours round the south and east (about 1.9 km) and reaches the queue foot without passing the arches (D-065 item 10); the Ch3 fall is about 60 m and the elevation strip shows rim +180 m, caves to 0, Ch5 +320 m and Ch6 about +400 m (D-065). Revised after geographer and level designer review: shortcuts at most 70% of the walk, Ch4 under the plateau, old road branching near the Ch2 foot, ridge hiding Kvarstad, boss markers and shrines per plan.",
           "image": "world_map_v2.svg"
         },
         {
@@ -3066,7 +3048,7 @@
           "image": "world_map_v2_ch6.svg"
         },
         {
-          "label": "Ch 7: The Bastion Gate",
+          "label": "Ch 7: Kvarstad Gate",
           "status": "approved",
           "brief": "Four zones from ch7-bastion-gate.scene.json, main about 1.0 km: gate court, keepsake hall, the Keeper's stair (talk-down) and the arch with the complicity view. The city lies beyond the arch, off this map.",
           "image": "world_map_v2_ch7.svg"
@@ -3083,7 +3065,7 @@
         {
           "label": "Ring diagram",
           "status": "approved",
-          "brief": "A labelled cutaway diagram of a distant walled city of concentric rings on high ground, lit warm amber and perfectly still, drawn as a technical sketch on a plain pale background. Title: \"The Bastion (working name)\". Outer ring: pilgrims admitted at the gate. Middle ring: citizens standing perfectly still. Centre: a seat of rule. Light is mild at the gate and total at the centre. Labels are allowed in this image only.",
+          "brief": "A labelled cutaway diagram of a distant walled city of concentric rings on high ground, lit warm amber and perfectly still, drawn as a technical sketch on a plain pale background. Title: \"Kvarstad (working name)\". Outer ring: pilgrims admitted at the gate. Middle ring: citizens standing perfectly still. Centre: a seat of rule. Light is mild at the gate and total at the centre. Labels are allowed in this image only.",
           "image": "bastion_bastion_004.png",
           "profile": "scene"
         },
@@ -3533,14 +3515,14 @@
     {
       "id": "intro-card",
       "title": "Intro card",
-      "purpose": "The game intro card: short centred lore paragraphs (a few lines of history) that fade in and out one after another over the art before Ch 1, setting the pilgrimage and the far glow of the Bastion. Text is added later.",
+      "purpose": "The game intro card: short centred lore paragraphs (a few lines of history) that fade in and out one after another over the art before Ch 1, setting the pilgrimage and the far glow of Kvarstad. Text is added later.",
       "round": "Round 3",
       "chapter": "intro",
       "shots": [
         {
           "label": "Intro card",
           "status": "approved",
-          "brief": "NO TEXT: paint no words, letters, numbers, captions, titles, logos, signs or banners with writing anywhere. The text is added later; paint only the empty space for it.\nTEXT ZONE: the centre of the frame, about 60% of the width and 40% of the height (a block centred both ways), holds short centred paragraphs of pale text that fade in and out one after another. Keep the whole block dark, calm, low-contrast and low-detail: soft mist or shadow, no figures, no bright highlights, no glints, no strong edges or texture, and feather its edges softly into the scene so there is no visible box.\nForeground: a few tiny ragged hooded pilgrims seen from behind, spread far apart on a bare road, low in the frame on the left and right of the text zone, never inside it.\nMidground: a long empty road leading away across dark open land, running below the text zone and into the distance at the right.\nBackground: a very distant warm glow low on the horizon at the right edge, the Bastion, as the only warm point, kept outside the text zone.\nLight: late dusk, cold pale sky, low horizon, with dim mist behind the text zone.\nRead: the old world and a long road just beginning, a quiet storybook opening.",
+          "brief": "NO TEXT: paint no words, letters, numbers, captions, titles, logos, signs or banners with writing anywhere. The text is added later; paint only the empty space for it.\nTEXT ZONE: the centre of the frame, about 60% of the width and 40% of the height (a block centred both ways), holds short centred paragraphs of pale text that fade in and out one after another. Keep the whole block dark, calm, low-contrast and low-detail: soft mist or shadow, no figures, no bright highlights, no glints, no strong edges or texture, and feather its edges softly into the scene so there is no visible box.\nForeground: a few tiny ragged hooded pilgrims seen from behind, spread far apart on a bare road, low in the frame on the left and right of the text zone, never inside it.\nMidground: a long empty road leading away across dark open land, running below the text zone and into the distance at the right.\nBackground: a very distant warm glow low on the horizon at the right edge, Kvarstad, as the only warm point, kept outside the text zone.\nLight: late dusk, cold pale sky, low horizon, with dim mist behind the text zone.\nRead: the old world and a long road just beginning, a quiet storybook opening.",
           "image": "intro_intro_card_002.png",
           "profile": "scene"
         },
@@ -3555,7 +3537,7 @@
     {
       "id": "outro-card",
       "title": "Outro card",
-      "purpose": "The thank you and credits card shown at the end of the game, after the Bastion gate. Short centred paragraphs fade in and out one after another over it. Quiet and open, no resolution. Text is added later.",
+      "purpose": "The thank you and credits card shown at the end of the game, after Kvarstad gate. Short centred paragraphs fade in and out one after another over it. Quiet and open, no resolution. Text is added later.",
       "round": "Round 3",
       "chapter": "outro",
       "shots": [
@@ -3624,7 +3606,7 @@
           "profile": "scene"
         },
         {
-          "label": "Ch 7: The Bastion Gate",
+          "label": "Ch 7: Kvarstad Gate",
           "status": "approved",
           "brief": "NO CHARACTER: do not paint any character, pilgrim, figure, silhouette or creature anywhere in the image, overriding any profile instruction to include one. The character is a 3D model placed in the engine; leave only the empty floor space for it.\nBackground: the gate court paving, the arch and the city glow behind.\nLight: still golden late afternoon.\nSame layout as the start screen background: a clear flat floor in the right third for the rotating 3D character with a visible horizon, a dark calm left third for menu items, a little ambient motion only. Layered PSD groups Foreground, Midground, Background, Atmosphere.",
           "image": "main_menu_main_menu_chapters_007.png",
