@@ -1,25 +1,45 @@
 # QA plan
 
-Status: 2026-12-02. Replaces the old six-category QA set (Player, Enemy, Combat, World, Scenery, UI), which was built for the Area 1 cave and the smith slice. Goal: check the feel and layout of the world and the look of every character, NPC, creature and screen. Nothing else.
+Status: current as of 2026-12-09
 
-## Suites
+Goal: check the feel and layout of the world and the look of every character, NPC, creature and screen. Nothing else. Nobody runs QA to verify a change; the author looks in the editor. Ch1 checks follow the D-139 opening (Ember House, "follow the light", the Draw, fixed pilgrims Hale and Wynn). This file also holds the Labs plan and the author's playtest log.
 
-Four suites, one scenario class each, all reading `QaManifest.cs` (Assets/Game/QaScenarios/Shared). Suite string equals the lowercase name. Never add a suite or a scenario class.
+## 1. Suites
+
+Four suites, one scenario class each, all reading `QaManifest.cs` (Assets/Game/QaScenarios/Shared). Suite string equals the lowercase name. Never add a suite or a scenario class. `ov` selects only a `Suite` string or a scenario `Name`, so each subset is a thin class (about 8 lines) in its suite's folder with `Suite` unchanged (otherwise `ov` reports "Misplaced") and a distinct `Name`. Loop bodies live in shared runners; classes pass filtered manifest rows. Rows carry `Id`, `Chapter`, `Tag` (vista, beat, rest, anim, corruption, ramp; T-691) and `ConceptId`; world rows also carry `Position`, `LookAt` and `Fov`. Later chapters add `chN-vistas` and `chN-beats` when their scene ships (D-134).
+
+| Name | Suite | Content | Est. time |
+|---|---|---|---|
+| `world`, `character`, `cast`, `ui` | self | everything in the suite | under 5 min |
+| `ch1-vistas` | world | Ch1 area wide + Z00..Z06 authored vistas | 1.5 min |
+| `ch1-beats` | world | beat shots B01..B19 (section 3) | 1.5 min |
+| `player-rest` | character | Hale and Wynn rigs, balanced, dark, light, front + left | 40 s |
+| `player-anims` | character | all clips, balanced, spread 0; walk/run both rigs | 1.5 min |
+| `player-corruption` | character | one shot per stage, male rig (Hale), front + left | 1 min |
+| `player-corruption-ramp` | character | the 7 s ramp clip (not in the default) | |
+| `ch1-creatures` | cast | every Ch1 archetype in the build, plus Scruff the dog | 3 min |
+| `ch1-creature-rest` | cast | rest poses only | 1 min |
+| `ch1-guide` | cast | the 9 guide rows | 40 s |
+| `ui-menus` / `ui-play` | ui | menu screens / in-play screens | 1 min each |
+
+Times are estimates. Each name must finish in under 5 minutes; if it will not, split it by chapter inside the manifest, never by adding categories.
 
 | Suite | Shots | Content |
 |---|---|---|
-| `world` | 7 area + 43 zone | 1 cinematic wide per chapter, 1 per zone, all in the balanced state |
-| `character` | 6 rest + animations | Player rest poses and animations, front and left side |
+| `world` | 7 area + 43 zone (+ Ch1 Z00) | 1 cinematic wide per chapter, 1 authored vista per zone, all in the balanced state; beats are separate rows tagged `beat` |
+| `character` | 6 rest + animations + corruption stages | Player rest poses, animations, corruption stages, front and left side |
 | `cast` | creatures, guide, NPCs | Same recipe as the player |
 | `ui` | about 12 | One shot per screen |
 
-## world
+## 2. world
+
+### Zones
 
 Zone ids come from `concept_art/board.json` so they match the concept art. Balanced state only (the state the concept art shows). Dark and light variants are out of scope until asked for.
 
 | Chapter | Zones |
 |---|---|
-| Ch1 The Low Road | Z01 Road Start, Z02 Riverbend, Z03 Waystation Yard, Z04 Hollow, Z05 Cliff Foot, Z06 Arch Knoll |
+| Ch1 The Low Road | Z00 Ember House, Z01 Road Start, Z02 Riverbend, Z03 Waystation Yard, Z04 Hollow, Z05 Cliff Foot, Z06 Arch Knoll |
 | Ch2 The Climb | Z01 Cliff Foot Ledge, Z02 Lower Switchbacks, Z03 Ledge Settlement, Z04 Chimney Stair, Z05 Resting Shrine, Z06 Nest |
 | Ch3 The Arches | Z01 Rim Road, Z02 Barred Bridge, Z03 Safe Ground Loop, Z04 Still Valley, Z05 Apprentice, Z06 Failing Arch |
 | Ch4 The Aquifer | Z01 Landing Pool, Z02A High Gallery, Z02B Middle Gallery, Z02C Low Sump, Z03 Ferryman's Crossing, Z04 Drowned Cathedral, Z05 Sump Gate, Z06 Upwelling |
@@ -29,92 +49,25 @@ Zone ids come from `concept_art/board.json` so they match the concept art. Balan
 
 A chapter's rows are added only when its scene is in the build. Until then they do not exist (no skipped or pending rows).
 
-## character (the player)
-
-- Rest pose: balanced, dark, light, front and left side. Male and female share rig, model scheme and animations, so rest poses are shot for both sexes (6 poses, 12 shots).
-- Animations: shot on one balanced body, front and left side, at the clip's peak frame.
-  - Walk and run are the only clips that differ by sex: shot for male and female.
-  - All other clips are shot once: idle, crouch, crawl, roll, back-jump, dodge left, dodge right, jump, fall, land, freefall, swim, climb, wall-climb, push, loot, block, hit, dead, sword attack, staff attack, bow draw, bow attack.
-
-## cast
-
-- Creatures: every archetype in the build, in each state its roster row defines (balanced, dark, light; skip "n/a"), front and left side. Ch1: crow, cur, lamprey, stag.
-- Creature animations: idle, move, telegraphed attack, hit, death, front and left side, balanced. Dark and light get an extra attack clip only where `creatures.md` gives them a different attack set.
-- The guide: stage 1, stage 2, stage 3, restored, killed, skipped. Front and left side.
-- Other NPCs (dying pilgrim, reacting pilgrim, and later the smith, apprentice, Counter-Pilgrim, tithe keeper, ruler's agent): one rest pose each plus idle, added only when the model exists. NPCs on the player rig reuse its animations and need only the rest pose.
-
-## ui
-
-One shot per screen: main menu (live 3D stage, default starter state, one shot only; left third must stay clear, character grounded, Ch1 backdrop; no aspect, character-count or slot variants), controls screen, HUD, pause menu, character menu, loot window, dialogue card, boss restore/kill prompt, shrine rest, objective prompt, chapter end card. The dev console is out of scope.
-
-## Rules
-
-1. Four suites only: `world`, `character`, `cast`, `ui`. Never add a suite or a scenario class.
-2. Everything is a `QaManifest.cs` row. Checks are limited to: loaded, not null, shot taken.
-3. Add or change a row only when a chapter scene, model or rig, animation clip or UI screen is added or changed. Otherwise do not touch `QaScenarios`.
-4. World: exactly one wide shot per chapter and per zone, balanced state, no extra angles.
-5. Characters, NPCs and creatures: exactly front and left side. No third-person, three-quarter or sweep shots.
-6. Animations: one shot per angle at the clip's peak frame.
-7. If something else seems to need coverage, `ov ask`; do not add it.
-8. Each suite must finish in under 5 minutes. If it will not, split it by chapter inside the manifest, never by adding categories.
-9. Combat, scenery, gear, loot, traversal and perception scenarios are out of scope and deleted.
-
----
-
-# Revision 2026-12-08 (PROPOSED, not binding until approved)
-
-Supersedes rules 1, 3, 4, 5 and 7 above once approved. Then copy the binding parts into the QA paragraph of `project.toml` notes.
-
-## Goals
-
-1. Authored vistas: one fixed camera per zone and per chapter, where a player would stand.
-2. Beat shots: key moments, for scene direction against concept art.
-3. Corruption stage shots: one per stage, player model only.
-4. Animations shot in the default (balanced, spread 0) state.
-5. Small named subsets, runnable on their own.
-
-## Bugs found
-
-- Animations corrupted: `CharacterScenario` applies `PlayerBodyMark.AttachFixed` for the dark and light rest rows and never resets it, then `Freeze` locks it in. All male clips (after the male light rest) and female walk and run (after the female light rest) are shot at light spread 0.3. Fix: clips first in each gender block, and reset to `Ch1Outcome.None` before any clip row.
-- `CorruptionSpreadScenario` is in no suite and only runs with `-ovQaScenario corruption-spread`. It moves into the `character` suite as `player-corruption`, stages in the manifest.
-- Zone shots are auto-placed (6 m above the zone centroid, looking at the next zone), so angles are arbitrary. Replaced by authored rows.
-
-## Structure
-
-`ov` selects only a `Suite` string or a scenario `Name`, so each subset is a thin class (about 8 lines) in its suite's folder, with `Suite` unchanged (otherwise `ov` reports "Misplaced") and a distinct `Name`. Loop bodies move to shared runners; classes pass filtered manifest rows. Rows gain `Id`, `Chapter`, `Tag`, `ConceptId`, and world rows gain `Fov`.
-
-| Name | Suite | Content | Est. time |
-|---|---|---|---|
-| `world`, `character`, `cast`, `ui` | self | everything in the suite | under 5 min |
-| `ch1-vistas` | world | Ch1 area wide + Z00..Z06 authored vistas | 1.5 min |
-| `ch1-beats` | world | beat shots B01..B16 (below) | 1.5 min |
-| `player-rest` | character | male/female balanced, dark, light, front + left | 40 s |
-| `player-anims` | character | all clips, balanced, spread 0; walk/run both sexes | 1.5 min |
-| `player-corruption` | character | one shot per stage, male, front + left | 1 min |
-| `ch1-creatures` | cast | crow, cur, lamprey, stag, dog | 3 min |
-| `ch1-creature-rest` | cast | rest poses only | 1 min |
-| `ch1-guide` | cast | the 9 guide rows | 40 s |
-| `ui-menus` / `ui-play` | ui | menu screens / in-play screens | 1 min each |
-
-Later chapters add `chN-vistas`, `chN-beats` when their scene ships. Times are estimates.
-
-## Capture and captions
+### Capture and captions
 
 - Caption: `<concept image stem> | <what>`; `NO-ART` when no concept shot exists. `QaView` appends (Front)/(Side).
 - Actors: keep current QaStage/QaView settings (FOV 60, grey background, flat light). Balanced state everywhere except corruption and rest dark/light.
-- World: balanced state, dusk, mist as built. Single resolution for all suites.
+- World: balanced state, mist as built. Single resolution for all suites. Screen-space UI is hidden for world shots (D-135).
+- Cairns are dark until the first Draw (D-139), so vistas show the dark cairn; the lit teal cairn appears in the beats below.
 
-## Vista rules (cinematographer)
+### Vista rules
 
-- FOV 55-65 ground, 55 aerial. Eye 1.7-2.0 m above `Ch1Ground.Snap`. XZ authored at route points, Y snapped at runtime.
+- FOV 55-65 ground, 55 aerial. Eye 1.7-2.0 m above `Ch1Ground.Snap` (1.8 m used). XZ authored at route points, Y snapped at runtime.
 - Leading line (road), three depth layers, one player-scale reference. Never inside walls, rock or cliff; never off-route hilltops.
 - Do not frame fair-play seeds as hero elements: Z04 unaged hand, Z02 spring (no label/light).
+- Fog density 0.042 hides subjects past about 25 m, so cameras sit 15-30 m from subjects; the area shot thins fog to 0.006 for that shot only (D-135).
 
-## Ch1 vistas (world XZ = map.x, 360 - map.y; Y is an estimate)
+### Ch1 vistas (world XZ = map.x, 360 - map.y; Y is an estimate)
 
 | Zone | Camera | Look-at | FOV | Concept art |
 |---|---|---|---|---|
-| Z00 Toll-house | (16.5, 2.0, 135.5) NW inside, below 3.2 m wall, 2.5 m off west wall | (33, 1.0, 130.5) hearth, east door | 60 | none (brief ch1-z00-light-out.md) |
+| Z00 Ember House | (16.5, 2.0, 135.5) NW inside, below 3.2 m wall, 2.5 m off west wall | (33, 1.0, 130.5) hearth, east door | 60 | none |
 | Z01 Road Start | (108, ~4.3, 135) | (140, ~2.0, 129) cairn lower third | 62 | low_road_road_start_001 |
 | Z02 Riverbend | (298, ~3.3, 134) | (336, ~1.2, 121) | 62 | low_road_riverbend_001/002 |
 | Z03 Waystation Yard | (588, ~7, 148) | (645, ~7, 204) ruin, backlit | 65 | low_road_waystation_001 |
@@ -123,48 +76,119 @@ Later chapters add `chN-vistas`, `chN-beats` when their scene ships. Times are e
 | Z06 Arch Knoll | (480, ~12.8, 270) | (487, ~19, 310) obelisk, lookout | 60 | low_road_arch_knoll_001/002 |
 | Ch1 area | (330, 170, 40) estimate | (620, 10, 230) | 55 | low_road_road_001 |
 
-Notes: Z01 river is south in the map but on the left in the art, do not match that. Z02 ridge at x~297 and Z01 crest at x=120 may block the camera. Check each Y in the editor once, then fix the XZ if needed. Z03 well is out of frame. Z06 arch has no marker, look-at is an estimate.
+Notes: Z01 river is south in the map but on the left in the art, do not match that. Z02 ridge at x~297 and Z01 crest at x=120 may block the camera. Check each Y in the editor once, then fix the XZ if needed. Z03 well is out of frame. Z06 arch has no marker, look-at is an estimate. Coordinates are the 2026-12-08 estimates; actual cameras live in `QaManifest.cs`.
 
-## Ch1 beats (ranked, B11 most important)
+## 3. Ch1 beats
 
-Cheap = teleport plus forced state. Scripted = needs playback or a QA hook.
+Beat rows are separate rows tagged `beat`, for scene direction against concept art. Cheap = teleport plus forced state. Scripted = needs playback or a QA hook. B11 is the most important.
 
 | ID | Beat | Zone | Stage | Framing |
 |---|---|---|---|---|
-| B01 | Light Out: hand on the plank | Z00 | scripted | low shoulder, wide |
-| B02 | The torch choice | Z00 | scripted | over-shoulder, rack |
-| B03 | The scream | Z00-Z01 | scripted | wide, low |
-| B04 | Cairn tableau, Tana pinned | Z01 | scripted | wide from crest |
-| B05 | Settle at the cairn | Z01 | cheap | two-shot |
+| B01 | Ember House: the hand on the plank | Z00 | scripted | low shoulder, wide |
+| B02 | Decoy: Tana lights the torch, smothers the hearth, "Stay." | Z00 | scripted | over-shoulder, rack |
+| B03 | The scream, her light gone | Z00-Z01 | scripted | wide, low |
+| B04 | Cairn tableau, Tana pinned, ghoul astride | Z01 | scripted | wide from crest |
+| B05 | Settle at the lit cairn (after the first Draw) | Z01 | cheap | two-shot |
 | B06 | Bow gift at W1 | Z01 | cheap | two-shot, stone behind |
 | B07 | Boar tell | Z01 | needs boar model | low, side-on |
 | B08 | Clean spring | Z02 | cheap | wide, no text |
 | B09 | Waystation yard | Z03 | cheap | wide establishing |
 | B10 | Dead ring, Tana halts | Z04 | cheap | two-shot, wide |
 | B11 | Boss arena, Tana transformed | Z05 | needs phase force hook | wide from behind player |
-| B12 | The kneel | Z05 | scripted | over-shoulder, low, no UI |
+| B12 | The kneel ("Hale. Now.") | Z05 | scripted | over-shoulder, low, no UI |
 | B13 | Restore aftermath | Z05 | cheap (deed flag) | two-shot |
-| B14 | Kill aftermath | Z05 | cheap (deed flag) | wide, low |
-| B15 | Skip, left kneeling | Z05 | cheap (deed flag) | over-shoulder back |
-| B16 | Exit look-back, 3 deed variants | Z05 exit | scripted | wide back |
+| B14 | Absorb aftermath (Tana ends, coat and staff stay, Scruff lies on her) | Z05 | cheap (deed flag) | wide, low |
+| B15 | Leave, Tana left kneeling | Z05 | cheap (deed flag) | over-shoulder back |
+| B16 | Exit look-back, 4 deed variants (Restore, Absorb, mixed, Leave) | Z05 exit | scripted | wide back |
+| B17 | Z01 ghoul kneel (both knees, two prompts, no words) | Z01 | scripted | over-shoulder, low, no UI |
+| B18 | Z01 Restore end: ghoul seated with the button, cairn teal ring about 12 m | Z01 | cheap (Draw state forced) | two-shot |
+| B19 | Z01 Absorb end: residue and empty coat, vein on the arm, cairn teal ring about 6 m | Z01 | cheap (Draw state forced) | wide, low |
 
-Traps: no hostile dogs (Scruff friendly), no inspect text at the spring, no highlight on the unaged hand, shoot Z00 beats solo (co-op shares the camera). Z06 knoll beat optional. B07 and B11 depend on art/code (T-658 boar, phase force); add their rows only when they exist (rule: no rows for things not in the build).
+B01 to B16 stage values are from the 2026-12-08 plan; the Stage of B17 to B19 is a proposal. Beats built so far: B05, B06, B08, B09, B10 (cheap ones with no new hooks); B13 to B15 only when a deed-flag hook exists.
 
-## Corruption stages (`player-corruption`, male, idle pose, nothing else)
+Checks and traps:
+- No hostile dogs (Scruff friendly), no inspect text at the spring, no highlight on the unaged hand, shoot Z00 beats solo (co-op shares the camera). Z06 knoll beat optional.
+- B07 and B11 depend on art and code (T-658 boar, phase force); add their rows only when they exist (rule: no rows for things not in the build).
+- Opening checks (D-139): no player torch and no torch choice; Tana is the only light owner; no "Light out." or "Stay dark." text (the opening is "follow the light"); solo shows exactly one ghoul; the Shift prompt never shows while sprint is locked; prompts read "Restore her" (Y, hold) and "Absorb" with the "(she ends)" hint; no character creator or gender choice anywhere (fixed pilgrims Hale and Wynn); the cairn is dark until the first Draw, then teal `7FD6C8`; ghouls flee teal light and are drawn to Tana's torch; no pilgrim line is spoken.
 
-`CorrosionOverlay.Attach(..., SpreadPlan.Heart)`, `SetLight`, `SetSpread`. Spread to bones: 0.00 chest, 0.08 neck, 0.14 head, 0.30 shoulders, 0.38 spine, 0.50 hips, 0.56 upper arms, 0.66 upper legs, 0.76 lower arms, 0.86 lower legs, 0.95 hands, 1.00 feet.
-- Dark: 0.00, 0.15, 0.30, 0.40 (in-game Killed), 0.45, 0.60, 0.80, 1.00
-- Light: 0.00, 0.15, 0.30 (in-game Restored), 0.45, 0.60, 0.80, 1.00
-- The 7 s ramp clip is dropped from the default and kept under `player-corruption-ramp`.
+## 4. character (the player)
 
-## Amended rules
+- Rest pose: balanced, dark, light, front and left side. Hale (male rig) and Wynn (female rig) share rig scheme and animations, so rest poses are shot for both (6 poses, 12 shots).
+- Animations: shot on one balanced body, front and left side, at the clip's peak frame, always at balanced spread 0. Clips run first in each rig block and reset to `Ch1Outcome.None` before any clip row (`PlayerBodyMark.AttachFixed` is never left applied).
+  - Walk and run are the only clips that differ by rig: shot for both.
+  - All other clips are shot once: idle, crouch, crawl, roll, back-jump, dodge left, dodge right, jump, fall, land, freefall, swim, climb, wall-climb, push, loot, block, hit, dead, sword attack, bow draw, bow attack. The Draw gesture (Spell_Simple Enter, Idle, Exit; Restore and Absorb share it, D-141) is added when built. The staff is not a player weapon.
+- Corruption stages (`player-corruption`, male rig, idle pose, nothing else): `CorrosionOverlay.Attach(..., SpreadPlan.Heart)`, `SetLight`, `SetSpread`. Spread to bones: 0.00 chest, 0.08 neck, 0.14 head, 0.30 shoulders, 0.38 spine, 0.50 hips, 0.56 upper arms, 0.66 upper legs, 0.76 lower arms, 0.86 lower legs, 0.95 hands, 1.00 feet.
+  - Dark: 0.00, 0.15, 0.30, 0.40 (in-game Killed outcome), 0.45, 0.60, 0.80, 1.00
+  - Light: 0.00, 0.15, 0.30 (in-game Restored outcome), 0.45, 0.60, 0.80, 1.00
+  - The Draw marks (scar cap 2, vein segment per Absorb, on the drawing arm: right for Hale, left for Wynn) get stage rows when built.
+
+## 5. cast
+
+- Creatures: every archetype in the build, in each state its roster row defines (balanced, dark, light; skip "n/a"), front and left side. Ch1: crow, lamprey, stag, boar when built, the ghoul, and Scruff the dog.
+- Creature animations: idle, move, telegraphed attack, hit, death, front and left side, balanced. Dark and light get an extra attack clip only where `creatures.md` gives them a different attack set. Ghoul kneel (Kneeling_Tired) and the restored ghoul seated (Sit_Ground_Idle) when built.
+- The guide Tana: stage 1, stage 2, stage 3, restored, absorbed, left kneeling. Front and left side.
+- Ghoul end states (restored seated figure with the button; residue and crumbling empty coat) get rows when built.
+- Other NPCs (Z02 kneeling pilgrim, and later Orrin Pell, the smith, apprentice, Counter-Pilgrim, tithe keeper, ruler's agent): one rest pose each plus idle, added only when the model exists. NPCs on the player rig reuse its animations and need only the rest pose.
+
+## 6. ui
+
+One shot per screen: main menu (live 3D stage, default starter state, one shot only; left third must stay clear, character grounded, Ch1 backdrop; no aspect, character-count or slot variants; look per `art-requirements.md` section 6), controls screen, HUD, pause menu, character menu, loot window, dialogue card, boss Draw prompt (Restore / Absorb), shrine rest, objective prompt, chapter end card; the pilgrim picker (Hale or Wynn at the title; co-op shows the taken rig greyed) when the screen exists. `ui-menus` and `ui-play` split them. The dev console and Labs are out of scope.
+
+## 7. Rules
 
 1. Suites stay `world`, `character`, `cast`, `ui`. Subset classes are allowed only as thin classes in the suite folder with the same `Suite`; no new scenario logic outside shared runners.
-2. Checks stay: loaded, not null, shot taken.
-3. Add or change rows when a scene, model, clip, screen or beat is added or changed.
+2. Everything is a `QaManifest.cs` row. Checks are limited to: loaded, not null, shot taken.
+3. Add or change rows when a scene, model or rig, animation clip, screen or beat is added or changed. Otherwise do not touch `QaScenarios`.
 4. World: one authored vista per zone and one area wide, balanced. Beats are separate rows tagged `beat`.
-5. Characters/NPCs/creatures: front and left side only.
-6. Animations: one shot per angle at peak frame, always at balanced spread 0.
-7. Anything else: `ov ask`.
-8. Each name finishes in under 5 min.
-9. Nobody runs QA to verify; the author looks in the editor.
+5. Characters, NPCs and creatures: front and left side only. No third-person, three-quarter or sweep shots.
+6. Animations: one shot per angle at the clip's peak frame, always at balanced spread 0.
+7. If something else seems to need coverage, `ov ask`; do not add it.
+8. Each name finishes in under 5 minutes.
+9. Combat, scenery, gear, loot, traversal and perception scenarios are out of scope and deleted.
+10. Nobody runs QA to verify; the author looks in the editor.
+
+## 8. Labs (dev builds and Unity play mode only)
+
+D-132 plan, D-138 built. A main menu button "Labs" opens a screen of tiles. Each tile drops the player into the game at a chosen point with a prepared story state, for fast iteration without playing from the start.
+
+Screen:
+- Tiles ordered top to bottom, left to right, grouped by chapter/area, then zone (Ch1: Z00..Z06).
+- Tile = vista image + name label (e.g. "Ch1 Z03"). Images are the `ch1-vistas` shots (section 1, T-691). A tile without an image shows the label only.
+- Keyboard and controller navigable like the other menus (MenuKit).
+- Only in dev builds (`Debug.isDebugBuild`) and the editor; the button does not exist in release builds.
+- Later: beat tiles (`ch1-beats`) in a second group; not in the first version.
+
+State: each tile has a preset state a player would plausibly have on arrival (weapon gift taken, guide stage, deeds, keepsakes). Labs apply cumulative story state before each zone (`LabsProgress.cs`, D-138): opening flags (Z01+), S1/W1 and bow gift (Z02+), S2/W2 and dying-pilgrim leave (Z03+), S3/W3 and Z03 ghoul restore (Z04+), W4 and Z04 bodies return (Z05+); Z06 mirrors Z02. Flags are set via `Ch1Launch.BeforeLoad`, deeds and bow after spawn. Reuses the forcing code in `Debug/Ch1DevState.cs` and `Ch1ValleyForce`. Presets are data rows, one per tile, listed beside the QA vista rows so the zone list stays in one place.
+
+Variant picker, only where the decision tree has already branched before that zone:
+- Z00: no variant (the opening has no player torch choice, D-139).
+- Z05 outcome Restore / Absorb / Leave (for the exit look-back and anything after Z05).
+
+Gaps to revisit (D-138, adjusted to D-139):
+- Deed options are guesses; no per-variant deeds.
+- The Z01 ghoul always ends in a Draw (D-139), so there is no spare-or-kill deed; Labs has no Z01 Draw state yet (Restore or Absorb: the restored ghoul and button, pip, scar, vein, cairn lit). Whether Z02+ tiles get a Z01 Draw variant picker, since the tree has branched there, is for the author to confirm.
+- The built Z03 ghoul restore deed disagrees with D-139: the Z03 ghoul is kill-only (Draws exist only at the Z01 cairn ghoul and the Tana boss in the demo).
+- No keepsakes (Bone Button, bone tally, Z04 trio; the Ember House tally stick is the origin object); no XP or level; per-player DrawState is new and not saved, so Labs must force it.
+- Guide stage and Tana state not forced; hollow, dog and Together flags unset; W4b, W5, S4, S5 and cache or herb pickups unset; Z06 branch ordering assumed; second player gets deeds but not flags.
+
+Open:
+- Tile images are PNGs the author copies from `ch1-vistas` output into a Resources folder (workers do not run QA). Alternative later: render the tile live from the vista camera.
+- Co-op: first version is single player.
+- Which spawn point per zone: use the zone's route marker (same XZ as the vista camera's zone).
+
+## 9. Author playtest log (ad hoc)
+
+The author playtests when they choose and reports findings as they go; no ticket asks for a playtest. Optional log for a solo or co-op run from the built exe (not the editor): run (solo / co-op), build hash, start time of day, boss fight length, hits taken in the boss, deaths, softlock (where). Co-op checklist: `coop-story-plan-final.md` section 13.
+
+Things to look at:
+- Terrain textures on the road, rock and river bank (no stretch or flat colour).
+- Tana model and corruption material at S1 and at the boss.
+- Z06 lookout signage readable.
+- End card shows and returns to the menu.
+- Co-op HUD readable on a TV-sized capture (about 2 m viewing distance): health, stamina, prompts for both players.
+- Three look-back stills: Restore, Absorb, Leave.
+- Prompts that show a labelled choice (feeds T-634).
+- Actions with no sound.
+- Boss fight: phase changes fair, telegraph readable, camera clipped by the cliff, Restore hold cancelled by a hit, where you died, which attack hurt most.
+- Co-op: both players get their own prompts, shared props behave, a death resets the fight or only that player, camera when players split.
+- Video cut: best 10 moments (3 to 5 s each: time, what, why); worst 5 visible placeholders (time, what).

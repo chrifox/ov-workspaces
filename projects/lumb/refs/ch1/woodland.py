@@ -350,6 +350,111 @@ def add_satellites(scene, world, plants, rng):
     return children
 
 
+REF_ZONES = ("Z01", "Z02")
+GROUND_KINDS = ("bracken", "sedge", "shrub", "bramble", "nettle", "horsetail", "iris", "meadowsweet", "cattail", "litter", "fungus")
+ZONE_COVER = {
+    "Z03": (0.40, (("sedge", 0.6), ("litter", 0.4))),
+    "Z04": (0.35, (("litter", 0.8), ("bracken", 0.2))),
+    "Z05": (0.08, (("litter", 0.6), ("sedge", 0.4))),
+    "Z06": (0.40, (("bracken", 0.55), ("litter", 0.45))),
+}
+ZONE_SEED_OFFSET = 1000
+ZONE_MIN_SPACING = 1.0
+ZONE_MARKER_CLEAR = 2.5
+ZONE_SITE_CLEAR = 8.0
+ZONE_CLUMP_KEEP = 0.45
+REED_ZONE = "Z02"
+REED_STEP = 2.5
+REED_CLUMP = (4, 7)
+REED_SPREAD = 1.1
+REED_BEYOND_WATER = (-0.3, 1.2)
+REED_SKIP = 0.2
+REED_EDGE_CLEAR = 3.0
+REED_SEED_OFFSET = 2000
+
+
+def poly_area(poly):
+    return abs(sum(poly[i][0] * poly[(i + 1) % len(poly)][1] - poly[(i + 1) % len(poly)][0] * poly[i][1] for i in range(len(poly)))) / 2
+
+
+def zone_outline(scene, zone):
+    return [tuple(p) for p in next(z for z in scene["zones"] if z["id"] == zone)["outline"]]
+
+
+def reference_density(scene, props):
+    rates = []
+    for zone in REF_ZONES:
+        n = sum(1 for p in props if p["zone"] == zone and p["kind"] in GROUND_KINDS)
+        rates.append(n / poly_area(zone_outline(scene, zone)))
+    return sum(rates) / len(rates)
+
+
+def zone_blockers(scene):
+    markers = [tuple(f["centre"]) for f in scene["features"] if f["type"] in ("marker", "shrine", "lookout", "boss") and "centre" in f]
+    sites = [tuple(f["at"] if "at" in f else f["centre"]) for f in scene["features"] if f["type"] in ("building", "well", "hollow") and ("at" in f or "centre" in f)]
+    return markers, sites
+
+
+def place_zone_cover(scene, world, density):
+    markers, sites = zone_blockers(scene)
+    out = []
+    for zone, (share, mix) in ZONE_COVER.items():
+        rng = random.Random(SEED + ZONE_SEED_OFFSET + int(zone[1:]))
+        outline = zone_outline(scene, zone)
+        target = round(density * share * poly_area(outline))
+        xs, ys = [p[0] for p in outline], [p[1] for p in outline]
+        placed = []
+        for _ in range(TRIES * 4):
+            if len(placed) >= target:
+                break
+            p = (round(rng.uniform(min(xs), max(xs)), 1), round(rng.uniform(min(ys), max(ys)), 1))
+            if not inside(p, outline) or edge_dist(p, outline) < EDGE_INSET or world.road(p) < COVER_ROAD_CLEAR:
+                continue
+            if clump_noise(p) < ZONE_CLUMP_KEEP or any(math.dist(p, m) < ZONE_MARKER_CLEAR for m in markers) or any(math.dist(p, s) < ZONE_SITE_CLEAR for s in sites):
+                continue
+            if any(math.dist(p, q["at"]) < ZONE_MIN_SPACING for q in placed):
+                continue
+            kind = rng.choices([k for k, _ in mix], [w for _, w in mix])[0]
+            placed.append({"zone": zone, "kind": kind, "at": list(p), "yaw": rng.randrange(360), "scale": kind_scale(kind, rng) if kind != "litter" else skewed(rng, LITTER_SCALE)})
+        out += placed
+    return out
+
+
+def place_reeds(scene, world):
+    rng = random.Random(SEED + REED_SEED_OFFSET)
+    outline = zone_outline(scene, REED_ZONE)
+    stream = next(f for f in scene["features"] if f["type"] == "stream")
+    river, half_width = stream["path"], stream["width"] / 2
+    markers, _ = zone_blockers(scene)
+    reeds = []
+    for a, b in zip(river, river[1:]):
+        length = math.dist(a, b)
+        nx, ny = (b[1] - a[1]) / length, (a[0] - b[0]) / length
+        for i in range(int(length // REED_STEP)):
+            t = (i + rng.random()) * REED_STEP / length
+            side = rng.choice((-1, 1)) * (half_width + rng.uniform(*REED_BEYOND_WATER))
+            centre = (a[0] + (b[0] - a[0]) * t + nx * side, a[1] + (b[1] - a[1]) * t + ny * side)
+            if not inside(centre, outline) or edge_dist(centre, outline) < REED_EDGE_CLEAR or rng.random() < REED_SKIP:
+                continue
+            for _ in range(rng.randint(*REED_CLUMP)):
+                p = (round(centre[0] + rng.uniform(-REED_SPREAD, REED_SPREAD), 1), round(centre[1] + rng.uniform(-REED_SPREAD, REED_SPREAD), 1))
+                if not inside(p, outline) or world.road(p) < BANK_ROAD_CLEAR or any(math.dist(p, m) < ZONE_MARKER_CLEAR for m in markers):
+                    continue
+                reeds.append({"zone": REED_ZONE, "kind": "cattail", "at": list(p), "yaw": rng.randrange(360), "scale": skewed(rng, BANK_SCALE)})
+    return reeds
+
+
+def verify_zone_props(scene, world, props):
+    markers, sites = zone_blockers(scene)
+    for p in props:
+        if p["zone"] not in ZONE_COVER and p["zone"] != REED_ZONE:
+            continue
+        at = tuple(p["at"])
+        assert inside(at, zone_outline(scene, p["zone"])), p
+        assert world.road(at) >= COVER_ROAD_CLEAR - 0.5 or p["kind"] == "cattail", p
+        assert not any(math.dist(at, s) < ZONE_SITE_CLEAR for s in sites) or p["zone"] == REED_ZONE, p
+
+
 def main():
     scene = json.load(open(sys.argv[1]))
     dressing = json.load(open(sys.argv[2]))["props"]
@@ -363,8 +468,15 @@ def main():
     plants += place_spring(scene, world, rng)
     props = trees + place_logs(world, around, rng) + plants + add_satellites(scene, world, plants, rng) + place_litter(world, around, rng)
     props += place_fungi(props, rng)
-    json.dump({"props": props}, open(sys.argv[4], "w"), indent=1)
-    print(len(trees), "trees", len(props), "props")
+    density = reference_density(scene, props)
+    extra = place_zone_cover(scene, world, density) + place_reeds(scene, world)
+    verify_zone_props(scene, world, extra)
+    props += extra
+    with open(sys.argv[4], "w", newline="\n") as out:
+        json.dump({"props": props}, out, indent=1)
+    print(len(trees), "trees", len(props), "props", "ref density %.4f/m2" % density)
+    for zone in sorted({p["zone"] for p in props}):
+        print(zone, sum(1 for p in props if p["zone"] == zone and p["kind"] in GROUND_KINDS), "ground cover", sum(1 for p in props if p["zone"] == zone and p["kind"] == "cattail"), "cattail")
 
 
 if __name__ == "__main__":

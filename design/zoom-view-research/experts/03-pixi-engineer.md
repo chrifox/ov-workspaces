@@ -1,0 +1,33 @@
+# 03 Pixi.js / WebGL rendering position
+
+## Verdict
+Do not use Pixi for v1. Build the zoom page as DOM + CSS transforms (a single transformed "world" div) for the 3-4 semantic levels, with Canvas2D or SVG only for the few bulk-glyph layers (treemap tiles, edges). Pixi is the right tool only if a single level must show more than ~5-10k live, individually interactive, animated things. This page will not: even the largest test project (lumb Assets) is mostly folders and files, and semantic zoom means you never draw them all at once.
+
+## Where Pixi loses (honestly)
+- Bundle: pixi.js v8 full import is ~450-500 KB min / ~150 KB gzip; tree-shaken minimal (Application + Container + Graphics + Text) lands ~250-300 KB min. The whole current web UI has no UI lib. Embedded via go:embed it bloats the binary by that amount; acceptable size-wise, but it is the single largest dependency and CLAUDE.md requires explicit approval for new deps. `pixi.js` plus `@pixi/react` is two deps (and a React-reconciler dependency chain).
+- Text: this is the killer. The page is mostly labels (file names, ticket titles, function names). DOM text is subpixel-crisp at every zoom, selectable, searchable with Ctrl+F, screen-reader readable, supports ellipsis/wrapping/Unicode/RTL/emoji for free. Pixi `Text` rasterises to a canvas texture at a fixed resolution: scale it up past the baked resolution and it blurs; re-rasterising on every zoom step is expensive (each Text = one canvas draw + GPU upload, ~0.1-1 ms; 2,000 labels re-baked on zoom is a visible hitch). `BitmapText` is cheap and batches, and v8 supports dynamic bitmap fonts and SDF/MSDF (`fontFamily` + `distanceField`), but SDF needs generated atlases for multi-script, has artefacts on thin fonts at small sizes, and still loses hinting. Swedish diacritics (language-notes) and novel-notes Unicode make the fixed-charset bitmap approach fragile. Pixi v8 also has `HTMLText`, which is SVG foreignObject rasterised: slow and blurry-ish, not a fix.
+- Accessibility: canvas is opaque. Pixi v8 has an AccessibilitySystem that overlays hidden divs per `accessible` object, but it is clunky at thousands of nodes. The repo mandates keyboard nav and ARIA; with DOM you get it by default (buttons, links, `aria-label`, tab order, focus rings). With Pixi you re-implement focus, tab order and screen-reader tree by hand. This alone likely violates a project rule at acceptable effort.
+- Testing: jsdom has no WebGL. Pixi v8 in vitest/jsdom needs mocking the whole renderer or `canvas` shims; practically you test your scene-graph builder as pure data and leave rendering untested. DOM zoom components test fine with Testing Library. Playwright screenshot tests are the only real option for Pixi, and ov does not have that in the web test pipeline.
+- React integration: `@pixi/react` v8 works (JSX `<pixiContainer>`, `extend()`), but it is a second reconciler and its re-render model fights react-query data updates; hundreds of nodes per frame diffing through React is not free. Hit-testing/events come from Pixi's federated event system (pointer events on display objects, `eventMode='static'`), which is fine but separate from React's, so tooltips, focus, context menus and the "related items" panel need a bridge. Imperative Pixi in a `useEffect` inside one component is cleaner than @pixi/react, but then it is not "React".
+- Style: CSS modules, theming (light/dark via CSS variables), `prefers-reduced-motion`, and the health guard on file size all assume DOM. Pixi would need a parallel theme pipeline (hex numbers in JS).
+- Embedding: no real obstacle; Vite bundles it into web/dist and Go embeds it. Single chunk, no runtime fetch. Fine. Needs WebGL: Chrome/Firefox/Safari all have it; blocklisted GPUs fall back (v8 has WebGPU first, WebGL2 fallback, and canvas fallback is gone in v8).
+
+## Where Pixi wins (so it is a fair fight)
+- Culling and batching: tens of thousands of sprites/graphics at 60 fps; v8 batcher handles ~100k quads. `cullable` + `Culler` on Containers is cheap. If a view ever shows every function across lumb's C# (~tens of thousands of symbols) as one dense heat map, Pixi/Canvas wins.
+- Texture memory: for an asset browser with thumbnails (Tripo models, concept art, textures), Pixi's atlas/GPU memory is efficient, but a DOM `<img loading="lazy">` with `content-visibility: auto` handles a few thousand thumbs OK; the browser manages decode and eviction. Pixi demands you manage texture destroy/GC yourself (v8 has `textureGC` but it is manual-ish).
+- Smooth continuous pan/zoom with many edges (graph lines between related items).
+
+## Real numbers for this app
+Semantic zoom shows at most one level's children: typically 10-300 nodes, rarely 2-5k (a flat Assets dir). DOM handles ~3-5k simple absolutely-positioned elements transformed by a parent transform at 60 fps if each is `contain: strict` and uses `content-visibility`. Above that, virtualise (render only nodes intersecting the viewport via a quadtree/binary search over the treemap layout, which `web/src/lib/treemap.ts` already yields as rects). That is simpler than adopting WebGL.
+
+## Recommendation
+1. DOM world container with `transform: translate/scale` driven by one `useRef`'d camera, updated with rAF and written via CSS custom properties (`--zoom`, `--x`, `--y`); no per-node React state on pan. Zoom is a level change, not a continuous scale of text: swap representations at thresholds (e.g. 0.25 / 1 / 4 of a "level" scale) and keep text at constant pixel size (counter-scale or render each level at native size). This avoids the blurry-text problem completely, which a pure Pixi scale-the-stage approach suffers.
+2. Reuse `lib/treemap.ts` for layout; viewport-cull by rect intersection; a lazy Canvas2D/SVG layer only for edges between related items.
+3. Keep the renderer behind a narrow interface (`LayoutNode[]` in, DOM out) so a Pixi layer can be dropped in for one heavy level later, if profiling proves need (trigger: >5k visible nodes at <30 fps in Chrome on the author's machine).
+
+## Risks
+- Scope: choosing Pixi early burns the ticket budget on text, a11y and test infrastructure that DOM gives free.
+- Over-correcting: DOM with thousands of unculled nodes and per-node React state will jank; discipline on culling and memoisation is required.
+
+## Wrong-expert prediction
+Someone (likely the "game/graph visualization" or UX expert) will say "it is a zoomable map, so Pixi" by analogy with infinite-canvas tools, ignoring that the content is text-heavy hierarchical data where DOM text, a11y and testing dominate, and that continuous scaling of text is the wrong zoom model anyway.

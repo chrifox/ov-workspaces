@@ -1,3 +1,5 @@
+> Amended 2026-12-09 (D-139): the pilgrim power is the Draw (Restore or Absorb at a kneeling corrupted person; walk away = Leave); co-op has no first-commit lock; see design/coop-story-plan-final.md. Z01 beats 1-2 follow "follow the light", not the torch choice.
+
 # Zone storyboard
 
 > **OVERRIDE 2026-12-08:** Ch1 now opens with Z00 "Light Out" (`ch1-z00-light-out.md`), which replaces Z01 beat 1 (no scream over the card; the scream follows the Z00 silence) and trims beat 2 (no weave drill 2c, no combo 2e, no second scream). S1 lines: "Took your time." is dropped and "You came when I screamed. Nobody does that." becomes "I said stay dark." Tana lit and carried the torch; why stays unanswered.

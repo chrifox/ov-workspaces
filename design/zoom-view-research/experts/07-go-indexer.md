@@ -1,0 +1,52 @@
+# 07 Go backend / indexer
+
+## What exists (read from repo)
+- `codemap.Build(dir)`: `git ls-files`, then per file: `.go` via `go/parser` (SkipObjectResolution), `.cs` via two line regexes (type, public/internal method). Output is a flat text string for agent prompts, not a graph. Whole-repo, no cache, fails entire build on one bad Go file.
+- Server: Go 1.22 `ServeMux` patterns (`GET /api/p/{proj}/...`). `events` is SSE by polling a sha256 fingerprint every `eventsEvery=2s`, with a 1s per-project memo (`fingerprintCache`). It fingerprints run rows, ticket index, and mtimes of ~8 ov files only. It does NOT see the project repo. Client refetches on change.
+- `glob.Match` compiles a regex on every call (no cache); fine for config, bad for 50k-file loops. Cache compiled patterns before using it in the indexer.
+
+## Position: build a typed node/edge store, serve slices, never the whole graph
+One new package `internal/zoom` (small files, per the health guard): `Node{ID, Kind, Name, Parent, Path, Line, Weight, Meta}` and `Edge{From, To, Rel}`. IDs are stable path-like strings: `file:src/a.go`, `sym:src/a.go#Server.events`, `ticket:T-12`, `asset:Assets/Chars/x.fbx`. Parent forms the hierarchy (the zoom axis). Edges form "related". Everything else is derived.
+
+### Two hierarchies, merged by root
+Level 0 project, then lenses: Code (dir > file > symbol), Content (docs, assets, scenes), Work (milestone > ticket > run). Do not unify them into one tree; make them sibling roots under the project, and use edges to cross between them (ticket touches file, scene references prefab).
+
+### API (all GET, JSON, `Cache-Control: no-cache` plus ETag from the index version)
+- `/api/p/{proj}/zoom/tree?parent=<id>&depth=1`: children of a node with `{id, kind, name, weight, childCount, health?}`. On demand. Aggregates (weight, childCount, worst health) are precomputed bottom-up once per index build so the top level costs O(children), not O(subtree). Cap 2,000 children per response, with an `other` rollup node past that (a Unity `Assets/` folder with 20k files must not be sent whole).
+- `/zoom/node?id=`: detail (symbols, doc excerpt, metadata, preview URL).
+- `/zoom/related?id=&limit=`: edges both directions grouped by rel, each with the target node. Also returns related at ancestor level when the node has none (so a folder shows its children's outbound edge rollup).
+- `/zoom/search?q=`: in-memory substring/prefix over names and paths, ranked, top 50. A trigram or sorted-slice index is overkill under ~200k nodes; linear scan with `strings.Contains` on lowercased names is about 1-3 ms per 100k nodes.
+- `/zoom/asset?path=`: file serving through `http.ServeContent` with path-containment check (`filepath.Rel`, reject `..`; the existing health/source does similar). Never serve outside the project root. Reject symlink escapes via `EvalSymlinks`.
+- Avoid a "dump full graph" endpoint; the client (pixi or React) should request per visible level. Edges within a level can be sent in one call: for the visible children, edges between siblings, compressed as index pairs.
+
+## Extractors (stdlib only; be honest about quality)
+Interface: `Extract(path string, src []byte) ([]Node, []Edge)`, registered by extension. A failing extractor yields the file node only; never fail the build (today's codemap does fail it: fix).
+- **Go**: `go/parser` + `go/ast`; real. Imports give file/package edges (`go/build` is not needed; resolve import path prefix with the module name from `go.mod` text). Methods grouped under receiver type. ~10-20 ms per 100 files.
+- **C#**: no parser in stdlib. Regex plus brace-depth tracking (strip strings/comments first with a small state machine) gets namespace, type, member signatures at ~90% on normal code; fails on preprocessor blocks, raw strings, and nested generics in odd spots. `using` and `: Base` give edges. Unity bonus: MonoBehaviour class name equals file name, and `.meta` guid links script to scene/prefab.
+- **TS/TSX/JS**: no parser. Line scanner for `export (async )?(function|const|class|type|interface|enum) Name`, `import ... from '...'`, `export * from`. Resolve relative imports against the file set plus `tsconfig` `paths`/`@/` alias (read tsconfig as JSONC: strip comments by hand). Good for file-level edges (very reliable), symbol-level only for exports. Do not try to extract local functions or JSX component bodies. Pitfall: template literals and regex literals containing `import` text; handle with a minimal tokenizer that skips strings/comments.
+- **Python**: `^(class|def|async def)\s+(\w+)` with indent giving nesting (indent = parent), plus `import`/`from x import`. Indentation makes this as good as a parser for structure. Relative imports resolved against package dirs with `__init__.py`.
+- **Markdown**: headings are the hierarchy (`#` depth gives parent). Links `[](x.md)` and `[[wikilinks]]` give edges (novel-notes, language-notes likely use them). Frontmatter (`---` block, simple `key: value`; no YAML lib) for tags. Ticket and spec refs `T-123` by regexp across docs.
+- **Unity YAML**: `.meta` is trivially `guid: <32hex>` (regexp). `.unity`/`.prefab` are YAML 1.1 with custom tags (`--- !u!1 &123`) that no stdlib parser handles and Go has no YAML at all; do a document splitter on `^--- !u!(\d+) &(\d+)` then line-scan for `m_Name:`, `m_Script: {fileID, guid}`, `m_SourcePrefab`, `{fileID: N}` refs. Yields GameObject names, component types (class id map: 1 GameObject, 4 Transform, 114 MonoBehaviour, 1001 PrefabInstance), and guid-to-asset edges. Needs `Library`-free guid map built from all `.meta` first (two-pass index). Scenes can be 50 MB: stream with `bufio.Scanner` with a large buffer (default 64 KB line limit will break on long lines), and cap per-file work. Honor `.gitignore` Library/Temp via `git ls-files`.
+- **Binary assets**: no parsing in general. Node from stat (size, mtime, ext), with Kind by extension. Image: `image.DecodeConfig` gives w/h for png/jpeg/gif only (webp, psd, tga, exr not in stdlib; TGA/PSD show size only). WAV: parse the 44-byte header by hand for duration; MP3/OGG duration is not available without a decoder (estimate from size/bitrate only; label as approximate, or skip). FBX/GLB/blend: GLB has a JSON chunk (cheap to parse: mesh/material/animation counts, `encoding/json`); FBX binary, blend are opaque. The Python side (unity-tools) could emit sidecar JSON; consider a convention `*.ov.json` sidecar for opaque assets rather than fighting formats. Thumbnails: serve originals, let the browser scale; do not decode/resize in Go (`image/draw` only, no resize good enough, no webp).
+- **ov data**: tickets, specs, milestones, decisions are already indexed in `core` (`p.Index()`); adapt as Work-lens nodes. Edges: ticket refs (`T-n`), ticket branch changed files (git diff names, which is also the best "ticket touches file" edge), health scores per file (existing `internal/health`), churn.
+
+## Related edges, ranked by cost/value
+1. Import/using/link edges (cheap, high trust). 2. Ticket-to-file via git history `git log --name-only` (one process, parse once; ov already does for churn). 3. Co-change (files edited in the same commit, counted; threshold >= 3) as "implicit related" that works for ALL project types including assets. 4. Same-name/guid reference (Unity). 5. Directory siblings are implicit; don't store.
+Store adjacency as `map[id][]edgeIdx` plus rel-type counts; related query is an O(degree) lookup.
+
+## Caching and invalidation
+- Index lives in memory per project (`atomic.Pointer[Index]`), persisted as gob/JSON under `<workspace>/cache/zoom/<proj>.json` keyed by version for fast restart. Cold build for a repo like lumb must be measured; Unity repos with tens of thousands of files are the stress case.
+- Per-file cache keyed by `(path, size, mtime)` or, for tracked files, the blob hash from `git ls-files -s` (cheap, one process, gives content identity without reading files). Rebuild only changed files; recompute edges and aggregates after a delta (edges need a second pass because resolution depends on the global file set).
+- Version trigger: `git rev-parse HEAD` plus `git status --porcelain=v1 -z` hash (about 20-100 ms on large trees; the Windows git is slower, cap at once per 2s, reuse the `fingerprintCache` idea). That covers tracked and modified files and untracked-not-ignored. No fsnotify (not stdlib); polling is the project's established choice and fits.
+- Untracked-but-ignored (Unity Library) is deliberately invisible. But the ov-workspace assets (Tripo models, Suno audio in lumb: "tools/sources stay in ov workspace") are outside the repo: the project config needs extra roots, each with a `filepath.WalkDir` and a directory-mtime fingerprint.
+- SSE: reuse `/events`; add a third fingerprint field `zoom` (index version). Client invalidates `['zoom', proj]` queries on change. Do not push the diff; push the version and let react-query refetch visible levels. Initial build runs in a goroutine; endpoints return `{building: true, progress}` with 202 until the first complete index (do not block HTTP for 20 s).
+
+## Performance budgets (targets, to be measured)
+Cold index 10k files < 3 s on Go and TS (parsing dominated by disk); Unity 50k assets 10-30 s the first time, mostly `.unity`/`.prefab` scans, so run it lazily: file nodes immediately, deep YAML extraction on demand per scene (`/zoom/node` triggers it, result cached). Tree response < 50 KB. Memory: ~200 bytes of struct + strings per node; 500k nodes is ~150 MB, so cap or defer symbol-level to on-demand per file (recommended: symbols are NOT in the global index except for search of top-N file names; parse a file when its node is expanded, cached by blob hash).
+
+## Risks
+1. Cold index on Unity/monorepo blocks usability; mitigate with lazy two-tier extraction and `building` state.
+2. Regex extractors silently wrong on odd code; label provenance (`source: regex|ast`) in `Meta` so the UI can show confidence, and test with fixtures per language (CLAUDE.md demands tests; each extractor must stay a small file for the health guard).
+
+## What another expert will get wrong
+The front-end/graph experts will want the full graph streamed to the client for layout. At 100k+ nodes that is the wrong shape: layout of non-visible levels is wasted, and parent aggregates must be server-side. Keep layout (treemap/pack) client-side per visible level only, with the server doing only roll-ups.

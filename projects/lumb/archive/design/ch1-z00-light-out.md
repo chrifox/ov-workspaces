@@ -1,3 +1,5 @@
+> SUPERSEDED 2026-12-09 by D-139 and design/coop-story-plan-final.md ("follow the light": Tana lights a decoy torch, no player torch, no "Light out.", sprint unlocks at the light-drop, solo gets one ghoul). Do not build from this file.
+
 # Ch1 Z00 "Light Out" (FINAL CANDIDATE, 2026-12-08)
 
 Status: FINAL CANDIDATE after a four-role review (writer, director, game designer, critic: all said revise; draft 2 applied their fixes) plus a perception audit. Builds on the shipped Ch1 expansion (M-021 to M-025). Author said go on 2026-12-08: plan work and start autopilot. No tickets. If approved, it supersedes `zones.md` Z01 beats 1 and 2 and the S1 lines in beat 5, and adjusts `ch1-plan.md`.
