@@ -1,0 +1,16 @@
+{
+  "project:": {
+    "dir:public": [
+      -1,
+      -2
+    ],
+    "file:.gitignore": [
+      -2,
+      -2
+    ],
+    "file:biome.json": [
+      0,
+      -2
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+# Ch1 zones: The Low Road
+
+Status: current as of 2026-12-09
+
+Per-zone geography, beats and shots for Chapter 1. Rules, boss, stones, keepsake lines and co-op rules are in `ch1-plan.md`. The Z00 to boss beat sheet with exact lines, timings and 1P/2P columns is `coop-story-plan-final.md` section 5 (canonical for lines). Ch2 to Ch7 zones are in `zones.md`.
+
+## How to read this
+
+- Beat types: teach, encounter, deed, shrine, lookout, boss, seed (fair-play seed), card (no-art UI card).
+- Shot status uses the board words: approved, draft, needed, rejected. **new** means there is no board entry yet and one must be added.
+- Ch1 variants: dark and balanced only. Ch1 has no keep (light) deed by design, so light is shown only by the dev-only state toggle for the fellowship video (D-063). Time of day: no cycle; dark zones are lit by a fixed moon (D-097).
+- Distances are scene metres. Ch1 is about 980 m, 20 to 30 minutes (D-063).
+
+## Overview
+
+Zone names are carried by waymark stones, not by an automatic card. Route order: Z00, Z01, Z02, Z03, Z04, Z05. Z06 is an optional branch off Z02 that rejoins Z03. Shrines S1 to S5. Exit from Z05 to Ch2 The Climb. Main path about 18.5 min plus Z00 about 1 min; optional about 8 min.
+
+| Zone | Min | Main path | Enemy (purpose, tell, verb) | Optional | Teaches |
+|---|---|---|---|---|---|
+| Z00 | 1 | Ember House: Tana's decoy, smother, light-drop, scream (`coop-story-plan-final.md` section 5 rows 1-9) | scripted ghoul shadow and hand only | none | Hold Interact, sprint |
+| Z01 | 4.5 | Run with road glimpses; ghoul fight and the first Draw; S1 rest; walk; W1 stone and bow; boar | Ghoul hunts Tana, lured by her torch; tell: wet rasp, hunched sway, 0.8 s crouch and crack; verb dodge, block. Lone boar roots by the blood trail; tell: snort, scrape, 1.5 s head-low freeze; verb lock-on, dodge, swap | Scruff's hollow (per-player caches); crouch arch cache | Dodge, block, the Draw, swap, lock-on |
+| Z02 | 3 | Crouch arch; dying pilgrim deed; bloom gate; S2 rest; clean spring | NONE | Two sleeping boars (sneak, shoot or fight; more than 60 m before the spring, out of its sight) | Crouch, sneak, aimed shot |
+| Z03 | 4.5 | W2; patrol boar; yard sounder of 3 boars (the one group); S3 rest; reacting pilgrim (Orrin Pell); ruin ghoul | Patrol boar: stealth pass, gap-closer. Sounder: guards the yard, shield and lock-on cycling, co-op adds exactly one. Ruin ghoul: lured by a burning torch, shoot the torch to snuff it; kill only, no kneel | Waystation interior (boots, ledger), hearth holdout | Pick-off, swap under pressure |
+| Z04 | 2.5 | Near-silence ring; 3-body Remembrance deed; Tana halts; one lone edge ghoul | Edge ghoul breaks the silence; shield timing plus bow kiting (first cut if time runs short: count becomes 7) | none | Remembrance |
+| Z05 | 4 | S5 rest and one lit torch at the arena edge (no explanation of who lit it); Tana grinds out her own torch at the ring edge (`coop-story-plan-final.md` section 5 row 27); boss; look-back | Tana | none | Exam |
+| Z06 | +4 | Branch from Z02 | Dark stag elite, one telegraphed mutation | Lookout, deer deed, knoll chest | Mastery |
+
+## Z01 Road start
+
+- Entry: the Ember House (Z00), spawn marker `z00-spawn` at about x=26 inside the house (house spans x 14 to 38 on the run path). Exit: link to Z02 at about (196,221).
+- Shrine: S1 at the opening cairn, about (130,226).
+- Variants: dark and balanced. The only zone change is S1 (balanced: dry, worn stones; dark: black film on the pile). The deed does not change the zone, only the guide's reaction.
+
+| # | Beat | What happens | Shot | Status |
+|---|---|---|---|---|
+| 1 | Card | Chapter card over black, no scream: wind, a coal ticking, Scruff breathing. No lore, no start menu | Chapter card (`low_road_area`) | approved |
+| 2 | Z00 and forest run | Z00 is `coop-story-plan-final.md` section 5 rows 1-9. The forest run (rows 10-11) is trimmed to three obstacles: the first fallen log (2b), the tree fall (2d) and the blind crest (2f); no weave drill, no combo, no second scream. Sprint speed 5.5 m/s; the rise is at (118,226). Beats 2b, 2d, 2f below | Boots on the road | new |
+| 2b | Run: jump | First fallen log (0.6 m, `JumpClearance.WallHeight`, marker `run-jump-1`) lies across the whole road, east of the Ember House. Prompt Jump 0.8 s before contact. Clipping it costs a stumble, it never blocks | Fallen log across the road | new |
+| 2d | Run: dodge | A rotted tree snaps loose beside the road with a 0.8 s crack and dust telegraph, then crashes across it, falling behind the player (built: `OpeningTreeFall`, crack then fall sound, camera thud). It is a set piece, not a hazard. Same 0.8 s telegraph the ghoul uses, so the fight's first read is already learned | Tree falling across the road | new |
+| 2f | Run: crest | Trees thin, the road climbs (x 100 to 118). The rise is a blind crest: terrain hides the scene until about 1.5 s before arrival. Then the player sees Tana pinned at a dark moonlit cairn, ghoul astride, Scruff harrying the creature. Tana's dropped staff lies near; her snuffed torch smokes on the road. Control stays with the player | Pinned at the tree | new |
+| 3 | Fight | The player has sword and shield (no sword pull). Contextual prompts only: Attack on the grab and Dodge on the first telegraph. The Shade ghoul aims its first telegraph and strike at Tana until the player's first weapon action or 3 s. It telegraphs 0.8 s and strikes for about 20% of max HP. As the player arrives it rakes Tana's wrapped arm, the arm that hides her old marks, and the wound is darker than it should be (a second rake lands if the player stalls). The stakes are real: the player can die, and if Tana's grip runs out she goes down, which reads as slipping, not dying. Either failure is a 0.3 s cut to black and a reset in 2 to 3 s: the zone stays loaded, a snapshot is taken when the fight starts, and the creature, Tana's grip and the player position all reset. The retry starts at the rise with the scream and snarl audio, without the card. After two failures the fight eases silently. Tana never dies for good, since she is the Ch1 boss. The staff is a stat-less keepsake (D-063) and stays Tana's. The fight ends at the kneel and the first Draw (`coop-story-plan-final.md` section 6). The ghoul uses its Bite clip while feeding and as its alternate attack. Tana's health bar is hidden until the fight starts, then shows already at 80% (knocked down) and falls with her grip while the ghoul bites | Sword in the cairn | new |
+| 4 | Settle | After the first Draw the cairn lights and Tana gets up on the second try (`coop-story-plan-final.md` section 5 rows 15-18). Scruff goes to Tana, not the player. She never thanks | Tana against the cairn | new |
+| 5 | Shrine | S1, first rest, framed with the cairn and Tana together, no UI until she finishes talking. The player only listens (protagonists never speak). Lines in `coop-story-plan-final.md` section 5 rows 16-20. The torch and the old marks are shown, never said. The player already knows Tana, so she never introduces herself; Scruff's name is heard when she shouts it in the fight. She then starts walking beside the player | Waymark shrine (`low_road_shrine_002`) | approved |
+| 5b | Teach: inventory and equipment | Equipping the bow is a single toast after the walk resumes; journal cards wait for S2 | Inventory and gear (UI concept shot) | new |
+| 5c | Waymark W1 | The first waymark stone at (175,214). Bow and quiver lie on the stone; Tana looks away (line in `coop-story-plan-final.md` section 5 row 22). It carries the zone name, arrows and metres to the previous and next stone, and its readable face turns to the road. Stones replace the automatic zone cards | Waymark stone | new |
+| 6 | Teach: move | Wide, safe road to learn movement, lock-on and stamina | Road start (`low_road_road_start_001`) | approved |
+| 7 | Seed: guide | Guide shown calm and unmarked, wraps hide the old marks | Guide travelling, stage 1 (`low_road_guide_014`, three stages) | approved |
+
+Road glimpses on the way: cart, boot ("One boot. The lace is still tied."), banner. The lone wild boar is the last beat of Z01 (60 to 90 s of silence after the S1 leave, then the boar; lock-on prompt exists). Hollow (optional, off the road after the first rest): Scruff stops at the treeline, looks back and whines, gives up after 8 s, no glow, no marker; contents and lines in `coop-story-plan-final.md` section 5 row 21.
+
+Run and fight rules: the run has no fail state and never resets. A missed obstacle is a stumble, a 0.6 s stagger with a camera kick, and each stumble takes 8% off Tana's starting grip (80% at the clearing with none, floor 40%) that always leaves a winnable fight. The count is read once at the rise and then forgotten. After 4 stumbles the next obstacle assists the player (auto hop), silently. The first obstacle of each verb is a clean teach; the Ch1 fight and Z02 reuse Jump and Dodge, so beat 6 (teach: move) only covers lock-on and stamina. Crouch stays at Z02 beat 9. The run has no timed Z01 lines; the pointer arrow is suppressed for the whole opening, since the scream and the road carry direction. Prompts are short and show late. Open: the ghoul AI should wake at the crest and not at 4.5 m. Open: the dying pilgrim's token needs one prop design with the keepsakes list.
+
+Ledger flags, flags only with one callback each: Tana's grip failures, forest-run stumbles (count at the rise only).
+
+## Z02 Riverbend
+
+- Entry: from Z01 at (254,226). Exit: link to Z03 at (510,195); optional branch to Z06 at (478,97).
+- Shrine: S2 (345,226).
+- Variants: dark and balanced. Dark: black growth on the bank and the water dark. Balanced: dull river, the same spring (reads clean).
+
+| # | Beat | What happens | Shot | Status |
+|---|---|---|---|---|
+| 1 | Teach | Forest closes in, first quiet stretch, first guide tell: tremor and a dark vein on the wrist | Riverbend (`low_road_riverbend_001`) | approved |
+| 2 | Seed: spring (reads clean) | A spring on the road edge at about (322,237), in plain sight. A leak of the Still (D-047 light is stasis, D-090 ice look), not clean water and not a blessing (D-062, D-121): liquid but glass-still with a thin pale ice rim, no trickle or birds while the river murmurs, black growth stops in a ring a pace from the basin, cress evenly green. No inspect text, no stone line, no cause stated; Tana is silent (hand tightens on the staff). The river runs 15 to 25 m south of the road along Z02 so it can be seen and heard, and its water is dark, so the contrast needs no line. Z04 unaged hand is the second leak | Clean spring (board name) | approved (`riverbend`) |
+| 2a | River sound | The river bed (`amb_river`) fades in with distance from 95 m and is full at 14 m. Tana says nothing here | none | new |
+| 3 | Shrine | S2 | Waymark shrine, second use | approved (reuse S1 art) |
+| 3a | Teach: sneak | Two sleeping boars 3 to 4 m off the road, marker `E-Z02-sneak` (ambush) at x about 262 or less (more than 60 m from the spring and out of its sight). Crouching (1.5 m) passes unnoticed, walking (3 m) or sprinting (4.5 m) wakes them. The Sneak prompt shows within 22 m and completes 8 m past them. If they wake they give up at the leash radius and the prompt re-shows on the next approach | Sleeping creatures beside the road | new |
+| 5 | Branch | Path forks to the arch knoll (Z06) | none | none needed |
+| 8 | Deed: dying pilgrim | On the road at about (236,221.5), after the first waymark stone, so the two moments stay separate. Not a Draw target (no power, no cost). Stay (return: hold about 8 s, kneel animation, stand when leaving), take their token (change), leave (skip). The token is a stat-less keepsake (D-063). Tana is silent; Orrin Pell reacts in Z03 | Dying pilgrim at the roadside | approved (`road-start` beat 3, 3a) |
+| 9 | Teach: crouch | Low rock arch on the road at about (222,226), marker `arch-low`. The Crouch prompt shows within 14 m and completes inside the arch's crawl volume. Standing is blocked by the lintel, a visible log on rock supports 1.5 m up, and the camera ignores the arch colliders so it follows the player underneath. Crouch only: crawl is not in the game. Slide is removed (Ctrl stays Crouch). Optional cache under the arch | Low arch on the road | new |
+
+No mandatory enemy in Z02 (marker `E-Z02` removed). Open: the board has no combat shot for the first fight; decide whether the Combat QA scenario is enough.
+
+## Z03 Waystation yard
+
+- Entry: from Z02 at (510,195); also from Z06 at (549,104). Exit: link to Z04 at (738,147).
+- Shrine: S3 (596,200).
+- Variants: dark and balanced. This zone is overtaken by dark in both (tag dark-overtaken); the dark variant adds more black growth and extrusions (D-050 overlay).
+
+| # | Beat | What happens | Shot | Status |
+|---|---|---|---|---|
+| 1 | Teach | First sense of loss: a stone rest-house and well swallowed by black growth | Waystation outside (`low_road_waystation_001`) | approved |
+| 2 | Shrine | S3 at the yard edge (scripted silent rest at the ring rim) | Waymark shrine | approved |
+| 3 | Encounter | Patrol boar route near (540,225) (marker `E-Z03-patrol`); well yard (700,212) is a 3-boar sounder (`E-Z03-well`); ruin (648,152) is one ghoul plus a shootable torch (`E-Z03-ruin`) | Combat scenario | see Open |
+| 4 | Seed: reacting pilgrim | Orrin Pell at the ruin (626,134) reacts to what the player did at the dying pilgrim (lines: `coop-story-plan-final.md` section 5, Orrin Pell) | Pilgrim at the ruin | new |
+| 5 | Lore | Inside: bedrolls left in a hurry, a neat row of boots, scratched dates, "Keep going. It is not far." Guide tell: faster, worse | Waystation inside (`low_road_waystation_002`) | approved |
+
+Open: the board has no combat shot for the Z03 fights.
+
+## Z04 Hollow (dead ring)
+
+- Entry: from Z03 at (774,129). Exit: link to Z05 at (905,88).
+- Shrine: none. S5 sits in Z05.
+- Variants: dark and balanced. Balanced: the dead lie among stone waymarks and keepsakes, calm. Dark: black film over the ring.
+
+| # | Beat | What happens | Shot | Status |
+|---|---|---|---|---|
+| 1 | Teach | Ring of the pilgrims the guide led before, lying among stone waymarks and small objects; three bodies with keepsakes (bootlace, whistle, wooden horse) | Hollow, dead ring (`low_road_hollow_002`) | approved (check it shows the stone marks) |
+| 2 | Guide halt | Guide stops at (800,104), corruption at its peak | Guide stage 3 in the ring | approved (`low_road_guide_014`) |
+| 3 | Seed: unaged hand | One of the dead, at (790,86), has a hand with no age or decay. Reads as peaceful (D-062). Never inspected or touched | Unaged hand, close | approved (`hollow`) |
+| 4 | Lookout | None here | none | none |
+| 5 | Guide turn | Tana halts among the dead at (800,104); veins at her neck, Scruff lies down (line and body states: `coop-story-plan-final.md` section 5 row 25). Walking on hands off to Z05. A second stone, W4b at (797,114.5), stands in the ring | Guide stage 3 in the ring | new |
+
+## Z05 Cliff foot (guide boss)
+
+- Entry: from Z04 at (905,88). Exit: to Ch2 The Climb at (1047,56).
+- Shrine: S5 (930,96), close before the boss.
+- Variants (the deed): dark, balanced (restore), leave. Absorb gives dark, restore gives balanced, leave leaves the valley as it was. No light state in Ch1 (D-063).
+
+| # | Beat | What happens | Shot | Status |
+|---|---|---|---|---|
+| 1 | Shrine | S5 before the boss | Waymark shrine, dark and balanced | approved (reuse) |
+| 2 | Boss | Fight at the cliff foot, three phases, one body at three stages, arena (958,76); details in `ch1-plan.md` | Fight at the cliff foot | approved (`guide`) |
+| 3 | Deed: restore | Guide on one knee. The black drains into the ground (the Ch1 black sinks upslope and surfaces in Ch4 as a dark seep, D-065). Pale scarred arm, clear eyes | Restored | approved (`guide`) |
+| 4 | Deed: absorb | Land stays dark. Vein on the arm, dim eyes, slight shadow | Fallen | approved (`guide`) |
+| 5 | Deed: leave | The guide is left kneeling at the cliff foot, no mark, no ability | Left kneeling (leave) | approved (`guide`) |
+| 6 | Exit look-back | At the exit the player turns and sees the valley in its new state (D-063); full spec in `coop-story-plan-final.md` section 5 row 29. Tana and the world answer in their own words about what each player's deeds did | Exit look-back, three states | new |
+
+The look-back is short and local; the full payoff view is the first Ch2 switchback (D-062, see `ch2-climb.md`). Both are kept.
+
+## Z06 Arch knoll (optional)
+
+- Entry: from Z02 at (478,97). Exit: to Z03 at (549,104).
+- Shrine: S4 (520,60). Lookout L-arches (482,46).
+- Variants: balanced and dark. The arches are the same in both.
+
+| # | Beat | What happens | Shot | Status |
+|---|---|---|---|---|
+| 1 | Teach | A knoll with a stone arch off the main path | Arch knoll (`low_road_arch_knoll_001`) | approved |
+| 2 | Encounter | One dark stag elite at (470,62), one telegraphed mutation; no Draw on the stag; deer deed and knoll chest are optional | Combat scenario | see Open |
+| 3 | Shrine | S4 | Waymark shrine | approved (reuse) |
+| 4 | Lookout | A view forward to the Ch3 arches, about 650 m north-north-west, plus the faint Bastion glow on the horizon | Lookout: the arches ahead (`low_road_arch_knoll_002`) | approved |
+
+## Ch1 shots still missing
+
+Checked against `concept_art/board.json` on 2026-12-03.
+
+1. Exit look-back, three states (Z05 beat 6): no board shot.
+2. Reacting pilgrim at the ruin (Z03 beat 4): no board shot.
+3. Dying pilgrim character sheet (`chars-ch1`): needed.
+4. Bow gift at W1: no board shot.

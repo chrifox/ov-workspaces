@@ -1,12 +1,16 @@
-# Herbs, potions and brewing (advice from botanist, alchemist, designer, developer, 2026-12-07)
+# Herbs, potions and brewing
 
-Status: undecided. Author's question: early camp in the Ch1 demo, or a future goal?
+Status: current as of 2026-12-09
 
-## Recommendation (designer and developer agree)
+## What is decided and built
 
-- Ch1 demo: pickup-only herbs, no effect, no brewing, no camp. 3 herbs in 2 to 3 spots, name toast on pickup ("Bilberry."), Scruff stops and looks at one patch. This is the existing T-652 stretch, now inside T-657. Cut it first if time runs short.
-- Later: brew at the shrines S1 to S5 where the player already rests. No separate camp needed until a story hub wants one.
-- Why not now: freeze is 2026-12-13; any effect touches the fight loop; the plan says "no flasks, no loot treadmill, no essence" in Ch1; shrine rests already restore everything, so a potion has nothing to fix in a 20 to 30 minute demo.
+- Ch1 has pickup-only herbs with no effect: no healing, no stat change, no use action, no brewing, no camp (M-025, shipped v0.6.18; T-669). Herb patches sit in Z02 and Z03, placed 3 m beside the first markers of each zone (the map has no herb markers). Scruff stops and looks at each patch once when nearby, then resumes following. Each player can pick up a patch once; the herb count is stored per player, derived from `herb-<id>` deeds so it saves with them. A nettle prop is wired into the patch.
+- Shrine rests already restore everything, so a potion has nothing to fix in a 20 to 30 minute demo. Ch1 has no flasks, no loot treadmill and no essence.
+
+## Later, not decided
+
+- Brewing at the shrines S1 to S5 where the player already rests, with no separate camp until a story hub wants one (recommended by designer and developer).
+- What herbs are for: mild situational effects with a price, never raw healing; offering one at a body as a Remembrance deed. This must be reconciled with `creatures.md` section 6 (healing is not a plant or a flask; no gathering or crafting loops).
 
 ## Plants (botanist; real Swedish/Nordic, ranked by 10 m readability)
 
@@ -32,7 +36,7 @@ Hard rules: all in-game names are English (the Swedish name is research only); t
 - At a shrine after resting: hold interact on a pot, each player drops one herb, a steep ring fills in about 8 s, release in the bright zone for full potency, early is half, late is a bitter overbrew (the buff halves and the debuff stays). Toxins overbrew into self-poison.
 - One brew per player per rest; drink before leaving camp; no carried flasks.
 - Every remedy has a price. Example starting numbers: bilberry and rosehip tea +30% stamina regen 3 min then -20% for 1 min; nettle decoction 40% health over 20 s out of combat, -10% max health until rest; yarrow (rölleka, Achillea millefolium) poultice clears bleed and heals 25, needs 4 s of kneeling exposed; juniper (en, Juniperus communis) smoke cuts enemy detection 40% in 12 m but marks you to listening enemies; henbane salve weapon coating, costs 5 health per application.
-- Mend, Clear and Attunement do not exist in the docs yet, so recipes use plain health, bleed and poison.
+- Recipes use plain health, bleed and poison; reconcile with Mend and attunement (`attunement-rules.md`) if brewing is built.
 
 ## Build cost (developer)
 
@@ -42,8 +46,7 @@ Hard rules: all in-game names are English (the Swedish name is research only); t
 - Risks: brew UI with two players on gamepad, status effects with pause and save rules, save version bump from 8 to 9.
 - Do not persist active effects; clear them on rest.
 
-## Decisions to make
+## Open
 
-1. Demo scope: pickup-only herbs (recommended), or nothing, or a minimal brew.
-2. Where brewing lives later: at the shrines (recommended) or a camp hub.
-3. What herbs are for: mild situational effects with a price, never raw healing; offering one at a body as a Remembrance deed.
+- Where brewing lives later: at the shrines (recommended) or a camp hub.
+- What herbs are for (see above).

@@ -1,18 +1,21 @@
 # Creatures, fauna and flora
 
-Status: draft, 2026-12-02. Source: wildlife review round (botanist, zoologist, creature designer) and the designer's answers. Monsters are warped animals, plus Shade ghouls (warped, corrupted humanoids, dark state only); named bosses are people (concept.md 4.5). Builds on `story.md`.
+Status: current as of 2026-12-09
+
+Monsters are warped animals, plus Shade ghouls (warped, corrupted humanoids, dark state only). Named bosses are people (concept.md 4.5), except the creature guardians: the Herd-Mother (Ch2) and the Drowned Surge (Ch5) (D-050).
 
 ## 1. Rules
 
 - **Sparse and lonely.** Mostly nature and empty land. Spawns are fixed and hand-placed; a shrine rest resets them to the same places so repeat runs are learnable. No roaming packs, no respawn farming.
-- **Encounter sizes.** About 10-14 encounters per chapter (Ch1 stays 8-9 enemies): roughly 60% lone, 30% pairs, 10% groups of 3-5, with at most one 3-5 group per chapter at a set piece. Dark and light elites are always lone. Never more than 3-4 attacking at once (D-058).
+- **Encounter sizes.** About 10-14 encounters per chapter, roughly 60% lone, 30% pairs, 10% groups of 3-5, with at most one 3-5 group per chapter at a set piece. Ch1 stays at 8-9 enemies (ch1-plan.md) and Ch4 and Ch5 cap at about 8-10. Dark and light elites are always lone. Never more than 3-4 attacking at once (D-058).
 - **State is fixed by spawn.** A creature spawns dark, balanced or light for its zone state. A few dark elites mutate once mid-fight at a telegraphed threshold. Light creatures never change mid-fight.
 - **State grammar.** Balanced creatures tire, heal and die and fight fair and even. Light creatures repeat: rigid, symmetrical, fixed patterns that test patience and rhythm. Dark creatures change: asymmetric, growing, swarming, adding a random beat that tests reaction.
-- **Fairness (from boss-mechanics-rework.md).** Every creature has a readable windup with a full ground marker, a minimum gap between moves, no chaining without a recovery, and a sound cue. Dark telegraphs may change but never shorten below a fair minimum. Live adds are capped.
+- **Fairness.** Every creature has a readable windup with a full ground marker, a minimum gap between moves, no chaining without a recovery, and a sound cue. Dark telegraphs may change but never shorten below a fair minimum. Live adds are capped. The smith duel's numbers are in `ch6-tithe-terraces.md`.
 - **Co-op scaling.** A second player adds health and one extra enemy at most in groups of 3-5; lone and elite enemies do not gain adds.
 - **Reuse.** One rig per archetype. Dark and light are material, blend-shape and attack-set variants, not new rigs. Mid-fight mutation is limited to the dark elites.
 - **Wild game is ambient.** Deer, hares and ibex are clues and never hostile in balanced state. Warped versions (dark stag, light frozen hare) are enemies. Hunting balanced game gives no reward and is a small recorded deed.
 - **No companions, no mounts, no crafting from animals, no skinning loot.**
+- **No hostile dogs.** Dogs are never hostile (D-107).
 
 ## 2. Sound and absence (fair-play read)
 
@@ -30,14 +33,14 @@ Absence is a tell: no birds means stasis or die-off nearby.
 ## 3. The signature animal and the dog thread
 
 - **The crow** is the witness and scavenger at every waymark shrine from Ch1 to Ch6. It is the at-a-glance state read. Scavengers ignore the unaged hand in Ch1 Z04 (fair-play seed).
-- **The dog thread.** Ch1: the guide's dog follows her, is cast aside as she succumbs, and after a kill or restore the player can take, leave or kill it (D-077); the wild cur is a separate encounter. Later: the Counter-Pilgrim's dog (never fought, never a companion). Ch6: the tithe mastiff. Ch7: one living dog at the gate, the "oh" animal. Wolves stay separate lone ambushers in Ch2.
+- **The dog thread.** Ch1: Scruff, Tana's dog, follows her, is never targetable and is only ever friendly (`coop-story-plan-final.md` section 4). After the guide fight a player can take him only if she was Restored (D-077 as amended 2026-12-09: no kill option; after Absorb he is scared and cannot be taken; after Leave he stays with her); a taken dog follows through the Ch1 demo with the same wander and max-distance behaviour, no combat or damage. Ch4: the Counter-Pilgrim's dog, seen once (never fought, never a companion). Ch6: the tithe mastiff. Ch7: one living dog at the gate, the "oh" animal. Wolves stay separate lone ambushers in Ch2.
 
 ## 4. Roster (about 16 archetypes)
 
 | # | Archetype | Chapter | Balanced | Dark | Light |
 |---|---|---|---|---|---|
-| 1 | Carrion crow | 1 | witness; a lone dive from range with a shriek tell | splits in two on a hit | fixed loop dive |
-| 2 | Lone cur | 1 | lunge then retreat | adds a random fourth beat | strict 3-beat pattern |
+| 1 | Carrion crow | 1 | witness; a lone dive from range with a shriek tell (the crow dive is cut, T-645) | splits in two on a hit | fixed loop dive |
+| 2 | Wild boar | 1 | feral boar, not a Shade monster; see below | n/a | n/a |
 | 3 | River lamprey | 1 | harmless eel in the river | swollen, many-eyed, lunges from the bank | still in clear water |
 | 4 | Cliff goat | 2 | ibex, ambient | horns grow, charge arc widens | frozen mid-leap, repeating charge |
 | 5 | Ledge wolf | 2 | lone ambusher dropping in the Chimney Stair | drop point shifts | repeats one fixed drop |
@@ -54,14 +57,18 @@ Absence is a tell: no birds means stasis or die-off nearby.
 | 16 | Dark stag | 1-3 | deer, ambient | warped elite, lone, mutates once | frozen standing stag (light elite) |
 | 17 | Shade ghoul | 1+ | n/a | a lone, tall, gaunt humanoid the dark has finished; lurks in shade and is drawn out by light and heat; telegraphed claw rake that leaves a wound darker than it should be | n/a (no balanced version; its light counterpart is a stilled figure) |
 
-Ch1 enemies come from rows 1, 2, 3 and 16. Every row needs one telegraph sentence (tell animation, sound cue) before build.
+Ch1's mandatory enemies are Shade ghouls, wild boars and the Z06 dark stag elite (ch1-plan.md). Every row needs one telegraph sentence (tell animation, sound cue) before build.
+
+### The wild boar (Ch1)
+
+Replaces the cur. A feral boar, not a Shade monster. Behaviour: roots or sleeps at a fixed spot, never wanders. Tell: snort, hoof scrape, then head-low freeze of at least 1.5 s. Verb: one straight charge that turns slowly (dodge, shield, lock-on; the bow reveals the swap). Placements: Z01 lone boar after W1 (drawn by the blood trail), Z02 two optional sleepers, Z03 patrol boar and a sounder of three guarding the yard. Plan: `ch1-plan.md`.
 
 ### The Shade ghoul
 
-- A Shade ghoul is a person the dark has finished. Tana, the Ch1 guide, becomes one if her corruption keeps running. The opening shows the end of that road: a Shade ghoul rakes her arm, the arm that hides her old marks.
-- Light and heat draw Shade ghouls out of the shade. Dark is appetite, and it craves what can still change and end: warmth, fire and living bodies. Shrines are stone piles, not lanterns, so the pull comes from campfires, torches and bodies.
+- A Shade ghoul is a person the dark has finished. Tana, the Ch1 guide, becomes one if her corruption keeps running. The opening shows the end of that road: a Shade ghoul rakes her arm, the arm that hides her old marks. The Z00 ghoul is a pilgrim from her trip 7 who followed her back dark; this is never stated.
+- Light and heat draw Shade ghouls out of the shade. Dark is appetite, and it craves what can still change and end: warmth, fire and living bodies. Shrines are stone piles, not lanterns, so the pull comes from campfires, torches and bodies. A lit cairn repels ghouls; Tana's torch is plain warm fire that draws them (D-139).
 - Dark state only, no balanced version. Teal veins and orange bulbs over the existing black film; the orange glows faintly so it reads coming out of fog.
-- Restoring a Shade ghoul returns a body and a keepsake, a return deed (mercy rule, story.md review decision 9).
+- The Z01 cairn ghoul always ends in a Draw at the kneel: Restore wakes them as themselves for one breath, they look at Tana, and they sit against the cairn as a still figure with the lowest coat button in hand (the one Bone Button); Absorb leaves black residue and a crumbling empty coat, no button (D-139). The Z03 and Z04 ghouls are kill-only, with no kneel.
 - Open: whether a Tana left kneeling (skip) is later met as a Shade ghoul.
 
 ## 5. Per-chapter wildlife
@@ -76,15 +83,15 @@ Ch1 enemies come from rows 1, 2, 3 and 16. Every row needs one telegraph sentenc
 | 6 Terraces | bees, doves, mules or dogs, scavenger crows | seeping rot | doves in a held loop, mules and dogs that never leave the queue |
 | 7 Gate | a few pale songbirds, one dog | n/a | everything stilled, the court silent |
 
-Fair-play: in Ch5 the animals leave first. Nothing eats the dead in Ch1 Z04.
+Fair-play: in Ch5 the animals leave first. Nothing eats the dead in Ch1 Z04. Ch2 Z02 has lone and paired encounters, not packs.
 
 ## 6. Flora
 
 - **State language.** Dark: black film, soft smothering growth, vines that grab. Balanced: muted but seasonal (seed, litter, deadwood, new shoots) so mortality is visible. Light: icy, rigid, frost; a plant that never bends in wind marks light, a plant that moves without wind marks dark, balanced plants shed.
-- **Ch1 forest is one dominant species: alder, with willow along the river.** It is the baseline players learn; later chapters use different species so each reads as new. Clean spring watercress (Z02) stays green (still spring, D-121).
-- **Healing is not a plant or a flask.** See Mend in `story.md` decisions.
+- **Ch1 forest is one dominant species: alder, with willow along the river.** It is the baseline players learn; later chapters use different species so each reads as new. The Z02 spring's watercress stays green (a leak of the Still, D-121).
+- **Healing is not a plant or a flask.** See Mend in `attunement-rules.md` section 6a. Herbs: `herbs.md`.
 - **Light puzzles (Ch3).** Stand still and frost plants become climbable "stills".
-- **Do not include:** cheerful meadows, gathering or crafting loops, lush jungle, glowing mushrooms everywhere, evergreen forest that reads as Christmas, real-world sacred plants, unmarked poison, dense undergrowth everywhere (a handful of species per zone).
+- **Do not include:** cheerful meadows, gathering or crafting loops, lush jungle, glowing mushrooms everywhere, evergreen forest that reads as Christmas, real-world sacred plants, unmarked poison, dense undergrowth everywhere (a handful of species per zone, the rule D-137 cites as creatures.md section 6; ground cover in Z03-Z06 is 2-3 species at 30-40% of Z01/Z02 density, D-137).
 
 | Ch | Flora |
 |---|---|
@@ -98,13 +105,7 @@ Fair-play: in Ch5 the animals leave first. Nothing eats the dead in Ch1 Z04.
 
 ## 7. Open
 
-- Ch4 (0.84 km) and Ch5 (0.86 km) are short, so cap them at about 8-10 encounters each, not 10-14.
-
 - Telegraph sentence and sound cue per roster row.
 - Numbers: exact enemy count and placement per zone (done when each chapter map is built).
 - Whether the Ch7 living flower or dog is a hint of the balanced ending.
-
-
-## Wild boar (Ch1, added 2026-12-06)
-
-Replaces the cur; dogs are never hostile (Scruff is the dog thread). A feral boar, not a Shade monster. Behaviour: roots or sleeps at a fixed spot, never wanders. Tell: snort, hoof scrape, then head-low freeze of at least 1.5 s. Verb: one straight charge that turns slowly (dodge, shield, lock-on; the bow reveals the swap). Placements: Z01 lone boar after W1 (drawn by the blood trail), Z02 two optional sleepers, Z03 patrol boar and a sounder of three guarding the yard. Plan: `ch1-plan.md`.
+- Co-op: which player gets Scruff after Restore (the plan does not say; each player decides independently).
