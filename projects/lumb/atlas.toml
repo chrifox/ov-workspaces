@@ -284,11 +284,11 @@ name = "Cast"
 made_of = ["guide","guide-dog","smith"]
 
 [node.guide]
-name = "Guide"
+name = "Tana"
 assets = ["Assets/Resources/Ch1/Guide"]
 
 [node.guide-dog]
-name = "Guide Dog"
+name = "Scruff"
 assets = ["Assets/Resources/Ch1/GuideDog"]
 
 [node.smith]
