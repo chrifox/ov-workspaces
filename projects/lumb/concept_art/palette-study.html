@@ -165,13 +165,13 @@
   <ul>
     <li><strong>Dark relies on layered value, not blackness.</strong> A pale horizon, mid-tone ridges and ground, and darker shapes in front. Silhouettes separate by value step and rim light, and the ground stays readable underfoot.</li>
     <li><strong>Balanced is the plain, natural reference.</strong> Overcast grey, olive and mud, with hazy distance and low saturation. It is the state that looks most like a real place.</li>
-    <li><strong>Light is saturated but controlled.</strong> Deep violet shadows against rose, gold and pearl, with a soft halo around the Bastion. It should tempt before it disturbs.</li>
-    <li><strong>The same silhouettes persist in all three states.</strong> Tree, cairn, lantern post, Bastion and pilgrims keep their shapes, which makes the change in colour the point.</li>
+    <li><strong>Light is saturated but controlled.</strong> Deep violet shadows against rose, gold and pearl, with a soft halo around Kvarstad. It should tempt before it disturbs.</li>
+    <li><strong>The same silhouettes persist in all three states.</strong> Tree, cairn, lantern post, Kvarstad and pilgrims keep their shapes, which makes the change in colour the point.</li>
   </ul>
 </main>
 
 <script>
-  const ROLES = [["sky1","Sky"],["sky2","Band"],["sky3","Horizon"],["cloud","Cloud"],["glow","Glow"],["far","Bastion"],["mid","Ridge"],["ground","Ground"],["road","Road"],["water","Water"],["stone","Stone"],["lamp","Lantern"],["accent","Accent"],["accent2","Accent 2"],["accent3","Accent 3"]];
+  const ROLES = [["sky1","Sky"],["sky2","Band"],["sky3","Horizon"],["cloud","Cloud"],["glow","Glow"],["far","Kvarstad"],["mid","Ridge"],["ground","Ground"],["road","Road"],["water","Water"],["stone","Stone"],["lamp","Lantern"],["accent","Accent"],["accent2","Accent 2"],["accent3","Accent 3"]];
   const CLASS_BY_STATE = { dark:"s-dark", bal:"s-bal", light:"s-light" };
   document.querySelectorAll(".chips").forEach(box => {
     const probe = document.querySelector("." + CLASS_BY_STATE[box.dataset.state]);

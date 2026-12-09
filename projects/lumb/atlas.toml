@@ -1,60 +1,62 @@
 preset = "game"
+rename = ["Assets/Game/Creatures = Creature AI"]
+hide = ["refs/audio/", "refs/opening_audio/"]
 
 [node.lumb]
-name = "Lumb"
+name = "World"
 level = "world"
 made_of = ["area-ch1","area-ch2","area-ch3","area-ch4","area-ch5","area-ch6","area-ch7"]
 concept = ["concept_art/world_map_v2.svg"]
-design = ["design/story.md", "design/world.json", "design/maps/py/world.svg"]
+design = ["design/story.md", "design/world.json"]
 
 [node.area-ch1]
 name = "Area 1: The Low Road"
 level = "area"
 made_of = ["ch1-z00","ch1-z01","ch1-z02","ch1-z03","ch1-z04","ch1-z05","ch1-z06"]
-concept = ["concept_art/world_map_v2_ch1.svg","design/maps/py/ch1-low-road.plan.svg"]
+concept = ["concept_art/world_map_v2_ch1.svg"]
 design = ["design/ch1-plan.md","design/ch1-zones.md"]
-qa = ["world: Ch1 The Low Road"]
+qa = ["* | Ch1 area"]
 
 [node.ch1-z00]
 name = "Toll-house"
 level = "zone"
-qa = ["world: Ch1 Z00 *"]
+qa = ["* | Z00 Toll-house"]
 
 [node.ch1-z01]
 name = "Road Start"
 level = "zone"
-qa = ["world: Ch1 Z01 *"]
+qa = ["* | Z01 Road Start"]
 
 [node.ch1-z02]
 name = "Riverbend"
 level = "zone"
-qa = ["world: Ch1 Z02 *"]
+qa = ["* | Z02 Riverbend"]
 
 [node.ch1-z03]
 name = "Waystation Yard"
 level = "zone"
-qa = ["world: Ch1 Z03 *"]
+qa = ["* | Z03 Waystation Yard"]
 
 [node.ch1-z04]
 name = "Hollow"
 level = "zone"
-qa = ["world: Ch1 Z04 *"]
+qa = ["* | Z04 Hollow"]
 
 [node.ch1-z05]
 name = "Cliff Foot"
 level = "zone"
-qa = ["world: Ch1 Z05 *"]
+qa = ["* | Z05 Cliff Foot"]
 
 [node.ch1-z06]
 name = "Arch Knoll"
 level = "zone"
-qa = ["world: Ch1 Z06 *"]
+qa = ["* | Z06 Arch Knoll"]
 
 [node.area-ch2]
 name = "Area 2: The Climb"
 level = "area"
 made_of = ["ch2-z01","ch2-z02","ch2-z03","ch2-z04","ch2-z05","ch2-z06"]
-concept = ["concept_art/world_map_v2_ch2.svg","design/maps/py/ch2-climb.plan.svg"]
+concept = ["concept_art/world_map_v2_ch2.svg"]
 design = ["design/ch2-climb.md"]
 
 [node.ch2-z01]
@@ -85,7 +87,7 @@ level = "zone"
 name = "Area 3: The Arches"
 level = "area"
 made_of = ["ch3-z01","ch3-z02","ch3-z03","ch3-z04","ch3-z05","ch3-z06"]
-concept = ["concept_art/world_map_v2_ch3.svg","design/maps/py/ch3-arches.plan.svg"]
+concept = ["concept_art/world_map_v2_ch3.svg"]
 design = ["design/ch3-arches.md"]
 
 [node.ch3-z01]
@@ -116,7 +118,7 @@ level = "zone"
 name = "Area 4: The Aquifer"
 level = "area"
 made_of = ["ch4-z01","ch4-z02a","ch4-z02b","ch4-z02c","ch4-z03","ch4-z04","ch4-z05","ch4-z06"]
-concept = ["concept_art/world_map_v2_ch4.svg","design/maps/py/ch4-aquifer.plan.svg"]
+concept = ["concept_art/world_map_v2_ch4.svg"]
 design = ["design/ch4-aquifer.md"]
 
 [node.ch4-z01]
@@ -155,7 +157,7 @@ level = "zone"
 name = "Area 5: The Escape"
 level = "area"
 made_of = ["ch5-z01","ch5-z02","ch5-z03","ch5-z04","ch5-z05","ch5-z06"]
-concept = ["concept_art/world_map_v2_ch5.svg","design/maps/py/ch5-escape.plan.svg"]
+concept = ["concept_art/world_map_v2_ch5.svg"]
 design = ["design/ch5-escape.md"]
 
 [node.ch5-z01]
@@ -186,7 +188,7 @@ level = "zone"
 name = "Area 6: The Tithe Terraces"
 level = "area"
 made_of = ["ch6-z01","ch6-z02","ch6-z03","ch6-z04","ch6-z05","ch6-z06","ch6-z07"]
-concept = ["concept_art/world_map_v2_ch6.svg","design/maps/py/ch6-tithe-terraces.plan.svg"]
+concept = ["concept_art/world_map_v2_ch6.svg"]
 design = ["design/ch6-tithe-terraces.md"]
 
 [node.ch6-z01]
@@ -218,10 +220,10 @@ name = "High Terrace"
 level = "zone"
 
 [node.area-ch7]
-name = "Area 7: The Bastion Gate"
+name = "Area 7: Kvarstad Gate"
 level = "area"
 made_of = ["ch7-z01","ch7-z02","ch7-z03","ch7-z04"]
-concept = ["concept_art/world_map_v2_ch7.svg","design/maps/py/ch7-bastion-gate.plan.svg"]
+concept = ["concept_art/world_map_v2_ch7.svg"]
 design = ["design/ch7-bastion-gate.md"]
 
 [node.ch7-z01]
@@ -239,3 +241,85 @@ level = "zone"
 [node.ch7-z04]
 name = "Arch"
 level = "zone"
+
+[node.creature-roster]
+name = "Creatures"
+made_of = ["Assets/Game/Creatures","boar","crow","cur","deer","lamprey","stag","shade-ghoul","gloomcrawler"]
+
+[node.boar]
+name = "Boar"
+assets = ["Assets/Resources/Creatures/Ch1/Ch1_Boar*"]
+
+[node.crow]
+name = "Crow"
+assets = ["Assets/Resources/Creatures/Ch1/Ch1_Crow*"]
+
+[node.cur]
+name = "Cur"
+assets = ["Assets/Resources/Creatures/Ch1/Ch1_Cur*"]
+
+[node.deer]
+name = "Deer"
+assets = ["Assets/Resources/Creatures/Ch1/Ch1_Deer*"]
+
+[node.lamprey]
+name = "Lamprey"
+assets = ["Assets/Resources/Creatures/Ch1/Ch1_Lamprey*"]
+
+[node.stag]
+name = "Stag"
+assets = ["Assets/Resources/Creatures/Ch1/Ch1_Stag*"]
+
+[node.shade-ghoul]
+name = "Shade Ghoul"
+assets = ["Assets/Resources/Creatures/Ch1/Shade"]
+qa = ["* | Shade*"]
+
+[node.gloomcrawler]
+name = "Gloomcrawler"
+assets = ["Assets/Resources/Creatures/Gloomcrawler*"]
+
+[node.cast]
+name = "Cast"
+made_of = ["guide","guide-dog","smith"]
+
+[node.guide]
+name = "Guide"
+assets = ["Assets/Resources/Ch1/Guide"]
+
+[node.guide-dog]
+name = "Guide Dog"
+assets = ["Assets/Resources/Ch1/GuideDog"]
+
+[node.smith]
+name = "Smith"
+assets = ["Assets/Resources/Boss/SmithCorrupted*"]
+
+[node.player-chars]
+name = "Player"
+code = ["Assets/Game/Player"]
+assets = ["Assets/Art/Player"]
+made_of = ["player-male","player-female"]
+
+[node.player-male]
+name = "Elias"
+assets = [
+  "Assets/Art/Player/Male",
+  "Assets/Art/Player/PlayerMale.fbx",
+  "Assets/Resources/PlayerModelMale.prefab",
+  "Assets/Resources/Clothing/StarterBoots.fbx",
+  "Assets/Resources/Clothing/StarterTrousers.fbx",
+  "Assets/Resources/Clothing/StarterVest.fbx",
+  "Assets/Resources/Clothing/StarterWraps.fbx",
+]
+qa = ["* | Male*"]
+
+[node.player-female]
+name = "Alma"
+assets = [
+  "Assets/Art/Player/Female",
+  "Assets/Art/Player/PlayerFemale.fbx",
+  "Assets/Resources/PlayerModelFemale.prefab",
+  "Assets/Resources/Clothing/*_Female.fbx",
+]
+qa = ["* | Female*"]

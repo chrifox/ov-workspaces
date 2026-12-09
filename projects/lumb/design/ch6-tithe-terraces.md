@@ -2,9 +2,9 @@
 
 Status: current as of 2026-12-09
 
-Target 2-3 h in two scenes, 1.72 km over seven northward terraces (D-067). Same hub, different approaches (Q5). The sun does not move here (frozen sun, the light-side stillness cue; D-062, D-097). Map: `maps/ch6-tithe-terraces.scene.json` (authoritative for shrine and encounter positions), route `r6`; overview ellipse c(790,205) rx215 ry98 rot6. Sits at +320 m, above the Ch3 rim, so the look-down on the arches works (D-065). 7 shrines spaced about 250 m (D-065 #8), 1 lookout (L-high-terrace, Z07), obelisk O6 in Z07 (D-082). S4 is the rejoin shrine where the four tithe routes meet. Shortcut S6 (forge) to S4: 260 m against 510 m. The old road from the south and east reaches the queue foot. The Bastion is far north and off-map; only the glow and wall are seen.
+Target 2-3 h in two scenes, 1.72 km over seven northward terraces (D-067). Same hub, different approaches (Q5). The sun does not move here (frozen sun, the light-side stillness cue; D-062, D-097). Map: `maps/ch6-tithe-terraces.scene.json` (authoritative for shrine and encounter positions), route `r6`; overview ellipse c(790,205) rx215 ry98 rot6. Sits at +320 m, above the Ch3 rim, so the look-down on the arches works (D-065). 7 shrines spaced about 250 m (D-065 #8), 1 lookout (L-high-terrace, Z07), obelisk O6 in Z07 (D-082). S4 is the rejoin shrine where the four tithe routes meet. Shortcut S6 (forge) to S4: 260 m against 510 m. The old road from the south and east reaches the queue foot. Kvarstad is far north and off-map; only the glow and wall are seen.
 
-Purpose: the goal becomes concrete and the first real cost. The Bastion wall and glow are seen for the first time. The city keeps a keepsake and the memory tied to it.
+Purpose: the goal becomes concrete and the first real cost. Kvarstad wall and glow are seen for the first time. The city keeps a keepsake and the memory tied to it.
 
 People: the tithe clerk (Z03), the smith (Z06). Boss: the smith (duel). The still pilgrim from Ch2 appears in the queue. Owned verbs: social choice (the tithe) and a duel (the smith). The Counter-Pilgrim is in the queue, close to the front, older and quiet; he tells the truth about the road if spoken to (see ch2-climb.md).
 

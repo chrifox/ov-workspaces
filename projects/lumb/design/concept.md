@@ -32,7 +32,7 @@ The term ended and the city did not return the debt. Its ruler extended the barg
 
 ### 1.3 The last bastion
 
-A city that is everyone outside's belief in salvation from the darkness. Pilgrims cross the wilds toward it. (Working name: The Bastion, to be replaced by a final name.)
+A city that is everyone outside's belief in salvation from the darkness. Pilgrims cross the wilds toward it. (Name: Kvarstad, was "The Bastion", D-147.)
 
 Seen from outside it is warm, bright and safe. Inside, it is a city kept: its dead preserved, its people unable to change or leave, its beauty built from the bill the wilds are paying.
 

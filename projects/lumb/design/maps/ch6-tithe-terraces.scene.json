@@ -546,7 +546,7 @@
    ],
    "width": 8,
    "elevation": 400,
-   "label": "Ch 7 The Bastion Gate"
+   "label": "Ch 7 Kvarstad Gate"
   }
  ],
  "features": [
@@ -1290,7 +1290,7 @@
     300,
     72
    ],
-   "sees": "the Bastion wall and glow far north; the arches seen again from above",
+   "sees": "Kvarstad wall and glow far north; the arches seen again from above",
    "centre": [
     300,
     72

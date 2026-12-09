@@ -2,7 +2,7 @@
 
 Status: current as of 2026-12-09
 
-Goal: check the feel and layout of the world and the look of every character, NPC, creature and screen. Nothing else. Nobody runs QA to verify a change; the author looks in the editor. Ch1 checks follow the D-139 opening (Ember House, "follow the light", the Draw, fixed pilgrims Hale and Wynn). This file also holds the Labs plan and the author's playtest log.
+Goal: check the feel and layout of the world and the look of every character, NPC, creature and screen. Nothing else. Nobody runs QA to verify a change; the author looks in the editor. Ch1 checks follow the D-139 opening (the Snett, "follow the light", the Draw, fixed pilgrims Elias and Alma). This file also holds the Labs plan and the author's playtest log.
 
 ## 1. Suites
 
@@ -13,9 +13,9 @@ Four suites, one scenario class each, all reading `QaManifest.cs` (Assets/Game/Q
 | `world`, `character`, `cast`, `ui` | self | everything in the suite | under 5 min |
 | `ch1-vistas` | world | Ch1 area wide + Z00..Z06 authored vistas | 1.5 min |
 | `ch1-beats` | world | beat shots B01..B19 (section 3) | 1.5 min |
-| `player-rest` | character | Hale and Wynn rigs, balanced, dark, light, front + left | 40 s |
+| `player-rest` | character | Elias and Alma rigs, balanced, dark, light, front + left | 40 s |
 | `player-anims` | character | all clips, balanced, spread 0; walk/run both rigs | 1.5 min |
-| `player-corruption` | character | one shot per stage, male rig (Hale), front + left | 1 min |
+| `player-corruption` | character | one shot per stage, male rig (Elias), front + left | 1 min |
 | `player-corruption-ramp` | character | the 7 s ramp clip (not in the default) | |
 | `ch1-creatures` | cast | every Ch1 archetype in the build, plus Scruff the dog | 3 min |
 | `ch1-creature-rest` | cast | rest poses only | 1 min |
@@ -39,13 +39,13 @@ Zone ids come from `concept_art/board.json` so they match the concept art. Balan
 
 | Chapter | Zones |
 |---|---|
-| Ch1 The Low Road | Z00 Ember House, Z01 Road Start, Z02 Riverbend, Z03 Waystation Yard, Z04 Hollow, Z05 Cliff Foot, Z06 Arch Knoll |
+| Ch1 The Low Road | Z00 The Snett, Z01 Road Start, Z02 Riverbend, Z03 Waystation Yard, Z04 Hollow, Z05 Cliff Foot, Z06 Arch Knoll |
 | Ch2 The Climb | Z01 Cliff Foot Ledge, Z02 Lower Switchbacks, Z03 Ledge Settlement, Z04 Chimney Stair, Z05 Resting Shrine, Z06 Nest |
 | Ch3 The Arches | Z01 Rim Road, Z02 Barred Bridge, Z03 Safe Ground Loop, Z04 Still Valley, Z05 Apprentice, Z06 Failing Arch |
 | Ch4 The Aquifer | Z01 Landing Pool, Z02A High Gallery, Z02B Middle Gallery, Z02C Low Sump, Z03 Ferryman's Crossing, Z04 Drowned Cathedral, Z05 Sump Gate, Z06 Upwelling |
 | Ch5 The Escape | Z01 Collapse Hall, Z02 Fault Stairs, Z03 Crack, Z04 Cistern Climb, Z05 Surge, Z06 Daylight Mouth |
 | Ch6 Tithe and Terraces | Z01 Queue Foot, Z02 Stilled Line, Z03 Tithe Stalls, Z04 Gate of Terraces, Z05 Lower Terrace, Z06 Forge, Z07 High Terrace |
-| Ch7 Bastion Gate | Z01 Gate Court, Z02 Keepsake Hall, Z03 Keeper's Stair, Z04 Arch |
+| Ch7 Kvarstad Gate | Z01 Gate Court, Z02 Keepsake Hall, Z03 Keeper's Stair, Z04 Arch |
 
 A chapter's rows are added only when its scene is in the build. Until then they do not exist (no skipped or pending rows).
 
@@ -67,7 +67,7 @@ A chapter's rows are added only when its scene is in the build. Until then they 
 
 | Zone | Camera | Look-at | FOV | Concept art |
 |---|---|---|---|---|
-| Z00 Ember House | (16.5, 2.0, 135.5) NW inside, below 3.2 m wall, 2.5 m off west wall | (33, 1.0, 130.5) hearth, east door | 60 | none |
+| Z00 The Snett | (16.5, 2.0, 135.5) NW inside, below 3.2 m wall, 2.5 m off west wall | (33, 1.0, 130.5) hearth, east door | 60 | none |
 | Z01 Road Start | (108, ~4.3, 135) | (140, ~2.0, 129) cairn lower third | 62 | low_road_road_start_001 |
 | Z02 Riverbend | (298, ~3.3, 134) | (336, ~1.2, 121) | 62 | low_road_riverbend_001/002 |
 | Z03 Waystation Yard | (588, ~7, 148) | (645, ~7, 204) ruin, backlit | 65 | low_road_waystation_001 |
@@ -84,7 +84,7 @@ Beat rows are separate rows tagged `beat`, for scene direction against concept a
 
 | ID | Beat | Zone | Stage | Framing |
 |---|---|---|---|---|
-| B01 | Ember House: the hand on the plank | Z00 | scripted | low shoulder, wide |
+| B01 | The Snett: the hand on the plank | Z00 | scripted | low shoulder, wide |
 | B02 | Decoy: Tana lights the torch, smothers the hearth, "Stay." | Z00 | scripted | over-shoulder, rack |
 | B03 | The scream, her light gone | Z00-Z01 | scripted | wide, low |
 | B04 | Cairn tableau, Tana pinned, ghoul astride | Z01 | scripted | wide from crest |
@@ -95,7 +95,7 @@ Beat rows are separate rows tagged `beat`, for scene direction against concept a
 | B09 | Waystation yard | Z03 | cheap | wide establishing |
 | B10 | Dead ring, Tana halts | Z04 | cheap | two-shot, wide |
 | B11 | Boss arena, Tana transformed | Z05 | needs phase force hook | wide from behind player |
-| B12 | The kneel ("Hale. Now.") | Z05 | scripted | over-shoulder, low, no UI |
+| B12 | The kneel ("Elias. Now.") | Z05 | scripted | over-shoulder, low, no UI |
 | B13 | Restore aftermath | Z05 | cheap (deed flag) | two-shot |
 | B14 | Absorb aftermath (Tana ends, coat and staff stay, Scruff lies on her) | Z05 | cheap (deed flag) | wide, low |
 | B15 | Leave, Tana left kneeling | Z05 | cheap (deed flag) | over-shoulder back |
@@ -109,18 +109,18 @@ B01 to B16 stage values are from the 2026-12-08 plan; the Stage of B17 to B19 is
 Checks and traps:
 - No hostile dogs (Scruff friendly), no inspect text at the spring, no highlight on the unaged hand, shoot Z00 beats solo (co-op shares the camera). Z06 knoll beat optional.
 - B07 and B11 depend on art and code (T-658 boar, phase force); add their rows only when they exist (rule: no rows for things not in the build).
-- Opening checks (D-139): no player torch and no torch choice; Tana is the only light owner; no "Light out." or "Stay dark." text (the opening is "follow the light"); solo shows exactly one ghoul; the Shift prompt never shows while sprint is locked; prompts read "Restore her" (Y, hold) and "Absorb" with the "(she ends)" hint; no character creator or gender choice anywhere (fixed pilgrims Hale and Wynn); the cairn is dark until the first Draw, then teal `7FD6C8`; ghouls flee teal light and are drawn to Tana's torch; no pilgrim line is spoken.
+- Opening checks (D-139): no player torch and no torch choice; Tana is the only light owner; no "Light out." or "Stay dark." text (the opening is "follow the light"); solo shows exactly one ghoul; the Shift prompt never shows while sprint is locked; prompts read "Restore her" (Y, hold) and "Absorb" with the "(she ends)" hint; no character creator or gender choice anywhere (fixed pilgrims Elias and Alma); the cairn is dark until the first Draw, then teal `7FD6C8`; ghouls flee teal light and are drawn to Tana's torch; no pilgrim line is spoken.
 
 ## 4. character (the player)
 
-- Rest pose: balanced, dark, light, front and left side. Hale (male rig) and Wynn (female rig) share rig scheme and animations, so rest poses are shot for both (6 poses, 12 shots).
+- Rest pose: balanced, dark, light, front and left side. Elias (male rig) and Alma (female rig) share rig scheme and animations, so rest poses are shot for both (6 poses, 12 shots).
 - Animations: shot on one balanced body, front and left side, at the clip's peak frame (animated runs record the whole animation as a GIF), always at balanced spread 0. Clips run first in each rig block and reset to `Ch1Outcome.None` before any clip row (`PlayerBodyMark.AttachFixed` is never left applied).
   - Walk and run are the only clips that differ by rig: shot for both.
   - All other clips are shot once: idle, crouch, crawl, roll, back-jump, dodge left, dodge right, jump, fall, land, freefall, swim, climb, wall-climb, push, loot, block, hit, dead, sword attack, bow draw, bow attack. The Draw gesture (Spell_Simple Enter, Idle, Exit; Restore and Absorb share it, D-141) is added when built. The staff is not a player weapon.
 - Corruption stages (`player-corruption`, male rig, idle pose, nothing else): `CorrosionOverlay.Attach(..., SpreadPlan.Heart)`, `SetLight`, `SetSpread`. Spread to bones: 0.00 chest, 0.08 neck, 0.14 head, 0.30 shoulders, 0.38 spine, 0.50 hips, 0.56 upper arms, 0.66 upper legs, 0.76 lower arms, 0.86 lower legs, 0.95 hands, 1.00 feet.
   - Dark: 0.00, 0.15, 0.30, 0.40 (in-game Killed outcome), 0.45, 0.60, 0.80, 1.00
   - Light: 0.00, 0.15, 0.30 (in-game Restored outcome), 0.45, 0.60, 0.80, 1.00
-  - The Draw marks (scar cap 2, vein segment per Absorb, on the drawing arm: right for Hale, left for Wynn) get stage rows when built.
+  - The Draw marks (scar cap 2, vein segment per Absorb, on the drawing arm: right for Elias, left for Alma) get stage rows when built.
 
 ## 5. cast
 
@@ -132,7 +132,7 @@ Checks and traps:
 
 ## 6. ui
 
-One shot per screen: main menu (live 3D stage, default starter state, one shot only; left third must stay clear, character grounded, Ch1 backdrop; no aspect, character-count or slot variants; look per `art-requirements.md` section 6), controls screen, HUD, pause menu, character menu, loot window, dialogue card, boss Draw prompt (Restore / Absorb), shrine rest, objective prompt, chapter end card; the pilgrim picker (Hale or Wynn at the title; co-op shows the taken rig greyed) when the screen exists. `ui-menus` and `ui-play` split them. The dev console and Labs are out of scope.
+One shot per screen: main menu (live 3D stage, default starter state, one shot only; left third must stay clear, character grounded, Ch1 backdrop; no aspect, character-count or slot variants; look per `art-requirements.md` section 6), controls screen, HUD, pause menu, character menu, loot window, dialogue card, boss Draw prompt (Restore / Absorb), shrine rest, objective prompt, chapter end card; the pilgrim picker (Elias or Alma at the title; co-op shows the taken rig greyed) when the screen exists. `ui-menus` and `ui-play` split them. The dev console and Labs are out of scope.
 
 ## 7. Rules
 
@@ -167,7 +167,7 @@ Gaps to revisit (D-138, adjusted to D-139):
 - Deed options are guesses; no per-variant deeds.
 - The Z01 ghoul always ends in a Draw (D-139), so there is no spare-or-kill deed; Labs has no Z01 Draw state yet (Restore or Absorb: the restored ghoul and button, pip, scar, vein, cairn lit). Whether Z02+ tiles get a Z01 Draw variant picker, since the tree has branched there, is for the author to confirm.
 - The built Z03 ghoul restore deed disagrees with D-139: the Z03 ghoul is kill-only (Draws exist only at the Z01 cairn ghoul and the Tana boss in the demo).
-- No keepsakes (Bone Button, bone tally, Z04 trio; the Ember House tally stick is the origin object); no XP or level; per-player DrawState is new and not saved, so Labs must force it.
+- No keepsakes (Bone Button, bone tally, Z04 trio; the Snett tally stick is the origin object); no XP or level; per-player DrawState is new and not saved, so Labs must force it.
 - Guide stage and Tana state not forced; hollow, dog and Together flags unset; W4b, W5, S4, S5 and cache or herb pickups unset; Z06 branch ordering assumed; second player gets deeds but not flags.
 
 Open:

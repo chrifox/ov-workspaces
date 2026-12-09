@@ -123,7 +123,7 @@
 <rect x="89" y="554" width="203" height="24" rx="5" fill="#0d0e10" fill-opacity=".85" stroke="#f1e8d0" stroke-opacity=".5"/><text x="191" y="571" font-size="14" fill="#fff" text-anchor="middle">Z05  Lower terrace (hub)</text>
 <rect x="245" y="238" width="126" height="24" rx="5" fill="#0d0e10" fill-opacity=".85" stroke="#f1e8d0" stroke-opacity=".5"/><text x="308" y="255" font-size="14" fill="#fff" text-anchor="middle">Z06  The forge</text>
 <rect x="219" y="187" width="226" height="24" rx="5" fill="#0d0e10" fill-opacity=".85" stroke="#f1e8d0" stroke-opacity=".5"/><text x="332" y="204" font-size="14" fill="#fff" text-anchor="middle">Z07  High terrace (lookout)</text>
-<text class="lb" x="378" y="75">to Ch 7 The Bastion Gate</text>
+<text class="lb" x="378" y="75">to Ch 7 Kvarstad Gate</text>
 <g transform="translate(596,30)"><text font-size="22" font-weight="bold" fill="#eee">ch6-tithe-terraces</text>
 </g>
 <g transform="translate(596,140)"><text class="lg" font-weight="bold">Key</text>

@@ -238,13 +238,13 @@
 <text class="lb" x="670" y="689">Hut</text>
 <text class="lb" x="690" y="637">Forge</text>
 <text class="lb" x="680" y="644">The smith (duel: offered, or forced if the apprentice was killed)</text>
-<text class="sl" x="699" y="547">sees: the Bastion wall and glow far north; the arches seen again from above</text>
+<text class="sl" x="699" y="547">sees: Kvarstad wall and glow far north; the arches seen again from above</text>
 <text class="lg" x="637" y="887">Ch6 The Tithe and the Terraces</text>
 <text class="lb" x="641" y="411">Keepsake hall</text>
 <text class="lb" x="551" y="264">Gate arch</text>
 <text class="lb" x="697" y="327">The Keeper of the Gate (restore, kill, skip, speak the truth)</text>
 <text class="sl" x="545" y="243">sees: rings of kept streets and standing citizens, and the road running on to the centre</text>
-<text class="lg" x="643" y="458">Ch7 The Bastion Gate</text>
+<text class="lg" x="643" y="458">Ch7 Kvarstad Gate</text>
 <path class="sight" d="M298.0,1291.5 Q505.1,1260.6 645.0,1104.8" marker-end="url(#sightarrow)"/>
 <text class="sl" x="519" y="1337">forward: the arches, seen from Ch 1</text>
 <path class="sight" d="M616.8,1293.5 Q346.1,1245.7 107.0,1381.5" marker-end="url(#sightarrow)"/>
@@ -254,13 +254,13 @@
 <path class="sight" d="M471.8,1033.2 Q538.3,1026.9 585.5,979.6" marker-end="url(#sightarrow)"/>
 <text class="sl" x="593" y="1073">the queue overhead</text>
 <path class="sight" d="M690.5,552.6 Q702.3,278.6 536.8,60.0" marker-end="url(#sightarrow)"/>
-<text class="sl" x="680" y="287">forward: the Bastion wall and glow</text>
+<text class="sl" x="680" y="287">forward: Kvarstad wall and glow</text>
 <path class="sight" d="M690.5,552.6 Q568.4,820.5 645.0,1104.8" marker-end="url(#sightarrow)"/>
 <text class="sl" x="628" y="871">back: the arches, now from above</text>
 <path class="sight" d="M536.8,249.0 Q570.8,154.5 536.8,60.0" marker-end="url(#sightarrow)"/>
 <text class="sl" x="571" y="155">beyond the gate</text>
 <circle class="lm" cx="536.8" cy="60.0" r="5"/>
-<text class="lb" x="545" y="64">Bastion wall (far north)</text>
+<text class="lb" x="545" y="64">Kvarstad wall (far north)</text>
 <polyline class="road" points="573.8,1297.5 532.0,1376.5 572.5,1431.5 653.0,1427.0 743.5,1387.0 823.5,1327.0 849.0,1227.0 829.5,1117.5 770.0,1042.5 680.0,1002.5 585.5,979.6"/>
 <text class="lb" x="824" y="1327">Old road: branches near the Ch2 foot, round the south and east to the queue foot (about 1.9 km), closed to the player</text>
 <g transform="translate(921,30)"><text font-size="22" font-weight="bold" fill="#eee">Lumb world, game 1</text>
@@ -286,5 +286,5 @@
 <path class="ax" d="M398.1,1521.5 V1691.5"/><text class="sm" x="401.1" y="1685.5">Ch4 The Aquifer</text>
 <path class="ax" d="M477.8,1521.5 V1691.5"/><text class="sm" x="480.8" y="1671.5">Ch5 The Escape</text>
 <path class="ax" d="M576.7,1521.5 V1691.5"/><text class="sm" x="579.7" y="1685.5">Ch6 The Tithe and the Terraces</text>
-<path class="ax" d="M749.6,1521.5 V1691.5"/><text class="sm" x="752.6" y="1671.5">Ch7 The Bastion Gate</text>
+<path class="ax" d="M749.6,1521.5 V1691.5"/><text class="sm" x="752.6" y="1671.5">Ch7 Kvarstad Gate</text>
 </g></svg>

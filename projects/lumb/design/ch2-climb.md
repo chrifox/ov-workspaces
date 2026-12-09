@@ -10,7 +10,7 @@ People: the elder (settlement), the Counter-Pilgrim (recurring). Boss: creature 
 
 ## The Counter-Pilgrim (recurring thread, canonical here)
 
-- Someone the guide once led, who turned back at the cliff and survived (D-064 #1). He is Ansel: Tana's first pilgrim and the W4b stone (D-139). Older each time he appears (Ch2, 3, 4, 6). Knows what the guide did and what the Bastion costs.
+- Someone the guide once led, who turned back at the cliff and survived (D-064 #1). He is Ansel: Tana's first pilgrim and the W4b stone (D-139). Older each time he appears (Ch2, 3, 4, 6). Knows what the guide did and what Kvarstad costs.
 - Ch2: at the Z03 settlement fire, and passing the Z05 shrine descending. Ch3: near the Z03 safe-ground loop, warning about the drop (see ch3-arches.md). Ch4: a sign, not a person (see ch4-aquifer.md). Ch5: none. Ch6: in the queue near the front (see ch6-tithe-terraces.md).
 - His dog is seen once in Ch4 and is never fought and never a companion (creatures.md section 3).
 - In 1P he reads the player's last Ch1 Draw (post-demo, two coat props; coop-story-plan-final.md section 1).
@@ -44,7 +44,7 @@ Co-op story (D-139, `coop-story-plan-final.md` section 1): a look-back figure at
 
 ## Open
 
-- Name of the child (placeholder).
+- The child stays unnamed until the game needs the name (D-145).
 - Herd-Mother attack set (undesigned) and how a creature guardian ends under D-139, where the Draw works only at a kneeling corrupted person.
 - How the settlement restore (lifting the canopy) is performed under D-139, since the canopy is not a person; and whether "leave" differs from skip (not visiting the branch).
 - Whether the still pilgrim's rest is "keep" in Ch2, since D-139 makes Keep a Ch3+ world deed at an object.
