@@ -1,0 +1,241 @@
+preset = "game"
+
+[node.lumb]
+name = "Lumb"
+level = "world"
+made_of = ["area-ch1","area-ch2","area-ch3","area-ch4","area-ch5","area-ch6","area-ch7"]
+concept = ["concept_art/world_map_v2.svg"]
+design = ["design/story.md", "design/world.json", "design/maps/py/world.svg"]
+
+[node.area-ch1]
+name = "Area 1: The Low Road"
+level = "area"
+made_of = ["ch1-z00","ch1-z01","ch1-z02","ch1-z03","ch1-z04","ch1-z05","ch1-z06"]
+concept = ["concept_art/world_map_v2_ch1.svg","design/maps/py/ch1-low-road.plan.svg"]
+design = ["design/ch1-plan.md","design/ch1-zones.md"]
+qa = ["world: Ch1 The Low Road"]
+
+[node.ch1-z00]
+name = "Toll-house"
+level = "zone"
+qa = ["world: Ch1 Z00 *"]
+
+[node.ch1-z01]
+name = "Road Start"
+level = "zone"
+qa = ["world: Ch1 Z01 *"]
+
+[node.ch1-z02]
+name = "Riverbend"
+level = "zone"
+qa = ["world: Ch1 Z02 *"]
+
+[node.ch1-z03]
+name = "Waystation Yard"
+level = "zone"
+qa = ["world: Ch1 Z03 *"]
+
+[node.ch1-z04]
+name = "Hollow"
+level = "zone"
+qa = ["world: Ch1 Z04 *"]
+
+[node.ch1-z05]
+name = "Cliff Foot"
+level = "zone"
+qa = ["world: Ch1 Z05 *"]
+
+[node.ch1-z06]
+name = "Arch Knoll"
+level = "zone"
+qa = ["world: Ch1 Z06 *"]
+
+[node.area-ch2]
+name = "Area 2: The Climb"
+level = "area"
+made_of = ["ch2-z01","ch2-z02","ch2-z03","ch2-z04","ch2-z05","ch2-z06"]
+concept = ["concept_art/world_map_v2_ch2.svg","design/maps/py/ch2-climb.plan.svg"]
+design = ["design/ch2-climb.md"]
+
+[node.ch2-z01]
+name = "Cliff Foot Ledge"
+level = "zone"
+
+[node.ch2-z02]
+name = "Lower Switchbacks"
+level = "zone"
+
+[node.ch2-z03]
+name = "Ledge Settlement"
+level = "zone"
+
+[node.ch2-z04]
+name = "Chimney Stair"
+level = "zone"
+
+[node.ch2-z05]
+name = "Resting Shrine"
+level = "zone"
+
+[node.ch2-z06]
+name = "Nest"
+level = "zone"
+
+[node.area-ch3]
+name = "Area 3: The Arches"
+level = "area"
+made_of = ["ch3-z01","ch3-z02","ch3-z03","ch3-z04","ch3-z05","ch3-z06"]
+concept = ["concept_art/world_map_v2_ch3.svg","design/maps/py/ch3-arches.plan.svg"]
+design = ["design/ch3-arches.md"]
+
+[node.ch3-z01]
+name = "Rim Road"
+level = "zone"
+
+[node.ch3-z02]
+name = "Barred Bridge"
+level = "zone"
+
+[node.ch3-z03]
+name = "Safe Ground Loop"
+level = "zone"
+
+[node.ch3-z04]
+name = "Still Valley"
+level = "zone"
+
+[node.ch3-z05]
+name = "Apprentice"
+level = "zone"
+
+[node.ch3-z06]
+name = "Failing Arch"
+level = "zone"
+
+[node.area-ch4]
+name = "Area 4: The Aquifer"
+level = "area"
+made_of = ["ch4-z01","ch4-z02a","ch4-z02b","ch4-z02c","ch4-z03","ch4-z04","ch4-z05","ch4-z06"]
+concept = ["concept_art/world_map_v2_ch4.svg","design/maps/py/ch4-aquifer.plan.svg"]
+design = ["design/ch4-aquifer.md"]
+
+[node.ch4-z01]
+name = "Landing Pool"
+level = "zone"
+
+[node.ch4-z02a]
+name = "High Gallery"
+level = "zone"
+
+[node.ch4-z02b]
+name = "Middle Gallery"
+level = "zone"
+
+[node.ch4-z02c]
+name = "Low Sump"
+level = "zone"
+
+[node.ch4-z03]
+name = "Ferryman's Crossing"
+level = "zone"
+
+[node.ch4-z04]
+name = "Drowned Cathedral"
+level = "zone"
+
+[node.ch4-z05]
+name = "Sump Gate"
+level = "zone"
+
+[node.ch4-z06]
+name = "Upwelling"
+level = "zone"
+
+[node.area-ch5]
+name = "Area 5: The Escape"
+level = "area"
+made_of = ["ch5-z01","ch5-z02","ch5-z03","ch5-z04","ch5-z05","ch5-z06"]
+concept = ["concept_art/world_map_v2_ch5.svg","design/maps/py/ch5-escape.plan.svg"]
+design = ["design/ch5-escape.md"]
+
+[node.ch5-z01]
+name = "Collapse Hall"
+level = "zone"
+
+[node.ch5-z02]
+name = "Fault Stairs"
+level = "zone"
+
+[node.ch5-z03]
+name = "Crack"
+level = "zone"
+
+[node.ch5-z04]
+name = "Cistern Climb"
+level = "zone"
+
+[node.ch5-z05]
+name = "Surge"
+level = "zone"
+
+[node.ch5-z06]
+name = "Daylight Mouth"
+level = "zone"
+
+[node.area-ch6]
+name = "Area 6: The Tithe Terraces"
+level = "area"
+made_of = ["ch6-z01","ch6-z02","ch6-z03","ch6-z04","ch6-z05","ch6-z06","ch6-z07"]
+concept = ["concept_art/world_map_v2_ch6.svg","design/maps/py/ch6-tithe-terraces.plan.svg"]
+design = ["design/ch6-tithe-terraces.md"]
+
+[node.ch6-z01]
+name = "Queue Foot"
+level = "zone"
+
+[node.ch6-z02]
+name = "Stilled Line"
+level = "zone"
+
+[node.ch6-z03]
+name = "Tithe Stalls"
+level = "zone"
+
+[node.ch6-z04]
+name = "Gate of Terraces"
+level = "zone"
+
+[node.ch6-z05]
+name = "Lower Terrace"
+level = "zone"
+
+[node.ch6-z06]
+name = "Forge"
+level = "zone"
+
+[node.ch6-z07]
+name = "High Terrace"
+level = "zone"
+
+[node.area-ch7]
+name = "Area 7: The Bastion Gate"
+level = "area"
+made_of = ["ch7-z01","ch7-z02","ch7-z03","ch7-z04"]
+concept = ["concept_art/world_map_v2_ch7.svg","design/maps/py/ch7-bastion-gate.plan.svg"]
+design = ["design/ch7-bastion-gate.md"]
+
+[node.ch7-z01]
+name = "Gate Court"
+level = "zone"
+
+[node.ch7-z02]
+name = "Keepsake Hall"
+level = "zone"
+
+[node.ch7-z03]
+name = "Keeper's Stair"
+level = "zone"
+
+[node.ch7-z04]
+name = "Arch"
+level = "zone"

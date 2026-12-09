@@ -22,7 +22,7 @@ Four suites, one scenario class each, all reading `QaManifest.cs` (Assets/Game/Q
 | `ch1-guide` | cast | the 9 guide rows | 40 s |
 | `ui-menus` / `ui-play` | ui | menu screens / in-play screens | 1 min each |
 
-Times are estimates. Each name must finish in under 5 minutes; if it will not, split it by chapter inside the manifest, never by adding categories.
+Times are estimates.
 
 | Suite | Shots | Content |
 |---|---|---|
@@ -114,7 +114,7 @@ Checks and traps:
 ## 4. character (the player)
 
 - Rest pose: balanced, dark, light, front and left side. Hale (male rig) and Wynn (female rig) share rig scheme and animations, so rest poses are shot for both (6 poses, 12 shots).
-- Animations: shot on one balanced body, front and left side, at the clip's peak frame, always at balanced spread 0. Clips run first in each rig block and reset to `Ch1Outcome.None` before any clip row (`PlayerBodyMark.AttachFixed` is never left applied).
+- Animations: shot on one balanced body, front and left side, at the clip's peak frame (animated runs record the whole animation as a GIF), always at balanced spread 0. Clips run first in each rig block and reset to `Ch1Outcome.None` before any clip row (`PlayerBodyMark.AttachFixed` is never left applied).
   - Walk and run are the only clips that differ by rig: shot for both.
   - All other clips are shot once: idle, crouch, crawl, roll, back-jump, dodge left, dodge right, jump, fall, land, freefall, swim, climb, wall-climb, push, loot, block, hit, dead, sword attack, bow draw, bow attack. The Draw gesture (Spell_Simple Enter, Idle, Exit; Restore and Absorb share it, D-141) is added when built. The staff is not a player weapon.
 - Corruption stages (`player-corruption`, male rig, idle pose, nothing else): `CorrosionOverlay.Attach(..., SpreadPlan.Heart)`, `SetLight`, `SetSpread`. Spread to bones: 0.00 chest, 0.08 neck, 0.14 head, 0.30 shoulders, 0.38 spine, 0.50 hips, 0.56 upper arms, 0.66 upper legs, 0.76 lower arms, 0.86 lower legs, 0.95 hands, 1.00 feet.
@@ -141,11 +141,10 @@ One shot per screen: main menu (live 3D stage, default starter state, one shot o
 3. Add or change rows when a scene, model or rig, animation clip, screen or beat is added or changed. Otherwise do not touch `QaScenarios`.
 4. World: one authored vista per zone and one area wide, balanced. Beats are separate rows tagged `beat`.
 5. Characters, NPCs and creatures: front and left side only. No third-person, three-quarter or sweep shots.
-6. Animations: one shot per angle at the clip's peak frame, always at balanced spread 0.
+6. Animations: always at balanced spread 0. Standard runs take one shot per angle at the clip's peak frame. Animated runs record one GIF per angle covering the whole animation; combos (sword, fists, bow draw, hold and release) are one clip.
 7. If something else seems to need coverage, `ov ask`; do not add it.
-8. Each name finishes in under 5 minutes.
-9. Combat, scenery, gear, loot, traversal and perception scenarios are out of scope and deleted.
-10. Nobody runs QA to verify; the author looks in the editor.
+8. Combat, scenery, gear, loot, traversal and perception scenarios are out of scope and deleted.
+9. Nobody runs QA to verify; the author looks in the editor.
 
 ## 8. Labs (dev builds and Unity play mode only)
 
