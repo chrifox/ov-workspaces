@@ -1,6 +1,7 @@
 """Generates Assets/Resources/Ch1/ch1.woodland.json: the tall alder woodland, fallen logs and understory of Ch1 zone Z01.
 
-usage: python woodland.py <scene.json> <dressing.json> <scatter.json> <out.json>
+usage: python woodland.py <scene.json> <dressing.json> <scatter.json> <out.json> [scatter-out.json]
+The optional fifth path gets the scatter with vista corridors, landmark surrounds and open zones cleared; pass the scatter path itself to rewrite it.
 Tree scales are for 8-10 m alder models: 1.9-2.8 gives 16-27 m trees with 0.5-1.0 m trunks.
 """
 import json
@@ -9,6 +10,7 @@ import random
 import sys
 
 import ecology
+import sightlines
 from geo import clump_noise, edge_dist, inside, path_dist, poly_area, seg_dist
 
 SEED = 31
@@ -364,7 +366,8 @@ def place_reeds(scene, world):
 def main():
     scene = json.load(open(sys.argv[1]))
     dressing = json.load(open(sys.argv[2]))["props"]
-    scatter = json.load(open(sys.argv[3]))["props"]
+    sight = sightlines.Sightlines(scene)
+    scatter = sight.keep_scatter(json.load(open(sys.argv[3]))["props"], Z_ORIGIN)
     world = World(scene, dressing, scatter)
     rng = random.Random(SEED)
     trees = place_trees(world, rng)
@@ -377,6 +380,10 @@ def main():
     props += place_reeds(scene, world)
     existing = [p for p in props + dressing if p["kind"] in ecology.RADIUS]
     props += ecology.place(scene, existing, scatter, Z_ORIGIN)
+    props = sight.keep_props(props)
+    if len(sys.argv) > 5:
+        with open(sys.argv[5], "w", newline="\n") as out:
+            json.dump({"props": scatter}, out, separators=(",", ":"))
     with open(sys.argv[4], "w", newline="\n") as out:
         json.dump({"props": props}, out, indent=1)
     print(len(trees), "trees", len(props), "props")
