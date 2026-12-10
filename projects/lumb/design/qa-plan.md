@@ -67,16 +67,20 @@ A chapter's rows are added only when its scene is in the build. Until then they 
 
 | Zone | Camera | Look-at | FOV | Concept art |
 |---|---|---|---|---|
-| Z00 The Snett | (16.5, 2.0, 135.5) NW inside, below 3.2 m wall, 2.5 m off west wall | (33, 1.0, 130.5) hearth, east door | 60 | none |
-| Z01 Road Start | (108, ~4.3, 135) | (140, ~2.0, 129) cairn lower third | 62 | low_road_road_start_001 |
-| Z02 Riverbend | (298, ~3.3, 134) | (336, ~1.2, 121) | 62 | low_road_riverbend_001/002 |
-| Z03 Waystation Yard | (588, ~7, 148) | (645, ~7, 204) ruin, backlit | 65 | low_road_waystation_001 |
-| Z04 Hollow | (762, ~7.8, 227) | (803, ~6.5, 278) ring, W4b | 65 | low_road_hollow_002/003 |
-| Z05 Cliff Foot | (924, ~12.8, 262) | (952, ~17, 298) arena, cliff, scar | 65 | board "Fight at the cliff foot" |
-| Z06 Arch Knoll | (480, ~12.8, 270) | (487, ~19, 310) obelisk, lookout | 60 | low_road_arch_knoll_001/002 |
-| Ch1 area | (330, 170, 40) estimate | (620, 10, 230) | 55 | low_road_road_001 |
+Y values are metres above `Ch1Ground.Snap` at that XZ (eye / look), except the area row, which is absolute. Updated 2026-12-10 for the world rework (stage 1a); the manifest is the source of truth.
 
-Notes: Z01 river is south in the map but on the left in the art, do not match that. Z02 ridge at x~297 and Z01 crest at x=120 may block the camera. Check each Y in the editor once, then fix the XZ if needed. Z03 well is out of frame. Z06 arch has no marker, look-at is an estimate. Coordinates are the 2026-12-08 estimates; actual cameras live in `QaManifest.cs`.
+| Zone | Camera (x, z) / eye above ground | Look-at (x, z) / above ground | FOV | Concept art |
+|---|---|---|---|---|
+| Z00 The Snett | (18, 134) / 1.5 m, doorway reveal | (33, 130.5) / 1.0 m hearth, east door | 60 | none |
+| Z01 Road Start | (118, 130) / 1.8 m, crest apex | (175, 133) / 0.2 m (pitch about -2), road to the pale notch | 62 | low_road_road_start_001 |
+| Z02 Riverbend | (300, 126) / 4 m, bank | (372, 110) / 0.5 m, along the river | 62 | low_road_riverbend_001/002 |
+| Z03 Waystation Yard | (600, 150) / 2.2 m | (640, 200) / 3 m, roofline against sky | 65 | low_road_waystation_001 |
+| Z04 Hollow | (788, 252) / 1.6 m | (822, 282) / 0.8 m, ring at the left third | 45 | low_road_hollow_002/003 |
+| Z05 Cliff Foot | (930, 268) / 7 m, rise | (952, 298) / 2 m, cliff base and arena | 65 | board "Fight at the cliff foot" |
+| Z06 Arch Knoll | (482, 274) / 1.8 m, lip | (470, 300) / 4 m, NNW to the arches | 66 | low_road_arch_knoll_001/002 |
+| Ch1 area | (330, 60, 40) absolute, 20+ m above canopy | (620, 10, 230) absolute | 55 | low_road_road_001 |
+
+Notes: Z01 river is south in the map but on the left in the art, do not match that. Z02 ridge at x~297 and Z01 crest at x=120 may block the camera. Z04 hand at world (790, 274) (map y 86): the Z04 shot looks 48 degrees east of it with a 45 degree FOV so it stays out of a 16:9 frame; keep that margin if the camera moves. Z02 spring (336, 121) lies near the Z02 look axis at 36 m, unlabeled, not a hero element. Z03 well is out of frame. Z06 arch has no marker, look-at is an estimate. Check each shot once the Stage 2 terrain lands.
 
 ## 3. Ch1 beats
 

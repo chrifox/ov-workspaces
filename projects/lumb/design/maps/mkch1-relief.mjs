@@ -1,0 +1,59 @@
+const relief = (path, width, height) => ({ type: "relief", path, width, height });
+const ridge = (path, crest_width, height, left, right) => ({ type: "ridge", path, crest_width, height, left, right });
+
+const CUT_WIDE = { width: 14, share: 0.45 };
+const CUT_NARROW = { width: 6.5, share: 0.55 };
+export const roadCut = (main, x0, x1, depth) => {
+  const path = main.filter((p) => p[0] >= x0 && p[0] <= x1);
+  return [CUT_WIDE, CUT_NARROW].map((c) => relief(path, c.width, -depth * c.share));
+};
+
+export const z01Relief = (main) => [
+  relief([[10, 140], [120, 134]], 45, 6),
+  relief([[120, 196], [120, 256]], 20, 2.5),
+  ...[[114, 230, 1.6], [108, 233, -1.0], [127, 233, -1.5]].map(([x, y, h]) => relief([[x, y], [x + 4, y]], 14, h)),
+  relief([[153, 195.6], [157, 195.6]], 16, -2.5),
+  relief([[142, 191], [148, 191]], 12, 3),
+  ridge([[36, 186], [98, 178]], 14, 3, 18, 18),
+  ridge([[152, 252], [216, 246]], 16, 3, 20, 18),
+  ridge([[206, 184], [211, 254]], 12, 3, 20, 20),
+  { type: "terrace", path: [[254, 186], [254, 262]], step: 2, count: 1, run: 32, tread: 14, side: "right", fade: 24 },
+  ...roadCut(main, 192, 228, 1.8),
+];
+
+export const z02Relief = (river, main) => [
+  { type: "stream", path: river, width: 13, bank: 2, label: "river, flows west from the aquifer outflow below the Climb" },
+  relief(river, 55, -3.5),
+  {
+    type: "cutbank",
+    path: river.filter((p) => p[0] >= 440 && p[0] <= 500),
+    right: { height: 2.5, slope: 1.2, start: 5 },
+    left: { height: 0.6, slope: 0.12 },
+    reach: 26,
+  },
+  { type: "terrace", path: river.filter((p) => p[0] >= 290 && p[0] <= 500), step: 1.5, count: 1, run: 8, tread: 40, side: "right", start: 28, fade: 40 },
+];
+
+export const z03Relief = (main) => [
+  ridge([[562, 152], [568, 214]], 8, 3, 14, 14),
+  ...roadCut(main, 554, 570, 1.8),
+  ridge([[566, 106], [596, 103]], 14, 2.5, 26, 26),
+  ridge([[596, 102], [696, 106]], 20, 3, 8, 8),
+  ridge([[604, 103], [646, 102]], 20, 2.8, 8, 4.5),
+  ridge([[640, 110], [690, 108]], 20, 2.8, 8, 4.5),
+  ridge([[612, 142], [672, 142]], 40, 1.8, 14, 4),
+];
+
+export const z04Relief = () => [
+  { type: "bowl", centre: [800, 78], radius: 46, depth: 4, lip: 1.5, floor_radius: 30, lip_run: 9 },
+];
+
+const SCREE_CUT = { width: 25, extent: 12, angle: 35, at: 0.04 };
+const TIERS = [{ rise: 7, run: 3.5, ledge: 4, ledge_slope: 0.5 }, { rise: 11.5, run: 5 }];
+const face = { tiers: TIERS, breakup: 0.25, foot_noise: 3 };
+export const z05Cliffs = (north, south) => [
+  { type: "cliff", path: north, ...face, scree: SCREE_CUT, boulders: { count: 24, spread: 14, scale: [1.2, 2.6] } },
+  { type: "cliff", path: south, ...face, boulders: { count: 10, spread: 12, scale: [1.2, 2.2] } },
+];
+
+export const z06Relief = () => [ridge([[486, 34], [484, 74]], 14, 6.5, 21, 14)];
