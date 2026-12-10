@@ -10,3 +10,5 @@
 *.wav binary
 *.mp3 binary
 *.ogg binary
+*.bin binary
+*.glb binary
