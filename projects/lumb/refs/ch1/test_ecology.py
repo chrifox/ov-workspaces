@@ -1,13 +1,17 @@
 import json
 import math
+import os
 import unittest
 
 import ecology
 from geo import inside
 
-RES = "B:/Users/confo/repos/lumb/Assets/Resources/Ch1/"
+LUMB = os.environ.get("LUMB_REPO", "B:/Users/confo/repos/lumb")
+RES = LUMB + "/Assets/Resources/Ch1/"
+TREES = ("spruce", "pine", "birch")
 PRIMITIVES = ("spruce", "pine", "birch", "bilberry", "hummock", "bracket", "boulder", "lichenrock", "erratic", "rootplate", "wall", "fence", "woodpile", "chewedstump")
 MIN_SCALE, MAX_SCALE = 0.4, 1.6
+TREE_MIN_SCALE, TREE_MAX_SCALE = 0.15, 1.3
 
 
 def load(name):
@@ -31,13 +35,16 @@ class EcologyTests(unittest.TestCase):
 
     def test_primitive_scales_in_range(self):
         for p in self.props:
-            if p["kind"] in PRIMITIVES and p["kind"] != "erratic":
+            if p["kind"] in TREES:
+                self.assertTrue(TREE_MIN_SCALE <= p["scale"] <= TREE_MAX_SCALE, p)
+            elif p["kind"] in PRIMITIVES and p["kind"] != "erratic":
                 self.assertTrue(MIN_SCALE <= p["scale"] <= MAX_SCALE, p)
 
     def test_props_stay_inside_their_zone(self):
         zones = {z["id"]: [tuple(q) for q in z["outline"]] for z in self.scene["zones"]}
         for p in self.props:
-            self.assertTrue(inside(tuple(p["at"]), zones[p["zone"]]), p)
+            if not p.get("sky"):
+                self.assertTrue(inside(tuple(p["at"]), zones[p["zone"]]), p)
 
     def test_zones_have_distinct_signature_species(self):
         kinds = {}

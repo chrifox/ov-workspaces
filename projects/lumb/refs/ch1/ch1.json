@@ -30,11 +30,11 @@
       "margin": 8,
       "min_spacing": 6,
       "scale": [
-        1.9,
-        2.8
+        1.2,
+        2.2
       ],
       "max_height": 16,
-      "conifer_ratio": 0.8,
+      "conifer_ratio": 0.92,
       "interior": 0.3
     },
     "rocks": {

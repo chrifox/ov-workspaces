@@ -1,4 +1,5 @@
 """Per-zone ecology for Ch1: species tables, clines, clearings and line features, placed after the Z01 woodland.
+A conifer skyline (props flagged "sky") stands outside the zone outlines where the baked scatter is all alder.
 
 Kinds match Ch1Dressing.cs. spruce, pine, birch, bilberry, hummock, bracket, lichenrock, wall, fence and chewedstump are
 primitives built at runtime by Ch1DressingPrimitives; log is built in the editor by Ch1DressingBuilder.
@@ -20,6 +21,22 @@ ROAD_CLEAR = {True: 5.0, False: 2.5}
 MARKER_CLEAR = {True: 5.0, False: 3.0}
 SCALE_FLOOR, SCALE_CEIL = 0.5, 1.2
 OVERLAP = 0.75
+CLUMP_OVERLAP = 0.36
+CLUMP_GAP = 20.0
+CLUMP_REACH = (1.5, 4.0)
+CLUMP_MIN_STEM = 1.5
+CLUMP_TRIES = 12
+COMPANION_SCALE = (0.6, 0.95)
+SAPLING_SHARE = 0.3
+SAPLING_SCALE = (0.25, 0.45)
+STAND = (3, 7)
+SKY_BAND = (8.0, 60.0)
+SKY_STEMS = 320
+SKY_TRIES = 400
+SKY_GLADE_FREQ = 0.5
+SKY_GLADE_FLOOR = 0.35
+SKY_PINE_SHARE = 0.25
+SKY_SCALE = {"spruce": (0.85, 1.2), "pine": (0.85, 1.2)}
 GRID_CELL = 4.0
 RIVER_ZONE = "Z02"
 HAND = (790.0, 86.0)
@@ -60,6 +77,7 @@ class Layer:
     bare: bool = False
     in_ring: bool = False
     in_gap: bool = False
+    clump: Optional[tuple] = None
 
 
 Z00 = (26.0, 228.0)
@@ -70,46 +88,47 @@ LAYERS = {
     "Z01": (
         Layer("nettle", 12, (0.9, 1.6), spacing=1.1, seed=1, keep=0.35, region=Z00 + (12.0, 32.0)),
         Layer("bramble", 7, (1.2, 2.2), spacing=2.2, seed=2, keep=0.4, region=Z00 + (18.0, 33.0)),
-        Layer("spruce", 3.5, (0.8, 1.5), power=0.8, solid=True, x_ramp=(190, 100)),
-        Layer("pine", 1.5, (0.8, 1.4), solid=True, x_ramp=(170, 90), veteran=(0.05, 1.6)),
-        Layer("birch", 2, (0.6, 1.2), solid=True),
+        Layer("spruce", 3.5, (0.85, 1.2), power=0.8, solid=True, x_ramp=(190, 100), clump=STAND),
+        Layer("pine", 1.5, (0.85, 1.2), solid=True, x_ramp=(170, 90), veteran=(0.05, 1.3), clump=STAND),
+        Layer("birch", 2, (0.85, 1.3), solid=True, clump=STAND),
         Layer("hummock", 3.5, (0.6, 1.5), spacing=2.0, seed=3, keep=0.5),
         Layer("bilberry", 7, (0.8, 1.5), spacing=1.4, seed=4, keep=0.45),
         Layer("bracket", 0.8, (0.8, 1.3), spacing=6.0),
-        Layer("birch", 40, (0.4, 0.6), solid=True, region=WINDTHROW + (0.0, 8.5), in_gap=True),
+        Layer("birch", 40, (0.3, 0.5), solid=True, region=WINDTHROW + (0.0, 8.5), in_gap=True),
         Layer("horsetail", 5, (1.0, 1.8), spacing=1.5, x_ramp=(140, 190)),
-        Layer("spruce", 3, (0.4, 0.6), solid=True, seed=5, keep=0.5),
+        Layer("spruce", 3, (0.2, 0.4), solid=True, seed=5, keep=0.5),
         Layer("shrub", 3, (1.4, 2.4), spacing=2.5, seed=6, keep=0.5),
     ),
     "Z02": (
-        Layer("alder", 5, (1.9, 2.6), solid=True, seed=11, keep=0.4, wet=(6, 30)),
+        Layer("alder", 5, (1.2, 2.1), solid=True, seed=11, keep=0.4, wet=(6, 30), clump=STAND),
         Layer("willow", 1.2, (1.8, 2.5), solid=True, wet=(0, 14), veteran=(0.1, 3.0)),
-        Layer("spruce", 3, (0.6, 1.3), solid=True, wet=(30, 400)),
-        Layer("spruce", 3, (0.8, 1.4), solid=True, x_ramp=(300, 252)),
-        Layer("birch", 2, (0.7, 1.2), solid=True, seed=12, keep=0.3, x_ramp=(292, 252)),
+        Layer("spruce", 3, (0.7, 1.15), solid=True, wet=(30, 400), clump=STAND),
+        Layer("spruce", 3, (0.85, 1.2), solid=True, x_ramp=(300, 252), clump=STAND),
+        Layer("birch", 2, (0.85, 1.25), solid=True, seed=12, keep=0.3, x_ramp=(292, 252), clump=STAND),
         Layer("nettle", 8, (0.9, 1.6), spacing=1.1, seed=13, keep=0.4, wet=(14, 34)),
         Layer("sedge", 8, (0.9, 1.6), spacing=1.1, wet=(0.5, 6)),
         Layer("horsetail", 6, (1.0, 1.8), spacing=1.2, wet=(1, 8)),
         Layer("hummock", 2.5, (0.5, 1.1), spacing=2.0, seed=14, keep=0.5),
-        Layer("birch", 4, (0.5, 0.9), solid=True, x_ramp=(410, 462)),
+        Layer("birch", 4, (0.6, 1.0), solid=True, x_ramp=(410, 462), clump=STAND),
         Layer("meadowsweet", 6, (1.2, 2.0), spacing=1.4, seed=15, keep=0.5, x_ramp=(410, 462)),
-        Layer("alder", 3, (1.0, 1.6), solid=True, seed=16, keep=0.4, wet=(6, 30)),
+        Layer("alder", 3, (0.6, 1.0), solid=True, seed=16, keep=0.4, wet=(6, 30)),
         Layer("shrub", 4, (1.4, 2.4), spacing=2.5, seed=17, keep=0.45, wet=(10, 45)),
     ),
     "Z03": (
         Layer("nettle", 9, (0.9, 1.6), spacing=1.2, seed=21, keep=0.4, bare=True),
         Layer("meadowsweet", 5, (1.2, 2.0), spacing=1.4, seed=22, keep=0.5, bare=True),
-        Layer("birch", 2.2, (0.4, 0.9), solid=True, seed=23, keep=0.5),
+        Layer("birch", 2.2, (0.6, 1.1), solid=True, seed=23, keep=0.5, clump=STAND),
         Layer("shrub", 3, (1.6, 2.6), spacing=2.5, seed=24, keep=0.5),
-        Layer("alder", 5, (1.9, 2.4), solid=True, x_ramp=(550, 508)),
-        Layer("spruce", 8, (0.8, 1.3), solid=True, x_ramp=(690, 740)),
+        Layer("alder", 5, (1.2, 2.0), solid=True, x_ramp=(550, 508), clump=STAND),
+        Layer("spruce", 8, (0.8, 1.2), solid=True, x_ramp=(690, 740), clump=STAND),
+        Layer("spruce", 4, (0.85, 1.2), solid=True, seed=26, keep=0.4, clump=STAND),
         Layer("litter", 6, (1.2, 2.0), spacing=1.0, seed=25, keep=0.45),
     ),
     "Z04": (
-        Layer("spruce", 9, (0.7, 1.6), power=0.7, solid=True, veteran=(0.08, 1.6)),
-        Layer("pine", 5, (0.6, 1.1), solid=True, x_ramp=(810, 856)),
+        Layer("spruce", 9, (0.8, 1.15), power=0.7, solid=True, veteran=(0.08, 1.3), clump=STAND),
+        Layer("pine", 5, (0.85, 1.2), solid=True, x_ramp=(810, 856), clump=STAND),
         Layer("rock", 4, (0.5, 0.9), solid=True, x_ramp=(820, 856)),
-        Layer("birch", 4, (0.4, 0.8), solid=True, x_ramp=(790, 746)),
+        Layer("birch", 4, (0.7, 1.1), solid=True, x_ramp=(790, 746), clump=STAND),
         Layer("nettle", 10, (0.9, 1.5), spacing=1.2, seed=31, keep=0.4, x_ramp=(780, 746)),
         Layer("hummock", 9, (0.8, 1.6), spacing=1.8, seed=32, keep=0.4),
         Layer("bracket", 3, (0.8, 1.4), spacing=3.0),
@@ -119,23 +138,22 @@ LAYERS = {
         Layer("horsetail", 40, (1.0, 1.8), spacing=1.2, region=FEN, in_ring=True),
         Layer("cattail", 20, (1.0, 1.8), spacing=1.5, region=FEN, in_ring=True),
         Layer("hummock", 30, (0.6, 1.0), spacing=2.0, region=FEN, in_ring=True),
-        Layer("spruce", 4, (0.4, 0.6), solid=True, seed=34, keep=0.5),
+        Layer("spruce", 4, (0.2, 0.4), solid=True, seed=34, keep=0.5),
         Layer("bilberry", 8, (0.8, 1.5), spacing=1.4, seed=35, keep=0.45),
         Layer("bracken", 5, (0.8, 1.5), spacing=1.5, seed=36, keep=0.5),
     ),
     "Z05": (
-        Layer("pine", 3, (0.5, 1.2), solid=True, seed=41, keep=0.45),
-        Layer("pine", 3, (0.4, 0.65), solid=True, cliff=(0, 30)),
+        Layer("pine", 3, (0.8, 1.2), solid=True, seed=41, keep=0.45, clump=STAND),
+        Layer("pine", 3, (0.7, 0.95), solid=True, cliff=(0, 30), clump=STAND),
         Layer("lichenrock", 6, (0.5, 1.3), solid=True, seed=42, keep=0.35, cliff=(0, 45)),
         Layer("rock", 12, (0.4, 0.95), solid=True, cliff=(0, 55)),
         Layer("bilberry", 4, (0.6, 1.0), spacing=1.4, cliff=(5, 40)),
-        Layer("birch", 0.8, (0.5, 0.8), solid=True, cliff=(15, 40)),
         Layer("litter", 3, (1.2, 2.0), spacing=1.0),
-        Layer("spruce", 6, (0.7, 1.3), solid=True, x_ramp=(940, 904)),
+        Layer("spruce", 6, (0.8, 1.2), solid=True, x_ramp=(940, 904), clump=STAND),
         Layer("shrub", 2, (1.4, 2.2), spacing=3.0, seed=43, keep=0.5, cliff=(10, 60)),
     ),
     "Z06": (
-        Layer("pine", 1.4, (0.6, 1.2), solid=True, veteran=(0.05, 1.6)),
+        Layer("pine", 1.4, (0.8, 1.2), solid=True, veteran=(0.05, 1.3), clump=STAND),
         Layer("shrub", 5, (1.4, 2.4), spacing=3.0, seed=51, keep=0.4),
         Layer("hummock", 10, (0.5, 1.2), spacing=1.6, seed=52, keep=0.35),
         Layer("lichenrock", 3, (0.6, 1.2), solid=True),
@@ -195,10 +213,10 @@ class Grid:
     def add(self, p, r):
         self.cells.setdefault((int(p[0] // GRID_CELL), int(p[1] // GRID_CELL)), []).append((p, r))
 
-    def blocked(self, p, r, factor):
+    def blocked(self, p, r, factor, floor=0.0):
         cx, cy = int(p[0] // GRID_CELL), int(p[1] // GRID_CELL)
-        reach = int((r + max(RADIUS.values())) * factor // GRID_CELL) + 1
-        return any(math.dist(p, q) < (r + rq) * factor for dx in range(-reach, reach + 1) for dy in range(-reach, reach + 1) for q, rq in self.cells.get((cx + dx, cy + dy), ()))
+        reach = int(max((r + max(RADIUS.values())) * factor, floor) // GRID_CELL) + 1
+        return any(math.dist(p, q) < max((r + rq) * factor, floor) for dx in range(-reach, reach + 1) for dy in range(-reach, reach + 1) for q, rq in self.cells.get((cx + dx, cy + dy), ()))
 
 
 class Context:
@@ -281,6 +299,34 @@ def ramp_share(ctx, zone, layer):
     return sum(ramp(p[0], *layer.x_ramp) for p in points) / max(1, len(points))
 
 
+def grow_stands(layer, root, rng, solids, admit):
+    stems = []
+    for _ in range(rng.randint(*layer.clump) - 1):
+        for _ in range(CLUMP_TRIES):
+            ang, reach = rng.uniform(0, math.tau), rng.uniform(*CLUMP_REACH)
+            p = (round(root["at"][0] + math.cos(ang) * reach, 1), round(root["at"][1] + math.sin(ang) * reach, 1))
+            span = SAPLING_SCALE if rng.random() < SAPLING_SHARE else COMPANION_SCALE
+            scale = round(root["scale"] * rng.uniform(*span), 2)
+            r = radius(layer.kind, scale)
+            if not admit(p, r) or solids.blocked(p, r, CLUMP_OVERLAP, CLUMP_MIN_STEM):
+                continue
+            solids.add(p, r)
+            stems.append(dict(root, at=list(p), yaw=rng.randrange(360), scale=scale))
+            break
+    return stems
+
+
+def zone_admit(ctx, zone, layer, rng):
+    outline = ctx.zones[zone]
+
+    def admit(p, r):
+        if not inside(p, outline) or edge_dist(p, outline) < EDGE_INSET or ctx.road(p) < ROAD_CLEAR[True]:
+            return False
+        return not blocked_site(ctx, p, layer, r) and accepts(ctx, layer, p, rng)
+
+    return admit
+
+
 def place_layer(ctx, zone, layer, rng, solids):
     outline = ctx.zones[zone]
     x0, x1, y0, y1 = sample_box(ctx, zone, layer)
@@ -301,10 +347,52 @@ def place_layer(ctx, zone, layer, rng, solids):
             continue
         if layer.solid and solids.blocked(p, r, OVERLAP):
             continue
+        if layer.clump and own.blocked(p, CLUMP_GAP / 2, 1.0):
+            continue
         if not layer.solid and own.blocked(p, layer.spacing / 2, 1.0):
             continue
         (solids if layer.solid else own).add(p, r if layer.solid else layer.spacing / 2)
-        placed.append({"zone": zone, "kind": layer.kind, "at": list(p), "yaw": rng.randrange(360), "scale": scale})
+        if layer.clump:
+            own.add(p, CLUMP_GAP / 2)
+        root = {"zone": zone, "kind": layer.kind, "at": list(p), "yaw": rng.randrange(360), "scale": scale}
+        placed.append(root)
+        if layer.clump:
+            placed += grow_stands(layer, root, rng, solids, zone_admit(ctx, zone, layer, rng))
+    return placed
+
+
+def zone_gap(ctx, p):
+    if any(inside(p, outline) for outline in ctx.zones.values()):
+        return 0.0
+    return min(edge_dist(p, outline) for outline in ctx.zones.values())
+
+
+def place_skyline(ctx, rng, solids):
+    xs = [q[0] for outline in ctx.zones.values() for q in outline]
+    ys = [q[1] for outline in ctx.zones.values() for q in outline]
+    box = (min(xs) - SKY_BAND[1], max(xs) + SKY_BAND[1], min(ys) - SKY_BAND[1], max(ys) + SKY_BAND[1])
+
+    def admit(p, r):
+        return SKY_BAND[0] <= zone_gap(ctx, p) <= SKY_BAND[1]
+
+    seeds = Grid()
+    placed = []
+    for _ in range(SKY_STEMS * SKY_TRIES):
+        if len(placed) >= SKY_STEMS:
+            break
+        p = (round(rng.uniform(box[0], box[1]), 1), round(rng.uniform(box[2], box[3]), 1))
+        if clump_noise((p[0] * SKY_GLADE_FREQ, p[1] * SKY_GLADE_FREQ)) < SKY_GLADE_FLOOR:
+            continue
+        kind = "pine" if rng.random() < SKY_PINE_SHARE else "spruce"
+        scale = round(rng.uniform(*SKY_SCALE[kind]), 2)
+        r = radius(kind, scale)
+        if not admit(p, r) or solids.blocked(p, r, OVERLAP) or seeds.blocked(p, CLUMP_GAP / 2, 1.0):
+            continue
+        solids.add(p, r)
+        seeds.add(p, CLUMP_GAP / 2)
+        root = {"zone": min(ctx.zones, key=lambda z: edge_dist(p, ctx.zones[z])), "kind": kind, "at": list(p), "yaw": rng.randrange(360), "scale": scale, "sky": 1}
+        placed.append(root)
+        placed += grow_stands(Layer(kind, 0, (0, 0), solid=True, clump=STAND), root, rng, solids, admit)
     return placed
 
 
@@ -356,6 +444,7 @@ def place(scene, existing, scatter, origin):
     rng = random.Random(SEED)
     props = [{"zone": z, "kind": k, "at": list(at), "yaw": yaw, "scale": scale} for z, k, at, yaw, scale in FIXED]
     props += place_lines(ctx, rng, solids) + place_drift(ctx, rng, solids)
+    props += place_skyline(ctx, rng, solids)
     for zone, layers in LAYERS.items():
         for layer in layers:
             props += place_layer(ctx, zone, layer, rng, solids)
