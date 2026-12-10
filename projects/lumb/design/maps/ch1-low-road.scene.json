@@ -388,7 +388,9 @@
      90
     ]
    ],
-   "params": {}
+   "params": {
+    "hills_in_zone": 1.5
+   }
   }
  ],
  "links": [
@@ -701,6 +703,29 @@
    "reach": 26
   },
   {
+   "type": "cutbank",
+   "path": [
+    [
+     392,
+     252
+    ],
+    [
+     360,
+     260
+    ]
+   ],
+   "right": {
+    "height": 3,
+    "slope": 1.2,
+    "start": 5
+   },
+   "left": {
+    "height": 0.6,
+    "slope": 0.12
+   },
+   "reach": 26
+  },
+  {
    "type": "terrace",
    "path": [
     [
@@ -736,9 +761,9 @@
      266
     ]
    ],
-   "step": 1.5,
+   "step": 2,
    "count": 1,
-   "run": 8,
+   "run": 12,
    "tread": 40,
    "side": "right",
    "start": 28,
@@ -771,8 +796,8 @@
      256
     ]
    ],
-   "width": 20,
-   "height": 2.5
+   "width": 28,
+   "height": 3.5
   },
   {
    "type": "relief",
@@ -861,10 +886,10 @@
      178
     ]
    ],
-   "crest_width": 14,
-   "height": 3,
-   "left": 18,
-   "right": 18
+   "crest_width": 16,
+   "height": 4.5,
+   "left": 26,
+   "right": 26
   },
   {
    "type": "ridge",
@@ -879,7 +904,7 @@
     ]
    ],
    "crest_width": 16,
-   "height": 3,
+   "height": 4.5,
    "left": 20,
    "right": 18
   },
@@ -895,10 +920,10 @@
      254
     ]
    ],
-   "crest_width": 12,
+   "crest_width": 14,
    "height": 3,
-   "left": 20,
-   "right": 20
+   "left": 26,
+   "right": 26
   },
   {
    "type": "terrace",
@@ -1133,9 +1158,24 @@
     ]
    ],
    "crest_width": 40,
-   "height": 1.8,
+   "height": 2.5,
    "left": 14,
    "right": 4
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     624,
+     113
+    ],
+    [
+     662,
+     111
+    ]
+   ],
+   "width": 30,
+   "height": 4
   },
   {
    "type": "bowl",
@@ -1143,11 +1183,26 @@
     800,
     78
    ],
-   "radius": 46,
-   "depth": 4,
-   "lip": 1.5,
+   "radius": 48,
+   "depth": 4.5,
+   "lip": 2,
    "floor_radius": 30,
-   "lip_run": 9
+   "lip_run": 12
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     928,
+     100
+    ],
+    [
+     932,
+     100
+    ]
+   ],
+   "width": 26,
+   "height": 4
   },
   {
    "type": "ridge",
@@ -3479,14 +3534,14 @@
   },
   {
    "type": "marker",
-   "id": "lm-z00-hearth-lantern",
+   "id": "lm-z00-door-torch",
    "kind": "landmark",
    "zone": "Z01",
    "at": [
     40.5,
     227
    ],
-   "model": "hearth-lantern",
+   "model": "torch-post",
    "centre": [
     40.5,
     227
@@ -3519,13 +3574,13 @@
    "kind": "landmark",
    "zone": "Z01",
    "at": [
-    123,
-    237.5
+    141,
+    210.5
    ],
    "model": "tall-cairn",
    "centre": [
-    123,
-    237.5
+    141,
+    210.5
    ]
   },
   {
@@ -3706,17 +3761,32 @@
   },
   {
    "type": "marker",
-   "id": "lm-z03-well-lantern",
+   "id": "lm-z03-well-cresset",
    "kind": "landmark",
    "zone": "Z03",
    "at": [
     691,
     200
    ],
-   "model": "cage-lantern",
+   "model": "cresset",
    "centre": [
     691,
     200
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "lm-z03-yard-cresset",
+   "kind": "landmark",
+   "zone": "Z03",
+   "at": [
+    627,
+    171
+   ],
+   "model": "cresset",
+   "centre": [
+    627,
+    171
    ]
   },
   {
@@ -3816,7 +3886,7 @@
     40
    ],
    "model": "arch",
-   "yaw": 335,
+   "yaw": 338,
    "centre": [
     482,
     40
@@ -3895,6 +3965,15 @@
     226
    ],
    "yaw": 103,
+   "look": [
+    33,
+    229.5
+   ],
+   "clear": 3,
+   "corridor": [
+    60,
+    8
+   ],
    "centre": [
     18,
     226
@@ -3906,13 +3985,22 @@
    "kind": "vista",
    "zone": "Z01",
    "at": [
-    118,
-    230
+    118.5,
+    218.5
    ],
-   "yaw": 87,
+   "yaw": 89,
+   "look": [
+    172,
+    218
+   ],
+   "clear": 4,
+   "corridor": [
+    60,
+    10
+   ],
    "centre": [
-    118,
-    230
+    118.5,
+    218.5
    ]
   },
   {
@@ -3921,13 +4009,22 @@
    "kind": "vista",
    "zone": "Z02",
    "at": [
-    300,
-    234
+    305,
+    252
    ],
-   "yaw": 103,
+   "yaw": 95,
+   "look": [
+    372,
+    258
+   ],
+   "clear": 8,
+   "corridor": [
+    70,
+    12
+   ],
    "centre": [
-    300,
-    234
+    305,
+    252
    ]
   },
   {
@@ -3936,13 +4033,22 @@
    "kind": "vista",
    "zone": "Z03",
    "at": [
-    600,
-    210
+    616,
+    185
    ],
-   "yaw": 39,
+   "yaw": 32,
+   "look": [
+    640,
+    146
+   ],
+   "clear": 5,
+   "corridor": [
+    50,
+    10
+   ],
    "centre": [
-    600,
-    210
+    616,
+    185
    ]
   },
   {
@@ -3955,6 +4061,15 @@
     108
    ],
    "yaw": 49,
+   "look": [
+    822,
+    78
+   ],
+   "clear": 6,
+   "corridor": [
+    50,
+    10
+   ],
    "centre": [
     788,
     108
@@ -3969,7 +4084,16 @@
     930,
     92
    ],
-   "yaw": 36,
+   "yaw": 354,
+   "look": [
+    924,
+    38
+   ],
+   "clear": 10,
+   "corridor": [
+    60,
+    12
+   ],
    "centre": [
     930,
     92
@@ -3984,7 +4108,16 @@
     482,
     86
    ],
-   "yaw": 335,
+   "yaw": 338,
+   "look": [
+    470,
+    57
+   ],
+   "clear": 6,
+   "corridor": [
+    60,
+    12
+   ],
    "centre": [
     482,
     86

@@ -28,7 +28,7 @@ Zone names are carried by waymark stones, not by an automatic card. Route order:
 ## Z01 Road start
 
 - Entry: the Snett (Z00), spawn marker `z00-spawn` at about x=26 inside the house (house spans x 14 to 38 on the run path). Exit: link to Z02 at about (198,224).
-- Geography: moraine. Four drumlin rolls of 2 to 4 m (the blind crest at x118, a north roll, a south roll, and the hollow-way roll at x about 208). A 3 to 4 m erratic stands by the road before S1 and a tall cairn marks S1. The road is cut 2 m deep through the x 208 roll (hollow way). A drystone wall runs through the south forest. The Z00 toll-house has a lantern on a pole by the door, the only warm point outside the hearth.
+- Geography: moraine. Four drumlin rolls of 2 to 4 m (the blind crest at x118, a north roll, a south roll, and the hollow-way roll at x about 208). A 3 to 4 m erratic stands by the road before S1 and a tall cairn marks S1. The road is cut 2 m deep through the x 208 roll (hollow way). A drystone wall runs through the south forest. The Z00 toll-house has a torch on a post by the door, the only warm point outside the hearth.
 - Shrine: S1 at the opening cairn, about (130,226).
 - Variants: dark and balanced. The only zone change is S1 (balanced: dry, worn stones; dark: black film on the pile). The deed does not change the zone, only the guide's reaction.
 
@@ -76,7 +76,7 @@ No mandatory enemy in Z02 (marker `E-Z02` removed). Open: the board has no comba
 ## Z03 Waystation yard
 
 - Entry: from Z02 at (513,199); also from Z06 at (549,104). Exit: link to Z04 at (738,147).
-- Geography: a rock hillock 6 to 8 m above the yard with a gentle west stoss ramp and a 3 to 3.5 m lee face broken by offsets, facing south. The ruined house stands on a flat terrace at the foot of the lee face, the yard floor 1.5 to 2 m below it; a drystone wall runs along the terrace lip. The road reaches the yard through a 1.5 m hollow way cut across a low bank at x about 565. A ledge rock under the lee face is the roof detour: it looks east to the Z05 scar. The cage lantern hangs at the well, black vines on the ruin and the well.
+- Geography: a rock hillock 6 to 8 m above the yard with a gentle west stoss ramp and a 3 to 3.5 m lee face broken by offsets, facing south. The ruined house stands on a flat terrace at the foot of the lee face, the yard floor 1.5 to 2 m below it; a drystone wall runs along the terrace lip. The road reaches the yard through a 1.5 m hollow way cut across a low bank at x about 565. A ledge rock under the lee face is the roof detour: it looks east to the Z05 scar. An iron cresset (fire basket on a post, no lanterns per D-057) burns at the well and a second at the yard lip, black vines on the ruin and the well.
 - Shrine: S3 (596,200).
 - Variants: dark and balanced. This zone is overtaken by dark in both (tag dark-overtaken); the dark variant adds more black growth and extrusions (D-050 overlay).
 
