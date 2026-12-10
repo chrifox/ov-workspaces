@@ -6,14 +6,14 @@ review_parallel = 1
 daily_budget_usd = 0
 run_budget_usd = 3
 max_turns = 30
-hidden_projects = ["hiveweb"]
-plan_parallel = 2
+hidden_projects = ["hiveweb", "hivetickets", "hiveapi", "hive-tools", "hive-shared"]
+plan_parallel = 3
 groups = ["Hive"]
 auto_resume_usage_limit = true
 
 [agent]
 cmd = "claude"
-args = ["-p", "--permission-mode", "acceptEdits", "--allowedTools", "Bash(ov:*) Bash(git:*) Bash(go:*) Bash(gofmt:*) Bash(npm:*) Bash(npx:*) Bash(node:*) Bash(dotnet:*) Bash(*Unity.exe*) Bash(*-batchmode*) Bash(*blender.exe*) Bash(unity-tools:*)", "--disallowedTools", "Bash(go install:*)", "--tools", "Bash,Edit,Read,Write,Grep,Glob", "--exclude-dynamic-system-prompt-sections", "--disable-slash-commands", "--strict-mcp-config", "--add-dir", "B:/Users/confo/repos/unity-tools"]
+args = ["-p", "--permission-mode", "acceptEdits", "--allowedTools", "Bash(ov:*) Bash(git:*) Bash(go:*) Bash(gofmt:*) Bash(npm:*) Bash(npx:*) Bash(node:*) Bash(dotnet:*) Bash(*Unity.exe*) Bash(*-batchmode*) Bash(unity-tools:*)", "--disallowedTools", "Bash(go install:*)", "--tools", "Bash,Edit,Read,Write,Grep,Glob", "--exclude-dynamic-system-prompt-sections", "--disable-slash-commands", "--strict-mcp-config"]
 prompt  = "stdin"
 timeout = "30m"
 max_turns = 30
@@ -23,7 +23,7 @@ retry_model = "opus"
 [agent.review]
 model = "sonnet"
 max_turns = 25
-args = ["-p", "--tools", "Read,Grep,Glob,Bash", "--allowedTools", "Read Grep Glob Bash(ov:*) Bash(git diff:*) Bash(git log:*)", "--exclude-dynamic-system-prompt-sections", "--disable-slash-commands", "--strict-mcp-config"]
+args = ["-p", "--allowedTools", "Read Grep Glob Bash(ov:*) Bash(git diff:*) Bash(git log:*) Bash(git status:*) Bash(git show:*) Bash(git ls-files:*) Bash(go vet:*) Bash(go build:*) Bash(go test:*) Bash(gofmt:*) Bash(npm test:*) Bash(npm run:*) Bash(npx tsc:*) Bash(node:*)", "--exclude-dynamic-system-prompt-sections", "--disable-slash-commands", "--strict-mcp-config"]
 
 [roles]
 overseer = "Plan tickets and specs, dispatch runs, turn feedback into tickets. Ask the architect instead of guessing. Do not write large amounts of code. Write no commentary: your final reply is one line."
@@ -33,7 +33,7 @@ reviewer = "Check the diff against the criteria, the spec and the vision. Hold d
 [agent.overseer]
 model = "haiku"
 max_turns = 30
-args = ["-p", "--tools", "Read,Grep,Glob,Bash", "--allowedTools", "Read Grep Glob Bash(ov:*)", "--exclude-dynamic-system-prompt-sections", "--disable-slash-commands", "--strict-mcp-config"]
+args = ["-p", "--allowedTools", "Read Grep Glob Bash(ov:*) Bash(git status:*)", "--exclude-dynamic-system-prompt-sections", "--disable-slash-commands", "--strict-mcp-config"]
 
 [agent.planner]
 model = "sonnet"

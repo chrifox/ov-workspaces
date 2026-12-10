@@ -164,7 +164,7 @@ const scene = {
     { type: "boss", id: "B-guide", zone: "Z05", at: [972, 60], label: "Guide (boss, restore or kill)" },
     { type: "marker", id: "spawn", kind: "spawn", zone: "Z01", at: runAt(26), clear: 12 },
     { type: "marker", id: "z00-spawn", kind: "z00-spawn", zone: "Z01", at: runAt(26) },
-    { type: "marker", id: "z00-house", kind: "z00-house", zone: "Z01", at: [26, 228], size: [24, 16], door: runAt(38), note: "roofless toll-house, plank walls, front door east, back gap south" },
+    { type: "marker", id: "z00-house", kind: "z00-house", zone: "Z01", at: [26, 228], size: [18, 12], door: runAt(35), note: "roofless Snett house, plank walls, front door east, back gap south" },
     { type: "marker", id: "z00-hearth", kind: "z00-hearth", zone: "Z01", at: runAt(31) },
     { type: "marker", id: "z00-exit", kind: "z00-exit", zone: "Z01", at: [30, 236], note: "gap in the south wall leading round to the road east of the house" },
     { type: "marker", id: "run-jump-1", kind: "run-obstacle", zone: "Z01", at: runAt(48), verb: "jump", note: "fallen log, 0.6 m" },

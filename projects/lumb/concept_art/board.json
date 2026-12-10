@@ -249,6 +249,22 @@
       ]
     },
     {
+      "id": "snett",
+      "title": "Z00 The Snett",
+      "purpose": "Z00. The old clearing and its one hearth, where the road starts. First thing the player leaves toward the dark road.",
+      "round": "Round 3",
+      "chapter": "low-road",
+      "shots": [
+        {
+          "label": "Z00 key: The Snett",
+          "status": "approved",
+          "brief": "Foreground: the low plank wall of a roofless house, a bramble ring and nettles around old fence footings, a woodpile.\nMidground: one hearth fire inside the walls, a torch on a post by the east door gap, the dark road leading away through the door.\nBackground: open-grown birch and pine around the clearing, cold forest beyond.\nLight: night, moonlight overhead, the hearth the only warm place, cold blue-teal everywhere outside. No lanterns.\nScale: a small one-hearth house, about 18 by 12 m, five generations old; the road starts here.",
+          "image": "low_road_snett_001.png",
+          "profile": "scene"
+        }
+      ]
+    },
+    {
       "id": "road-start",
       "title": "Z01 Road Start",
       "purpose": "Z01. Where the player arrives: the first waymark shrine and a wide, safe stretch of road that teaches movement.",
