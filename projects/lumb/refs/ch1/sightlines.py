@@ -13,7 +13,8 @@ EYE_BARE = 3.0
 LANDMARK_MARGIN = 2.0
 LANDMARK_SIZE = 3.0
 SOLID_LANDMARKS = ("erratic", "arch", "ruin-house", "well", "tall-cairn", "cresset", "torch-post")
-OPEN_ZONES = {"Z06": {"alder": 0.0}, "Z05": {"alder": 0.35}}
+OPEN_ZONES = {"Z06": {"alder": 0.0}, "Z05": {"alder": 0.0}, "Z03": {"alder": 0.5}}
+CROWN = {"alder": 3.0, "willow": 2.7, "deadwood": 1.3, "spruce": 2.9, "pine": 2.8, "birch": 1.7}
 
 
 def corridors(scene):
@@ -35,11 +36,15 @@ def landmark_spots(scene):
     return out
 
 
-def in_corridor(p, corridor):
+def in_corridor(p, corridor, margin=0.0):
     eye, heading, length, half, _ = corridor
     dx, dy = p[0] - eye[0], p[1] - eye[1]
     along = dx * heading[0] + dy * heading[1]
-    return 0 <= along <= length and abs(dx * heading[1] - dy * heading[0]) <= half
+    return 0 <= along <= length and abs(dx * heading[1] - dy * heading[0]) <= half + margin
+
+
+def crown_radius(kind, scale):
+    return CROWN.get(kind, 0.0) * scale
 
 
 def share(p):
@@ -53,7 +58,7 @@ class Sightlines:
         self.spots = landmark_spots(scene)
         self.zones = {z["id"]: [tuple(q) for q in z["outline"]] for z in scene["zones"]}
 
-    def blocks(self, kind, p):
+    def blocks(self, kind, p, scale=1.0):
         near = min((math.dist(p, c[0]) for c in self.corridors), default=math.inf)
         if near < EYE_BARE:
             return True
@@ -61,7 +66,8 @@ class Sightlines:
             return any(math.dist(p, c[0]) < c[4] for c in self.corridors)
         if kind not in TREES:
             return False
-        if any(math.dist(p, c[0]) < c[4] or in_corridor(p, c) for c in self.corridors):
+        crown = crown_radius(kind, scale)
+        if any(math.dist(p, c[0]) < c[4] + crown or in_corridor(p, c, crown) for c in self.corridors):
             return True
         return any(math.dist(p, at) < r for at, r in self.spots)
 
@@ -72,12 +78,12 @@ class Sightlines:
         return False
 
     def keep_props(self, props):
-        return [p for p in props if not self.blocks(p["kind"], tuple(p["at"]))]
+        return [p for p in props if not self.blocks(p["kind"], tuple(p["at"]), p.get("scale", 1.0))]
 
     def keep_scatter(self, scatter, origin):
         out = []
         for s in scatter:
             p = (s["position"][0], origin - s["position"][2])
-            if not self.blocks(s["kind"], p) and not self.thinned(s["kind"], p):
+            if not self.blocks(s["kind"], p, s.get("scale", 1.0)) and not self.thinned(s["kind"], p):
                 out.append(s)
         return out

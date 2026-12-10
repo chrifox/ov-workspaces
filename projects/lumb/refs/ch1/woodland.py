@@ -2,7 +2,7 @@
 
 usage: python woodland.py <scene.json> <dressing.json> <scatter.json> <out.json> [scatter-out.json]
 The optional fifth path gets the scatter with vista corridors, landmark surrounds and open zones cleared; pass the scatter path itself to rewrite it.
-Tree scales are for 8-10 m alder models: 1.9-2.8 gives 16-27 m trees with 0.5-1.0 m trunks.
+Alder models are 8-10 m at scale 1, so the alder scales here (1.2-2.2) give 10-18 m trees. stands.py clumps the baked scatter.
 """
 import json
 import math
@@ -11,6 +11,7 @@ import sys
 
 import ecology
 import sightlines
+import stands
 from geo import clump_noise, edge_dist, inside, path_dist, poly_area, seg_dist
 
 SEED = 31
@@ -35,7 +36,7 @@ SPAWN = (14.0, 226.0)
 SHADE = (137.0, 229.0)
 DRESSED_TREES = ("alder", "deadwood", "willow", "spruce", "pine", "birch")
 WILLOW_MIN_X = 120.0
-SPECIES = (("alder", 0.74, 1.9, 2.8), ("deadwood", 0.17, 2.2, 3.2), ("willow", 0.09, 1.8, 2.3))
+SPECIES = (("alder", 0.74, 1.2, 2.2), ("deadwood", 0.17, 1.0, 1.6), ("willow", 0.09, 1.8, 2.3))
 LOG_COUNT = 34
 LOG_SCALE = (1.2, 2.0)
 LOG_ROAD_CLEAR = 4.5
@@ -165,7 +166,7 @@ def place_trees(world, rng):
             continue
         kind, scale = pick_species(rng, p)
         if kind == "willow" and (world.road(p) < WILLOW_CLEAR or world.run_line(p) < WILLOW_CLEAR):
-            kind, scale = "alder", round(rng.uniform(1.9, 2.8), 2)
+            kind, scale = "alder", round(rng.uniform(1.2, 2.2), 2)
         trees.append({"zone": ZONE, "kind": kind, "at": list(p), "yaw": rng.randrange(360), "scale": scale})
     return [t for t in trees if "kind" in t]
 
@@ -367,7 +368,7 @@ def main():
     scene = json.load(open(sys.argv[1]))
     dressing = json.load(open(sys.argv[2]))["props"]
     sight = sightlines.Sightlines(scene)
-    scatter = sight.keep_scatter(json.load(open(sys.argv[3]))["props"], Z_ORIGIN)
+    scatter = stands.reshape(json.load(open(sys.argv[3]))["props"], scene, dressing, Z_ORIGIN, sight)
     world = World(scene, dressing, scatter)
     rng = random.Random(SEED)
     trees = place_trees(world, rng)
