@@ -16,7 +16,6 @@ export const landmarks = ({ runAt }) => {
   return [
     landmark("lm-z00-door-torch", "Z01", [door[0] + 2.5, door[1] - 2.5], "torch-post"),
     landmark("lm-z01-erratic", "Z01", [97, 211], "erratic", { size: [3.8, 3.2, 3.6], yaw: 20 }),
-    landmark("lm-z01-cairn", "Z01", [141, 210.5], "tall-cairn"),
     landmark("lm-z01-wall", "Z01", [172, 250], "drystone-wall", { size: [40, 0.7, 1.1], yaw: -8 }),
     cue("cue-z01-hollow-track", "Z01", [157, 209], "trodden-track", { yaw: heading(hollowFrom, hollowTo), length: 11 }),
     cue("cue-z01-hollow-fence", "Z01", [150.5, 205.5], "broken-fence", { yaw: 75, length: 8 }),

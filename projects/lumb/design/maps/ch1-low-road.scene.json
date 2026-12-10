@@ -3570,21 +3570,6 @@
   },
   {
    "type": "marker",
-   "id": "lm-z01-cairn",
-   "kind": "landmark",
-   "zone": "Z01",
-   "at": [
-    141,
-    210.5
-   ],
-   "model": "tall-cairn",
-   "centre": [
-    141,
-    210.5
-   ]
-  },
-  {
-   "type": "marker",
    "id": "lm-z01-wall",
    "kind": "landmark",
    "zone": "Z01",
