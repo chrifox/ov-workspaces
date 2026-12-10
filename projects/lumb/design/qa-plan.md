@@ -61,7 +61,7 @@ A chapter's rows are added only when its scene is in the build. Until then they 
 - FOV 55-65 ground, 55 aerial. Eye 1.7-2.0 m above `Ch1Ground.Snap` (1.8 m used). XZ authored at route points, Y snapped at runtime.
 - Leading line (road), three depth layers, one player-scale reference. Never inside walls, rock or cliff; never off-route hilltops.
 - Do not frame fair-play seeds as hero elements: Z04 unaged hand, Z02 spring (no label/light).
-- Fog density 0.042 hides subjects past about 25 m, so cameras sit 15-30 m from subjects; the area shot thins fog to 0.006 for that shot only (D-135).
+- Fog is two layers: a low height layer and a thin distance layer (zone density times `FogUpperShare`, about 0.007 to 0.020), so subjects read to about 60 m; the area shot thins the distance fog to 0.006 for that shot only (D-135).
 
 ### Ch1 vistas (world XZ = map.x, 360 - map.y; Y is an estimate)
 
@@ -72,15 +72,15 @@ Y values are metres above `Ch1Ground.Snap` at that XZ (eye / look), except the a
 | Zone | Camera (x, z) / eye above ground | Look-at (x, z) / above ground | FOV | Concept art |
 |---|---|---|---|---|
 | Z00 The Snett | (18, 134) / 1.5 m, doorway reveal | (33, 130.5) / 1.0 m hearth, east door | 60 | none |
-| Z01 Road Start | (118, 130) / 1.8 m, crest apex | (175, 133) / 0.2 m (pitch about -2), road to the pale notch | 62 | low_road_road_start_001 |
-| Z02 Riverbend | (300, 126) / 4 m, bank | (372, 110) / 0.5 m, along the river | 62 | low_road_riverbend_001/002 |
-| Z03 Waystation Yard | (600, 150) / 2.2 m | (640, 200) / 3 m, roofline against sky | 65 | low_road_waystation_001 |
+| Z01 Road Start | (118.5, 141.5) / 1.8 m, crest apex on the road | (172, 142) / 0.2 m, down the road to W1, tall cairn at the left third | 62 | low_road_road_start_001 |
+| Z02 Riverbend | (305, 108) / 3 m, river bank on the ford spur | (372, 102) / 0 m, along the river to the cut bank | 62 | low_road_riverbend_001/002 |
+| Z03 Waystation Yard | (616, 175) / 2 m, on the road | (640, 214) / 3 m, yard cresset, lip wall, ruin roofline | 65 | low_road_waystation_001 |
 | Z04 Hollow | (788, 252) / 1.6 m | (822, 282) / 0.8 m, ring at the left third | 45 | low_road_hollow_002/003 |
-| Z05 Cliff Foot | (930, 268) / 7 m, rise | (952, 298) / 2 m, cliff base and arena | 65 | board "Fight at the cliff foot" |
-| Z06 Arch Knoll | (482, 274) / 1.8 m, lip | (470, 300) / 4 m, NNW to the arches | 66 | low_road_arch_knoll_001/002 |
-| Ch1 area | (330, 60, 40) absolute, 20+ m above canopy | (620, 10, 230) absolute | 55 | low_road_road_001 |
+| Z05 Cliff Foot | (930, 268) / 4 m, S5 rise | (924, 322) / 6 m, north to the cliff, arena torch at 22 m | 65 | board "Fight at the cliff foot" |
+| Z06 Arch Knoll | (482, 274) / 2 m, lip | (470, 303) / 4 m, NNW to the arches | 66 | low_road_arch_knoll_001/002 |
+| Ch1 area | (215, 62, 60) absolute, over the river, 30+ m above canopy | (492, 0, 220) absolute, up the valley | 55 | low_road_road_001 |
 
-Notes: Z01 river is south in the map but on the left in the art, do not match that. Z02 ridge at x~297 and Z01 crest at x=120 may block the camera. Z04 hand at world (790, 274) (map y 86): the Z04 shot looks 48 degrees east of it with a 45 degree FOV so it stays out of a 16:9 frame; keep that margin if the camera moves. Z02 spring (336, 121) lies near the Z02 look axis at 36 m, unlabeled, not a hero element. Z03 well is out of frame. Z06 arch has no marker, look-at is an estimate. Check each shot once the Stage 2 terrain lands.
+Notes: Z01 river is south in the map but on the left in the art, do not match that. Z02 ridge at x~297 and Z01 crest at x=120 may block the camera. Z04 hand at world (790, 274) (map y 86): the Z04 shot looks 48 degrees east of it with a 45 degree FOV so it stays out of a 16:9 frame; keep that margin if the camera moves. Z02 spring (322, 123) sits at the left edge of the Z02 frame at 23 m, unlabeled, not a hero element. Z03 well is out of frame. Each vista has a `vista` marker in the scene with `clear` and `corridor`; `refs/ch1/woodland.py` keeps trees out of them, so move the marker with the row. The zone look (fog, tint) follows the camera when no player is in the scene. Z06 arch has no marker, look-at is an estimate. Check each shot once the Stage 2 terrain lands.
 
 ## 3. Ch1 beats
 
