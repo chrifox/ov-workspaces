@@ -1183,11 +1183,12 @@
     800,
     78
    ],
-   "radius": 48,
-   "depth": 4.5,
-   "lip": 2,
-   "floor_radius": 30,
-   "lip_run": 12
+   "radius": 40,
+   "depth": 6,
+   "lip": 2.2,
+   "floor_radius": 20,
+   "lip_run": 12,
+   "wall_power": 1.5
   },
   {
    "type": "relief",
@@ -1247,23 +1248,33 @@
    ],
    "tiers": [
     {
-     "rise": 7,
-     "run": 3.5,
-     "ledge": 4,
-     "ledge_slope": 0.5
+     "rise": 6,
+     "run": 2.4
     },
     {
-     "rise": 11.5,
-     "run": 5
+     "rise": 3.5,
+     "run": 4.5,
+     "ledge": 3,
+     "ledge_slope": 0.45
+    },
+    {
+     "rise": 7.5,
+     "run": 3
+    },
+    {
+     "rise": 2.5,
+     "run": 4
     }
    ],
-   "breakup": 0.25,
+   "breakup": 0.35,
    "foot_noise": 3,
+   "tier_noise": 4,
    "scree": {
     "width": 25,
     "extent": 12,
     "angle": 35,
-    "at": 0.04
+    "at": 0.04,
+    "tongues": 0.45
    },
    "boulders": {
     "count": 24,
@@ -1296,18 +1307,27 @@
    ],
    "tiers": [
     {
-     "rise": 7,
-     "run": 3.5,
-     "ledge": 4,
-     "ledge_slope": 0.5
+     "rise": 6,
+     "run": 2.4
     },
     {
-     "rise": 11.5,
-     "run": 5
+     "rise": 3.5,
+     "run": 4.5,
+     "ledge": 3,
+     "ledge_slope": 0.45
+    },
+    {
+     "rise": 7.5,
+     "run": 3
+    },
+    {
+     "rise": 2.5,
+     "run": 4
     }
    ],
-   "breakup": 0.25,
+   "breakup": 0.35,
    "foot_noise": 3,
+   "tier_noise": 4,
    "boulders": {
     "count": 10,
     "spread": 12,

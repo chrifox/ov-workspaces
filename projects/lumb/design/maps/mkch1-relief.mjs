@@ -53,12 +53,12 @@ export const z03Relief = (main) => [
 ];
 
 export const z04Relief = () => [
-  { type: "bowl", centre: [800, 78], radius: 48, depth: 4.5, lip: 2, floor_radius: 30, lip_run: 12 },
+  { type: "bowl", centre: [800, 78], radius: 40, depth: 6, lip: 2.2, floor_radius: 20, lip_run: 12, wall_power: 1.5 },
 ];
 
-const SCREE_CUT = { width: 25, extent: 12, angle: 35, at: 0.04 };
-const TIERS = [{ rise: 7, run: 3.5, ledge: 4, ledge_slope: 0.5 }, { rise: 11.5, run: 5 }];
-const face = { tiers: TIERS, breakup: 0.25, foot_noise: 3 };
+const SCREE_CUT = { width: 25, extent: 12, angle: 35, at: 0.04, tongues: 0.45 };
+const TIERS = [{ rise: 6, run: 2.4 }, { rise: 3.5, run: 4.5, ledge: 3, ledge_slope: 0.45 }, { rise: 7.5, run: 3 }, { rise: 2.5, run: 4 }];
+const face = { tiers: TIERS, breakup: 0.35, foot_noise: 3, tier_noise: 4 };
 export const z05Cliffs = (north, south) => [
   { type: "cliff", path: north, ...face, scree: SCREE_CUT, boulders: { count: 24, spread: 14, scale: [1.2, 2.6] } },
   { type: "cliff", path: south, ...face, boulders: { count: 10, spread: 12, scale: [1.2, 2.2] } },

@@ -20,9 +20,13 @@
       "floor_freq2": 0.022,
       "rock_slope": 0.6,
       "split_noise": 0.1,
-      "split_freq": 0.15
+      "split_freq": 0.15,
+      "rise_knee": 0.45,
+      "wall_far": 56,
+      "crown_amp": 8
     },
     "grid": 2,
+    "fine_grid": [[424, 20, 556, 104], [900, 10, 1024, 142]],
     "trees": {
       "count": 1300,
       "inner": 8,
