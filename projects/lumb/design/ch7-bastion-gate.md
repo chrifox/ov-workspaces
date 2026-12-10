@@ -21,7 +21,7 @@ Person: the Keeper of the Gate, the ruler's agent, a former pilgrim who took the
 
 Not a tyrant; believes they help. Fight phases test the attunement the player carries. The ending follows the earlier deeds: the Keeper reads at most 3 deeds, the guide, the apprentice and the tithe, in modular lines. Co-op: each player is read separately; the world resolves to the decisive actor.
 
-The final shot is complicity: the standing citizens mirror the player's deeds and attunement, and the kept tithe memory is the player's own. The "oh" is that the player belongs to Kvarstad (D-064 #5).
+The final shot is complicity: the standing citizens mirror the player's deeds and attunement, and the kept tithe memory is the one tied to the keepsake the pilgrim paid, never a backstory (the pilgrims have none, D-139). The "oh" is that the pilgrim's walk served Kvarstad's term (D-064 #5).
 
 The debt is finite and conserved. The child cannot live under any ending except "join", which keeps them by making the player a beneficiary (D-064 #11). The Keeper's truth scene lets the ruler grieve rather than only lose.
 

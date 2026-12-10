@@ -44,7 +44,7 @@ Co-op story (D-139, `coop-story-plan-final.md` section 1): the gate takes one ke
 
 ## Smith
 
-Person-boss in four states: apprentice restored, absorbed, never met, or split by two players. The smith reads at most 3 deeds: the apprentice, the Ch2 settlement harvest (the named family, thinner here), and the Ch4 toy. Lines are modular. He explains the child. The smith can be killed (D-047).
+Person-boss in four states: apprentice restored, absorbed, never met, or split by two players. The smith reads at most 3 deeds: the apprentice, the Ch2 settlement harvest (the named family, thinner here), and the Ch4 toy. Lines are modular. He explains the child. The smith can be killed (D-047). The Draw at a kneeling person uses the same two verbs, Restore and Absorb, with Leave by walking away; Keep is a world deed at an object, never a button, and the reserved words are defined once in `attunement-rules.md` section 7 (D-139, D-143).
 
 ### The duel
 

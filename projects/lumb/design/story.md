@@ -62,7 +62,7 @@ Kvarstad is the whole ringed city, but the player only reaches ring 1. Seen from
 
 - From the Ch6 terraces the player sees the wall and the glow only. The full ring city is the Ch6 vista and key art, not a Ch1 to 5 view.
 - Kvarstad as a trap that holds pilgrims still, and as the place where the bargain's cost is collected, can still be revealed inside.
-- The Ch7 final shot is complicity, not spectacle: the standing citizens mirror the player's deeds and attunement, and the kept tithe memory is the player's own (D-064).
+- The Ch7 final shot is complicity, not spectacle: the standing citizens mirror the player's deeds and attunement, and the kept tithe memory is the one tied to the keepsake the pilgrim paid, never a backstory (D-064, D-139).
 
 ### Scope note
 
@@ -74,7 +74,7 @@ Kvarstad is the largest risk. Game 1 shows one district and a vista, not a full 
 - **Attunement in Ch1 (D-063, D-139).** Restore = return (balance), absorb = change (shade), leave = skip. Ch1 has no keep (light) deed by design, so no light attunement is reachable until Ch3 and the light valley lands as a real temptation (Keep is a Ch3+ world deed at an object, never a button). The dying pilgrim's keepsake is stat-less; a real temptation buff for change deeds is a later design. There is no opposite-pull (restoring dark does not lean light).
 - **Geography.** The valley closes at a sheer cliff face. The guide boss is fought at the cliff foot (Z05) and the trail up the cliff is Ch2. The Ch1 map has no cliff edge.
 - **Why the guide corrupts and the player does not.** The guide has walked this road many times leading pilgrims, and each trip left a mark hidden under her wraps. The dark rouses those old marks, so the corruption rises with the road. The player is on a first walk and carries none.
-- **The guide.** Tana, a woman in her mid-to-late 30s, tall and weary, in a charcoal coat with a wooden staff and wraps over her left arm, face paint and wraps on the existing head (no new head; D-140). Boss: face half lost to black growth, eyes still searching for someone to lead; three phases, one body at three stages. Early dev uses the player rig (female) as her model and the same rigs, male or female, for every NPC until separate assets replace them.
+- **The guide.** Tana, a woman in her mid-to-late 30s, tall and weary, in a charcoal coat with a wooden staff and wraps over her left arm, face paint and wraps on the existing head (no new head; D-140). Boss: face half lost to black growth, eyes still searching for someone to lead; three phases, one body at three stages. Early dev uses a pilgrim rig (Alma's female rig, an engineering stand-in only; she is not Alma) as her model and the same rigs, male or female, for every NPC until separate assets replace them.
 - **The Shade ghoul.** The creature in the opening is a Shade ghoul, a person the dark has finished. Tana becomes one if her corruption keeps running, so the first fight shows where she is headed. See `creatures.md`.
 - **Restoring the guide.** The black sinks into the ground and, drawn upslope by the drift (D-065), surfaces as a dark seep in Ch4. Ch4 and Ch5 show where it went (the aquifer swells with dark drift).
 - **Leaving the guide.** The player leaves the boss kneeling at the cliff foot and climbs without choosing. Later pilgrims say someone kneels at the cliff foot and says they are waiting for you. It is its own callback state beside restored and absorbed.
@@ -171,6 +171,26 @@ The game opens on action, with no lore cards. The old 11 intro cards' lore is ke
 | 12 (optional) | "THE ROAD LIGHTS FOR ONE WHO CAN DRAW." | The Snett lintel; Road Lore entry at the S1 light-up | Ch1 |
 
 Cards 6 and 7 are not told early: later generations only know the promise, and the player finds the price at the tithe (D-062).
+
+## 7b. Consequences of fixed protagonists (D-139, D-144)
+
+Elias and Alma are fixed, silent and shown by an object, not a creator. Detail in `characters.md`.
+
+**Now possible**
+- Cutscene staging: known silhouettes, accents and rigs let a beat be framed with a pilgrim in shot (waking, the wait at the Snett, the kneel, the look-back), always from behind or turned, never a face close-up.
+- Tana naming them: at most three times in Ch1, by her only, never in UI (plan section 2).
+- The tally stick as the origin object: one deep notch and about 50 shallower ones say the story; the Ch7 halves-meet payoff needs a known stick.
+- The Counter-Pilgrim (Ansel) reading each pilgrim's Draw history by gaze and posture: in 1P he reads the last Ch1 Draw (post-demo, two coat props); in 2P he reads each pilgrim separately.
+- NPCs and Tana reacting to the visible marks (vein, scar) and to the accent colour of the pilgrim who Drew.
+- Two players who chose differently looking different at 40 m.
+
+**Forbidden**
+- Any pilgrim voice, grunt-as-line, or subtitled pilgrim speech.
+- Thoughts, narration or inner monologue on screen.
+- "Why do you walk" or any reason-for-walking line; the stick is the only answer.
+- Lore dumps through a pilgrim, a diary or a flashback; no secret protagonist past.
+- A mechanical difference between Elias and Alma, or a name shown in UI.
+- Beats that need a second body or lock when a player is absent: in co-op the same beat becomes a conversation, never a lock.
 
 ## 8. Open questions
 
