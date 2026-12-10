@@ -16,9 +16,9 @@ cmd = "claude"
 args = ["-p", "--permission-mode", "acceptEdits", "--allowedTools", "Bash(ov:*) Bash(git:*) Bash(go:*) Bash(gofmt:*) Bash(npm:*) Bash(npx:*) Bash(node:*) Bash(dotnet:*) Bash(*Unity.exe*) Bash(*-batchmode*) Bash(unity-tools:*)", "--disallowedTools", "Bash(go install:*)", "--tools", "Bash,Edit,Read,Write,Grep,Glob", "--exclude-dynamic-system-prompt-sections", "--disable-slash-commands", "--strict-mcp-config"]
 prompt  = "stdin"
 timeout = "30m"
-max_turns = 30
-model       = "sonnet"
-retry_model = "opus"
+max_turns = 80
+model       = "fable"
+retry_model = "fable"
 
 [agent.review]
 model = "sonnet"
