@@ -2,6 +2,15 @@
 
 Status: current as of 2026-12-09
 
+> **AMENDMENT 2026-12-10 (D-155, after the author's solo playtest). Where this conflicts with the text below, the amendment wins.**
+> - Kit: Tana starts with a lit torch, a shield and a sheathed sword and no staff. The solo player starts with a lit torch only (no sword, no shield). Co-op P1 matches solo; co-op P2 starts with sword and shield and no torch.
+> - Z00: Tana leaves for a staged reason (not a vanish) and the player follows the scream. No forced sprint; the Hold Shift prompt only shows when sprint works.
+> - Z01 fight: the ghoul tears off Tana's shield, she draws her sword, it knocks her down, her torch is knocked away and snuffs, and her sword flies to the player, who takes her gear and wins. The Draw ending is unchanged. Solo has one ghoul and no second shade. A targeting tutorial teaches lock-on.
+> - Cairn: Tana tells the player to keep her sword and shield, then snaps a branch from a nearby tree as her staff for the rest of the chapter. Her snuffed torch is a pickup that relights at the cairn after the first Draw.
+> - Ghoul jump slam: 1 in 5 and only as a gap closer after a long run; never in melee or as the first attack.
+> - Light: only torches and cairns emit light. The Cave PlayerGlow never applies in Ch1 (TorchFire, T-729).
+> - Menus: pilgrim cards show the names Elias and Alma. Captions default off.
+
 Rules, boss, Tana's voice, stones, keepsakes, co-op and the Z00 opening for Chapter 1. Zone geography and shots: `ch1-zones.md`. Beat sheet with exact lines, timings and 1P/2P columns, and the Draw mechanics: `coop-story-plan-final.md` (master record with D-139). This file does not repeat them.
 
 ## Rules (author decisions)

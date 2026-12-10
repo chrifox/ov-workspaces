@@ -2,6 +2,15 @@
 
 Status: current as of 2026-12-09
 
+> **AMENDMENT 2026-12-10 (D-155, after the author's solo playtest). Where this conflicts with the text below, the amendment wins.**
+> - Kit: Tana starts with a lit torch, a shield and a sheathed sword and no staff. The solo player starts with a lit torch only (no sword, no shield). Co-op P1 matches solo; co-op P2 starts with sword and shield and no torch.
+> - Z00: Tana leaves for a staged reason (not a vanish) and the player follows the scream. No forced sprint; the Hold Shift prompt only shows when sprint works.
+> - Z01 fight: the ghoul tears off Tana's shield, she draws her sword, it knocks her down, her torch is knocked away and snuffs, and her sword flies to the player, who takes her gear and wins. The Draw ending is unchanged. Solo has one ghoul and no second shade. A targeting tutorial teaches lock-on.
+> - Cairn: Tana tells the player to keep her sword and shield, then snaps a branch from a nearby tree as her staff for the rest of the chapter. Her snuffed torch is a pickup that relights at the cairn after the first Draw.
+> - Ghoul jump slam: 1 in 5 and only as a gap closer after a long run; never in melee or as the first attack.
+> - Light: only torches and cairns emit light. The Cave PlayerGlow never applies in Ch1 (TorchFire, T-729).
+> - Menus: pilgrim cards show the names Elias and Alma. Captions default off.
+
 Fixed by the author (2026-12-09): the Draw, Elias and Alma, Bleklund and the tally stick, the Snett, cairn light rules, the restored and absorbed ghoul, the power economy, solo pick and co-op must-differ. This plan never reopens them. Numbers are [guess]. Anything new is marked PROPOSAL. Freeze 12-14, submit 12-17.
 
 ## 0. Executive summary
@@ -271,7 +280,7 @@ Both Draws use the same Mesh2Motion gesture, Spell_Simple Enter, Idle, Exit (sta
 
 ## 9. Kit, teaching order, ghoul tuning
 
-**Kit (identical).** Start with sword and shield and the stick. The staff leaves the starter bag (Tana's prop). The bow joins at W1. No light, no mana, no ranged. Never a pilgrim torch.
+**Kit (see the 2026-12-10 amendment).** Solo and co-op P1 start with a torch and no weapon or shield, co-op P2 with sword and shield and no torch; Tana's sword and shield come to the player in the Z01 fight. The staff leaves the starter bag (Tana's prop, later a branch). The bow joins at W1. No mana, no ranged.
 
 | # | Verb | Where | 2P |
 |---|---|---|---|
@@ -284,7 +293,7 @@ Both Draws use the same Mesh2Motion gesture, Spell_Simple Enter, Idle, Exit (sta
 | 7 | Swap | W1 | own bow |
 | 8 | Lock-on, aimed shot | Z01 boar (cut first) | same |
 
-**Ghoul tuning (PROPOSAL).** Jump-slam only as a 6-10 m gap closer, about 1 in 3 via shuffle bag, never from melee or as the first attack; 0.8 s crouch tell, rasp, ground marker where the target WAS; miss recovery 1.2 s. Close pool Slash, Punch, Headbutt. Cairn fight bag forced [run-in, slam, run-in]. Build note: choose the clip before Windup; one shared attack table (delete `Ch1Z03.GhoulAttacks`).
+**Ghoul tuning (PROPOSAL).** Jump-slam only as a 6-10 m gap closer, 1 in 5 and only after a long run (see the 2026-12-10 amendment), never from melee or as the first attack; 0.8 s crouch tell, rasp, ground marker where the target WAS; miss recovery 1.2 s. Close pool Slash, Punch, Headbutt. Cairn fight bag forced [run-in, slam, run-in]. Build note: choose the clip before Windup; one shared attack table (delete `Ch1Z03.GhoulAttacks`).
 
 **Counts.** Solo: one ghoul, base HP. Co-op: still one ghoul, HP x1.6 (`PartyScaling`). Z03 and Z04 ghouls are kill-only. Kneel state is new (a Stagger variant): arms and head drop, hitbox off. HP floor 1 at the Z01 ghoul. Down: revive within 10 s; both down restarts the fight at the settle point.
 
