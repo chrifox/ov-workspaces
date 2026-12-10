@@ -1,5 +1,5 @@
 import { writeFileSync } from "node:fs";
-import { z01Relief, z02Relief, z03Relief, z04Relief, z05Cliffs, z06Relief } from "./mkch1-relief.mjs";
+import { z01Relief, z02Relief, z03Relief, z04Relief, z05Cliffs, z05Relief, z06Relief } from "./mkch1-relief.mjs";
 import { landmarks } from "./mkch1-landmarks.mjs";
 
 const STEP = 0.25;
@@ -11,7 +11,7 @@ const zones = [
   zone("Z03", "Waystation yard", 5, ["shrine", "combat-space", "dark-overtaken"], [[508, 160], [512, 120], [548, 104], [600, 100], [660, 100], [708, 108], [736, 134], [742, 176], [726, 214], [690, 236], [630, 242], [570, 238], [528, 222], [510, 194]], true),
   zone("Z04", "Hollow (dead ring)", 8, ["guide-traces", "dead-ring"], [[742, 66], [752, 40], [780, 22], [816, 20], [846, 38], [856, 68], [850, 100], [832, 124], [800, 134], [766, 128], [746, 102]], true),
   zone("Z05", "Cliff foot (guide boss)", 11, ["boss", "shrine", "restore-or-kill"], [[906, 70], [914, 40], [942, 18], [980, 14], [1008, 28], [1020, 60], [1016, 96], [996, 126], [958, 138], [922, 128], [904, 102]], true),
-  zone("Z06", "Arch knoll", 8, ["optional", "lookout", "sees-arches"], [[428, 64], [440, 40], [474, 24], [514, 24], [546, 44], [552, 72], [530, 94], [490, 100], [450, 90]]),
+  zone("Z06", "Arch knoll", 8, ["optional", "lookout", "sees-arches"], [[428, 64], [440, 40], [474, 24], [514, 24], [546, 44], [552, 72], [530, 94], [490, 100], [450, 90]], false, { hills_in_zone: 1.5 }),
 ];
 
 const WANDER_STEP = 5;
@@ -144,6 +144,7 @@ const scene = {
     ...z01Relief(main),
     ...z03Relief(main),
     ...z04Relief(),
+    ...z05Relief(),
     ...z06Relief(),
     ...z05Cliffs(cliffNorth, cliffSouth),
     { type: "path", role: "main", path: main, width: 4 },

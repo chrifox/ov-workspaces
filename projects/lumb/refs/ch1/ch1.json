@@ -16,8 +16,8 @@
       "side_slope": 0.5,
       "warp_amp": 10,
       "warp_freq": 0.02,
-      "floor_amp2": 1.5,
-      "floor_freq2": 0.03,
+      "floor_amp2": 2.2,
+      "floor_freq2": 0.022,
       "rock_slope": 0.6,
       "split_noise": 0.1,
       "split_freq": 0.15
