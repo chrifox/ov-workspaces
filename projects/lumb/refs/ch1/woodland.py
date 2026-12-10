@@ -8,6 +8,9 @@ import math
 import random
 import sys
 
+import ecology
+from geo import clump_noise, edge_dist, inside, path_dist, poly_area, seg_dist
+
 SEED = 31
 ZONE = "Z01"
 Z_ORIGIN = 360.0
@@ -28,6 +31,8 @@ RUN_TREES = ((52.0, 226.0), (62.0, 221.9), (72.0, 224.6), (100.0, 224.5), (108.0
 RUN_TREE_SCALE = 2.2
 SPAWN = (14.0, 226.0)
 SHADE = (137.0, 229.0)
+DRESSED_TREES = ("alder", "deadwood", "willow", "spruce", "pine", "birch")
+WILLOW_MIN_X = 120.0
 SPECIES = (("alder", 0.74, 1.9, 2.8), ("deadwood", 0.17, 2.2, 3.2), ("willow", 0.09, 1.8, 2.3))
 LOG_COUNT = 34
 LOG_SCALE = (1.2, 2.0)
@@ -55,7 +60,6 @@ BANK_SPREAD = 1.3
 BANK_SCALE = (1.1, 2.0)
 BANK_ROAD_CLEAR = 3.0
 BANK_EDGE_CLEAR = 3.0
-CLUMP_SCALE = 8.0
 CLUMP_KEEP = 0.35
 LITTER_PER_TREE = (4, 7)
 LITTER_REACH = (1.2, 5.0)
@@ -102,43 +106,6 @@ def skewed(rng, span):
     return round(span[0] + (span[1] - span[0]) * rng.random() ** SCALE_SKEW, 2)
 
 
-def lattice(ix, iy):
-    n = math.sin(ix * 127.1 + iy * 311.7) * 43758.5453
-    return n - math.floor(n)
-
-
-def clump_noise(p):
-    x, y = p[0] / CLUMP_SCALE, p[1] / CLUMP_SCALE
-    ix, iy = math.floor(x), math.floor(y)
-    fx, fy = x - ix, y - iy
-    fx, fy = fx * fx * (3 - 2 * fx), fy * fy * (3 - 2 * fy)
-    top = lattice(ix, iy) * (1 - fx) + lattice(ix + 1, iy) * fx
-    bottom = lattice(ix, iy + 1) * (1 - fx) + lattice(ix + 1, iy + 1) * fx
-    return top * (1 - fy) + bottom * fy
-
-
-def seg_dist(p, a, b):
-    ab = (b[0] - a[0], b[1] - a[1])
-    n = ab[0] * ab[0] + ab[1] * ab[1]
-    t = 0.0 if n == 0 else max(0.0, min(1.0, ((p[0] - a[0]) * ab[0] + (p[1] - a[1]) * ab[1]) / n))
-    return math.dist(p, (a[0] + ab[0] * t, a[1] + ab[1] * t))
-
-
-def path_dist(p, pts):
-    return min(seg_dist(p, pts[i], pts[i + 1]) for i in range(len(pts) - 1))
-
-
-def inside(p, poly):
-    c = False
-    j = len(poly) - 1
-    for i in range(len(poly)):
-        a, b = poly[i], poly[j]
-        if (a[1] > p[1]) != (b[1] > p[1]) and p[0] < (b[0] - a[0]) * (p[1] - a[1]) / (b[1] - a[1]) + a[0]:
-            c = not c
-        j = i
-    return c
-
-
 class World:
     def __init__(self, scene, dressing, scatter):
         zone = next(z for z in scene["zones"] if z["id"] == ZONE)
@@ -147,7 +114,7 @@ class World:
         self.markers = [tuple(f["centre"]) for f in scene["features"] if f["type"] in ("marker", "shrine", "lookout", "boss") and "centre" in f and f.get("zone") == ZONE]
         self.s1 = next(tuple(f["at"]) for f in scene["features"] if f.get("id") == "S1")
         self.run = (SPAWN, SHADE)
-        self.dressed = [d for d in dressing if d["zone"] == ZONE and d["kind"] in ("alder", "deadwood", "willow")]
+        self.dressed = [d for d in dressing if d["zone"] == ZONE and d["kind"] in DRESSED_TREES]
         self.scatter = [(p["position"][0], Z_ORIGIN - p["position"][2]) for p in scatter if p["kind"] in ("alder", "deadwood")]
 
     def inside_zone(self, p):
@@ -165,18 +132,21 @@ class World:
     def tree_ok(self, p):
         if not self.inside_zone(p) or self.road(p) < ROAD_CLEAR or self.run_line(p) < RUN_CLEAR:
             return False
-        if math.dist(p, self.s1) < S1_CLEAR or any(math.dist(p, o) < OBSTACLE_CLEAR for o in OBSTACLES):
+        if math.dist(p, self.s1) < S1_CLEAR or any(math.dist(p, o) < OBSTACLE_CLEAR for o in OBSTACLES) or ecology.reserved(p):
             return False
         return all(math.dist(p, m) >= MARKER_CLEAR for m in self.markers)
 
 
-def pick_species(rng):
+def pick_species(rng, p):
     r = rng.random()
     for name, share, lo, hi in SPECIES:
         r -= share
         if r <= 0:
-            return name, round(rng.uniform(lo, hi), 2)
-    name, _, lo, hi = SPECIES[0]
+            break
+    else:
+        name, _, lo, hi = SPECIES[0]
+    if name == "willow" and p[0] < WILLOW_MIN_X:
+        name, _, lo, hi = SPECIES[1]
     return name, round(rng.uniform(lo, hi), 2)
 
 
@@ -191,7 +161,7 @@ def place_trees(world, rng):
             continue
         if any(math.dist(p, t["at"]) < TREE_SPACING for t in trees) or any(math.dist(p, s) < SCATTER_SPACING for s in world.scatter):
             continue
-        kind, scale = pick_species(rng)
+        kind, scale = pick_species(rng, p)
         if kind == "willow" and (world.road(p) < WILLOW_CLEAR or world.run_line(p) < WILLOW_CLEAR):
             kind, scale = "alder", round(rng.uniform(1.9, 2.8), 2)
         trees.append({"zone": ZONE, "kind": kind, "at": list(p), "yaw": rng.randrange(360), "scale": scale})
@@ -276,10 +246,6 @@ def place_verge(world, rng):
     return verge
 
 
-def edge_dist(p, outline):
-    return min(seg_dist(p, outline[i], outline[(i + 1) % len(outline)]) for i in range(len(outline)))
-
-
 def place_spring(scene, world, rng):
     spring = next((f for f in scene["features"] if f.get("id") == SPRING_ID), None)
     if spring is None:
@@ -350,19 +316,7 @@ def add_satellites(scene, world, plants, rng):
     return children
 
 
-REF_ZONES = ("Z01", "Z02")
-GROUND_KINDS = ("bracken", "sedge", "shrub", "bramble", "nettle", "horsetail", "iris", "meadowsweet", "cattail", "litter", "fungus")
-ZONE_COVER = {
-    "Z03": (0.40, (("sedge", 0.6), ("litter", 0.4))),
-    "Z04": (0.35, (("litter", 0.8), ("bracken", 0.2))),
-    "Z05": (0.08, (("litter", 0.6), ("sedge", 0.4))),
-    "Z06": (0.40, (("bracken", 0.55), ("litter", 0.45))),
-}
-ZONE_SEED_OFFSET = 1000
-ZONE_MIN_SPACING = 1.0
 ZONE_MARKER_CLEAR = 2.5
-ZONE_SITE_CLEAR = 8.0
-ZONE_CLUMP_KEEP = 0.45
 REED_ZONE = "Z02"
 REED_STEP = 2.5
 REED_CLUMP = (4, 7)
@@ -373,51 +327,14 @@ REED_EDGE_CLEAR = 3.0
 REED_SEED_OFFSET = 2000
 
 
-def poly_area(poly):
-    return abs(sum(poly[i][0] * poly[(i + 1) % len(poly)][1] - poly[(i + 1) % len(poly)][0] * poly[i][1] for i in range(len(poly)))) / 2
-
-
 def zone_outline(scene, zone):
     return [tuple(p) for p in next(z for z in scene["zones"] if z["id"] == zone)["outline"]]
-
-
-def reference_density(scene, props):
-    rates = []
-    for zone in REF_ZONES:
-        n = sum(1 for p in props if p["zone"] == zone and p["kind"] in GROUND_KINDS)
-        rates.append(n / poly_area(zone_outline(scene, zone)))
-    return sum(rates) / len(rates)
 
 
 def zone_blockers(scene):
     markers = [tuple(f["centre"]) for f in scene["features"] if f["type"] in ("marker", "shrine", "lookout", "boss") and "centre" in f]
     sites = [tuple(f["at"] if "at" in f else f["centre"]) for f in scene["features"] if f["type"] in ("building", "well", "hollow") and ("at" in f or "centre" in f)]
     return markers, sites
-
-
-def place_zone_cover(scene, world, density):
-    markers, sites = zone_blockers(scene)
-    out = []
-    for zone, (share, mix) in ZONE_COVER.items():
-        rng = random.Random(SEED + ZONE_SEED_OFFSET + int(zone[1:]))
-        outline = zone_outline(scene, zone)
-        target = round(density * share * poly_area(outline))
-        xs, ys = [p[0] for p in outline], [p[1] for p in outline]
-        placed = []
-        for _ in range(TRIES * 4):
-            if len(placed) >= target:
-                break
-            p = (round(rng.uniform(min(xs), max(xs)), 1), round(rng.uniform(min(ys), max(ys)), 1))
-            if not inside(p, outline) or edge_dist(p, outline) < EDGE_INSET or world.road(p) < COVER_ROAD_CLEAR:
-                continue
-            if clump_noise(p) < ZONE_CLUMP_KEEP or any(math.dist(p, m) < ZONE_MARKER_CLEAR for m in markers) or any(math.dist(p, s) < ZONE_SITE_CLEAR for s in sites):
-                continue
-            if any(math.dist(p, q["at"]) < ZONE_MIN_SPACING for q in placed):
-                continue
-            kind = rng.choices([k for k, _ in mix], [w for _, w in mix])[0]
-            placed.append({"zone": zone, "kind": kind, "at": list(p), "yaw": rng.randrange(360), "scale": kind_scale(kind, rng) if kind != "litter" else skewed(rng, LITTER_SCALE)})
-        out += placed
-    return out
 
 
 def place_reeds(scene, world):
@@ -444,17 +361,6 @@ def place_reeds(scene, world):
     return reeds
 
 
-def verify_zone_props(scene, world, props):
-    markers, sites = zone_blockers(scene)
-    for p in props:
-        if p["zone"] not in ZONE_COVER and p["zone"] != REED_ZONE:
-            continue
-        at = tuple(p["at"])
-        assert inside(at, zone_outline(scene, p["zone"])), p
-        assert world.road(at) >= COVER_ROAD_CLEAR - 0.5 or p["kind"] == "cattail", p
-        assert not any(math.dist(at, s) < ZONE_SITE_CLEAR for s in sites) or p["zone"] == REED_ZONE, p
-
-
 def main():
     scene = json.load(open(sys.argv[1]))
     dressing = json.load(open(sys.argv[2]))["props"]
@@ -468,15 +374,18 @@ def main():
     plants += place_spring(scene, world, rng)
     props = trees + place_logs(world, around, rng) + plants + add_satellites(scene, world, plants, rng) + place_litter(world, around, rng)
     props += place_fungi(props, rng)
-    density = reference_density(scene, props)
-    extra = place_zone_cover(scene, world, density) + place_reeds(scene, world)
-    verify_zone_props(scene, world, extra)
-    props += extra
+    props += place_reeds(scene, world)
+    existing = [p for p in props + dressing if p["kind"] in ecology.RADIUS]
+    props += ecology.place(scene, existing, scatter, Z_ORIGIN)
     with open(sys.argv[4], "w", newline="\n") as out:
         json.dump({"props": props}, out, indent=1)
-    print(len(trees), "trees", len(props), "props", "ref density %.4f/m2" % density)
+    print(len(trees), "trees", len(props), "props")
     for zone in sorted({p["zone"] for p in props}):
-        print(zone, sum(1 for p in props if p["zone"] == zone and p["kind"] in GROUND_KINDS), "ground cover", sum(1 for p in props if p["zone"] == zone and p["kind"] == "cattail"), "cattail")
+        kinds = {}
+        for p in props:
+            if p["zone"] == zone:
+                kinds[p["kind"]] = kinds.get(p["kind"], 0) + 1
+        print(zone, dict(sorted(kinds.items())))
 
 
 if __name__ == "__main__":

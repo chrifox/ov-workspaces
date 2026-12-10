@@ -1,20 +1,25 @@
 import { writeFileSync } from "node:fs";
+import { z01Relief, z02Relief, z03Relief, z04Relief, z05Cliffs, z06Relief } from "./mkch1-relief.mjs";
+import { landmarks } from "./mkch1-landmarks.mjs";
 
 const STEP = 0.25;
 const EXIT_RUN = 28;
-const zone = (id, name, elevation, tags, outline, major = false) => ({ id, name, major, elevation, ceiling: 0, tags, outline });
+const zone = (id, name, elevation, tags, outline, major = false, params = {}) => ({ id, name, major, elevation, ceiling: 0, tags, outline, params });
 const zones = [
-  zone("Z01", "Road start", 0, ["shrine", "teach-move"], [[8, 196], [30, 176], [70, 166], [112, 172], [150, 186], [188, 204], [198, 224], [186, 244], [150, 256], [110, 268], [64, 272], [26, 262], [6, 238]]),
-  zone("Z02", "Riverbend", 1.5, ["shrine", "first-fight"], [[252, 214], [270, 190], [310, 176], [360, 170], [410, 178], [448, 196], [462, 220], [446, 244], [408, 254], [360, 250], [320, 256], [280, 252], [256, 238]]),
+  zone("Z01", "Road start", 0, ["shrine", "teach-move"], [[8, 196], [30, 176], [70, 166], [112, 172], [150, 186], [188, 204], [198, 224], [186, 244], [150, 256], [110, 268], [64, 272], [26, 262], [6, 238]], false, { hills_in_zone: 2 }),
+  zone("Z02", "Riverbend", 0, ["shrine"], [[248, 212], [270, 190], [310, 176], [360, 170], [410, 178], [448, 196], [462, 220], [446, 244], [408, 254], [360, 250], [320, 256], [280, 252], [256, 238]]),
   zone("Z03", "Waystation yard", 5, ["shrine", "combat-space", "dark-overtaken"], [[508, 160], [512, 120], [548, 104], [600, 100], [660, 100], [708, 108], [736, 134], [742, 176], [726, 214], [690, 236], [630, 242], [570, 238], [528, 222], [510, 194]], true),
-  zone("Z04", "Hollow (dead ring)", 6, ["guide-traces", "dead-ring"], [[742, 66], [752, 40], [780, 22], [816, 20], [846, 38], [856, 68], [850, 100], [832, 124], [800, 134], [766, 128], [746, 102]], true),
+  zone("Z04", "Hollow (dead ring)", 8, ["guide-traces", "dead-ring"], [[742, 66], [752, 40], [780, 22], [816, 20], [846, 38], [856, 68], [850, 100], [832, 124], [800, 134], [766, 128], [746, 102]], true),
   zone("Z05", "Cliff foot (guide boss)", 11, ["boss", "shrine", "restore-or-kill"], [[906, 70], [914, 40], [942, 18], [980, 14], [1008, 28], [1020, 60], [1016, 96], [996, 126], [958, 138], [922, 128], [904, 102]], true),
-  zone("Z06", "Arch knoll", 11, ["optional", "lookout", "sees-arches"], [[428, 64], [440, 40], [474, 24], [514, 24], [546, 44], [552, 72], [530, 94], [490, 100], [450, 90]]),
+  zone("Z06", "Arch knoll", 8, ["optional", "lookout", "sees-arches"], [[428, 64], [440, 40], [474, 24], [514, 24], [546, 44], [552, 72], [530, 94], [490, 100], [450, 90]]),
 ];
 
 const WANDER_STEP = 5;
 const WANDER_SHARE = 0.07;
 const WANDER_MAX = 5;
+const FAR_WANDER_SHARE = 0.15;
+const FAR_WANDER_MAX = 11;
+const NEAR_SEGMENTS = 2;
 const wander = (path, seed) => {
   const phase = (k) => ((Math.sin((seed + k) * 12.9898) * 43758.5453) % 1 + 1) % 1;
   const out = [path[0]];
@@ -22,7 +27,7 @@ const wander = (path, seed) => {
     const a = path[i];
     const length = Math.hypot(b[0] - a[0], b[1] - a[1]);
     const n = Math.max(2, Math.round(length / WANDER_STEP));
-    const amp = Math.min(WANDER_MAX, length * WANDER_SHARE);
+    const amp = i < NEAR_SEGMENTS ? Math.min(WANDER_MAX, length * WANDER_SHARE) : Math.min(FAR_WANDER_MAX, length * FAR_WANDER_SHARE);
     const p1 = phase(i * 2);
     const p2 = phase(i * 2 + 1);
     for (let k = 1; k < n; k++) {
@@ -35,7 +40,7 @@ const wander = (path, seed) => {
   });
   return out;
 };
-const main = wander([[84, 226], [150, 216], [230, 224], [300, 230], [345, 226], [420, 212], [500, 196], [570, 186], [636, 180], [700, 166], [780, 126], [850, 104], [894, 92], [950, 74], [1004, 62], [1034, 58]], 1);
+const main = wander([[84, 226], [150, 216], [230, 224], [300, 230], [345, 226], [420, 212], [500, 196], [570, 186], [636, 180], [700, 166], [780, 126], [796, 118], [812, 108], [826, 100], [850, 104], [878, 114], [898, 106], [886, 94], [914, 86], [950, 74], [1004, 62], [1034, 58]], 1);
 const runPath = [[14, 226], [38, 229.5], [62, 222.5], [84, 226]];
 const runAt = (x) => {
   const i = runPath.findIndex((b, k) => k > 0 && x <= b[0]);
@@ -43,8 +48,8 @@ const runAt = (x) => {
   const b = runPath[i];
   return [x, Math.round((a[1] + ((b[1] - a[1]) * (x - a[0])) / (b[0] - a[0])) * 10) / 10];
 };
-const alt = wander([[345, 226], [395, 190], [420, 150], [450, 112], [480, 96], [512, 72], [548, 100], [560, 140], [570, 186]], 2);
-const river = [[900, 284], [850, 270], [830, 262], [770, 268], [710, 284], [650, 292], [590, 284], [530, 268], [480, 230], [430, 238], [380, 248], [330, 256], [290, 266], [250, 276], [200, 298], [140, 316], [70, 324], [-20, 326]];
+const alt = wander([[345, 226], [395, 190], [420, 150], [450, 112], [482, 101], [514, 92], [524, 68], [548, 100], [560, 140], [570, 186]], 2);
+const river = [[900, 284], [850, 270], [830, 262], [770, 268], [710, 284], [650, 292], [590, 284], [530, 268], [496, 246], [478, 228], [452, 226], [428, 238], [392, 252], [360, 260], [330, 258], [290, 266], [250, 276], [200, 298], [140, 316], [70, 324], [-20, 326]];
 const cliffNorth = [[914, 40], [942, 18], [980, 14], [1008, 28], [1013, 42]];
 const cliffSouth = [[1018, 76], [1016, 96], [996, 126], [958, 138]];
 
@@ -124,7 +129,8 @@ const beside = (at, offset) => {
 const WAYMARK_SIDE = -5;
 const SHRINE_SIDE = 6;
 const waymarkSpots = [[170, 226], mainLinks[0].b, mainLinks[1].b, mainLinks[2].b, [920, 82]];
-const relief = (path, width, height) => ({ type: "relief", path, width, height });
+const fordSpur = [onRoad([300, 231]), [303, 245], [307, 259], [311, 268], [315, 281]];
+const lipSpur = [[524, 68], [506, 72], [498, 46], [500, 33], [483, 46]];
 const scene = {
   version: 1,
   name: "ch1-low-road",
@@ -134,22 +140,17 @@ const scene = {
   links,
   exits: [{ ...exit, width: 8, elevation: 11, label: "Ch 2 The Climb" }],
   features: [
-    { type: "stream", path: river, width: 22, label: "river, flows west from the aquifer outflow below the Climb" },
-    relief(river, 55, -3.5),
-    relief([[205, 185], [212, 255]], 30, 3),
-    relief([[120, 196], [120, 256]], 20, 2.5),
-    relief([[10, 140], [120, 134]], 45, 6),
-    relief([[780, 78], [804, 78]], 46, -3.5),
-    relief([[490, 52], [515, 60]], 60, 4),
-    relief([[296, 206], [298, 254]], 22, 3),
-    relief([[153, 195.6], [157, 195.6]], 16, -2.5),
-    relief([[142, 191], [148, 191]], 12, 3),
-    ...[[114, 230, 1.6], [108, 233, -1.0], [127, 233, -1.5], [245.1, 233.4, 2.2], [305, 238.9, -1.8], [364.5, 228.4, 2.2], [425, 219.9, -1.8], [484.7, 206.6, 2.4], [544.4, 194.7, -1.8], [665.6, 183, 2.2], [1004, 71, -1.5]].map(([x, y, h]) => relief([[x, y], [x + 4, y]], 14, h)),
-    { type: "cliff", path: cliffNorth },
-    { type: "cliff", path: cliffSouth },
+    ...z02Relief(river, main),
+    ...z01Relief(main),
+    ...z03Relief(main),
+    ...z04Relief(),
+    ...z06Relief(),
+    ...z05Cliffs(cliffNorth, cliffSouth),
     { type: "path", role: "main", path: main, width: 4 },
     { type: "path", role: "alt", path: alt, width: 2.5 },
     { type: "path", role: "alt", path: runPath, width: 4 },
+    { type: "path", role: "alt", path: fordSpur, width: 2.5 },
+    { type: "path", role: "alt", path: lipSpur, width: 2 },
     { type: "building", kind: "ruin", centre: [640, 142], size: [50, 34, 5], yaw: 0, open: ["s"], label: "Waystation" },
     { type: "well", centre: [688, 200], radius: 3, label: "well" },
     { type: "hollow", centre: [800, 78], radius: 44, label: "Hollow, dead ring" },
@@ -193,7 +194,7 @@ const scene = {
     { type: "marker", id: "torch-z03-keeper", kind: "torch", zone: "Z03", at: [622, 130], lit: 0 },
     { type: "marker", id: "hearth", kind: "hearth", zone: "Z03", at: [634, 146] },
     { type: "marker", id: "E-Z03-patrol", kind: "encounter", zone: "Z03", at: [540, 225], count: 1, species: "boar", role: "standard", aggro_radius: 20, patrol: [[540, 225], [600, 232], [660, 236], [715, 215]] },
-    { type: "marker", id: "seed-clean-spring", kind: "fair-play-seed", zone: "Z02", at: beside([330, 220], 11), note: "a still spring at the road edge in plain sight: glass-still water, thin pale ice rim, black growth stops a pace from the basin" },
+    { type: "marker", id: "seed-clean-spring", kind: "fair-play-seed", zone: "Z02", at: [322, 236.9], note: "a still spring at the road edge in plain sight: glass-still water, thin pale ice rim, black growth stops a pace from the basin" },
     { type: "marker", id: "pilgrim-ruin", kind: "reacting-pilgrim", zone: "Z03", at: [626, 134] },
     { type: "marker", id: "guide-halt", kind: "guide-halt", zone: "Z04", at: [800, 104] },
     { type: "marker", id: "remains-ring", kind: "remains-ring", zone: "Z04", at: [800, 78], radius: 30 },
@@ -209,6 +210,7 @@ const scene = {
     { type: "marker", id: "knoll-chest", kind: "chest", zone: "Z06", at: [498, 36] },
     ...waymarkSpots.map((p, i) => ({ type: "marker", id: `W${i + 1}`, kind: "waymark", zone: `Z0${i + 1}`, at: beside(p, WAYMARK_SIDE) })),
     { type: "marker", id: "W4b", kind: "waymark", zone: "Z04", at: beside([796, 112], WAYMARK_SIDE) },
+    ...landmarks({ runAt, onRoad, beside }),
     { type: "marker", id: "bastion-glow", kind: "sky-glow", at: [450, -800] },
   ],
 };

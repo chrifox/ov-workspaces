@@ -1,6 +1,6 @@
 # Ch1 zones: The Low Road
 
-Status: current as of 2026-12-09
+Status: current as of 2026-12-10 (terrain and landmarks reworked per `ch1-world-rework-plan.md` stage 2b)
 
 Per-zone geography, beats and shots for Chapter 1. Rules, boss, stones, keepsake lines and co-op rules are in `ch1-plan.md`. The Z00 to boss beat sheet with exact lines, timings and 1P/2P columns is `coop-story-plan-final.md` section 5 (canonical for lines). Ch2 to Ch7 zones are in `zones.md`.
 
@@ -13,7 +13,7 @@ Per-zone geography, beats and shots for Chapter 1. Rules, boss, stones, keepsake
 
 ## Overview
 
-Zone names are carried by waymark stones, not by an automatic card. Route order: Z00, Z01, Z02, Z03, Z04, Z05. Z06 is an optional branch off Z02 that rejoins Z03. Shrines S1 to S5. Exit from Z05 to Ch2 The Climb. Main path about 18.5 min plus Z00 about 1 min; optional about 8 min.
+Zone names are carried by waymark stones, not by an automatic card. Route order: Z00, Z01, Z02, Z03, Z04, Z05. Z06 is an optional branch off Z02 that rejoins Z03. Shrines S1 to S5. Exit from Z05 to Ch2 The Climb. Main path about 18.5 min plus Z00 about 1 min; optional about 12 to 14 min (Z06 about 4 min, plus the Z01 hollow, the Z02 ford and far bank, the Z03 roof ledge and scar view, about 8 to 10 min together). Detours rejoin the road, add no enemies and give views, lore and keepsakes only.
 
 | Zone | Min | Main path | Enemy (purpose, tell, verb) | Optional | Teaches |
 |---|---|---|---|---|---|
@@ -27,7 +27,8 @@ Zone names are carried by waymark stones, not by an automatic card. Route order:
 
 ## Z01 Road start
 
-- Entry: the Snett (Z00), spawn marker `z00-spawn` at about x=26 inside the house (house spans x 14 to 38 on the run path). Exit: link to Z02 at about (196,221).
+- Entry: the Snett (Z00), spawn marker `z00-spawn` at about x=26 inside the house (house spans x 14 to 38 on the run path). Exit: link to Z02 at about (198,224).
+- Geography: moraine. Four drumlin rolls of 2 to 4 m (the blind crest at x118, a north roll, a south roll, and the hollow-way roll at x about 208). A 3 to 4 m erratic stands by the road before S1 and a tall cairn marks S1. The road is cut 2 m deep through the x 208 roll (hollow way). A drystone wall runs through the south forest. The Z00 toll-house has a lantern on a pole by the door, the only warm point outside the hearth.
 - Shrine: S1 at the opening cairn, about (130,226).
 - Variants: dark and balanced. The only zone change is S1 (balanced: dry, worn stones; dark: black film on the pile). The deed does not change the zone, only the guide's reaction.
 
@@ -46,7 +47,7 @@ Zone names are carried by waymark stones, not by an automatic card. Route order:
 | 6 | Teach: move | Wide, safe road to learn movement, lock-on and stamina | Road start (`low_road_road_start_001`) | approved |
 | 7 | Seed: guide | Guide shown calm and unmarked, wraps hide the old marks | Guide travelling, stage 1 (`low_road_guide_014`, three stages) | approved |
 
-Road glimpses on the way: cart, boot ("One boot. The lace is still tied."), banner. The lone wild boar is the last beat of Z01 (60 to 90 s of silence after the S1 leave, then the boar; lock-on prompt exists). Hollow (optional, off the road after the first rest): Scruff stops at the treeline, looks back and whines, gives up after 8 s, no glow, no marker; contents and lines in `coop-story-plan-final.md` section 5 row 21.
+Road glimpses on the way: cart, boot ("One boot. The lace is still tied."), banner. The lone wild boar is the last beat of Z01 (60 to 90 s of silence after the S1 leave, then the boar; lock-on prompt exists). Hollow (optional, off the road after the first rest): Scruff stops at the treeline, looks back and whines, gives up after 8 s, no glow, no marker; layout pulls the player instead: a trodden track leaves the road toward it, a broken fence line stands across its approach, a pale dead tree marks its mouth, and a ledge rock above the road at about (143,193) gives a view down onto the road; contents and lines in `coop-story-plan-final.md` section 5 row 21.
 
 Run and fight rules: the run has no fail state and never resets. A missed obstacle is a stumble, a 0.6 s stagger with a camera kick, and each stumble takes 8% off Tana's starting grip (80% at the clearing with none, floor 40%) that always leaves a winnable fight. The count is read once at the rise and then forgotten. After 4 stumbles the next obstacle assists the player (auto hop), silently. The first obstacle of each verb is a clean teach; the Ch1 fight and Z02 reuse Jump and Dodge, so beat 6 (teach: move) only covers lock-on and stamina. Crouch stays at Z02 beat 9. The run has no timed Z01 lines; the pointer arrow is suppressed for the whole opening, since the scream and the road carry direction. Prompts are short and show late. Open: the ghoul AI should wake at the crest and not at 4.5 m. Open: the dying pilgrim's token needs one prop design with the keepsakes list.
 
@@ -54,7 +55,8 @@ Ledger flags, flags only with one callback each: Tana's grip failures, forest-ru
 
 ## Z02 Riverbend
 
-- Entry: from Z01 at (254,226). Exit: link to Z03 at (510,195); optional branch to Z06 at (478,97).
+- Entry: from Z01 at (253,221). Exit: link to Z03 at (513,199); optional branch to Z06 at (490,100).
+- Geography: meander. The road descends about 3 m over about 35 m from the hollow-way roll to the floodplain, runs 15 to 25 m north of the river, then climbs the terrace shoulder (terrace about 1.5 m, 28 to 36 m back from the river) toward Z03. The outer bend at about (478,228) has a 2 to 3 m cut bank, the inner bank a gentle gravel bar. The river is 13 m wide and 0.5 m deep at most. Optional ford: a spur leaves the road near (300,231), crosses a straight reach on a 13 m cobble bar (stones, 0.3 to 0.5 m deep) at about (308,262) and ends on the far bank at about (315,281), which looks back at the spring.
 - Shrine: S2 (345,226).
 - Variants: dark and balanced. Dark: black growth on the bank and the water dark. Balanced: dull river, the same spring (reads clean).
 
@@ -73,7 +75,8 @@ No mandatory enemy in Z02 (marker `E-Z02` removed). Open: the board has no comba
 
 ## Z03 Waystation yard
 
-- Entry: from Z02 at (510,195); also from Z06 at (549,104). Exit: link to Z04 at (738,147).
+- Entry: from Z02 at (513,199); also from Z06 at (549,104). Exit: link to Z04 at (738,147).
+- Geography: a rock hillock 6 to 8 m above the yard with a gentle west stoss ramp and a 3 to 3.5 m lee face broken by offsets, facing south. The ruined house stands on a flat terrace at the foot of the lee face, the yard floor 1.5 to 2 m below it; a drystone wall runs along the terrace lip. The road reaches the yard through a 1.5 m hollow way cut across a low bank at x about 565. A ledge rock under the lee face is the roof detour: it looks east to the Z05 scar. The cage lantern hangs at the well, black vines on the ruin and the well.
 - Shrine: S3 (596,200).
 - Variants: dark and balanced. This zone is overtaken by dark in both (tag dark-overtaken); the dark variant adds more black growth and extrusions (D-050 overlay).
 
@@ -90,6 +93,7 @@ Open: the board has no combat shot for the Z03 fights.
 ## Z04 Hollow (dead ring)
 
 - Entry: from Z03 at (774,129). Exit: link to Z05 at (905,88).
+- Geography: a true bowl, floor 3.5 m below the rim, rim lip 1.5 m above the surround, 20 to 25 degree walls, flat floor about 30 m across. The road climbs about 4 m over the last 60 m to the rim, then descends into the bowl so the ring reads at once.
 - Shrine: none. S5 sits in Z05.
 - Variants: dark and balanced. Balanced: the dead lie among stone waymarks and keepsakes, calm. Dark: black film over the ring.
 
@@ -104,6 +108,7 @@ Open: the board has no combat shot for the Z03 fights.
 ## Z05 Cliff foot (guide boss)
 
 - Entry: from Z04 at (905,88). Exit: to Ch2 The Climb at (1047,56).
+- Geography: tiered bedrock cliff about 20 m (7 m face, ledge, 11.5 m face) round the north and east of the arena, broken by a gully about 30 m wide on the west side where the scar runs, with a talus apron at 35 degrees at its mouth and boulders at the foot. The road climbs to S5 with one short switchback.
 - Shrine: S5 (930,96), close before the boss.
 - Variants (the deed): dark, balanced (restore), leave. Absorb gives dark, restore gives balanced, leave leaves the valley as it was. No light state in Ch1 (D-063).
 
@@ -120,7 +125,8 @@ The look-back is short and local; the full payoff view is the first Ch2 switchba
 
 ## Z06 Arch knoll (optional)
 
-- Entry: from Z02 at (478,97). Exit: to Z03 at (549,104).
+- Entry: from Z02 at (490,100). Exit: to Z03 at (549,104).
+- Geography: a 6.5 m knoll ridge about 40 m long running north to south, gentler east flank (about 25 degrees) and steeper west flank (about 35 degrees); the obelisk, a tor of three erratic blocks and the lookout sit on the crest. A spur climbs the east flank with one switchback to the lookout lip. The arch silhouette stands at the lookout. Arches and Kvarstad glow are the view; fog sits below this zone.
 - Shrine: S4 (520,60). Lookout L-arches (482,46).
 - Variants: balanced and dark. The arches are the same in both.
 
