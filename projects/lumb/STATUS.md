@@ -7,7 +7,7 @@ Principles: Light and shade are both forms of surrender, neither good nor evil; 
 Non-goals: No open world, no point-buy attunement, no alignment meter, no respec of attunement, no loot treadmill, no secret protagonist past (origin is shown by an object, never narrated; D-139), no voiced protagonist, no character creation, no photoreal art, no lantern or dying-light premise, no pure good-versus-evil framing of light and shade, no controllable or party companions in v1 (Ch1 has one scripted escort, the guide).
 
 ## Now: M-027 Ch1 Demo Gate: proven complete, playable and polished
-0 of 0 tickets done.
+1 of 1 tickets done.
 
 Goal: Chapter 1 is proven done against design/ch1-demo-contract.md before the 2026-12-14 code freeze: a gate runner plays it end to end and every item is pass or waived.
 
@@ -32,7 +32,7 @@ Exit criteria:
 - M-013 Ch1 story beats, showpieces and UI: shipped v0.6.6 on 2026-12-03 (5/5)
 - M-014 Ch1 release candidate: shipped v0.6.7 on 2026-12-03 (1/1)
 - M-015 Chapter streaming: shipped v0.6.8 on 2026-12-03 (1/1)
-- M-016 Ch1 human work: art, audio, decisions, playtest and submission: shipped v0.6.9 on 2026-12-03 (3/6)
+- M-016 Ch1 human work: art, audio, decisions, playtest and submission: shipped v0.6.9 on 2026-12-03 (3/5)
 - M-017 Local co-op: two players on one screen: shipped v0.6.10 on 2026-12-05 (7/7)
 - M-018 Ch1 AA polish: fully polished playable demo: shipped v0.6.11 on 2026-12-05 (17/17)
 - M-019 Ch2 The Climb: code scaffold from design: shipped v0.6.12 on 2026-12-05 (5/5)
@@ -43,14 +43,14 @@ Exit criteria:
 - M-024 Ch1 expansion D: set pieces and secrets: shipped v0.6.17 on 2026-12-07 (1/1)
 - M-025 Ch1 expansion E: herbs (stretch): shipped v0.6.18 on 2026-12-08 (2/2)
 - M-026 Ch1 opening: Light Out and perception: shipped v0.7.0 on 2026-12-08 (6/6)
-- M-027 Ch1 Demo Gate: proven complete, playable and polished: active (0/0)
+- M-027 Ch1 Demo Gate: proven complete, playable and polished: active (1/1)
 
 ## Waiting for you
-0 tickets, 0 draft specs. Unassigned open tickets: 6.
+0 tickets, 0 draft specs. Unassigned open tickets: 2.
 
 ## Recent decisions
-- D-144 2026-12-09 Author, 2026-12-09: the two fixed pilgrims are renamed Hale -> Elias (male rig) and Wynn -> Alma (female rig), chosen as Swedish-leaning names that also read as English. Amends D-139 and D-141 wherever they name the pilgrims; docs and open tickets T-694, T-696, T-697, T-699..T-703 are updated. The names are still not player-chosen and the pilgrims stay silent.
-- D-145 2026-12-09 Author, 2026-12-09: naming review. The river village Sallow is renamed Bleklund (amends D-139; docs and open tickets T-694 and T-699 updated, earlier entries here keep the old name). Ansel (Tana's first pilgrim, the Counter-Pilgrim) is final. The last city stays "The Bastion" for now. The ruler's child stays unnamed until the game needs a name.
-- D-146 2026-12-09 Author, 2026-12-09: the roadside shelter Ember House is renamed The Snett (Swedish-leaning, deliberately shabby; "snett" means slanted or crooked), written "the Snett" in prose. Amends D-139 and D-141; docs and open tickets T-694, T-696, T-697, T-699 updated, earlier entries here keep the old name.
-- D-147 2026-12-09 Author, 2026-12-09: the last city is named Kvarstad, replacing the working name "The Bastion". Prose, labels and map/board text in design docs, concept art, VISION.md, atlas.toml and milestones.toml are updated; file and id names (ch7-bastion-gate, bastion-glow), code identifiers, closed tickets and earlier entries here keep "Bastion".
-- D-148 2026-12-10 Ch1 world rework (author, 2026-12-10, plan: design/ch1-world-rework-plan.md). (1) Fog varies hard per zone with a clear upper layer so landmarks and the scar read; amends D-135 (gameplay fog was kept at 0.042). (2) No look-here glows: the pull toward places comes from layout and landmarks, glow stays for close-range loot, lore and POI with distinct colours per category; the Z01 hollow keeps 'no glow, no marker' and is pulled by layout. (3) Scope is everything before 2026-12-17, including landmark markers and primitive models (tinted to what they represent) in place of missing models, accepted against the 12-14 code freeze. (4) Optional time may grow from about 8 to about 12-14 min: detours rejoin the road, add no enemies, reward views, lore and keepsakes only. (5) Z04 ring stones stop using the waymark model (reserved for roadside signposting) and become primitive grave markers; a grave-slab model is requested for later. Work is done directly, no tickets; one ticket at the end for anything left.
+- D-150 2026-12-10 Ch1 river must flow and have dressed banks. The terrain mesh carries per-vertex flow direction, speed, depth, foam and edge data (scene/riverflow.py, blender_lib/riverwater.py); Ch1Water.shader flows along it. The channel bed is level near x 317 to 341 (about -3.7) so the water reads as one continuous river.
+- D-151 2026-12-10 The Toll-House is renamed The Snett to match the docs and shrunk to an 18 by 12 roofless plank-walled house (front door east, back gap south). It has a Design brief (board entry before road-start) and vista concept id low_road_snett_001; the human sources the image.
+- D-152 2026-12-10 Ch1 tree placement is deterministic for fixed inputs (seeded in ch1.json and per ecology layer) but shifts when terrain, scene, densities or draw order change. Expert advice on growth and placement is applied as rules (clump gaps, bank exclusion), not exact positions. Open: hand-placed anchor trees, placed first, for landmark trees such as Tana's.
+- D-153 2026-12-10 Every Blender terrain rebuild installs ch1.fbx, ch1.scatter.json and ch1.modules.json into lumb Assets/Resources/Ch1 together. A stale sidecar makes Ch1SceneBuilder.CheckTileBounds throw (Cliff_c8 mismatch after the river rebuild).
+- D-154 2026-12-10 [T-718] T-718 closed and parked 2026-12-10. The Gate bot cannot walk the Ch1 route and worker runs cost about $37 for no useful rows, so PL, C-GUIDE, C-DEATH, CP, X, PO, CL-OPEN and similar families are author-verified by one hand playthrough (contract Gate mechanics). Only the zone scans L-MAT, L-GND, L-EXP and CL-PH stay automated. Work is saved on lumb branch ov-parked/T-718, not on main. The report keeps only the latest folder.
