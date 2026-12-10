@@ -2,7 +2,7 @@
 
 Status: current as of 2026-12-09
 
-Tone: terse, plain, heavy. People speak like they are tired. Nobody explains the world. Dialogue options are not labelled (the Draw prompts are the exception); the player picks lines and sees consequences. The protagonists, Elias and Alma, never speak.
+Tone: terse, plain, heavy. People speak like they are tired. Nobody explains the world. Dialogue options are not labelled (the Draw prompts are the exception); the player picks acts at NPCs, never spoken protagonist lines, and sees consequences. The protagonists, Elias and Alma, never speak.
 
 Tana and Scruff lines, the Ch1 beat sheet (the Snett opening, "Stay.", the cairn line "Cairns don't do that.", "Shade never leaves. Only moves.", the boss lines and the look-back), Orrin Pell's lines and every co-op variant live in `coop-story-plan-final.md` sections 4 and 5 (the 28-line Ch1 script, max 6 words per line). Waymark stone lines and keepsake lines: `ch1-plan.md`. Lore beats and where they are delivered: `story.md` section 7a. Do not duplicate them here.
 

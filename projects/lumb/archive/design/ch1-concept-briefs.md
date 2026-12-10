@@ -18,3 +18,14 @@ Ticket: T-660 (human). Rules: balanced state unless stated; grimdark but readabl
 | 12 | Bow item | Stave and string new, the rest old; a quiver slung but never shown as a counter | Held model and back-slot model; Tana's line "String's new. The rest isn't." fits it |
 
 Not briefed on purpose: crows (cut), cur (removed), risen shades (cut).
+
+## Fixed protagonists addendum (2026-12-10, T-702, D-139, D-144)
+
+Rows 6 and 7 above put a Bone Button in the hollow. That is superseded: the single source is the restored Z01 ghoul. The live list is `design/art-requirements.md` section 5; detail in `design/characters.md`.
+
+| # | Brief | What it must show | Notes |
+|---|---|---|---|
+| 13 | Elias and Alma | Silhouette readable from behind at 40 m by accent colour plus moon-blue rim: Elias a bedroll bar across the back, round shoulders, wide stance, rust-orange sash, wraps and strap; Alma a short hooded mantle, narrower, blue-teal ~2F6F8F as dull cloth (never cairn teal 7FD6C8). Front, back, 3/4 and a 40 m strip each | Posture only, no faces. Restore pose low, hand open; Absorb pose hand closes, rock back one step; the pilgrim who does not Draw turns and lowers the head |
+| 14 | Bone Button | Small bone button, sewn on twice, inspect prop; item "Off a coat. Not yours." | One item id, one source: the restored ghoul. Not on the lintel, not in the hollow |
+| 15 | Tally stick | Alder rod, BLEKLUND branded; one deep crossed notch and about 50 shallower notches in another hand; Elias belt hook left hip, Alma neck cord; two sticks from one rod with matching grain | Origin object, never narrated |
+| 16 | Ghoul coat variants | Kneeling (lowest button missing, loose thread, closed fist); restored (open palm with the button, seated at the cairn); absorbed (residue, crumbling empty coat, closed fist, no button); plus the hand and sleeve at the Snett plank gap | Pre-posed static props, no AI |

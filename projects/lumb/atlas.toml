@@ -1,6 +1,6 @@
 preset = "game"
 rename = ["Assets/Game/Creatures = Creature AI"]
-hide = ["refs/audio/", "refs/opening_audio/"]
+hide = ["refs/audio/", "refs/opening_audio/", "Assets/Game/Regions"]
 
 [node.lumb]
 name = "World"
@@ -242,59 +242,6 @@ level = "zone"
 name = "Arch"
 level = "zone"
 
-[node.creature-roster]
-name = "Creatures"
-made_of = ["Assets/Game/Creatures","boar","crow","cur","deer","lamprey","stag","shade-ghoul","gloomcrawler"]
-
-[node.boar]
-name = "Boar"
-assets = ["Assets/Resources/Creatures/Ch1/Ch1_Boar*"]
-
-[node.crow]
-name = "Crow"
-assets = ["Assets/Resources/Creatures/Ch1/Ch1_Crow*"]
-
-[node.cur]
-name = "Cur"
-assets = ["Assets/Resources/Creatures/Ch1/Ch1_Cur*"]
-
-[node.deer]
-name = "Deer"
-assets = ["Assets/Resources/Creatures/Ch1/Ch1_Deer*"]
-
-[node.lamprey]
-name = "Lamprey"
-assets = ["Assets/Resources/Creatures/Ch1/Ch1_Lamprey*"]
-
-[node.stag]
-name = "Stag"
-assets = ["Assets/Resources/Creatures/Ch1/Ch1_Stag*"]
-
-[node.shade-ghoul]
-name = "Shade Ghoul"
-assets = ["Assets/Resources/Creatures/Ch1/Shade"]
-qa = ["* | Shade*"]
-
-[node.gloomcrawler]
-name = "Gloomcrawler"
-assets = ["Assets/Resources/Creatures/Gloomcrawler*"]
-
-[node.cast]
-name = "Cast"
-made_of = ["guide","guide-dog","smith"]
-
-[node.guide]
-name = "Tana"
-assets = ["Assets/Resources/Ch1/Guide"]
-
-[node.guide-dog]
-name = "Scruff"
-assets = ["Assets/Resources/Ch1/GuideDog"]
-
-[node.smith]
-name = "Smith"
-assets = ["Assets/Resources/Boss/SmithCorrupted*"]
-
 [node.player-chars]
 name = "Player"
 code = ["Assets/Game/Player"]
@@ -303,23 +250,161 @@ made_of = ["player-male","player-female"]
 
 [node.player-male]
 name = "Elias"
+made_of = ["worn-boots","worn-trousers","worn-vest","worn-wraps","wield-sword","wield-shield","wield-staff","wield-bow"]
 assets = [
   "Assets/Art/Player/Male",
   "Assets/Art/Player/PlayerMale.fbx",
-  "Assets/Resources/PlayerModelMale.prefab",
-  "Assets/Resources/Clothing/StarterBoots.fbx",
-  "Assets/Resources/Clothing/StarterTrousers.fbx",
-  "Assets/Resources/Clothing/StarterVest.fbx",
-  "Assets/Resources/Clothing/StarterWraps.fbx",
+  "Assets/Game/Player/Resources/PlayerModelMale.prefab",
 ]
-qa = ["* | Male*"]
+qa = ["* | Elias*"]
 
 [node.player-female]
 name = "Alma"
+made_of = ["worn-boots-f","worn-trousers-f","worn-vest-f","worn-wraps-f","wield-sword","wield-shield","wield-staff","wield-bow"]
 assets = [
   "Assets/Art/Player/Female",
   "Assets/Art/Player/PlayerFemale.fbx",
-  "Assets/Resources/PlayerModelFemale.prefab",
-  "Assets/Resources/Clothing/*_Female.fbx",
+  "Assets/Game/Player/Resources/PlayerModelFemale.prefab",
 ]
-qa = ["* | Female*"]
+qa = ["* | Alma*"]
+
+[node.worn-boots]
+name = "Boots"
+level = "equipment (worn)"
+assets = ["Assets/Resources/Clothing/StarterBoots.fbx"]
+
+[node.worn-boots-f]
+name = "Boots"
+level = "equipment (worn)"
+assets = ["Assets/Resources/Clothing/StarterBoots_Female.fbx"]
+
+[node.worn-trousers]
+name = "Trousers"
+level = "equipment (worn)"
+assets = ["Assets/Resources/Clothing/StarterTrousers.fbx"]
+
+[node.worn-trousers-f]
+name = "Trousers"
+level = "equipment (worn)"
+assets = ["Assets/Resources/Clothing/StarterTrousers_Female.fbx"]
+
+[node.worn-vest]
+name = "Vest"
+level = "equipment (worn)"
+assets = ["Assets/Resources/Clothing/StarterVest.fbx"]
+
+[node.worn-vest-f]
+name = "Vest"
+level = "equipment (worn)"
+assets = ["Assets/Resources/Clothing/StarterVest_Female.fbx"]
+
+[node.worn-wraps]
+name = "Wraps"
+level = "equipment (worn)"
+assets = ["Assets/Resources/Clothing/StarterWraps.fbx"]
+
+[node.worn-wraps-f]
+name = "Wraps"
+level = "equipment (worn)"
+assets = ["Assets/Resources/Clothing/StarterWraps_Female.fbx"]
+
+[node.wield-sword]
+name = "Sword"
+level = "equipment (wielded)"
+assets = ["Assets/Resources/Weapons/Sword.fbx"]
+
+[node.wield-shield]
+name = "Shield"
+level = "equipment (wielded)"
+assets = ["Assets/Resources/Weapons/Shield.fbx"]
+
+[node.wield-staff]
+name = "Staff"
+level = "equipment (wielded)"
+assets = ["Assets/Resources/Weapons/Staff.fbx"]
+
+[node.wield-bow]
+name = "Bow"
+level = "equipment (wielded)"
+assets = ["Assets/Resources/Weapons/Bow_Wooden.fbx"]
+
+[node.player-shared]
+name = "Player shared"
+code = ["Assets/Game/Player"]
+assets = ["Assets/Game/Player/Resources/PlayerModel.prefab", "Assets/Game/Player/Resources/Audio"]
+
+[node.cast]
+name = "Cast"
+code = ["Assets/Game/Cast", "Assets/Game/Regions/LowRoad", "Assets/Game/Regions/Cave/SmithAnimator.cs"]
+assets = ["Assets/Game/Cast/Resources"]
+made_of = ["cast-guide","cast-smith","cast-scruff"]
+
+[node.cast-guide]
+name = "Tana and the Guide"
+assets = ["Assets/Game/Cast/Resources/Cast/Tana", "Assets/Game/Cast/Resources/Audio"]
+qa = ["* | Guide*"]
+
+[node.cast-smith]
+name = "Smith"
+assets = ["Assets/Game/Cast/Resources/Cast/Smith"]
+
+[node.cast-scruff]
+name = "Scruff"
+assets = ["Assets/Game/Cast/Resources/Cast/Scruff"]
+qa = ["* | Scruff*"]
+
+[node.creatures]
+name = "Creatures"
+code = ["Assets/Game/Creatures"]
+assets = ["Assets/Game/Creatures/Resources", "Assets/Resources/Creatures"]
+
+[node.enemies]
+name = "Enemies"
+code = ["Assets/Game/Enemies"]
+assets = ["Assets/Game/Enemies/Resources"]
+
+[node.scenery]
+name = "Scenery"
+assets = ["Assets/Scenery"]
+
+[node.world-audio]
+name = "World audio"
+code = ["Assets/Game/Audio"]
+assets = ["Assets/Game/Audio/World"]
+
+[node.ui-audio]
+name = "UI and menus"
+code = ["Assets/Game/Menus", "Assets/Game/Hud"]
+assets = ["Assets/Game/Menus/Resources", "Assets/Resources/UI", "Assets/Resources/Branding", "Assets/Resources/Intro", "Assets/Resources/Loading", "Assets/Resources/MenuStage"]
+
+[node.streaming]
+name = "Streaming"
+code = ["Assets/Game/Streaming"]
+assets = ["Assets/Game/Streaming/Resources"]
+
+[node.rendering]
+name = "Rendering"
+code = ["Assets/Game/Rendering"]
+assets = ["Assets/Resources/Rendering"]
+
+[node.ch4-cave]
+name = "Cave and village (Ch4, not in demo)"
+code = ["Assets/Game/Regions/Cave", "Assets/Game/Regions/Cliff", "Assets/Game/Regions/Climb", "Assets/Game/Regions/Gate", "Assets/Game/Regions/Palette"]
+assets = ["Assets/Resources/Ch4"]
+
+[node.ch1-assets]
+name = "Ch1 scene assets"
+assets = ["Assets/Resources/Ch1"]
+
+[node.systems]
+name = "Game systems"
+code = [
+  "Assets/Game/Affinity", "Assets/Game/Attributes", "Assets/Game/Balance", "Assets/Game/Branding", "Assets/Game/Build",
+  "Assets/Game/Capture", "Assets/Game/CharacterScreen", "Assets/Game/Collectibles", "Assets/Game/Combat", "Assets/Game/Debug",
+  "Assets/Game/Deeds", "Assets/Game/Demo", "Assets/Game/Draw", "Assets/Game/Feedback", "Assets/Game/Gear",
+  "Assets/Game/Interaction", "Assets/Game/InventoryUI", "Assets/Game/Items", "Assets/Game/Loading", "Assets/Game/Onboarding",
+  "Assets/Game/Opening", "Assets/Game/Performance", "Assets/Game/Progression", "Assets/Game/QaScenarios", "Assets/Game/Sandbox",
+  "Assets/Game/Save", "Assets/Game/Senses", "Assets/Game/SkillTreeUI", "Assets/Game/Skills", "Assets/Game/Slice",
+  "Assets/Game/Spawning", "Assets/Game/Teaching",
+  "Assets/Game/Regions/CaveRegion.cs", "Assets/Game/Regions/RegionRestoration.cs",
+]

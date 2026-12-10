@@ -1,0 +1,17 @@
+repo = '../repos/HiveTools'
+branch = 'dev'
+
+group = "Hive"
+
+setup_skipped = ["vision", "goal"]
+[stack.csharp]
+kind      = "dotnet"
+dir       = "HiveMailModule/tools/csharp"
+lint      = "dotnet build --nologo"
+test      = "dotnet test --nologo"
+build     = "dotnet build --nologo"
+dead      = ""
+tests     = ["*Tests.cs", "**/*Tests/**"]
+manifests = ["*.csproj", "Directory.Packages.props", "packages.lock.json"]
+source    = [".cs"]
+seed      = ["obj", "bin"]

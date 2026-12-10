@@ -68,7 +68,7 @@ A zone is Still, Clear or Shade. An attunement resonates with the zone of the sa
 | The Clear | 0 | 0 | 0 |
 
 - The bonus and penalty scale with the stage: +-5% at stage 1, +-10% at stage 2, +-15% at stage 3 [guess]. The table above shows the stage 3 maximum.
-- The zone is readable without numbers. The zone's own look and sound already say which state it is. On top of that, your character's signature shows it: matching, it glows or trails brighter; opposite, it dulls. The cue gets stronger with the stage. Its exact look is a default to playtest, because it cannot be judged on paper.
+- The zone is readable without numbers. The zone's own look and sound already say which state it is. On top of that, the pilgrim's signature shows it: matching, it glows or trails brighter; opposite, it dulls. The cue gets stronger with the stage. Its exact look is a default to playtest, because it cannot be judged on paper.
 - The penalty lands on the attunement's own signature, so the Still does not also lose healing it never had.
 - Over a run the extremes average out to the Clear only if zones vary. Each chapter needs a mix of states.
 
