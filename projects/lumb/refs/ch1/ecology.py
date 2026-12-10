@@ -78,6 +78,8 @@ LAYERS = {
         Layer("bracket", 0.8, (0.8, 1.3), spacing=6.0),
         Layer("birch", 40, (0.4, 0.6), solid=True, region=WINDTHROW + (0.0, 8.5), in_gap=True),
         Layer("horsetail", 5, (1.0, 1.8), spacing=1.5, x_ramp=(140, 190)),
+        Layer("spruce", 3, (0.4, 0.6), solid=True, seed=5, keep=0.5),
+        Layer("shrub", 3, (1.4, 2.4), spacing=2.5, seed=6, keep=0.5),
     ),
     "Z02": (
         Layer("alder", 5, (1.9, 2.6), solid=True, seed=11, keep=0.4, wet=(6, 30)),
@@ -91,6 +93,8 @@ LAYERS = {
         Layer("hummock", 2.5, (0.5, 1.1), spacing=2.0, seed=14, keep=0.5),
         Layer("birch", 4, (0.5, 0.9), solid=True, x_ramp=(410, 462)),
         Layer("meadowsweet", 6, (1.2, 2.0), spacing=1.4, seed=15, keep=0.5, x_ramp=(410, 462)),
+        Layer("alder", 3, (1.0, 1.6), solid=True, seed=16, keep=0.4, wet=(6, 30)),
+        Layer("shrub", 4, (1.4, 2.4), spacing=2.5, seed=17, keep=0.45, wet=(10, 45)),
     ),
     "Z03": (
         Layer("nettle", 9, (0.9, 1.6), spacing=1.2, seed=21, keep=0.4, bare=True),
@@ -115,6 +119,9 @@ LAYERS = {
         Layer("horsetail", 40, (1.0, 1.8), spacing=1.2, region=FEN, in_ring=True),
         Layer("cattail", 20, (1.0, 1.8), spacing=1.5, region=FEN, in_ring=True),
         Layer("hummock", 30, (0.6, 1.0), spacing=2.0, region=FEN, in_ring=True),
+        Layer("spruce", 4, (0.4, 0.6), solid=True, seed=34, keep=0.5),
+        Layer("bilberry", 8, (0.8, 1.5), spacing=1.4, seed=35, keep=0.45),
+        Layer("bracken", 5, (0.8, 1.5), spacing=1.5, seed=36, keep=0.5),
     ),
     "Z05": (
         Layer("pine", 3, (0.5, 1.2), solid=True, seed=41, keep=0.45),
@@ -125,6 +132,7 @@ LAYERS = {
         Layer("birch", 0.8, (0.5, 0.8), solid=True, cliff=(15, 40)),
         Layer("litter", 3, (1.2, 2.0), spacing=1.0),
         Layer("spruce", 6, (0.7, 1.3), solid=True, x_ramp=(940, 904)),
+        Layer("shrub", 2, (1.4, 2.2), spacing=3.0, seed=43, keep=0.5, cliff=(10, 60)),
     ),
     "Z06": (
         Layer("pine", 1.4, (0.6, 1.2), solid=True, veteran=(0.05, 1.6)),
