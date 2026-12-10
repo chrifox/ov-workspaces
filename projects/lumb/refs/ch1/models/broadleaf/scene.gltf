@@ -1,0 +1,481 @@
+{
+  "accessors": [
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 5496,
+      "max": [
+        13.435678482055664,
+        42.93336868286133,
+        12.980074882507324
+      ],
+      "min": [
+        -13.652280807495117,
+        11.362250328063965,
+        -14.161200523376465
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 65952,
+      "componentType": 5126,
+      "count": 5496,
+      "max": [
+        0.9996479749679565,
+        0.9995867013931274,
+        0.9990801811218262
+      ],
+      "min": [
+        -0.9999454617500305,
+        -0.9951242208480835,
+        -0.9994312524795532
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 5496,
+      "max": [
+        0.9999507069587708,
+        0.9985803961753845,
+        0.9988438487052917,
+        1.0
+      ],
+      "min": [
+        -0.9997921586036682,
+        -0.9966878294944763,
+        -0.9971900582313538,
+        -1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 5496,
+      "max": [
+        1.763418197631836,
+        0.9836829900741577
+      ],
+      "min": [
+        0.11431261897087097,
+        0.03496503457427025
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 43968,
+      "componentType": 5126,
+      "count": 5496,
+      "max": [
+        1.763418197631836,
+        0.9836829900741577
+      ],
+      "min": [
+        0.11431261897087097,
+        0.03496503457427025
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 87936,
+      "componentType": 5126,
+      "count": 5496,
+      "max": [
+        1.0,
+        1.0
+      ],
+      "min": [
+        1.0,
+        0.4638165831565857
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 131904,
+      "componentType": 5126,
+      "count": 5496,
+      "max": [
+        1.763418197631836,
+        0.9836829900741577
+      ],
+      "min": [
+        0.11431261897087097,
+        0.03496503457427025
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5125,
+      "count": 10992,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 131904,
+      "componentType": 5126,
+      "count": 2287,
+      "max": [
+        10.544633865356445,
+        40.40066146850586,
+        10.09911060333252
+      ],
+      "min": [
+        -10.757421493530273,
+        -1.0057696187004694e-07,
+        -11.357003211975098
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 159348,
+      "componentType": 5126,
+      "count": 2287,
+      "max": [
+        0.9989546537399292,
+        0.8876208662986755,
+        0.999872624874115
+      ],
+      "min": [
+        -0.9999728798866272,
+        -0.7611801028251648,
+        -0.9994186758995056
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 87936,
+      "componentType": 5126,
+      "count": 2287,
+      "max": [
+        0.9991209506988525,
+        0.9999645352363586,
+        0.9999304413795471,
+        1.0
+      ],
+      "min": [
+        -0.9990043640136719,
+        -0.9983623623847961,
+        -0.9836483001708984,
+        -1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 175872,
+      "componentType": 5126,
+      "count": 2287,
+      "max": [
+        2.95615816116333,
+        63.378448486328125
+      ],
+      "min": [
+        -0.9702000021934509,
+        -1.461632490158081
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 194168,
+      "componentType": 5126,
+      "count": 2287,
+      "max": [
+        1.0,
+        1.0
+      ],
+      "min": [
+        0.0,
+        0.46486666798591614
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 212464,
+      "componentType": 5126,
+      "count": 2287,
+      "max": [
+        2.95615816116333,
+        63.378448486328125
+      ],
+      "min": [
+        -0.9702000021934509,
+        -1.461632490158081
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 43968,
+      "componentType": 5125,
+      "count": 9456,
+      "type": "SCALAR"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "SCADL & Co (https://sketchfab.com/scadl)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/broadleaf-027107ab70c14708b10daf3f739f2a2f",
+      "title": "Broadleaf"
+    },
+    "generator": "Sketchfab-12.68.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 81792,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 230760,
+      "byteOffset": 81792,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 186792,
+      "byteOffset": 312552,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 124528,
+      "byteOffset": 499344,
+      "byteStride": 16,
+      "name": "floatBufferViews",
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 623872,
+      "uri": "scene.bin"
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/ST_BroadLeaf3_LeafsBig_Mat_baseColor.png"
+    },
+    {
+      "uri": "textures/ST_BroadLeaf3_LeafsBig_Mat_normal.png"
+    },
+    {
+      "uri": "textures/ST_BroadLeaf3_Bark_Mat_baseColor.jpeg"
+    },
+    {
+      "uri": "textures/ST_BroadLeaf3_Bark_Mat_normal.png"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "name": "ST_BroadLeaf3_LeafsBig_Mat",
+      "normalTexture": {
+        "index": 1
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.9577051494623774
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "ST_BroadLeaf3_Bark_Mat",
+      "normalTexture": {
+        "index": 3
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 2
+        },
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.9577051494623774
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "ST_BroadLeaf_ST_BroadLeaf3_LeafsBig_Mat_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TANGENT": 2,
+            "TEXCOORD_0": 3,
+            "TEXCOORD_1": 4,
+            "TEXCOORD_2": 5,
+            "TEXCOORD_3": 6
+          },
+          "indices": 7,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "ST_BroadLeaf_ST_BroadLeaf3_Bark_Mat_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 9,
+            "POSITION": 8,
+            "TANGENT": 10,
+            "TEXCOORD_0": 11,
+            "TEXCOORD_1": 12,
+            "TEXCOORD_2": 13
+          },
+          "indices": 14,
+          "material": 1,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        2.220446049250313e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "c1e9b0ddaf8c40b0ac7b7d409c8f7ff3.fbx"
+    },
+    {
+      "children": [
+        3
+      ],
+      "name": "RootNode"
+    },
+    {
+      "children": [
+        4,
+        5
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -1.1475000381469727,
+        5.015882109660197e-08,
+        1.0
+      ],
+      "name": "ST_BroadLeaf"
+    },
+    {
+      "mesh": 0,
+      "name": "ST_BroadLeaf_ST_BroadLeaf3_LeafsBig_Mat_0"
+    },
+    {
+      "mesh": 1,
+      "name": "ST_BroadLeaf_ST_BroadLeaf3_Bark_Mat_0"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    }
+  ]
+}
