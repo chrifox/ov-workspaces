@@ -6,8 +6,15 @@ Feel: Heavy and serious, with rare glimpses of wonder at key moments; lighting d
 Principles: Light and shade are both forms of surrender, neither good nor evil; corruption is bad for the world, not evil in intent; depth over breadth; replay value; gameplay over cutscenes; AA quality standard.
 Non-goals: No open world, no point-buy attunement, no alignment meter, no respec of attunement, no loot treadmill, no secret protagonist past (origin is shown by an object, never narrated; D-139), no voiced protagonist, no character creation, no photoreal art, no lantern or dying-light premise, no pure good-versus-evil framing of light and shade, no controllable or party companions in v1 (Ch1 has one scripted escort, the guide).
 
-## Now
-No active milestone.
+## Now: M-027 Ch1 Demo Gate: proven complete, playable and polished
+0 of 0 tickets done.
+
+Goal: Chapter 1 is proven done against design/ch1-demo-contract.md before the 2026-12-14 code freeze: a gate runner plays it end to end and every item is pass or waived.
+
+Exit criteria:
+- Gate report for the release commit says green with no unwaived failure
+- Five full runs (solo restore, kill, skip, co-op, save/load) complete from menu to end card
+- Labs zone state matches a real arrival
 
 ## Milestones
 - M-001 Early prototype: shipped v0.1.0 on 2026-11-20 (7/7)
@@ -36,9 +43,10 @@ No active milestone.
 - M-024 Ch1 expansion D: set pieces and secrets: shipped v0.6.17 on 2026-12-07 (1/1)
 - M-025 Ch1 expansion E: herbs (stretch): shipped v0.6.18 on 2026-12-08 (2/2)
 - M-026 Ch1 opening: Light Out and perception: shipped v0.7.0 on 2026-12-08 (6/6)
+- M-027 Ch1 Demo Gate: proven complete, playable and polished: active (0/0)
 
 ## Waiting for you
-0 tickets, 0 draft specs. Unassigned open tickets: 2.
+0 tickets, 0 draft specs. Unassigned open tickets: 6.
 
 ## Recent decisions
 - D-144 2026-12-09 Author, 2026-12-09: the two fixed pilgrims are renamed Hale -> Elias (male rig) and Wynn -> Alma (female rig), chosen as Swedish-leaning names that also read as English. Amends D-139 and D-141 wherever they name the pilgrims; docs and open tickets T-694, T-696, T-697, T-699..T-703 are updated. The names are still not player-chosen and the pilgrims stay silent.
