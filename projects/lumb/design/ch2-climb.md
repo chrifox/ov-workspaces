@@ -10,7 +10,7 @@ People: the elder (settlement), the Counter-Pilgrim (recurring). Boss: creature 
 
 ## The Counter-Pilgrim (recurring thread, canonical here)
 
-- Someone the guide once led, who turned back at the cliff and survived (D-064 #1). He is Ansel: Tana's first pilgrim and the W4b stone (D-139). Older each time he appears (Ch2, 3, 4, 6). Knows what the guide did and what Kvarstad costs.
+- Someone the guide once led, who turned back at the cliff and survived (D-064 #1). He is Ansel: Tana's first pilgrim (D-139); his Ch1 stone W4b was removed on 2026-12-11 (T-746), so his name is no longer seeded in Ch1. Older each time he appears (Ch2, 3, 4, 6). Knows what the guide did and what Kvarstad costs.
 - Ch2: at the Z03 settlement fire, and passing the Z05 shrine descending. Ch3: near the Z03 safe-ground loop, warning about the drop (see ch3-arches.md). Ch4: a sign, not a person (see ch4-aquifer.md). Ch5: none. Ch6: in the queue near the front (see ch6-tithe-terraces.md).
 - His dog is seen once in Ch4 and is never fought and never a companion (creatures.md section 3).
 - In 1P he reads the player's last Ch1 Draw (post-demo, two coat props; coop-story-plan-final.md section 1).

@@ -5,7 +5,7 @@ Status: current as of 2026-12-09
 ## What is decided and built
 
 - Ch1 has pickup-only herbs with no effect: no healing, no stat change, no use action, no brewing, no camp (M-025, shipped v0.6.18; T-669). Herb patches sit in Z02 and Z03, placed 3 m beside the first markers of each zone (the map has no herb markers). Scruff stops and looks at each patch once when nearby, then resumes following. Each player can pick up a patch once; the herb count is stored per player, derived from `herb-<id>` deeds so it saves with them. A nettle prop is wired into the patch.
-- Shrine rests already restore everything, so a potion has nothing to fix in a 20 to 30 minute demo. Ch1 has no flasks, no loot treadmill and no essence.
+- Shrine rests already restore everything, so a potion has nothing to fix in a 20 to 30 minute demo. Ch1 has no flasks and no loot treadmill; essence comes only from Draws, first kills and a starter grant (D-159).
 
 ## Later, not decided
 
