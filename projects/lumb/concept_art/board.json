@@ -2740,9 +2740,8 @@
         },
         {
           "label": "Character screen",
-          "status": "approved",
-          "brief": "Layout: a panel on the left 45% of the frame; the right is left empty for the 3D character model. A read-only view. Changing anything happens at a shrine, so this screen has no spend controls.\nContains: the five attributes (Vitality, Endurance, Focus, Agility, Luck) each with its icon, its value and one plain line saying what it changes; a plain written level (a single number, derived from the attributes); the equipped build (weapon, its two abilities and Mend) in one row; the worn equipment as nine slots: head, neck, chest, hands, legs, feet and three finger slots, each showing its slot icon and the item name or an empty mark; a short written description of the body's stage; a plain written deed history list.\nDo not: show a lean, light/dark or alignment meter, a points total of deeds, or any colour coding of deeds. Deeds are only written lines. The level is only a number and gates nothing: no unlock, rank or comparison next to it.\nAttributes are exactly five, in this order: Vitality, Endurance, Focus, Agility, Luck.",
-          "image": "ui_ui_screens_007.png",
+          "status": "needed",
+          "brief": "Layout: a panel on the left 45% of the frame; the right is left empty for the 3D character model. A read-only view. Changing anything happens at a shrine, so this screen has no spend controls.\nContains: the five attributes (Vitality, Endurance, Focus, Agility, Luck) each with its icon, its value (raised by passive nodes) and one plain line saying what it changes; derived stats only, no level and no XP; the equipped build (weapon, its two abilities and Mend) in one row; the worn equipment as nine slots: head, neck, chest, hands, legs, feet and three finger slots, each showing its slot icon and the item name or an empty mark; a short written description of the body's stage; a plain written deed history list.\nDo not: show a lean, light/dark or alignment meter, a points total of deeds, or any colour coding of deeds. Deeds are only written lines. The level is only a number and gates nothing: no unlock, rank or comparison next to it.\nAttributes are exactly five, in this order: Vitality, Endurance, Focus, Agility, Luck.",
           "profile": "ui"
         },
         {
@@ -2773,17 +2772,15 @@
           "profile": "ui"
         },
         {
-          "label": "Restoration tree",
-          "status": "approved",
-          "brief": "Layout: a full-screen tree of nodes on a plain panel.\nContains: the restoration tree only (no combat skill tree), the restoration essence balance, and a node detail box. Nodes are plain carved marks joined by scratched lines.\nBranches: some nodes are exclusive alternatives drawn as two marks on a split in the line; choosing one carves the other out. Show the choice clearly, and what the unchosen mark becomes (struck through, not gone).\nStates: locked, available, bought, selected, an exclusive pair with neither chosen, and one chosen.\nDo not: show skill points, a respec button or a light and dark split.",
-          "image": "ui_ui_screens_005.png",
+          "label": "Passive tree",
+          "status": "needed",
+          "brief": "Layout: a full-screen radial tree on a plain panel, the start node at the centre, six arms around it (Vitality, Endurance, Focus, Agility, Luck, Mending). The tree fills the left 65%; a fixed node detail panel fills the right 35%. Must also read at 50% width (co-op half-width variant as a second image).\nContains: the essence balance top right with one line under it ('Next node: 20, 8 short'), about 24 nodes with about 14 buyable and the rest drawn as faint sealed stubs 'further up the road', bridge nodes joining neighbouring arms, and the detail panel (name, one plain effect line, before and after value, cost; keystones show the trade-off at equal weight). Nodes are plain carved marks joined by scratched lines.\nNode types by shape: small dot, notable ring, keystone square. States by shape as well as tone: locked (faint scratched outline), available (full outline, amber link), owned (carved-in filled mark), focused (doubled amber outline), unaffordable (outline with dimmed cost).\nAlso a refund state (a node marked for refund, only leaf-most nodes refundable).\nDo not: show a level, XP bar, skill points, a respec-all button, a light and dark split, or exclusive pairs.",
           "profile": "ui"
         },
         {
           "label": "Shrine rest",
-          "status": "approved",
-          "brief": "Layout: a small centred panel opened when resting at a waymark shrine, with the shrine's name as the title and the essence balance in a small slot at its top right (the one place the balance is always shown).\nContains: a Rest entry, then Attributes (opens the attribute spend), Restoration tree, Abilities (opens the loadout), and Character. Quiet and sparse, with the focus marker on the first entry.\nStates: the panel as first opened, an entry focused, an entry disabled, and the short moment after Rest.\nDo not: add fast travel, shops or any menu that is not listed (confirm the real shrine functions before final art).",
-          "image": "ui_ui_screens_012.png",
+          "status": "needed",
+          "brief": "Layout: a small centred panel opened when resting at a waymark shrine, with the shrine's name as the title and the essence balance in a small slot at its top right (the one place the balance is always shown).\nContains: a Rest entry, then Tree (opens the passive tree, spend and refund), Abilities (opens the loadout), and Character. Quiet and sparse, with the focus marker on the first entry.\nStates: the panel as first opened, an entry focused, an entry disabled, and the short moment after Rest.\nDo not: add fast travel, shops or any menu that is not listed (confirm the real shrine functions before final art).",
           "profile": "ui"
         },
         {
@@ -2793,10 +2790,9 @@
           "profile": "ui"
         },
         {
-          "label": "Shrine: attributes and respec",
-          "status": "approved",
-          "brief": "Layout: a panel on the left 50% of the frame over the scrim; the right is left empty for the 3D character model. Opened from the shrine rest panel.\nContains: the essence balance at the top. Five attribute rows, each with its icon, name, current value, a stepper (minus and plus), the essence cost of the next point, and one plain line saying what that point changes (for example more stamina, faster ability recovery, how a weapon type handles). A weapon fit line under the rows, naming the equipped weapon and which attribute it handles best. A plain level number that updates as points change. Confirm and Cancel entries, and a Respec entry.\nRespec confirm: a small modal over the panel with a plain line that attributes are returned at an essence cost, the cost, and Confirm and Cancel. The deeds, marks on the body and lean are never respec'd, so say nothing about them here.\nStates: nothing changed, points added (a pending marker on the changed rows), not enough essence (the plus is disabled and the cost dimmed), the respec modal, and a row at its maximum.\nDo not: show a pie chart, radar chart, a percentage damage readout, rarity, a light and dark split, or red and green for good and bad builds. No build is shown as better than another.\nAttributes are exactly five, in this order: Vitality, Endurance, Focus, Agility, Luck.",
-          "image": "ui_ui_screens_008.png",
+          "label": "Obelisk: refund passive nodes",
+          "status": "needed",
+          "brief": "Layout: the passive tree in refund mode, same layout as the Passive tree shot, opened at a chapter obelisk, with a title banner naming the obelisk.\nContains: the essence balance, the tree with owned nodes, the fee line ('Free until the first boss', then the flat essence fee), and Y to refund the focused leaf-most node. Nodes that would disconnect the tree cannot be refunded and read as locked in place.\nDo not: show a level, a respec-all button or attribute steppers.",
           "profile": "ui"
         },
         {
@@ -2836,7 +2832,7 @@
         {
           "label": "Tooltips",
           "status": "needed",
-          "brief": "Layout: a sheet of small tooltips on the plain grey screen, each beside a marker for what it points at.\nContains: an item tooltip (name, type, one effect line, one trade-off line), an ability tooltip (name, what it does, the lean variant), an attribute tooltip (Strength, Dexterity, Endurance, Focus: what it drives), and a keyword tooltip for a game term.\nStates: keyboard hover and controller focus, short and long.\nDo not: use a pointer-tail glow, icons that look like loot rarity, or numbers beyond the real values.",
+          "brief": "Layout: a sheet of small tooltips on the plain grey screen, each beside a marker for what it points at.\nContains: an item tooltip (name, type, one effect line, one trade-off line), an ability tooltip (name, what it does, the lean variant), a passive node tooltip (small, notable and sealed keystone: name, effect line, cost) and an attribute tooltip (Vitality, Endurance, Focus, Agility, Luck: what it drives), and a keyword tooltip for a game term.\nStates: keyboard hover and controller focus, short and long.\nDo not: use a pointer-tail glow, icons that look like loot rarity, or numbers beyond the real values.",
           "profile": "ui"
         },
         {

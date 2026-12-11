@@ -3,10 +3,10 @@
 Status: current as of 2026-12-09
 
 > **AMENDMENT 2026-12-10 (D-155, after the author's solo playtest). Where this conflicts with the text below, the amendment wins.**
-> - Kit: Tana starts with a lit torch, a shield and a sheathed sword and no staff. The solo player starts with a lit torch only (no sword, no shield). Co-op P1 matches solo; co-op P2 starts with sword and shield and no torch.
+> - Kit: Tana starts with a lit torch, a shield and a sheathed sword and no staff. The solo player starts with a lit torch only (no sword, no shield). Co-op P1 matches solo; co-op P2 starts with sword and shield and a torch in their inventory (not held). A player holding a torch drops it, lit if it was lit, only when they take Tana's sword, and can pick it up again from the ground.
 > - Z00: Tana leaves for a staged reason (not a vanish) and the player follows the scream. No forced sprint; the Hold Shift prompt only shows when sprint works.
-> - Z01 fight: the ghoul tears off Tana's shield, she draws her sword, it knocks her down, her torch is knocked away and snuffs, and her sword flies to the player, who takes her gear and wins. The Draw ending is unchanged. Solo has one ghoul and no second shade. A targeting tutorial teaches lock-on.
-> - Cairn: Tana tells the player to keep her sword and shield, then snaps a branch from a nearby tree as her staff for the rest of the chapter. Her snuffed torch is a pickup that relights at the cairn after the first Draw.
+> - Z01 fight: the ghoul tears off Tana's shield, she draws her sword, it knocks her down, she has already dropped her torch on the road to draw her sword, the ghoul then turns on the player, and her sword flies to the player, who takes her gear and wins. The Draw ending is unchanged. Solo has one ghoul and no second shade. A targeting tutorial teaches lock-on.
+> - Cairn: Tana tells the player to keep her sword and shield, then snaps a branch from a nearby tree as her staff for the rest of the chapter. Her dropped torch stays on the road and is removed once she rests; no torch relights at the cairn.
 > - Ghoul jump slam: 1 in 5 and only as a gap closer after a long run; never in melee or as the first attack.
 > - Light: only torches and cairns emit light. The Cave PlayerGlow never applies in Ch1 (TorchFire, T-729).
 > - Menus: pilgrim cards show the names Elias and Alma. Captions default off.
@@ -114,7 +114,7 @@ Silent, unvoiced, existing rigs. No creator, no MetaHuman, no faces in close-up.
 
 ## 4. Tana and Scruff
 
-Tana, mid-late 30s: tired, exact, never noble. Her skill is walking pilgrims to the cliff foot; every walk costs her a mark. Seven earlier trips = seven dark rings under her left wraps = seven notches on her own stick; the wrap tears at S1 and the player counts the rings (the only exposition). The eighth notch is cut at W1. Ansel, her first, is on the W4b stone.
+Tana, mid-late 30s: tired, exact, never noble. Her skill is walking pilgrims to the cliff foot; every walk costs her a mark. Seven earlier trips = seven dark rings under her left wraps = seven notches on her own stick; the wrap tears at S1 and the player counts the rings (the only exposition). The eighth notch is cut at W1. Ansel, her first, was on the W4b stone, removed on 2026-12-11 (T-746: the Hollow ring keeps one stone); his name is no longer seeded in Ch1.
 
 **Voice (hard).** Max 6 words in Z00/Z01, 4 from Z03. Fragments. States cost, not feeling. Never thanks, explains, apologises, asks, says "why", "we", names Kvarstad, or gives a direction. Silence is a line (Z02). Lines play once for the pair, gaze to the nearer, subtitled, min 2.0 s. Lines are about 28 in total; see section 5.
 
@@ -158,12 +158,12 @@ Protagonists never speak. Every line max 6 words. **Spoken-line cap: 30 for all 
 | 17 | 4:12 | Rest begins | Gets up on the second try. "You're late." Pause. "I said stay." | to the one | "You're both late." (plural 2 of 3) |
 | 18 | 4:22 | Arm | "It's nothing. A scratch." Wrap tears: seven rings. Looks at the cairn: "Shade never leaves. Only moves." Optional: Interact near her arm fails, "Don't." (cut first) | | |
 | 19 | 4:30 | Rest | "Sit a moment." S1 rest heals and refills; scar stays (decision 4). Pilgrims sit | | each on own prompt |
-| 20 | 4:45 | Leave | "Guides stop at the cliff." then "Keep to the road." She leaves the snuffed torch | | |
+| 20 | 4:45 | Leave | "Guides stop at the cliff." then "Keep to the road." | | |
 | 21 | | Boar | 60-90 s silence, then boar (lock-on prompt, existing). Hollow optional: Scruff whines at the treeline, "Go on. I'll catch up." (once); lean-to, snuffed torch, letter "Left at first light." Not Tana's hand. No button | one cache | per-player caches |
 | 22 | | W1 bow | Bow and quiver on the stone, she looks away. "Take it. Can't draw it." Cuts the eighth notch unseen | swap prompt once | each holds Interact for their own bow |
-| 23 | | Z02 (silent) | Spring (reads clean, D-121), river. A pilgrim kneeling on the road, dark in his veins. NOT a Draw target. Sit (hold ~8 s, no power, no cost), take the bone tally ("Bone tally. Not yours."), or leave. No Tana line; she drinks last. S2 silent rest | alone | independent choices, each recorded |
-| 24 | | Z03 | "Boots first." Orrin reacts to the Z02 deed (below). S3: scripted silent rest at the ring rim; players scout. Ruin ghoul lured by a torch; kills only, no kneel. Pip, if held, forces a stagger | one line | "One stayed. One didn't." |
-| 25 | | Z04 | Three bodies (bootlace, whistle, wooden horse), take or leave. No cairn. "Walk." Veins at her neck; Scruff lies down | halt shared | each takes own |
+| 23 | | Z02 (silent) | Spring (reads clean, D-121), river. A pilgrim kneeling on the road, dark in his veins. NOT a Draw target. Sit (hold ~8 s, no power, no cost), take the bone tally ("Bone tally. Not yours."), or leave. Tana speaks once, only within 14 m of the pilgrim while he is alive and a player is undecided: "Don't sit with him. We keep moving."; she drinks last. S2: she sits by the cairn a short while if she has said she will, speaks once (`ch1-plan.md`, Tana's urgency curve), stands | alone | independent choices, each recorded |
+| 24 | | Z03 | No entry line. Orrin reacts to the Z02 deed (below). S3: scripted silent rest at the ring rim; players scout. Ruin ghoul lured by a torch; kills only, no kneel. Pip, if held, forces a stagger | one line | "One stayed. One didn't." |
+| 25 | | Z04 | Three bodies (bootlace, whistle, wooden horse), take or leave. No cairn. "Walk.", then "Stopping is how they died." At her halt facing the ring: "I brought them this far.", then she walks on up the road without watching the player. Veins at her neck; Scruff lies down | halt shared | each takes own |
 | 26 | | Z06 (cut first, +4 min) | Skyline arch, knoll, S4. "That's not the road." (once if breaking off), "Seen it?" on return. No Draw on the stag | | |
 | 27 | | Z05, S5 | "Eyes front." At S5 she stops at the ring edge, grinds out her torch, sits last. "Stay ahead of me from here." One-frame look-back. S5 clears scar, keeps pips | rest | both rest on own prompts |
 | 28 | | Boss | Phase barks to Scruff: "Back." / "Not you. Not-- go." Kneel at 1 HP: "Elias. Now." (2P both names). Restore, absorb or Leave as section 4 | | |

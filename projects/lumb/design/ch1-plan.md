@@ -3,10 +3,10 @@
 Status: current as of 2026-12-09
 
 > **AMENDMENT 2026-12-10 (D-155, after the author's solo playtest). Where this conflicts with the text below, the amendment wins.**
-> - Kit: Tana starts with a lit torch, a shield and a sheathed sword and no staff. The solo player starts with a lit torch only (no sword, no shield). Co-op P1 matches solo; co-op P2 starts with sword and shield and no torch.
+> - Kit: Tana starts with a lit torch, a shield and a sheathed sword and no staff. The solo player starts with a lit torch only (no sword, no shield). Co-op P1 matches solo; co-op P2 starts with sword and shield and a torch in their inventory (not held). A player holding a torch drops it, lit if it was lit, only when they take Tana's sword, and can pick it up again from the ground.
 > - Z00: Tana leaves for a staged reason (not a vanish) and the player follows the scream. No forced sprint; the Hold Shift prompt only shows when sprint works.
-> - Z01 fight: the ghoul tears off Tana's shield, she draws her sword, it knocks her down, her torch is knocked away and snuffs, and her sword flies to the player, who takes her gear and wins. The Draw ending is unchanged. Solo has one ghoul and no second shade. A targeting tutorial teaches lock-on.
-> - Cairn: Tana tells the player to keep her sword and shield, then snaps a branch from a nearby tree as her staff for the rest of the chapter. Her snuffed torch is a pickup that relights at the cairn after the first Draw.
+> - Z01 fight: until the player arrives Tana trades blows with the ghoul in view (it bites and she reels, she swings her sword and it flinches); then the ghoul tears off Tana's shield, she draws her sword, it knocks her down, she has already dropped her torch on the road to draw her sword, the ghoul then turns on the player, and her sword flies to the player, who takes her gear and wins. The Draw ending is unchanged. Solo has one ghoul and no second shade. A targeting tutorial teaches lock-on.
+> - Cairn: Tana tells the player to keep her sword and shield, then snaps a branch from a nearby tree as her staff for the rest of the chapter. Her dropped torch stays on the road and is removed once she rests; no torch relights at the cairn.
 > - Ghoul jump slam: 1 in 5 and only as a gap closer after a long run; never in melee or as the first attack.
 > - Light: only torches and cairns emit light. The Cave PlayerGlow never applies in Ch1 (TorchFire, T-729).
 > - Menus: pilgrim cards show the names Elias and Alma. Captions default off.
@@ -19,7 +19,7 @@ Rules, boss, Tana's voice, stones, keepsakes, co-op and the Z00 opening for Chap
 - Tana gives the BOW at waymark stone W1 (line in `coop-story-plan-final.md` section 5 row 22). She cannot draw because of the arm injury from the Z01 ghoul, not age; do not treat it as an aging seed (D-120). Swap key exists (mouse wheel / d-pad right). Swap prompt shows once per player, never mid-dialogue or in a menu.
 - Arrows unlimited. Friction: about 35% of a sword hit, about 0.8 s draw with movement slowed, small stamina cost per full draw, shielded enemies reject arrows, one gap-closer enemy forces a swap. Light affinity stays inert.
 - NO HOSTILE DOGS. Scruff is only ever friendly ("aw, a dog"). Hostile animal = WILD BOAR (one charge after a tell of at least 1.5 s: snort, ground scrape, head-low freeze).
-- No random mobs: every enemy has a purpose, a place, a tell and a verb (`Docs/ch1-encounters.md`). 8 mandatory enemies (limit 10). At most one 3 to 5 group. Fixed spawns, reset by shrine rest. No keeping deed, no flasks, no loot treadmill, no essence in Ch1. Deed choices are never labelled in the UI; the Draw prompts are the exception (`coop-story-plan-final.md` section 0 decision 2).
+- No random mobs: every enemy has a purpose, a place, a tell and a verb (`Docs/ch1-encounters.md`). 8 mandatory enemies (limit 10). At most one 3 to 5 group. Fixed spawns, reset by shrine rest. No keeping deed, no flasks, no loot treadmill, essence in Ch1 comes only from Draws, first kills of mandatory enemies and a starter grant (D-159). Deed choices are never labelled in the UI; the Draw prompts are the exception (`coop-story-plan-final.md` section 0 decision 2).
 - Tana: dry, plain, never thanks, begs or explains. Her lines shorten and sharpen by zone; her corruption advances with main-path progress only, never detour time. No timers. On a detour she says "Go on. I'll catch up." and never scolds. Full voice rules: `coop-story-plan-final.md` section 4.
 - Landmark: a black SCAR down the cliff face to the boss arena, visible from Z03, thicker at each waymark. No Tana silhouette; she always walks beside you.
 - Fair-play seeds that must not be spoiled: clean spring (Z02, no inspect text, no stone line), unaged hand (Z04, never inspected or touched), nothing eats the dead. "Fair-play seed" = an early clue that makes a later twist feel fair.
@@ -66,11 +66,11 @@ Co-op for Z00 (principle: nothing in Z00 is gated on a second player and nothing
 
 ## Tana's urgency curve
 
-Z01 W1 "Take it. Can't draw it." / Z02 silent (D-121) / Z03 "Boots first." / Z04 "Walk." / Z05 "Eyes front." / boss "Back."
+Z01 W1 "Take it. Can't draw it." / Z02 silent on entry; "Don't sit with him. We keep moving." only within 14 m of the dying pilgrim while he is alive and a player is undecided; "There is another cairn ahead. I will rest when we reach it.", then at the next cairn she reaches with the player (S2, else S3) she sits by it, waits, says "Sit. Breathe. Then we go." and stands / Z03 no entry line / Z04 "Walk.", then "Stopping is how they died.", then at her halt "I brought them this far." and she walks on / Z05 "Eyes front." / boss "Back."
 
 ## Stones
 
-Carved name, arrows and metres, plain "Keep to the road.", then a scratched line: W1 "Someone was here." / W2 "It keeps." / W3 "Rested. Left at first light." / W4 "It listens." / W4b "Ansel" then "I did. I'm still on it." / W5 "Count who it kept." No W6 line, no deed-varied lines. Unconfirmed and NOT written in: the writer's Ch7 payoff "Make the road keep to you".
+Carved name, arrows and metres, plain "Keep to the road.", then a scratched line: W1 "Someone was here." / W2 "It keeps." / W3 "Rested. Left at first light." / W4 "It listens." / W5 "Count who it kept." No W6 line, no deed-varied lines. Unconfirmed and NOT written in: the writer's Ch7 payoff "Make the road keep to you".
 
 ## Keepsake lines (final, D-124, D-126)
 

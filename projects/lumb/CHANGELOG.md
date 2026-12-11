@@ -1,5 +1,20 @@
 # Changelog
 
+## v0.8.0: Passive skill tree (2026-12-11)
+One passive skill tree replaces the five attributes, XP and levels, and the restoration tree for the Chapter 1 demo, as planned in design/passive-tree-proposal.md (D-159).
+
+- T-751 Passive tree: one tree replaces attributes, XP, levels and the restoration tree
+
+## v0.7.2: Ch1 playtest fixes 2026-12-11 (2026-12-11)
+Fixes and polish from the 2026-12-11 solo playtest: Ghoul rename, gear, tutorials, road, boss
+
+- T-742 Rename the Shade creature to Ghoul
+- T-743 Gear: torch in bag, ranged slot, data-driven grips
+- T-744 Sneak tutorial and Tana lines
+- T-746 Road fixes: well, waymarks, unexplained props
+- T-747 Text labels on placeholder primitives
+- T-749 Boss: Tana transformation, frenzy, arena redesign
+
 ## v0.7.1: Ch1 Demo Gate: proven complete, playable and polished (2026-12-11)
 Chapter 1 is proven done against design/ch1-demo-contract.md before the 2026-12-14 code freeze: a gate runner plays it end to end and every item is pass or waived.
 

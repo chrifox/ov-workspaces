@@ -20,7 +20,7 @@ goal     = "A major-release playable demo for close friends: play Area 1 start t
 status   = "shipped"
 version  = "v0.3.0"
 shipped  = "2026-11-28"
-criteria = ["Area 1 can be played from the opening well fall to the surface exit, and the exit unlocks after the smith is restored", "Stamina and parry are taught in order", "The sword and the shield can be used in combat", "Creatures can be killed or restored (both grant XP, restore less), alignment and zone balance respond, and one level-up shows attributes and the branching skill tree with the restoration branch", "The starter loadout can be changed in the inventory menu", "Progress saves and loads", "F8 writes a tester report with its path shown and copyable", "A standalone Windows build runs the demo outside the editor"]
+criteria = ["Area 1 can be played from the opening well fall to the surface exit, and the exit unlocks after the smith is restored", "Stamina and parry are taught in order", "The sword and the shield can be used in combat", "Creatures can be killed or restored (both grant essence, restore more), alignment and zone balance respond, and the passive tree shows the attributes and the Mending branch and spends essence", "The starter loadout can be changed in the inventory menu", "Progress saves and loads", "F8 writes a tester report with its path shown and copyable", "A standalone Windows build runs the demo outside the editor"]
 
 [M-004]
 title    = "Unity fellowship demo and showcase"
@@ -213,4 +213,20 @@ status   = "shipped"
 version  = "v0.7.1"
 shipped  = "2026-12-11"
 criteria = ["Gate report for the release commit says green with no unwaived failure", "Five full runs (solo restore, kill, skip, co-op, save/load) complete from menu to end card", "Labs zone state matches a real arrival"]
+
+[M-028]
+title    = "Ch1 playtest fixes 2026-12-11"
+goal     = "Fixes and polish from the 2026-12-11 solo playtest: Ghoul rename, gear, tutorials, road, boss"
+status   = "shipped"
+version  = "v0.7.2"
+shipped  = "2026-12-11"
+criteria = []
+
+[M-029]
+title    = "Passive skill tree"
+goal     = "One passive skill tree replaces the five attributes, XP and levels, and the restoration tree for the Chapter 1 demo, as planned in design/passive-tree-proposal.md (D-159)."
+status   = "shipped"
+version  = "v0.8.0"
+shipped  = "2026-12-11"
+criteria = ["Essence buys passive nodes at a shrine, with free respec in the demo", "Attributes, XP, levels and the XP bar are gone; no level is shown", "Chapter 1 pays essence for Draws, first kills and a starter grant", "Old saves migrate by refunding spend as essence"]
 

@@ -3,10 +3,10 @@
 Status: current as of 2026-12-10 (terrain and landmarks reworked per `ch1-world-rework-plan.md` stage 2b)
 
 > **AMENDMENT 2026-12-10 (D-155, after the author's solo playtest). Where this conflicts with the text below, the amendment wins.**
-> - Kit: Tana starts with a lit torch, a shield and a sheathed sword and no staff. The solo player starts with a lit torch only (no sword, no shield). Co-op P1 matches solo; co-op P2 starts with sword and shield and no torch.
+> - Kit: Tana starts with a lit torch, a shield and a sheathed sword and no staff. The solo player starts with a lit torch only (no sword, no shield). Co-op P1 matches solo; co-op P2 starts with sword and shield and a torch in their inventory (not held). A player holding a torch drops it, lit if it was lit, only when they take Tana's sword, and can pick it up again from the ground.
 > - Z00: Tana leaves for a staged reason (not a vanish) and the player follows the scream. No forced sprint; the Hold Shift prompt only shows when sprint works.
-> - Z01 fight: the ghoul tears off Tana's shield, she draws her sword, it knocks her down, her torch is knocked away and snuffs, and her sword flies to the player, who takes her gear and wins. The Draw ending is unchanged. Solo has one ghoul and no second shade. A targeting tutorial teaches lock-on.
-> - Cairn: Tana tells the player to keep her sword and shield, then snaps a branch from a nearby tree as her staff for the rest of the chapter. Her snuffed torch is a pickup that relights at the cairn after the first Draw.
+> - Z01 fight: until the player arrives Tana trades blows with the ghoul in view (it bites and she reels, she swings her sword and it flinches); then the ghoul tears off Tana's shield, she draws her sword, it knocks her down, she has already dropped her torch on the road to draw her sword, the ghoul then turns on the player, and her sword flies to the player, who takes her gear and wins. The Draw ending is unchanged. Solo has one ghoul and no second shade. A targeting tutorial teaches lock-on.
+> - Cairn: Tana tells the player to keep her sword and shield, then snaps a branch from a nearby tree as her staff for the rest of the chapter. Her dropped torch stays on the road and is removed once she rests; no torch relights at the cairn.
 > - Ghoul jump slam: 1 in 5 and only as a gap closer after a long run; never in melee or as the first attack.
 > - Light: only torches and cairns emit light. The Cave PlayerGlow never applies in Ch1 (TorchFire, T-729).
 > - Menus: pilgrim cards show the names Elias and Alma. Captions default off.
@@ -74,11 +74,11 @@ Ledger flags, flags only with one callback each: Tana's grip failures, forest-ru
 | 1 | Teach | Forest closes in, first quiet stretch, first guide tell: tremor and a dark vein on the wrist | Riverbend (`low_road_riverbend_001`) | approved |
 | 2 | Seed: spring (reads clean) | A spring on the road edge at about (322,237), in plain sight. A leak of the Still (D-047 light is stasis, D-090 ice look), not clean water and not a blessing (D-062, D-121): liquid but glass-still with a thin pale ice rim, no trickle or birds while the river murmurs, black growth stops in a ring a pace from the basin, cress evenly green. No inspect text, no stone line, no cause stated; Tana is silent (hand tightens on the staff). The river runs 15 to 25 m south of the road along Z02 so it can be seen and heard, and its water is dark, so the contrast needs no line. Z04 unaged hand is the second leak | Clean spring (board name) | approved (`riverbend`) |
 | 2a | River sound | The river bed (`amb_river`) fades in with distance from 95 m and is full at 14 m. Tana says nothing here | none | new |
-| 3 | Shrine | S2 | Waymark shrine, second use | approved (reuse S1 art) |
+| 3 | Shrine | S2. Tana rests here if she has said she will (lines in `ch1-plan.md`, Tana's urgency curve): she sits by the cairn a short while, speaks, stands and leads on | Waymark shrine, second use | approved (reuse S1 art) |
 | 3a | Teach: sneak | Two sleeping boars 3 to 4 m off the road, marker `E-Z02-sneak` (ambush) at x about 262 or less (more than 60 m from the spring and out of its sight). Crouching (1.5 m) passes unnoticed, walking (3 m) or sprinting (4.5 m) wakes them. The Sneak prompt shows within 22 m and completes 8 m past them. If they wake they give up at the leash radius and the prompt re-shows on the next approach | Sleeping creatures beside the road | new |
 | 5 | Branch | Path forks to the arch knoll (Z06) | none | none needed |
 | 8 | Deed: dying pilgrim | On the road at about (236,221.5), after the first waymark stone, so the two moments stay separate. Not a Draw target (no power, no cost). Stay (return: hold about 8 s, kneel animation, stand when leaving), take their token (change), leave (skip). The token is a stat-less keepsake (D-063). Tana is silent; Orrin Pell reacts in Z03 | Dying pilgrim at the roadside | approved (`road-start` beat 3, 3a) |
-| 9 | Teach: crouch | Low rock arch on the road at about (222,226), marker `arch-low`. The Crouch prompt shows within 14 m and completes inside the arch's crawl volume. Standing is blocked by the lintel, a visible log on rock supports 1.5 m up, and the camera ignores the arch colliders so it follows the player underneath. Crouch only: crawl is not in the game. Slide is removed (Ctrl stays Crouch). Optional cache under the arch | Low arch on the road | new |
+| 9 | Teach: crouch | At the sleeping boars, marker `E-Z02-sneak` at (260,218). The Crouch prompt (key only) shows within 22 m and completes 8 m past them without waking them; Tana whispers, crouches first and stands once she is past their 12 m perception range. The low arch and its lintel are removed (T-744); its spot at about (223,222.5) is the road fork marker `fork-z01-road`, and the cache `cache-arch` stays beside it. Crouch only: crawl is not in the game. Slide is removed (Ctrl stays Crouch) | none | new |
 
 No mandatory enemy in Z02 (marker `E-Z02` removed). Open: the board has no combat shot for the first fight; decide whether the Combat QA scenario is enough.
 
@@ -94,7 +94,7 @@ No mandatory enemy in Z02 (marker `E-Z02` removed). Open: the board has no comba
 | 1 | Teach | First sense of loss: a stone rest-house and well swallowed by black growth | Waystation outside (`low_road_waystation_001`) | approved |
 | 2 | Shrine | S3 at the yard edge (scripted silent rest at the ring rim) | Waymark shrine | approved |
 | 3 | Encounter | Patrol boar route near (540,225) (marker `E-Z03-patrol`); well yard (700,212) is a 3-boar sounder (`E-Z03-well`); ruin (648,152) is one ghoul plus a shootable torch (`E-Z03-ruin`) | Combat scenario | see Open |
-| 4 | Seed: reacting pilgrim | Orrin Pell at the ruin (626,134) reacts to what the player did at the dying pilgrim (lines: `coop-story-plan-final.md` section 5, Orrin Pell) | Pilgrim at the ruin | new |
+| 4 | Seed: reacting pilgrim | Orrin Pell at the ruin (626,134) reacts to what the player did at the dying pilgrim (lines: `coop-story-plan-final.md` section 5, Orrin Pell). In the build he is a stand-in: the tinted female player rig with a flat cloak slab (debug label `ReactingPilgrim: NpcCloak`); he needs his own model | Pilgrim at the ruin | new |
 | 5 | Lore | Inside: bedrolls left in a hurry, a neat row of boots, scratched dates, "Keep going. It is not far." Guide tell: faster, worse | Waystation inside (`low_road_waystation_002`) | approved |
 
 Open: the board has no combat shot for the Z03 fights.
@@ -109,10 +109,10 @@ Open: the board has no combat shot for the Z03 fights.
 | # | Beat | What happens | Shot | Status |
 |---|---|---|---|---|
 | 1 | Teach | Ring of the pilgrims the guide led before, lying among stone waymarks and small objects; three bodies with keepsakes (bootlace, whistle, wooden horse) | Hollow, dead ring (`low_road_hollow_002`) | approved (check it shows the stone marks) |
-| 2 | Guide halt | Guide stops at (800,104), corruption at its peak | Guide stage 3 in the ring | approved (`low_road_guide_014`) |
+| 2 | Guide halt | Guide leaves the road and stops at (800,104) facing the ring, corruption at its peak, speaks, then walks on about 30 m ahead up the road without waiting or turning to watch the player | Guide stage 3 in the ring | approved (`low_road_guide_014`) |
 | 3 | Seed: unaged hand | One of the dead, at (790,86), has a hand with no age or decay. Reads as peaceful (D-062). Never inspected or touched | Unaged hand, close | approved (`hollow`) |
 | 4 | Lookout | None here | none | none |
-| 5 | Guide turn | Tana halts among the dead at (800,104); veins at her neck, Scruff lies down (line and body states: `coop-story-plan-final.md` section 5 row 25). Walking on hands off to Z05. A second stone, W4b at (797,114.5), stands in the ring | Guide stage 3 in the ring | new |
+| 5 | Guide turn | Tana halts among the dead at (800,104); veins at her neck, Scruff lies down (lines: `ch1-plan.md`, Tana's urgency curve; body states: `coop-story-plan-final.md` section 5 row 25). She then leads on to Z05; her route ends at the boss arena (958,76) and the boss starts only once she stands there. The ring has one waymark stone, W4 at (770.4,125.9); W4b is removed (T-746) | Guide stage 3 in the ring | new |
 
 ## Z05 Cliff foot (guide boss)
 
@@ -151,6 +151,6 @@ The look-back is short and local; the full payoff view is the first Ch2 switchba
 Checked against `concept_art/board.json` on 2026-12-03.
 
 1. Exit look-back, three states (Z05 beat 6): no board shot.
-2. Reacting pilgrim at the ruin (Z03 beat 4): no board shot.
+2. Reacting pilgrim at the ruin (Z03 beat 4): no board shot. Orrin Pell also has no model or character sheet; the build uses a player-rig stand-in.
 3. Dying pilgrim character sheet (`chars-ch1`): needed.
 4. Bow gift at W1: no board shot.

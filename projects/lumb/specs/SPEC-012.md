@@ -1,7 +1,7 @@
 +++
 id     = "SPEC-012"
 title  = "M-003 level-up: attributes and skill tree with three variants"
-status = "accepted"
+status = "superseded"
 +++
 ## Open questions
 - D-015: max level for the demo level-up, tree size, balance ratio and minimum points, and the cost of full specialisation. Plan the signature nodes per path and test with a small tree slice early.

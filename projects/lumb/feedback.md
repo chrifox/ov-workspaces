@@ -177,7 +177,7 @@ Assets
 - Loot pile: find a loot pile asset.
 
 Systems for the demo
-- Attributes: attribute points should update real player stats. At the moment they only change the numbers on the character screen.
+- Attributes: attribute points should update real player stats. At the moment they only change the numbers on the character screen. Superseded by the passive tree (D-159).
 - Skills: skills need real descriptions and should do something in the demo. Ember Touch alone is enough for now, and it can heal the player for a mana cost.
 Handed to overseer
 Addressed: addressed
@@ -265,5 +265,8 @@ ok
 ok
 
 ## FB-041 2026-12-11 1a496c946c1eca313c3f6095d22b8102cfaa79e3
+ok
+
+## FB-042 2026-12-11 b0944412b69135d1c17a8116e41b54f8700ce83e
 ok
 

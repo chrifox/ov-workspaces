@@ -172,7 +172,7 @@ Gaps to revisit (D-138, adjusted to D-139):
 - The Z01 ghoul always ends in a Draw (D-139), so there is no spare-or-kill deed; Labs has no Z01 Draw state yet (Restore or Absorb: the restored ghoul and button, pip, scar, vein, cairn lit). Whether Z02+ tiles get a Z01 Draw variant picker, since the tree has branched there, is for the author to confirm.
 - The built Z03 ghoul restore deed disagrees with D-139: the Z03 ghoul is kill-only (Draws exist only at the Z01 cairn ghoul and the Tana boss in the demo).
 - No keepsakes (Bone Button, bone tally, Z04 trio; the Snett tally stick is the origin object); no XP or level; per-player DrawState is new and not saved, so Labs must force it.
-- Guide stage and Tana state not forced; hollow, dog and Together flags unset; W4b, W5, S4, S5 and cache or herb pickups unset; Z06 branch ordering assumed; second player gets deeds but not flags.
+- Guide stage and Tana state not forced; hollow, dog and Together flags unset; W5, S4, S5 and cache or herb pickups unset; Z06 branch ordering assumed; second player gets deeds but not flags.
 
 Open:
 - Tile images are PNGs the author copies from `ch1-vistas` output into a Resources folder (workers do not run QA). Alternative later: render the tile live from the vista camera.

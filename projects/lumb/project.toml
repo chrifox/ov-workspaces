@@ -2,7 +2,7 @@ repo = '../repos/lumb'
 branch = 'main'
 
 setup_skipped = ["vision", "goal"]
-autopilot = true
+autopilot = false
 auto_push = true
 plan_approval = false
 parallel = 2
@@ -33,3 +33,11 @@ max_unreviewed = 0
 command         = '"B:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Unity.exe" -projectPath . -executeMethod Ov.Qa.Editor.QaEditorEntry.Play -ovQaOut {out} -ovQaSeconds 120 -logFile {out}/unity.log'
 timeout_minutes = 15
 scenarios       = "Assets/Game/QaScenarios"
+enabled = true
+
+[qa.audit]
+enabled = true
+
+[qa.web]
+url = "http://localhost:5757"
+storage_state = ".cache/auth/web.json"
