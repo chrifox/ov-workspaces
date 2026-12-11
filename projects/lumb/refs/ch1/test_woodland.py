@@ -98,5 +98,26 @@ class WoodlandDataTests(unittest.TestCase):
         self.assertEqual(self.scatter, again)
 
 
+class RoadClearTests(unittest.TestCase):
+    def test_reshape_leaves_no_solid_prop_on_a_road(self):
+        scene = {"features": [{"type": "path", "width": 4.0, "path": [[0, 100], [200, 100]]}]}
+        at = [(50, 100), (50, 102.5), (50, 103.5), (50, 120)]
+        scatter = [{"kind": kind, "position": [x, 0, ORIGIN - y], "yaw": 0, "scale": 1.0} for kind in ("rock", "spruce") for x, y in at]
+        scatter.append({"kind": "bracken", "position": [50, 0, ORIGIN - 100], "yaw": 0, "scale": 1.0})
+        sight = _NoSight()
+        out = stands.reshape(scatter, scene, [], ORIGIN, sight)
+        solid = [p for p in out if p["kind"] != "bracken"]
+        self.assertEqual(4, len(solid))
+        for p in solid:
+            self.assertGreaterEqual(abs(ORIGIN - p["position"][2] - 100), 3.0)
+        self.assertEqual(1, len([p for p in out if p["kind"] == "bracken"]))
+        self.assertEqual(out, stands.reshape(out, scene, [], ORIGIN, sight))
+
+
+class _NoSight:
+    def keep_scatter(self, props, origin):
+        return props
+
+
 if __name__ == "__main__":
     unittest.main()

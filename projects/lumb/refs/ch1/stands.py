@@ -7,6 +7,7 @@ Companions carry "stem": 1 and are dropped and regrown on each run.
 import math
 import random
 
+import ecology
 from geo import clump_noise, path_dist
 from sightlines import share
 
@@ -25,6 +26,7 @@ COMPANION_SCALE = (0.55, 0.95)
 SAPLING_SHARE = 0.3
 SAPLING_SCALE = (0.25, 0.45)
 ROAD_CLEAR = 5.0
+ROAD_MARGIN = 1.0
 DRESSING_CLEAR = 3.0
 STEM_GAP = 1.5
 CELL = 4.0
@@ -92,4 +94,9 @@ def reshape(scatter, scene, dressing, origin, sight):
         if prop["kind"] == ALDER:
             rng = random.Random("%s:%s" % (SEED, prop["position"][:3:2]))
             stems += companions(prop, prop["scale"], origin, roads, taken, avoid, rng)
-    return kept + sight.keep_scatter(stems, origin)
+    return clear_roads(kept + sight.keep_scatter(stems, origin), scene, origin)
+
+
+def clear_roads(scatter, scene, origin):
+    roads = [(f["path"], f["width"] * 0.5 + ROAD_MARGIN) for f in scene["features"] if f["type"] == "path"]
+    return [p for p in scatter if p["kind"] not in ecology.RADIUS or all(path_dist(map_point(p, origin), pts) >= reach for pts, reach in roads)]

@@ -6,7 +6,7 @@ review_parallel = 1
 daily_budget_usd = 0
 run_budget_usd = 3
 max_turns = 30
-hidden_projects = ["hiveweb", "hivetickets", "hiveapi", "hive-tools", "hive-shared"]
+hidden_projects = ["hive-tools", "hive-shared", "hive-tickets", "hive-web"]
 plan_parallel = 3
 groups = ["Hive"]
 auto_resume_usage_limit = true
@@ -17,7 +17,7 @@ args = ["-p", "--permission-mode", "acceptEdits", "--allowedTools", "Bash(ov:*) 
 prompt  = "stdin"
 timeout = "30m"
 max_turns = 80
-model       = "fable"
+model       = "sonnet"
 retry_model = "opus"
 
 [agent.review]

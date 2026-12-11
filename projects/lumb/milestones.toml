@@ -209,8 +209,8 @@ criteria = ["Z00 Light Out plays from the chapter card to the scream and hands o
 [M-027]
 title    = "Ch1 Demo Gate: proven complete, playable and polished"
 goal     = "Chapter 1 is proven done against design/ch1-demo-contract.md before the 2026-12-14 code freeze: a gate runner plays it end to end and every item is pass or waived."
-status   = "active"
-version  = ""
-shipped  = ""
+status   = "shipped"
+version  = "v0.7.1"
+shipped  = "2026-12-11"
 criteria = ["Gate report for the release commit says green with no unwaived failure", "Five full runs (solo restore, kill, skip, co-op, save/load) complete from menu to end card", "Labs zone state matches a real arrival"]
 

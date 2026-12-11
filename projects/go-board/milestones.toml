@@ -38,3 +38,11 @@ version  = "v0.2.3"
 shipped  = "2026-11-30"
 criteria = ["Destructive actions use one confirm dialog and danger styling", "One save model across settings"]
 
+[M-006]
+title    = "Guarded runs and Atlas/Experts UI"
+goal     = "Runs are safe and visible, Atlas is configurable, experts and ticket actions are usable from the web UI"
+status   = "shipped"
+version  = "v0.3.0"
+shipped  = "2026-12-11"
+criteria = ["Landing guards and worker isolation shipped", "Run view on the ticket page", "Atlas settings and links shipped", "Experts UI and ticket actions shipped"]
+

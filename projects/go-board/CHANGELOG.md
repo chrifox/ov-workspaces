@@ -1,5 +1,20 @@
 # Changelog
 
+## v0.3.0: Guarded runs and Atlas/Experts UI (2026-12-11)
+Runs are safe and visible, Atlas is configurable, experts and ticket actions are usable from the web UI
+
+- T-170 Atlas settings page that edits atlas.toml
+- T-178 Azure DevOps card in project settings with Sync now
+- T-180 Grouped project nav with a Tickets entry
+- T-188 Atlas proofs: separate atlas visuals from QA scenarios
+- T-164 Run view on the ticket page: live log at top, run header, failure banner with retry and note
+- T-166 Harden worker isolation: API token agents never see, env allowlist, deny git push and similar
+- T-167 Land tickets despite a dirty checkout: name blockers, checks outside the lock, cap conflicts
+- T-176 Global experts with per-project memory
+- T-177 Experts UI: manage experts, show and answer expert questions
+- T-186 New tickets must not auto-join the active milestone or get readied by accident
+- T-187 workerHeadroom fails closed on a runs-list read error
+
 ## v0.2.3: UX P3: friction and consistency (2026-11-30)
 Actions, copy and save behaviour are consistent and low-friction.
 
