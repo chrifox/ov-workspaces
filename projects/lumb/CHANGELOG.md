@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.7.1: Ch1 Demo Gate: proven complete, playable and polished (2026-12-11)
+Chapter 1 is proven done against design/ch1-demo-contract.md before the 2026-12-14 code freeze: a gate runner plays it end to end and every item is pass or waived.
+
+- T-725 Ch1 Z00 rework: kit, no weapons while following, staged separation
+- T-726 Ghoul combat fixes from playtest
+- T-731 Pilgrim picker shows character names
+- T-719 Close the Labs gaps (D-138) so a Labs zone matches a real arrival
+- T-724 Keep trees and rocks off the road
+- T-728 Pause menu closes on controls and settings
+- T-729 Shared TorchFire: lit flame, snuff sequence, remove Ch1 body glow
+
 ## v0.7.0: Ch1 opening: Light Out and perception (2026-12-08)
 The Ch1 opening has a reason to run: Z00 toll-house escape with the torch choice, and enemy perception reads fairly.
 

@@ -6,15 +6,8 @@ Feel: Heavy and serious, with rare glimpses of wonder at key moments; lighting d
 Principles: Light and shade are both forms of surrender, neither good nor evil; corruption is bad for the world, not evil in intent; depth over breadth; replay value; gameplay over cutscenes; AA quality standard.
 Non-goals: No open world, no point-buy attunement, no alignment meter, no respec of attunement, no loot treadmill, no secret protagonist past (origin is shown by an object, never narrated; D-139), no voiced protagonist, no character creation, no photoreal art, no lantern or dying-light premise, no pure good-versus-evil framing of light and shade, no controllable or party companions in v1 (Ch1 has one scripted escort, the guide).
 
-## Now: M-027 Ch1 Demo Gate: proven complete, playable and polished
-1 of 1 tickets done.
-
-Goal: Chapter 1 is proven done against design/ch1-demo-contract.md before the 2026-12-14 code freeze: a gate runner plays it end to end and every item is pass or waived.
-
-Exit criteria:
-- Gate report for the release commit says green with no unwaived failure
-- Five full runs (solo restore, kill, skip, co-op, save/load) complete from menu to end card
-- Labs zone state matches a real arrival
+## Now
+No active milestone.
 
 ## Milestones
 - M-001 Early prototype: shipped v0.1.0 on 2026-11-20 (7/7)
@@ -43,14 +36,14 @@ Exit criteria:
 - M-024 Ch1 expansion D: set pieces and secrets: shipped v0.6.17 on 2026-12-07 (1/1)
 - M-025 Ch1 expansion E: herbs (stretch): shipped v0.6.18 on 2026-12-08 (2/2)
 - M-026 Ch1 opening: Light Out and perception: shipped v0.7.0 on 2026-12-08 (6/6)
-- M-027 Ch1 Demo Gate: proven complete, playable and polished: active (1/1)
+- M-027 Ch1 Demo Gate: proven complete, playable and polished: shipped v0.7.1 on 2026-12-11 (7/8)
 
 ## Waiting for you
 0 tickets, 0 draft specs. Unassigned open tickets: 2.
 
 ## Recent decisions
-- D-150 2026-12-10 Ch1 river must flow and have dressed banks. The terrain mesh carries per-vertex flow direction, speed, depth, foam and edge data (scene/riverflow.py, blender_lib/riverwater.py); Ch1Water.shader flows along it. The channel bed is level near x 317 to 341 (about -3.7) so the water reads as one continuous river.
-- D-151 2026-12-10 The Toll-House is renamed The Snett to match the docs and shrunk to an 18 by 12 roofless plank-walled house (front door east, back gap south). It has a Design brief (board entry before road-start) and vista concept id low_road_snett_001; the human sources the image.
-- D-152 2026-12-10 Ch1 tree placement is deterministic for fixed inputs (seeded in ch1.json and per ecology layer) but shifts when terrain, scene, densities or draw order change. Expert advice on growth and placement is applied as rules (clump gaps, bank exclusion), not exact positions. Open: hand-placed anchor trees, placed first, for landmark trees such as Tana's.
 - D-153 2026-12-10 Every Blender terrain rebuild installs ch1.fbx, ch1.scatter.json and ch1.modules.json into lumb Assets/Resources/Ch1 together. A stale sidecar makes Ch1SceneBuilder.CheckTileBounds throw (Cliff_c8 mismatch after the river rebuild).
 - D-154 2026-12-10 [T-718] T-718 closed and parked 2026-12-10. The Gate bot cannot walk the Ch1 route and worker runs cost about $37 for no useful rows, so PL, C-GUIDE, C-DEATH, CP, X, PO, CL-OPEN and similar families are author-verified by one hand playthrough (contract Gate mechanics). Only the zone scans L-MAT, L-GND, L-EXP and CL-PH stay automated. Work is saved on lumb branch ov-parked/T-718, not on main. The report keeps only the latest folder.
+- D-155 2026-12-10 Ch1 opening reworked after the author's solo playtest, superseding earlier opening docs and T-697 where they conflict. Tana starts with a lit torch, a shield and a sheathed sword and no staff; the solo player starts with a torch only and no weapon or shield; co-op P1 matches solo, co-op P2 starts with sword and shield and no torch. Tana leaves for a staged reason, the ghoul disarms her (shield torn off, she draws her sword, is knocked down, her torch is knocked away and snuffs, her sword flies to the player), and the player takes her gear and wins. At the cairn she tells the player to keep her kit and snaps a branch from a nearby tree as her staff for the rest of the chapter. The snuffed torch is a pickup that relights at the cairn after the first Draw. Ghoul jump slam is 1 in 5 and only to close a gap after a long run. Light comes from the torch only (TorchFire, T-729): PlayerGlow is Cave-only. Solo has one ghoul and no second shade. Pilgrim cards show names (Elias, Alma). Captions default off. Tickets T-724..T-734; the ticket text wins over older design docs.
+- D-156 2026-12-11 [T-728] Worker exited without done; rerun and finish with ov done
+- D-157 2026-12-11 [T-731] Unity license is active; rerun ov done
