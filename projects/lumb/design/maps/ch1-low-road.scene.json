@@ -2856,6 +2856,7 @@
     227.2
    ],
    "count": 1,
+   "species": "ghoul",
    "role": "scripted",
    "aggro_radius": 24,
    "deed": "spare-or-kill",
@@ -3101,6 +3102,7 @@
     62
    ],
    "count": 1,
+   "species": "stag",
    "role": "elite",
    "aggro_radius": 18,
    "centre": [
