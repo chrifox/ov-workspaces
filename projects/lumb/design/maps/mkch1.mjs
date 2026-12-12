@@ -50,8 +50,10 @@ const runAt = (x) => {
 };
 const alt = wander([[345, 226], [395, 190], [420, 150], [450, 112], [482, 101], [514, 92], [524, 68], [548, 100], [560, 140], [570, 186]], 2);
 const river = [[900, 284], [850, 270], [830, 262], [770, 268], [710, 284], [650, 292], [590, 284], [530, 268], [496, 246], [478, 228], [452, 226], [428, 238], [392, 252], [360, 260], [330, 258], [290, 266], [250, 276], [200, 298], [140, 316], [70, 324], [-20, 326]];
-const cliffNorth = [[914, 40], [942, 18], [980, 14], [1008, 28], [1013, 42]];
-const cliffSouth = [[1018, 76], [1016, 96], [996, 126], [958, 138]];
+const cliffNorth = [[914, 40], [942, 18], [980, 14], [1008, 28], [1017, 52]];
+const cliffSouth = [[1019, 70], [1016, 96], [996, 126], [958, 138]];
+const cliffWest = [[914, 40], [909, 56], [906, 70], [905.6, 82]];
+const cliffSouthWest = [[904.3, 98], [904, 102], [922, 128], [958, 138]];
 
 const inside = (p, o) => o.reduce((c, q, i) => { const r = o[(i + o.length - 1) % o.length]; return (q[1] > p[1]) !== (r[1] > p[1]) && p[0] < ((r[0] - q[0]) * (p[1] - q[1])) / (r[1] - q[1]) + q[0] ? !c : c; }, false);
 const zoneAt = (p) => zones.findIndex((q) => inside(p, q.outline));
@@ -146,7 +148,7 @@ const scene = {
     ...z04Relief(),
     ...z05Relief(),
     ...z06Relief(),
-    ...z05Cliffs(cliffNorth, cliffSouth),
+    ...z05Cliffs(cliffNorth, cliffSouth, cliffWest, cliffSouthWest),
     { type: "path", role: "main", path: main, width: 4 },
     { type: "path", role: "alt", path: alt, width: 2.5 },
     { type: "path", role: "alt", path: runPath, width: 4 },
@@ -203,8 +205,8 @@ const scene = {
     { type: "marker", id: "body-1", kind: "body", zone: "Z04", at: [812, 70], keepsake: "kp-body-1" },
     { type: "marker", id: "body-2", kind: "body", zone: "Z04", at: [778, 66], keepsake: "kp-body-2" },
     { type: "marker", id: "body-3", kind: "body", zone: "Z04", at: [806, 94], keepsake: "kp-body-3" },
-    { type: "marker", id: "boss-arena", kind: "arena", zone: "Z05", at: [958, 76], radius: 30 },
-    { type: "marker", id: "boss-dog-aside", kind: "aside", zone: "Z05", at: [984, 82] },
+    { type: "marker", id: "boss-arena", kind: "arena", zone: "Z05", at: [960, 76], radius: 30 },
+    { type: "marker", id: "boss-dog-aside", kind: "aside", zone: "Z05", at: [986, 94] },
     { type: "marker", id: "torch-z05-arena", kind: "torch", zone: "Z05", at: [930, 70], lit: 1 },
     { type: "marker", id: "scar", kind: "scar", zone: "Z05", at: [906, 76], path: [[912, 44], [908, 60], [906, 76], [907, 92]], note: "scar down the Z05 cliff face, visible from Z03" },
     { type: "marker", id: "deer", kind: "deer", zone: "Z06", at: [512, 82] },
