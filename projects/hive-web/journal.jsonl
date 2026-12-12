@@ -1,0 +1,13 @@
+{"seq":1,"at":"2026-12-01T14:30:53Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-001","type":"created","from":"","to":"draft","note":"Add admin UI for strikes and notes","files":null}
+{"seq":2,"at":"2026-12-01T14:30:53Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-002","type":"created","from":"","to":"draft","note":"Strike and note system","files":null}
+{"seq":3,"at":"2026-12-01T14:30:53Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-003","type":"created","from":"","to":"draft","note":"Modal to confirm and give information","files":null}
+{"seq":4,"at":"2026-12-01T14:30:53Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-004","type":"created","from":"","to":"draft","note":"Info card - Raid leader view","files":null}
+{"seq":5,"at":"2026-12-01T14:30:53Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-005","type":"created","from":"","to":"draft","note":"Info card - Advertiser view","files":null}
+{"seq":6,"at":"2026-12-01T14:30:53Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-006","type":"created","from":"","to":"draft","note":"Info Cards","files":null}
+{"seq":7,"at":"2026-12-01T14:30:53Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-007","type":"created","from":"","to":"draft","note":"Allow for Raider.io characters to be managed from website","files":null}
+{"seq":8,"at":"2026-12-06T13:07:16Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-008","type":"created","from":"","to":"draft","note":"Same-origin /api proxy, CSP and privacy page for the shop","files":null}
+{"seq":9,"at":"2026-12-06T13:07:16Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-009","type":"created","from":"","to":"draft","note":"Component test setup for the shop","files":null}
+{"seq":10,"at":"2026-12-06T13:07:16Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-010","type":"created","from":"","to":"draft","note":"Shop checkout creates an order and stores the chat token","files":null}
+{"seq":11,"at":"2026-12-06T13:07:32Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-011","type":"created","from":"","to":"draft","note":"Order chat UI: launcher, panel and /order page on polling","files":null}
+{"seq":12,"at":"2026-12-06T13:07:32Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-012","type":"created","from":"","to":"draft","note":"Shop SSE with polling fallback for order chat (phase 2)","files":null}
+{"seq":13,"at":"2026-12-06T13:07:33Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-013","type":"created","from":"","to":"draft","note":"End-to-end and abuse test of order chat on a test Discord server","files":null}

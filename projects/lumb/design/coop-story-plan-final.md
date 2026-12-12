@@ -2,6 +2,15 @@
 
 Status: current as of 2026-12-09
 
+> **AMENDMENT 2026-12-12 (D-161, author answers after the opening review). Wins over D-155 and every older line where they conflict.**
+> - Walk from the Snett to the fight: no protagonist inner text. Only inspectable item text (bread bundle, child's cup at the cart, boot) plus the five `OpeningWalkBeats`.
+> - Draw ending is restored: the cairn lights after the first Draw and Tana says one dry line in her own voice (six words or fewer, no explaining). The line is "That's a new one." (D-163). The first time she sees another cairn light she asks once, "It's you lighting them?", the only question she asks.
+> - Solo opening has three ghouls (G1 plus two extras), messy and gritty on purpose; Tana must read as capable and overpowered, not weak. `z01-ambush-final.md` is the tuning source.
+> - Kit: solo player holds a torch only. Co-op P2 has sword and shield equipped and a torch in the bag. After Tana is knocked down the player picks up her gear and fights with it.
+> - Torch hit: lit torch staggers and does small damage; unlit torch does small damage and never staggers.
+> - Dodge is taught by a prompt on the first ghoul lunge. No forced fail state.
+> - Staff: Tana starts without one. After the fight the player helps her to the cairn; once she has recovered she stands and snaps a branch off a nearby tree, and that is her staff. No staff lies at the crest.
+
 > **AMENDMENT 2026-12-10 (D-155, after the author's solo playtest). Where this conflicts with the text below, the amendment wins.**
 > - Kit: Tana starts with a lit torch, a shield and a sheathed sword and no staff. The solo player starts with a lit torch only (no sword, no shield). Co-op P1 matches solo; co-op P2 starts with sword and shield and a torch in their inventory (not held). A player holding a torch drops it, lit if it was lit, only when they take Tana's sword, and can pick it up again from the ground.
 > - Z00: Tana leaves for a staged reason (not a vanish) and the player follows the scream. No forced sprint; the Hold Shift prompt only shows when sprint works.
@@ -32,7 +41,7 @@ Fixed by the author (2026-12-09): the Draw, Elias and Alma, Bleklund and the tal
 4. Tana lights a torch ON PURPOSE as a decoy, smothers the hearth, says "Stay.", walks the ghoul away.
 5. Pilgrims take their kit (hold Interact), wait in the blue dark. Her light shrinks and goes out. Silence, sprint unlocks, a scream.
 6. A 70 s run to a dark cairn: Tana pinned, ghoul astride. Block, dodge, stance break, kneel.
-7. First Draw. The cairn lights teal. "Cairns don't do that."
+7. First Draw. The cairn lights teal. "That's a new one."
 8. S1 rest, then Low Road: the guide who never points, only reacts.
 
 **Ships by 12-14 (Tier A).** Z00 to cliff foot solo and co-op; Draws at the Z01 ghoul and the Tana boss only; teal cairn light, repel; DrawState; vein/scar; restored/absorbed ghoul props; tally stick; Elias/Alma marks and pick; 28 spoken lines. **Cut first, in order:** Z02/Z03/Z04 Draws (already Tier B), Z06 knoll, ice-white light-area cairn and frost, ghoul flinch/freeze polish (repel cosmetic), shared claimed camera, vein shader to a tint, Elias bedroll and Alma mantle, boss Draw (boss stays as built), last of all the Z01 kneel Draw (plain ghoul death, trigger lights cairn).
@@ -145,7 +154,7 @@ Protagonists never speak. Every line max 6 words. **Spoken-line cap: 30 for all 
 | 4 | 0:22 | Decoy | Tana lights a torch on purpose, holds it to the gap. No line | looks at the one | one shot |
 | 5 | 0:28 | Smother | Tana buries the hearth; room goes moon blue. No player verb | same | same |
 | 6 | 0:34 | "Stay." | Door open, ghoul pulls toward her fire, she walks out, Scruff follows. "Stay." Pilgrim half-rises, stops | to the one | both face the door |
-| 7 | 0:42 | Wait (no lock, max 20 s) | Her light slides east through the planks. Hold Interact takes the kit (sword and shield; auto at 20 s) | pick up | independent; leaving ends the wait |
+| 7 | 0:42 | Wait (no lock, max 20 s) | Her light slides east through the planks. No kit is taken in the Snett: the solo player leaves with the torch only (D-164) | torch only | P2 already has sword and shield equipped; leaving ends the wait |
 | 8 | 0:58 | Light drops | Her light shrinks and goes out. 3 s silence. Sprint unlocks ("Hold Shift" once) | | |
 | 9 | 1:03 | Scream | Snarl, Scruff's yelp, snap-turn, then control | | P2 spawned from frame one |
 | 10 | 1:05 | Run | Log, tree fall, blind crest, her snuffed torch smoking on the road. Scruff's bark guides. Max 70 s | | |
@@ -154,7 +163,7 @@ Protagonists never speak. Every line max 6 words. **Spoken-line cap: 30 for all 
 | 13 | 3:30 | Kneel | Stagger fills, ghoul drops to both knees, black wicking in the ribs. Two icons, no words. HP floor 1. After a 2.0 s settle; no timer, no skip | one prompt | both prompts; window opens when both within 8 m |
 | 14 | 3:30 | First Draw | Restore 3 s or absorb ~1 s; see section 6. No line, music ducks | | split rules in 6 |
 | 15 | 3:55 | Cairn lights | Teal 7FD6C8 from the base up, 8 s pulse, motes. Ring ~12 m after restore, ~6 m after absorb (mixed: 6 m). Scruff waits at the edge, enters on the second pulse | same | same |
-| 16 | 4:05 | Dry line | She looks at the pilgrim's hands, then the stones. "Cairns don't do that." | to the one | to the nearer; gaze to the pilgrim who Drew |
+| 16 | 4:05 | Dry line | She looks at the pilgrim's hands, then the stones. "That's a new one." | to the one | to the nearer; gaze to the pilgrim who Drew |
 | 17 | 4:12 | Rest begins | Gets up on the second try. "You're late." Pause. "I said stay." | to the one | "You're both late." (plural 2 of 3) |
 | 18 | 4:22 | Arm | "It's nothing. A scratch." Wrap tears: seven rings. Looks at the cairn: "Shade never leaves. Only moves." Optional: Interact near her arm fails, "Don't." (cut first) | | |
 | 19 | 4:30 | Rest | "Sit a moment." S1 rest heals and refills; scar stays (decision 4). Pilgrims sit | | each on own prompt |

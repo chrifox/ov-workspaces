@@ -16,9 +16,10 @@ No active milestone.
 - M-004 UX P2: accessibility and interaction gaps: shipped v0.2.2 on 2026-11-30 (8/8)
 - M-005 UX P3: friction and consistency: shipped v0.2.3 on 2026-11-30 (7/7)
 - M-006 Guarded runs and Atlas/Experts UI: shipped v0.3.0 on 2026-12-11 (11/11)
+- M-007 Work at scale: shipped v0.4.0 on 2026-12-12 (7/7)
 
 ## Waiting for you
-0 tickets, 0 draft specs. Unassigned open tickets: 1.
+0 tickets, 0 draft specs. Unassigned open tickets: 4.
 
 ## Recent decisions
 - D-001 2026-11-23 [T-100] Prompt cache: only the system prompt is shared across runs; text inside the stdin bundle is never shared, so reordering it saves nothing (T-100 notes)
