@@ -1,0 +1,5 @@
+{"seq":1,"at":"2026-12-06T13:06:27Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-001","type":"created","from":"","to":"draft","note":"Order and order-chat model with anonymous token auth","files":null}
+{"seq":2,"at":"2026-12-06T13:06:27Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-002","type":"created","from":"","to":"draft","note":"API hardening for anonymous endpoints","files":null}
+{"seq":3,"at":"2026-12-06T13:06:44Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-003","type":"created","from":"","to":"draft","note":"Discord bridge jobs and bot-facing endpoints","files":null}
+{"seq":4,"at":"2026-12-06T13:06:44Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-004","type":"created","from":"","to":"draft","note":"SSE stream for order chat (phase 2)","files":null}
+{"seq":5,"at":"2026-12-06T13:06:44Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-005","type":"created","from":"","to":"draft","note":"Provision Discord forum, Turnstile and proxy for order chat","files":null}

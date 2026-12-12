@@ -46,3 +46,11 @@ version  = "v0.3.0"
 shipped  = "2026-12-11"
 criteria = ["Landing guards and worker isolation shipped", "Run view on the ticket page", "Atlas settings and links shipped", "Experts UI and ticket actions shipped"]
 
+[M-007]
+title    = "Work at scale"
+goal     = "Journal, work index, work-to-output links and the Atlas work lens (SPEC-005)"
+status   = "shipped"
+version  = "v0.4.0"
+shipped  = "2026-12-12"
+criteria = []
+

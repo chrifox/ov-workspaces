@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.4.0: Work at scale (2026-12-12)
+Journal, work index, work-to-output links and the Atlas work lens (SPEC-005)
+
+- T-192 Journal every ticket mutation at the Project.edit choke point
+- T-193 Work index with snapshot and reconcile; move readers onto it
+- T-194 Work-to-output links: node and parent fields, commit scan, placement
+- T-195 Atlas work lens: roll-ups, budgeted groups, history drill, focus edges, /work API
+- T-196 Human checks M-007
+- T-197 SPEC-005 review fixes: journal seq, done_at, rings, edges, bypassed writes, perf, leftovers
+- T-198 SPEC-005 follow-up: outcome for closed, cold build budget, leftovers, stale docs, test gaps
+
 ## v0.3.0: Guarded runs and Atlas/Experts UI (2026-12-11)
 Runs are safe and visible, Atlas is configurable, experts and ticket actions are usable from the web UI
 

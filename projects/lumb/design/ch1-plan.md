@@ -2,6 +2,15 @@
 
 Status: current as of 2026-12-09
 
+> **AMENDMENT 2026-12-12 (D-161, author answers after the opening review). Wins over D-155 and every older line where they conflict.**
+> - Walk from the Snett to the fight: no protagonist inner text. Only inspectable item text (bread bundle, child's cup at the cart, boot) plus the five `OpeningWalkBeats`.
+> - Draw ending is restored: the cairn lights after the first Draw and Tana says one dry line in her own voice (six words or fewer, no explaining). The line is "That's a new one." (D-163). The first time she sees another cairn light she asks once, "It's you lighting them?", the only question she asks.
+> - Solo opening has three ghouls (G1 plus two extras), messy and gritty on purpose; Tana must read as capable and overpowered, not weak. `z01-ambush-final.md` is the tuning source.
+> - Kit: solo player holds a torch only. Co-op P2 has sword and shield equipped and a torch in the bag. After Tana is knocked down the player picks up her gear and fights with it.
+> - Torch hit: lit torch staggers and does small damage; unlit torch does small damage and never staggers.
+> - Dodge is taught by a prompt on the first ghoul lunge. No forced fail state.
+> - Staff: Tana starts without one. After the fight the player helps her to the cairn; once she has recovered she stands and snaps a branch off a nearby tree, and that is her staff. No staff lies at the crest.
+
 > **AMENDMENT 2026-12-10 (D-155, after the author's solo playtest). Where this conflicts with the text below, the amendment wins.**
 > - Kit: Tana starts with a lit torch, a shield and a sheathed sword and no staff. The solo player starts with a lit torch only (no sword, no shield). Co-op P1 matches solo; co-op P2 starts with sword and shield and a torch in their inventory (not held). A player holding a torch drops it, lit if it was lit, only when they take Tana's sword, and can pick it up again from the ground.
 > - Z00: Tana leaves for a staged reason (not a vanish) and the player follows the scream. No forced sprint; the Hold Shift prompt only shows when sprint works.
@@ -15,7 +24,7 @@ Rules, boss, Tana's voice, stones, keepsakes, co-op and the Z00 opening for Chap
 
 ## Rules (author decisions)
 
-- Player STARTS with sword and shield. No cairn sword, no sword pull, no shield-gift line.
+- Solo player STARTS with a torch only (D-164); the sword and shield come from Tana's dropped gear in the Z01 fight. No cairn sword, no sword pull, no shield-gift line.
 - Tana gives the BOW at waymark stone W1 (line in `coop-story-plan-final.md` section 5 row 22). She cannot draw because of the arm injury from the Z01 ghoul, not age; do not treat it as an aging seed (D-120). Swap key exists (mouse wheel / d-pad right). Swap prompt shows once per player, never mid-dialogue or in a menu.
 - Arrows unlimited. Friction: about 35% of a sword hit, about 0.8 s draw with movement slowed, small stamina cost per full draw, shielded enemies reject arrows, one gap-closer enemy forces a swap. Light affinity stays inert.
 - NO HOSTILE DOGS. Scruff is only ever friendly ("aw, a dog"). Hostile animal = WILD BOAR (one charge after a tell of at least 1.5 s: snort, ground scrape, head-low freeze).
@@ -24,7 +33,7 @@ Rules, boss, Tana's voice, stones, keepsakes, co-op and the Z00 opening for Chap
 - Landmark: a black SCAR down the cliff face to the boss arena, visible from Z03, thicker at each waymark. No Tana silhouette; she always walks beside you.
 - Fair-play seeds that must not be spoiled: clean spring (Z02, no inspect text, no stone line), unaged hand (Z04, never inspected or touched), nothing eats the dead. "Fair-play seed" = an early clue that makes a later twist feel fair.
 - "Keep to the road" is always plain in Ch1; its inversion is reserved for Ch7. No "why do you walk" line.
-- Z00 prompts: Hold Interact (kit) and, after the light-drop, Hold Shift once; the Shift prompt never shows while sprint is locked (D-139).
+- Z00 prompts: after the light-drop, Hold Shift once; the Shift prompt never shows while sprint is locked (D-139).
 - Keep Tana's snuffed torch out of the boss; do not reuse the cairn torch as a boss prop.
 - Planning rule: a milestone contains only worker tickets, and worker tickets do not depend on human tickets unless the work really cannot start without them. Creating or assigning a ticket to an active milestone auto-readies drafts.
 
