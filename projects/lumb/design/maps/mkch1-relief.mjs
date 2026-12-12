@@ -59,11 +59,17 @@ export const z04Relief = () => [
 const SCREE_CUT = { width: 25, extent: 12, angle: 35, at: 0.04, tongues: 0.45 };
 const TIERS = [{ rise: 6, run: 2.4 }, { rise: 3.5, run: 4.5, ledge: 3, ledge_slope: 0.45 }, { rise: 7.5, run: 3 }, { rise: 2.5, run: 4 }];
 const face = { tiers: TIERS, breakup: 0.35, foot_noise: 3, tier_noise: 4 };
-export const z05Cliffs = (north, south) => [
+export const z05Cliffs = (north, south, west, southWest) => [
   { type: "cliff", path: north, ...face, scree: SCREE_CUT, boulders: { count: 24, spread: 14, scale: [1.2, 2.6] } },
   { type: "cliff", path: south, ...face, boulders: { count: 10, spread: 12, scale: [1.2, 2.2] } },
+  { type: "cliff", path: west, ...face, boulders: { count: 12, spread: 12, scale: [1.2, 2.4] } },
+  { type: "cliff", path: southWest, ...face, boulders: { count: 10, spread: 12, scale: [1.2, 2.2] } },
 ];
 
-export const z05Relief = () => [relief([[928, 100], [932, 100]], 26, 4)];
+export const z05Relief = () => [
+  relief([[928, 100], [932, 100]], 26, 4),
+  ridge([[934, 40], [960, 34], [992, 38]], 4, 3, 6, 6),
+  ridge([[952, 116], [974, 120], [996, 112]], 4, 3, 6, 6),
+];
 
 export const z06Relief = () => [ridge([[486, 34], [484, 74]], 14, 6.5, 21, 14)];

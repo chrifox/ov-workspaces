@@ -28,6 +28,12 @@ WILLOW_CLEAR = 11.0
 RUN_CLEAR = 7.5
 MARKER_CLEAR = 6.0
 S1_CLEAR = 7.0
+ANCHOR_MARKER = "boss-dog-aside"
+ANCHOR_KIND = "spruce"
+ANCHOR_SCALE = 1.3
+ANCHOR_CLEAR = 6.0
+ANCHOR_ZONE = "Z05"
+TREE_KINDS = ("alder", "birch", "pine", "spruce", "willow")
 OBSTACLES = ((36.0, 229.0), (54.0, 225.8), (88.0, 225.4), (96.0, 224.2))
 OBSTACLE_CLEAR = 8.0
 RUN_TREES = ((52.0, 226.0), (62.0, 221.9), (72.0, 224.6), (100.0, 224.5), (108.0, 222.6))
@@ -364,6 +370,15 @@ def place_reeds(scene, world):
     return reeds
 
 
+def anchor_tree(scene, props):
+    marker = next((f for f in scene["features"] if f.get("id") == ANCHOR_MARKER), None)
+    if marker is None:
+        return props
+    at = marker["at"]
+    kept = [p for p in props if p["kind"] not in TREE_KINDS or math.dist(p["at"], at) >= ANCHOR_CLEAR]
+    return kept + [{"zone": ANCHOR_ZONE, "kind": ANCHOR_KIND, "at": list(at), "yaw": 0, "scale": ANCHOR_SCALE}]
+
+
 def main():
     scene = json.load(open(sys.argv[1]))
     dressing = json.load(open(sys.argv[2]))["props"]
@@ -381,7 +396,7 @@ def main():
     props += place_reeds(scene, world)
     existing = [p for p in props + dressing if p["kind"] in ecology.RADIUS]
     props += ecology.place(scene, existing, scatter, Z_ORIGIN)
-    props = sight.keep_props(props)
+    props = anchor_tree(scene, sight.keep_props(props))
     if len(sys.argv) > 5:
         with open(sys.argv[5], "w", newline="\n") as out:
             json.dump({"props": scatter}, out, separators=(",", ":"))
