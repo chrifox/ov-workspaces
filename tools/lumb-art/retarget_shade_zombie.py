@@ -9,8 +9,8 @@ for s,g in(("Left","l"),("Right","r")):
         s+"UpLeg":"thigh_"+g,s+"Leg":"calf_"+g,s+"Foot":"foot_"+g,s+"ToeBase":"ball_"+g})
     for f,n in(("Thumb","thumb"),("Index","index"),("Middle","middle"),("Ring","ring"),("Pinky","pinky")):
         for i in(1,2,3): MAP["%sHand%s%d"%(s,f,i)]=("%s_%02d_%s"%(n,i,g))
-CLIPS={"shade_walk":"Zombie_Walk","shade_walk_2":"Zombie_Walk_2","shade_walk_3":"Zombie_Walk_3","shade_attack":"Zombie_Scratch",
-       "shade_idle":"Zombie_Idle","shade_crouch":"Zombie_Idle_Crouch","shade_hit":"Hit_Chest","shade_death":"Death_A"}
+CLIPS={"ghoul_walk":"Zombie_Walk","ghoul_walk_2":"Zombie_Walk_2","ghoul_walk_3":"Zombie_Walk_3","ghoul_attack":"Zombie_Scratch",
+       "ghoul_idle":"Zombie_Idle","ghoul_crouch":"Zombie_Idle_Crouch","ghoul_hit":"Hit_Chest","ghoul_death":"Death_A"}
 def wq(obj,pb): return (obj.matrix_world@pb.matrix).to_quaternion()
 def wrest(obj,bone): return (obj.matrix_world@bone.matrix_local).to_quaternion()
 def depth(b): return 0 if b.parent is None else 1+depth(b.parent)
