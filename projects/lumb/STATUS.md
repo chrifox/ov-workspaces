@@ -6,8 +6,17 @@ Feel: Heavy and serious, with rare glimpses of wonder at key moments; lighting d
 Principles: Light and shade are both forms of surrender, neither good nor evil; corruption is bad for the world, not evil in intent; depth over breadth; replay value; gameplay over cutscenes; AA quality standard.
 Non-goals: No open world, no point-buy attunement, no alignment meter, no respec of attunement, no loot treadmill, no secret protagonist past (origin is shown by an object, never narrated; D-139), no voiced protagonist, no character creation, no photoreal art, no lantern or dying-light premise, no pure good-versus-evil framing of light and shade, no controllable or party companions in v1 (Ch1 has one scripted escort, the guide).
 
-## Now
-No active milestone.
+## Now: M-032 Ch1 completion: boss arena and chapter audit
+0 of 1 tickets done.
+
+Goal: Z05 arena bound, all outcomes open the exit, every Z00-Z05 transition audited and softlocks fixed
+
+Exit criteria:
+- Restore, Absorb, Leave open exit
+- Audit report committed, no FAIL left as prose
+
+Open:
+- T-778 [ready] Chapter 1 completion audit: walk Z00 to the exit in code and fix every softlock, dead end and missing prompt
 
 ## Milestones
 - M-001 Early prototype: shipped v0.1.0 on 2026-11-20 (7/7)
@@ -39,9 +48,12 @@ No active milestone.
 - M-027 Ch1 Demo Gate: proven complete, playable and polished: shipped v0.7.1 on 2026-12-11 (7/8)
 - M-028 Ch1 playtest fixes 2026-12-11: shipped v0.7.2 on 2026-12-11 (6/6)
 - M-029 Passive skill tree: shipped v0.8.0 on 2026-12-11 (1/1)
+- M-030 Ch1 opening fight: compile, scene, kit and co-op: shipped v0.8.1 on 2026-12-13 (3/3)
+- M-031 Ch1 opening: Tana lines, prompts, glimpses and audio gaps: shipped v0.8.2 on 2026-12-13 (2/2)
+- M-032 Ch1 completion: boss arena and chapter audit: active (0/1)
 
 ## Waiting for you
-0 tickets, 0 draft specs. Unassigned open tickets: 17.
+0 tickets, 0 draft specs. Unassigned open tickets: 3.
 
 ## Recent decisions
 - D-160 2026-12-11 Author, 2026-12-11: old saves are not supported while the game is unreleased. Amends D-159 point 6: no migration and no refund; a pre-v9 save starts a fresh game. T-752 is save v9 only.
