@@ -249,8 +249,16 @@ criteria = ["All Tana lines six words or fewer, no directing", "Dodge, Sneak pro
 [M-032]
 title    = "Ch1 completion: boss arena and chapter audit"
 goal     = "Z05 arena bound, all outcomes open the exit, every Z00-Z05 transition audited and softlocks fixed"
-status   = "active"
-version  = ""
-shipped  = ""
+status   = "shipped"
+version  = "v0.8.3"
+shipped  = "2026-12-13"
 criteria = ["Restore, Absorb, Leave open exit", "Audit report committed, no FAIL left as prose"]
+
+[M-033]
+title    = "Ch1 automated gate tests and test report"
+goal     = "Gate tests for every unverified Ch1 transition, run in batchmode, with a report the author can read"
+status   = "shipped"
+version  = "v0.9.0"
+shipped  = "2026-12-13"
+criteria = ["New non-vacuous tests for the unverified audit rows", "Full EditMode run reported with pre-existing vs new failures"]
 
