@@ -183,6 +183,8 @@ const scene = {
     { type: "marker", id: "ledge-z01", kind: "ledge", zone: "Z01", at: [145, 191], coop: "boost", note: "co-op boost ledge above the hollow" },
     { type: "marker", id: "cache-arch", kind: "cache", zone: "Z01", at: beside([222, 226], 9), note: "cache beside the low arch" },
     { type: "marker", id: "glimpse-cart", kind: "glimpse", zone: "Z01", at: [30, 216], prop: "cart" },
+    { type: "marker", id: "glimpse-cup", kind: "glimpse", zone: "Z01", at: [32.5, 217.5], prop: "cup" },
+    { type: "marker", id: "glimpse-bread", kind: "glimpse", zone: "Z01", at: [47, 222], prop: "bread" },
     { type: "marker", id: "glimpse-boot", kind: "glimpse", zone: "Z01", at: [56, 214], prop: "boot" },
     { type: "marker", id: "glimpse-banner", kind: "glimpse", zone: "Z01", at: [78, 238], prop: "banner" },
     { type: "marker", id: "deed-dying-pilgrim", kind: "deed", zone: "Z02", at: onRoad([236, 221.5]), options: ["stay", "take-token", "leave"] },
