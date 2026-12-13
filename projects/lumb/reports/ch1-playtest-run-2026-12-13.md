@@ -108,10 +108,10 @@ git -C $p clean -fd -e Library -e Logs
 git -C $p checkout -- .
 Remove-Item "$p/Logs/Playtest/PlaytestReport.json" -ErrorAction Ignore
 & "B:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Unity.exe" -batchmode -projectPath $p -runTests -testPlatform PlayMode -testFilter "Lumb.Playtest.Ch1PlaytestTests;Lumb.Playtest.Ch1GoldenPathTests;Lumb.Playtest.Ch1TargetTests;Lumb.Playtest.Ch1ContinueTests;Lumb.Playtest.Ch1MonkeyTests" -testResults "$p/Logs/Playtest/results.xml" -logFile "$p/Logs/Playtest/unity.log" -playtestSeed 1 | Out-Null
-powershell -NoProfile -File B:/Users/confo/ov-workspace/tools/lumb-playtest/File-PlaytestTickets.ps1 -Report "$p/Logs/Playtest/PlaytestReport.json"
+powershell -NoProfile -File B:/Users/confo/ov-workspace/tools/lumb-playtest/File-PlaytestTickets.ps1 -Report "$p/Logs/Playtest/PlaytestReport.json" -Apply
 ```
 
-The last line is a dry run. Z00-GOLDEN will show up in it until the opening fight question is settled; add `-Apply` only after triage.
+The last line files every failure as an unassigned draft titled `[unverified] ...` (no milestone, fingerprint dedup, cap 10, rest in one overflow ticket). Drop `-Apply` for a dry run. Z00-GOLDEN will be filed until the opening fight question is settled.
 
 ## Earlier session (same day)
 

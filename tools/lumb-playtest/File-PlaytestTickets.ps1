@@ -7,7 +7,7 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-$MaxTitle = 100
+$MaxTitle = 85
 $MarkerName = 'playtest-fingerprint'
 $ClosedStates = @('closed', 'done')
 $ExcerptErrors = 3
@@ -48,7 +48,7 @@ function Get-ZoneExcerpt($Data, [string]$Zone) {
 function New-Body($Item, $Data) {
     $shot = if ($Item.Screenshot) { $Item.Screenshot } else { 'none' }
     $lines = @(
-        'Found by the automated Ch1 playtest (Lumb.Playtest PlayMode run).'
+        'Found by the automated Ch1 playtest (Lumb.Playtest PlayMode run). UNVERIFIED: not triaged by a human; the bot or its check may be wrong. Confirm the symptom in the game or the report before fixing, and close the ticket if it is a bot artefact.'
         "${MarkerName}: $($Item.Fingerprint)"
         ''
         "- Zone: $($Item.Zone)"
@@ -128,7 +128,7 @@ function New-Overflow($Rest, $Data) {
 }
 
 function Submit-Ticket($Ticket) {
-    $title = Format-Arg $Ticket.Title
+    $title = Format-Arg "[unverified] $($Ticket.Title)"
     $body = Format-Arg $Ticket.Body
     $criteria = Format-Arg $Ticket.Criteria
     if (-not $Apply) {
