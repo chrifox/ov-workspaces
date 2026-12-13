@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.8.2: Ch1 opening: Tana lines, prompts, glimpses and audio gaps (2026-12-13)
+Tana's voice rules, onboarding prompts, dressing text, first-Draw beat and missing-audio captions
+
+- T-776 Ch1 text pass: Tana's voice rules, stale journal terms, stone text, placeholder strings
+- T-779 Subtitle every cue that has no audio clip, with '(missing audio)' appended
+
+## v0.8.1: Ch1 opening fight: compile, scene, kit and co-op (2026-12-13)
+Unity compiles clean, scene rebuilt, ghoul fight mechanics, starting kit and co-op robustness work and are tested
+
+- T-767 Compile and EditMode-test every lumb change since 2026-12-12 and fix what breaks
+- T-768 Rebuild Ch1.unity so the baked scene matches mkch1.mjs, and prove Z01 and Z06 encounter species
+- T-773 Opening fight in co-op: stop depending on player 1, handle downed players and retry
+
 ## v0.8.0: Passive skill tree (2026-12-11)
 One passive skill tree replaces the five attributes, XP and levels, and the restoration tree for the Chapter 1 demo, as planned in design/passive-tree-proposal.md (D-159).
 

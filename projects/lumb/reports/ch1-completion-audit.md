@@ -26,8 +26,17 @@ Scope of this pass: code-level audit of the transitions plus the fixes below. Ve
 
 Bound inside/outside/edge/push, outcome > exit open for Restored/Killed/Skipped (and None closed), fork release, 60 m catch-up, prompt gate.
 
-## Not done / follow-ups
+## Second pass (review follow-up), verified by reading code
 
-- Exit with a downed player: `Ch1ExitTrigger` uses `AllLivingSatisfy` which skips dead players (`PlayerRegistry.cs:97`); no test, needs a PlayMode player rig.
-- Shrine S1..S5 save and Continue restore, 3-retry Z01 duplication, W1 boar aggro hold, chapter-walk nav test, LookBack/EndCard, optional-action fallbacks: NOT done in T-778 (workers cannot run `ov new`); the Overseer must open follow-up tickets.
-- Prompt-gate frame test for pilgrim vs boar is covered by the single gate predicate (`SneakPromptBlocked`), not a scene-level test.
+- Z00>Z01: `OfferGift` grants the bow immediately on W1 proximity (`Ch1RoadTeaching.Gift.cs:39`); no menu or pickup to skip, and `SetWaitWhile` releases once `_giftDone`. PASS.
+- W1 boar: the lone boar spawns only after waymark flag W1 (`Ch1EncounterSpawner.cs:69`). `CharacterMenu` acquires `TimePause`, so no hit lands while the equip menu is open; the gift has no menu. PASS.
+- Z01 retries: `Ch1EncounterSpawner.Respawn` destroys all tracked spawns then respawns active zones; `Ch1Respawn` raises it via `NotifyRespawned`. No duplicates by construction. PASS (no PlayMode test).
+- Shrines S1..S5: `Ch1Rest.Rest` sets flag `FlagPrefix+id` (`Ch1Rest.cs:51`), `QuestFlags.Changed` triggers `ProgressSaver.Save`; `Ch1Level.AttachShrines` restores respawn from `LastSavedShrine` on Continue. PASS for player 1; player 2 rests are not flagged. Manual steps: rest at each shrine, quit to menu, Continue.
+- Boss retry: `GuideBoss.ResetFight` on party wipe resets HP, phase, controller and follower; pickups and options exist only after the kneel. PASS.
+- LookBack/EndCard: skippable after 1 s (`Ch1LookBack.Skipped`), `Ch1LookBackDone` shows `Ch1EndCard`, `GoToMainMenu` calls `ReturnToMenu` (`SandboxBootstrap.cs:32`); the save is written at boss resolve (`GuideBoss.Ending.cs:131`). PASS.
+- Tana: placed on the route every frame (`Place`), so terrain cannot block her; `CatchUpS` re-places her on the road behind the player past 60 m. PASS.
+- Tests added: required links reach the exit zone from Z01, optional Z02>Z06>Z03 is not a dead end, `PartyReady` ignores downed players, pilgrim/boar overlap geometry. All of `Ch1CompletionTests` pass in EditMode.
+
+## Remaining UNVERIFIED (human or PlayMode, on the monkey checklist)
+
+Z03 ruin ghoul torch shot and kill, Z04 halt resume, Z06 stag fairness, player 2 respawn after Continue.

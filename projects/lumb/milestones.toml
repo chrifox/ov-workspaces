@@ -230,3 +230,27 @@ version  = "v0.8.0"
 shipped  = "2026-12-11"
 criteria = ["Essence buys passive nodes at a shrine, with free respec in the demo", "Attributes, XP, levels and the XP bar are gone; no level is shown", "Chapter 1 pays essence for Draws, first kills and a starter grant", "Old saves migrate by refunding spend as essence"]
 
+[M-030]
+title    = "Ch1 opening fight: compile, scene, kit and co-op"
+goal     = "Unity compiles clean, scene rebuilt, ghoul fight mechanics, starting kit and co-op robustness work and are tested"
+status   = "shipped"
+version  = "v0.8.1"
+shipped  = "2026-12-13"
+criteria = ["0 compile errors and EditMode green", "Ch1 scene and encounters rebuilt", "Opening fight works solo and co-op incl. retry"]
+
+[M-031]
+title    = "Ch1 opening: Tana lines, prompts, glimpses and audio gaps"
+goal     = "Tana's voice rules, onboarding prompts, dressing text, first-Draw beat and missing-audio captions"
+status   = "shipped"
+version  = "v0.8.2"
+shipped  = "2026-12-13"
+criteria = ["All Tana lines six words or fewer, no directing", "Dodge, Sneak prompts never overlap", "Missing audio is visible as a caption"]
+
+[M-032]
+title    = "Ch1 completion: boss arena and chapter audit"
+goal     = "Z05 arena bound, all outcomes open the exit, every Z00-Z05 transition audited and softlocks fixed"
+status   = "active"
+version  = ""
+shipped  = ""
+criteria = ["Restore, Absorb, Leave open exit", "Audit report committed, no FAIL left as prose"]
+
