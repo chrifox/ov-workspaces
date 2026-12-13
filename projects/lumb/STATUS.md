@@ -6,8 +6,14 @@ Feel: Heavy and serious, with rare glimpses of wonder at key moments; lighting d
 Principles: Light and shade are both forms of surrender, neither good nor evil; corruption is bad for the world, not evil in intent; depth over breadth; replay value; gameplay over cutscenes; AA quality standard.
 Non-goals: No open world, no point-buy attunement, no alignment meter, no respec of attunement, no loot treadmill, no secret protagonist past (origin is shown by an object, never narrated; D-139), no voiced protagonist, no character creation, no photoreal art, no lantern or dying-light premise, no pure good-versus-evil framing of light and shade, no controllable or party companions in v1 (Ch1 has one scripted escort, the guide).
 
-## Now
-No active milestone.
+## Now: M-034 Player feedback 2026-12-13
+0 of 0 tickets done.
+
+Goal: Address the first outside player's feedback: freedom from the guide, world believability, and more to find and fight
+
+Exit criteria:
+- Every feedback point has a ticket landed or closed with a reason
+- Author replays Ch1 opening to Z04 and judges it less guided and less empty
 
 ## Milestones
 - M-001 Early prototype: shipped v0.1.0 on 2026-11-20 (7/7)
@@ -43,9 +49,10 @@ No active milestone.
 - M-031 Ch1 opening: Tana lines, prompts, glimpses and audio gaps: shipped v0.8.2 on 2026-12-13 (2/2)
 - M-032 Ch1 completion: boss arena and chapter audit: shipped v0.8.3 on 2026-12-13 (1/1)
 - M-033 Ch1 automated gate tests and test report: shipped v0.9.0 on 2026-12-13 (115/117)
+- M-034 Player feedback 2026-12-13: active (0/0)
 
 ## Waiting for you
-0 tickets, 0 draft specs. Unassigned open tickets: 0.
+0 tickets, 0 draft specs. Unassigned open tickets: 1.
 
 ## Recent decisions
 - D-160 2026-12-11 Author, 2026-12-11: old saves are not supported while the game is unreleased. Amends D-159 point 6: no migration and no refund; a pre-v9 save starts a fresh game. T-752 is save v9 only.

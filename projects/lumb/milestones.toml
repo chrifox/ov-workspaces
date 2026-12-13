@@ -262,3 +262,11 @@ version  = "v0.9.0"
 shipped  = "2026-12-13"
 criteria = ["New non-vacuous tests for the unverified audit rows", "Full EditMode run reported with pre-existing vs new failures"]
 
+[M-034]
+title    = "Player feedback 2026-12-13"
+goal     = "Address the first outside player's feedback: freedom from the guide, world believability, and more to find and fight"
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Every feedback point has a ticket landed or closed with a reason", "Author replays Ch1 opening to Z04 and judges it less guided and less empty"]
+
