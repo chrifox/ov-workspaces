@@ -187,7 +187,7 @@ const scene = {
     { type: "marker", id: "glimpse-bread", kind: "glimpse", zone: "Z01", at: [47, 222], prop: "bread" },
     { type: "marker", id: "glimpse-boot", kind: "glimpse", zone: "Z01", at: [56, 214], prop: "boot" },
     { type: "marker", id: "glimpse-banner", kind: "glimpse", zone: "Z01", at: [78, 238], prop: "banner" },
-    { type: "marker", id: "deed-dying-pilgrim", kind: "deed", zone: "Z02", at: onRoad([236, 221.5]), options: ["stay", "take-token", "leave"] },
+    { type: "marker", id: "deed-dying-pilgrim", kind: "deed", zone: "Z02", at: beside([230, 221.5], -7), options: ["stay", "take-token", "leave"] },
     { type: "marker", id: "fork-z01-road", kind: "fork", zone: "Z01", at: onRoad([222, 226]) },
     { type: "marker", id: "E-Z02-sneak", kind: "encounter", zone: "Z02", at: [260, 218], count: 2, species: "boar", sleeping: 1, role: "weak", aggro_radius: 12, ambush: 1 },
     { type: "marker", id: "bloom-gate-z02", kind: "bloom-gate", zone: "Z02", at: onRoad([310, 229]) },

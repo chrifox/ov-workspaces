@@ -75,7 +75,7 @@ Co-op for Z00 (principle: nothing in Z00 is gated on a second player and nothing
 
 ## Tana's urgency curve
 
-Z01 W1 "Take it. Can't draw it." / Z02 silent on entry; "Don't sit with him. We keep moving." only within 14 m of the dying pilgrim while he is alive and a player is undecided; "There is another cairn ahead. I will rest when we reach it.", then at the next cairn she reaches with the player (S2, else S3) she sits by it, waits, says "Sit. Breathe. Then we go." and stands / Z03 no entry line / Z04 "Walk.", then "Stopping is how they died.", then at her halt "I brought them this far." and she walks on / Z05 "Eyes front." / boss "Back."
+Z01 W1 "Take it. Can't draw it." / Z02 silent on entry; "Leave him." only within 14 m of the dying pilgrim while he is alive and a player is undecided; "There is another cairn ahead. I will rest when we reach it.", then at the next cairn she reaches with the player (S2, else S3) she sits by it, waits, says "Sit. Breathe. Then we go." and stands / Z03 no entry line / Z04 "Walk.", then "Stopping is how they died.", then at her halt "I brought them this far." and she walks on / Z05 "Eyes front." / boss "Back."
 
 ## Stones
 
