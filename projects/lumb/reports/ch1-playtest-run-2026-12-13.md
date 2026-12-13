@@ -97,7 +97,7 @@ Random pad input for 45 s per zone, seed 1. Fails on going 5 m under the ground,
 - aad53efe: Continue, player two respawn and stale cairn checks.
 - 8b51feb2: seeded monkey run per zone.
 
-## Overnight command
+## Playtest command
 
 All 22 checks take about 35 minutes. Run it from PowerShell. It resets the persistent worktree `_wt/lumb-playtest` to main first (keeps `Library` and `Logs`), so your editor on the main checkout can stay open.
 
