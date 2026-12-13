@@ -3143,6 +3143,36 @@
   },
   {
    "type": "marker",
+   "id": "glimpse-cup",
+   "kind": "glimpse",
+   "zone": "Z01",
+   "at": [
+    32.5,
+    217.5
+   ],
+   "prop": "cup",
+   "centre": [
+    32.5,
+    217.5
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "glimpse-bread",
+   "kind": "glimpse",
+   "zone": "Z01",
+   "at": [
+    47,
+    222
+   ],
+   "prop": "bread",
+   "centre": [
+    47,
+    222
+   ]
+  },
+  {
+   "type": "marker",
    "id": "glimpse-boot",
    "kind": "glimpse",
    "zone": "Z01",
