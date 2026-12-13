@@ -2300,3 +2300,161 @@
 {"seq":2300,"at":"2026-12-13T09:43:55Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-778-reviewer-1797155029331"},"ticket":"T-735","type":"field","from":"","to":"","note":"","files":null}
 {"seq":2301,"at":"2026-12-13T09:43:56Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-778-reviewer-1797155029331"},"ticket":"T-778","type":"status","from":"review","to":"ready","note":"ov: T-778 ready (hold)","files":null}
 {"seq":2302,"at":"2026-12-13T09:44:14Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-778","type":"status","from":"ready","to":"active","note":"ov: T-778 active (worker-778)","files":null}
+{"seq":2303,"at":"2026-12-13T09:45:55Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-778-worker-1797155055001"},"ticket":"T-735","type":"field","from":"","to":"","note":"","files":null}
+{"seq":2304,"at":"2026-12-13T09:46:12Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-778-worker-1797155055001"},"ticket":"T-778","type":"status","from":"active","to":"review","note":"ov: T-778 review","files":null}
+{"seq":2305,"at":"2026-12-13T09:46:20Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-778-reviewer-1797155174872"},"ticket":"T-735","type":"field","from":"","to":"","note":"","files":null}
+{"seq":2306,"at":"2026-12-13T09:46:23Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-778","type":"observed","from":"review","to":"review","note":"edited outside ov","files":null}
+{"seq":2307,"at":"2026-12-13T09:46:39Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-778-reviewer-1797155174872"},"ticket":"T-778","type":"landed","from":"","to":"9f856fb98e9e0bc2f1948f07ee5c1de31515cdc9","note":"T-778: Ch1 completion pass: Z05 arena bound, transition audit, softlock fixes, Sneak prompt gate","files":["Assets/Game/Regions/LowRoad/BossArenaBound.cs","Assets/Game/Regions/LowRoad/BossArenaBound.cs.meta","Assets/Game/Regions/LowRoad/Ch1ExitTrigger.cs","Assets/Game/Regions/LowRoad/Ch1RoadTeaching.cs","Assets/Game/Regions/LowRoad/DyingPilgrimCard.cs","Assets/Game/Regions/LowRoad/GuideBoss.cs","Assets/Game/Regions/LowRoad/GuideFollower.cs","Assets/Game/Regions/LowRoad/Tests/Ch1CompletionTests.cs","Assets/Game/Regions/LowRoad/Tests/Ch1CompletionTests.cs.meta"]}
+{"seq":2308,"at":"2026-12-13T09:46:43Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-778-reviewer-1797155174872"},"ticket":"T-778","type":"status","from":"review","to":"done","note":"ov: T-778 done","files":null}
+{"seq":2309,"at":"2026-12-13T09:53:25Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-781","type":"created","from":"","to":"draft","note":"Add and run Ch1 gate tests for the UNVERIFIED audit rows, and write a test report","files":null}
+{"seq":2310,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-634","type":"field","from":"","to":"","note":"ov: T-634 assigned to M-033","files":null}
+{"seq":2311,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-683","type":"field","from":"","to":"","note":"ov: T-683 assigned to M-033","files":null}
+{"seq":2312,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-759","type":"field","from":"","to":"","note":"ov: T-759 assigned to M-033","files":null}
+{"seq":2313,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-760","type":"field","from":"","to":"","note":"ov: T-760 assigned to M-033","files":null}
+{"seq":2314,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-762","type":"field","from":"","to":"","note":"ov: T-762 assigned to M-033","files":null}
+{"seq":2315,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-763","type":"field","from":"","to":"","note":"ov: T-763 assigned to M-033","files":null}
+{"seq":2316,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-764","type":"field","from":"","to":"","note":"ov: T-764 assigned to M-033","files":null}
+{"seq":2317,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-765","type":"field","from":"","to":"","note":"ov: T-765 assigned to M-033","files":null}
+{"seq":2318,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-766","type":"field","from":"","to":"","note":"ov: T-766 assigned to M-033","files":null}
+{"seq":2319,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-781","type":"field","from":"","to":"","note":"ov: T-781 assigned to M-033","files":null}
+{"seq":2320,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-001","type":"field","from":"","to":"","note":"ov: T-001 assigned to M-033","files":null}
+{"seq":2321,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-002","type":"field","from":"","to":"","note":"ov: T-002 assigned to M-033","files":null}
+{"seq":2322,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-003","type":"field","from":"","to":"","note":"ov: T-003 assigned to M-033","files":null}
+{"seq":2323,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-004","type":"field","from":"","to":"","note":"ov: T-004 assigned to M-033","files":null}
+{"seq":2324,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-005","type":"field","from":"","to":"","note":"ov: T-005 assigned to M-033","files":null}
+{"seq":2325,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-006","type":"field","from":"","to":"","note":"ov: T-006 assigned to M-033","files":null}
+{"seq":2326,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-007","type":"field","from":"","to":"","note":"ov: T-007 assigned to M-033","files":null}
+{"seq":2327,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-009","type":"field","from":"","to":"","note":"ov: T-009 assigned to M-033","files":null}
+{"seq":2328,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-010","type":"field","from":"","to":"","note":"ov: T-010 assigned to M-033","files":null}
+{"seq":2329,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-011","type":"field","from":"","to":"","note":"ov: T-011 assigned to M-033","files":null}
+{"seq":2330,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-012","type":"field","from":"","to":"","note":"ov: T-012 assigned to M-033","files":null}
+{"seq":2331,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-013","type":"field","from":"","to":"","note":"ov: T-013 assigned to M-033","files":null}
+{"seq":2332,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-014","type":"field","from":"","to":"","note":"ov: T-014 assigned to M-033","files":null}
+{"seq":2333,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-015","type":"field","from":"","to":"","note":"ov: T-015 assigned to M-033","files":null}
+{"seq":2334,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-016","type":"field","from":"","to":"","note":"ov: T-016 assigned to M-033","files":null}
+{"seq":2335,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-017","type":"field","from":"","to":"","note":"ov: T-017 assigned to M-033","files":null}
+{"seq":2336,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-018","type":"field","from":"","to":"","note":"ov: T-018 assigned to M-033","files":null}
+{"seq":2337,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-019","type":"field","from":"","to":"","note":"ov: T-019 assigned to M-033","files":null}
+{"seq":2338,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-020","type":"field","from":"","to":"","note":"ov: T-020 assigned to M-033","files":null}
+{"seq":2339,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-428","type":"field","from":"","to":"","note":"ov: T-428 assigned to M-033","files":null}
+{"seq":2340,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-429","type":"field","from":"","to":"","note":"ov: T-429 assigned to M-033","files":null}
+{"seq":2341,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-430","type":"field","from":"","to":"","note":"ov: T-430 assigned to M-033","files":null}
+{"seq":2342,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-431","type":"field","from":"","to":"","note":"ov: T-431 assigned to M-033","files":null}
+{"seq":2343,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-433","type":"field","from":"","to":"","note":"ov: T-433 assigned to M-033","files":null}
+{"seq":2344,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-499","type":"field","from":"","to":"","note":"ov: T-499 assigned to M-033","files":null}
+{"seq":2345,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-500","type":"field","from":"","to":"","note":"ov: T-500 assigned to M-033","files":null}
+{"seq":2346,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-501","type":"field","from":"","to":"","note":"ov: T-501 assigned to M-033","files":null}
+{"seq":2347,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-502","type":"field","from":"","to":"","note":"ov: T-502 assigned to M-033","files":null}
+{"seq":2348,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-503","type":"field","from":"","to":"","note":"ov: T-503 assigned to M-033","files":null}
+{"seq":2349,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-504","type":"field","from":"","to":"","note":"ov: T-504 assigned to M-033","files":null}
+{"seq":2350,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-505","type":"field","from":"","to":"","note":"ov: T-505 assigned to M-033","files":null}
+{"seq":2351,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-506","type":"field","from":"","to":"","note":"ov: T-506 assigned to M-033","files":null}
+{"seq":2352,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-507","type":"field","from":"","to":"","note":"ov: T-507 assigned to M-033","files":null}
+{"seq":2353,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-508","type":"field","from":"","to":"","note":"ov: T-508 assigned to M-033","files":null}
+{"seq":2354,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-509","type":"field","from":"","to":"","note":"ov: T-509 assigned to M-033","files":null}
+{"seq":2355,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-510","type":"field","from":"","to":"","note":"ov: T-510 assigned to M-033","files":null}
+{"seq":2356,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-511","type":"field","from":"","to":"","note":"ov: T-511 assigned to M-033","files":null}
+{"seq":2357,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-512","type":"field","from":"","to":"","note":"ov: T-512 assigned to M-033","files":null}
+{"seq":2358,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-513","type":"field","from":"","to":"","note":"ov: T-513 assigned to M-033","files":null}
+{"seq":2359,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-514","type":"field","from":"","to":"","note":"ov: T-514 assigned to M-033","files":null}
+{"seq":2360,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-515","type":"field","from":"","to":"","note":"ov: T-515 assigned to M-033","files":null}
+{"seq":2361,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-516","type":"field","from":"","to":"","note":"ov: T-516 assigned to M-033","files":null}
+{"seq":2362,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-517","type":"field","from":"","to":"","note":"ov: T-517 assigned to M-033","files":null}
+{"seq":2363,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-518","type":"field","from":"","to":"","note":"ov: T-518 assigned to M-033","files":null}
+{"seq":2364,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-519","type":"field","from":"","to":"","note":"ov: T-519 assigned to M-033","files":null}
+{"seq":2365,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-520","type":"field","from":"","to":"","note":"ov: T-520 assigned to M-033","files":null}
+{"seq":2366,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-521","type":"field","from":"","to":"","note":"ov: T-521 assigned to M-033","files":null}
+{"seq":2367,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-522","type":"field","from":"","to":"","note":"ov: T-522 assigned to M-033","files":null}
+{"seq":2368,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-524","type":"field","from":"","to":"","note":"ov: T-524 assigned to M-033","files":null}
+{"seq":2369,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-525","type":"field","from":"","to":"","note":"ov: T-525 assigned to M-033","files":null}
+{"seq":2370,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-526","type":"field","from":"","to":"","note":"ov: T-526 assigned to M-033","files":null}
+{"seq":2371,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-528","type":"field","from":"","to":"","note":"ov: T-528 assigned to M-033","files":null}
+{"seq":2372,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-529","type":"field","from":"","to":"","note":"ov: T-529 assigned to M-033","files":null}
+{"seq":2373,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-530","type":"field","from":"","to":"","note":"ov: T-530 assigned to M-033","files":null}
+{"seq":2374,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-531","type":"field","from":"","to":"","note":"ov: T-531 assigned to M-033","files":null}
+{"seq":2375,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-534","type":"field","from":"","to":"","note":"ov: T-534 assigned to M-033","files":null}
+{"seq":2376,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-536","type":"field","from":"","to":"","note":"ov: T-536 assigned to M-033","files":null}
+{"seq":2377,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-537","type":"field","from":"","to":"","note":"ov: T-537 assigned to M-033","files":null}
+{"seq":2378,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-538","type":"field","from":"","to":"","note":"ov: T-538 assigned to M-033","files":null}
+{"seq":2379,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-539","type":"field","from":"","to":"","note":"ov: T-539 assigned to M-033","files":null}
+{"seq":2380,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-540","type":"field","from":"","to":"","note":"ov: T-540 assigned to M-033","files":null}
+{"seq":2381,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-541","type":"field","from":"","to":"","note":"ov: T-541 assigned to M-033","files":null}
+{"seq":2382,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-542","type":"field","from":"","to":"","note":"ov: T-542 assigned to M-033","files":null}
+{"seq":2383,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-543","type":"field","from":"","to":"","note":"ov: T-543 assigned to M-033","files":null}
+{"seq":2384,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-552","type":"field","from":"","to":"","note":"ov: T-552 assigned to M-033","files":null}
+{"seq":2385,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-553","type":"field","from":"","to":"","note":"ov: T-553 assigned to M-033","files":null}
+{"seq":2386,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-555","type":"field","from":"","to":"","note":"ov: T-555 assigned to M-033","files":null}
+{"seq":2387,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-556","type":"field","from":"","to":"","note":"ov: T-556 assigned to M-033","files":null}
+{"seq":2388,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-561","type":"field","from":"","to":"","note":"ov: T-561 assigned to M-033","files":null}
+{"seq":2389,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-564","type":"field","from":"","to":"","note":"ov: T-564 assigned to M-033","files":null}
+{"seq":2390,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-565","type":"field","from":"","to":"","note":"ov: T-565 assigned to M-033","files":null}
+{"seq":2391,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-566","type":"field","from":"","to":"","note":"ov: T-566 assigned to M-033","files":null}
+{"seq":2392,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-608","type":"field","from":"","to":"","note":"ov: T-608 assigned to M-033","files":null}
+{"seq":2393,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-609","type":"field","from":"","to":"","note":"ov: T-609 assigned to M-033","files":null}
+{"seq":2394,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-610","type":"field","from":"","to":"","note":"ov: T-610 assigned to M-033","files":null}
+{"seq":2395,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-611","type":"field","from":"","to":"","note":"ov: T-611 assigned to M-033","files":null}
+{"seq":2396,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-613","type":"field","from":"","to":"","note":"ov: T-613 assigned to M-033","files":null}
+{"seq":2397,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-614","type":"field","from":"","to":"","note":"ov: T-614 assigned to M-033","files":null}
+{"seq":2398,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-615","type":"field","from":"","to":"","note":"ov: T-615 assigned to M-033","files":null}
+{"seq":2399,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-617","type":"field","from":"","to":"","note":"ov: T-617 assigned to M-033","files":null}
+{"seq":2400,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-618","type":"field","from":"","to":"","note":"ov: T-618 assigned to M-033","files":null}
+{"seq":2401,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-619","type":"field","from":"","to":"","note":"ov: T-619 assigned to M-033","files":null}
+{"seq":2402,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-622","type":"field","from":"","to":"","note":"ov: T-622 assigned to M-033","files":null}
+{"seq":2403,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-624","type":"field","from":"","to":"","note":"ov: T-624 assigned to M-033","files":null}
+{"seq":2404,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-628","type":"field","from":"","to":"","note":"ov: T-628 assigned to M-033","files":null}
+{"seq":2405,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-631","type":"field","from":"","to":"","note":"ov: T-631 assigned to M-033","files":null}
+{"seq":2406,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-681","type":"field","from":"","to":"","note":"ov: T-681 assigned to M-033","files":null}
+{"seq":2407,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-682","type":"field","from":"","to":"","note":"ov: T-682 assigned to M-033","files":null}
+{"seq":2408,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-691","type":"field","from":"","to":"","note":"ov: T-691 assigned to M-033","files":null}
+{"seq":2409,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-692","type":"field","from":"","to":"","note":"ov: T-692 assigned to M-033","files":null}
+{"seq":2410,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-693","type":"field","from":"","to":"","note":"ov: T-693 assigned to M-033","files":null}
+{"seq":2411,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-694","type":"field","from":"","to":"","note":"ov: T-694 assigned to M-033","files":null}
+{"seq":2412,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-695","type":"field","from":"","to":"","note":"ov: T-695 assigned to M-033","files":null}
+{"seq":2413,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-696","type":"field","from":"","to":"","note":"ov: T-696 assigned to M-033","files":null}
+{"seq":2414,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-704","type":"field","from":"","to":"","note":"ov: T-704 assigned to M-033","files":null}
+{"seq":2415,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-705","type":"field","from":"","to":"","note":"ov: T-705 assigned to M-033","files":null}
+{"seq":2416,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-706","type":"field","from":"","to":"","note":"ov: T-706 assigned to M-033","files":null}
+{"seq":2417,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-710","type":"field","from":"","to":"","note":"ov: T-710 assigned to M-033","files":null}
+{"seq":2418,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-711","type":"field","from":"","to":"","note":"ov: T-711 assigned to M-033","files":null}
+{"seq":2419,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-712","type":"field","from":"","to":"","note":"ov: T-712 assigned to M-033","files":null}
+{"seq":2420,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-713","type":"field","from":"","to":"","note":"ov: T-713 assigned to M-033","files":null}
+{"seq":2421,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-717","type":"field","from":"","to":"","note":"ov: T-717 assigned to M-033","files":null}
+{"seq":2422,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-736","type":"field","from":"","to":"","note":"ov: T-736 assigned to M-033","files":null}
+{"seq":2423,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-737","type":"field","from":"","to":"","note":"ov: T-737 assigned to M-033","files":null}
+{"seq":2424,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-738","type":"field","from":"","to":"","note":"ov: T-738 assigned to M-033","files":null}
+{"seq":2425,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-739","type":"field","from":"","to":"","note":"ov: T-739 assigned to M-033","files":null}
+{"seq":2426,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-740","type":"field","from":"","to":"","note":"ov: T-740 assigned to M-033","files":null}
+{"seq":2427,"at":"2026-12-13T09:53:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-741","type":"field","from":"","to":"","note":"ov: T-741 assigned to M-033","files":null}
+{"seq":2428,"at":"2026-12-13T09:53:31Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-781","type":"status","from":"draft","to":"ready","note":"ov: T-781 ready","files":null}
+{"seq":2429,"at":"2026-12-13T09:53:31Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-781","type":"status","from":"ready","to":"active","note":"ov: T-781 active (worker-781)","files":null}
+{"seq":2430,"at":"2026-12-13T10:00:17Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-781-worker-1797155611993"},"ticket":"T-781","type":"status","from":"active","to":"review","note":"ov: T-781 review","files":null}
+{"seq":2431,"at":"2026-12-13T10:00:21Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-781","type":"field","from":"","to":"","note":"ov: T-781 session","files":null}
+{"seq":2432,"at":"2026-12-13T10:00:39Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-781-reviewer-1797156021383"},"ticket":"T-781","type":"landed","from":"","to":"b99b530cfea0a772e943ec60edaedf14047fcde6","note":"T-781: Add and run Ch1 gate tests for the UNVERIFIED audit rows, and write a test report","files":["Assets/Game/Debug/Tests/LabsProgressTests.cs","Assets/Game/Regions/LowRoad/Ch1RoadTeaching.cs","Assets/Game/Regions/LowRoad/GuideGates.cs","Assets/Game/Regions/LowRoad/GuideGates.cs.meta","Assets/Game/Sandbox/Tests/Z00Tests.cs"]}
+{"seq":2433,"at":"2026-12-13T10:00:43Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-781-reviewer-1797156021383"},"ticket":"T-781","type":"status","from":"review","to":"done","note":"ov: T-781 done","files":null}
+{"seq":2434,"at":"2026-12-13T10:01:45Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-760","type":"field","from":"","to":"","note":"ov: T-760 assigned to M-034","files":null}
+{"seq":2435,"at":"2026-12-13T10:18:36Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-782","type":"created","from":"","to":"draft","note":"Fix: ending the Z00 walk teleports the player back to the start (destroyed director reads as null)","files":null}
+{"seq":2436,"at":"2026-12-13T10:18:39Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-782","type":"status","from":"draft","to":"ready","note":"ov: T-782 ready","files":null}
+{"seq":2437,"at":"2026-12-13T10:18:41Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-782","type":"status","from":"ready","to":"active","note":"ov: T-782 active (worker-782)","files":null}
+{"seq":2438,"at":"2026-12-13T10:26:27Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-782-worker-1797157121447"},"ticket":"T-782","type":"status","from":"active","to":"review","note":"ov: T-782 review","files":null}
+{"seq":2439,"at":"2026-12-13T10:26:31Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-782","type":"field","from":"","to":"","note":"ov: T-782 session","files":null}
+{"seq":2440,"at":"2026-12-13T10:26:48Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-782-reviewer-1797157591158"},"ticket":"T-782","type":"landed","from":"","to":"4e77cdcb9e6c5328774652f3980b7443080dbd17","note":"T-782: Fix: ending the Z00 walk teleports the player back to the start (destroyed director reads as null)","files":["Assets/Game/Sandbox/Ch1Launch.cs","Assets/Game/Sandbox/Tests/Ch1LaunchTests.cs"]}
+{"seq":2441,"at":"2026-12-13T10:26:52Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-782-reviewer-1797157591158"},"ticket":"T-782","type":"status","from":"review","to":"done","note":"ov: T-782 done","files":null}
+{"seq":2442,"at":"2026-12-13T10:31:03Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-760","type":"observed","from":"hold","to":"hold","note":"edited outside ov","files":null}
+{"seq":2443,"at":"2026-12-13T10:31:47Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-760","type":"status","from":"hold","to":"waiting","note":"ov: T-760 waiting (resumed)","files":null}
+{"seq":2444,"at":"2026-12-13T10:31:50Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-760","type":"status","from":"waiting","to":"closed","note":"ov: T-760 closed","files":null}
+{"seq":2445,"at":"2026-12-13T10:35:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-760","type":"field","from":"","to":"","note":"ov: T-760 assigned to M-033","files":null}
+{"seq":2446,"at":"2026-12-13T10:37:49Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-783","type":"created","from":"","to":"draft","note":"Opening fight is too hard for new players and Tana's sword and shield pickup is not clear","files":null}
+{"seq":2447,"at":"2026-12-13T10:37:53Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-783","type":"status","from":"draft","to":"waiting","note":"ov: T-783 waiting (question)","files":null}
+{"seq":2448,"at":"2026-12-13T10:37:57Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-783","type":"observed","from":"waiting","to":"waiting","note":"edited outside ov","files":null}
+{"seq":2449,"at":"2026-12-13T10:38:15Z","actor":{"kind":"agent","id":"expert","run":"lumb-T-783-expert-1797158276305"},"ticket":"T-783","type":"status","from":"waiting","to":"draft","note":"","files":null}
+{"seq":2450,"at":"2026-12-13T10:38:21Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-783","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":2451,"at":"2026-12-13T10:38:40Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-783","type":"status","from":"draft","to":"waiting","note":"ov: T-783 waiting (question)","files":null}
+{"seq":2452,"at":"2026-12-13T10:38:45Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-783","type":"observed","from":"waiting","to":"waiting","note":"edited outside ov","files":null}
+{"seq":2453,"at":"2026-12-13T10:39:05Z","actor":{"kind":"agent","id":"expert","run":"lumb-T-783-expert-1797158322936"},"ticket":"T-783","type":"status","from":"waiting","to":"draft","note":"","files":null}
+{"seq":2454,"at":"2026-12-13T10:39:09Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-783","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":2455,"at":"2026-12-13T10:39:51Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-783","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":2456,"at":"2026-12-13T12:27:48Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-784","type":"created","from":"","to":"draft","note":"Bow firing: arrow flies, hits and sticks; fix bow and arrow model rotation","files":null}
+{"seq":2457,"at":"2026-12-13T12:46:28Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-783","type":"status","from":"draft","to":"deleted","note":"ov: T-783 deleted","files":null}
+{"seq":2458,"at":"2026-12-13T13:26:38Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-784","type":"field","from":"","to":"","note":"ov: T-784 edited","files":null}
+{"seq":2459,"at":"2026-12-13T14:00:17Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-784","type":"field","from":"","to":"","note":"ov: T-784 edited","files":null}
+{"seq":2460,"at":"2026-12-13T14:00:17Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-784","type":"status","from":"draft","to":"ready","note":"ov: T-784 ready","files":null}

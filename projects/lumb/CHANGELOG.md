@@ -1,5 +1,129 @@
 # Changelog
 
+## v0.9.0: Ch1 automated gate tests and test report (2026-12-13)
+Gate tests for every unverified Ch1 transition, run in batchmode, with a report the author can read
+
+- T-759 Director advice: chaotic Z01 ambush and weapon-swap tutorial
+- T-762 Z01 chaotic ambush, Tana without scream, 3-slot swap lesson
+- T-763 Z01 ambush follow-up: close gaps left by T-762
+- T-764 Torch stays visible in hand after swapping to another slot
+- T-765 Ambush ghouls rise from the ground facing the closest player
+- T-766 Torch swing attack: sword animation (first 2 attacks), low damage, impact effects
+- T-781 Add and run Ch1 gate tests for the UNVERIFIED audit rows, and write a test report
+- T-001 Confirm Unity editor version and render pipeline (HDRP/URP) for the project
+- T-002 Create Unity project skeleton with feature asmdefs and Tests asmdefs
+- T-003 Balance and Attunement model (light/shadow lean, region balance) in pure C#
+- T-004 Character creation data: name, origin, temperament, appearance, Brand
+- T-005 Third-person player controller and camera
+- T-006 Shadow command system: Hide, Strike, Devour, Reach orders
+- T-007 Brand light power: reveal, restore, protect, burn
+- T-009 Combat core: health, damage, hit detection, short readable fights
+- T-010 Creature archetypes: light/shadow-warped, one rule each, cure or kill
+- T-011 Region restoration: fragments, shrine, restored state unlocks routes
+- T-012 NPC memory and reaction: address by name/title, remember deeds and Brand
+- T-013 Save and load profile, Attunement, region and NPC memory state
+- T-014 Install Unity editor and create the empty project
+- T-015 Input Manager deprecation
+- T-016 Playable sandbox: press Play to test player, camera and shadow commands
+- T-017 Overgrown Hollow region data: 3 fragments, 2 creatures, 3 NPCs, shrine, perceived vs real
+- T-018 Hollow palette model: balanced vs imbalanced colours driven by restoration progress
+- T-019 Install URP and assign render pipeline asset in Unity 6
+- T-020 Keeper, Forager, Wanderer dialogue and fragment 1 favor
+- T-428 Fellowship: confirm eligibility for submission and payment
+- T-429 Fellowship: draft the application text
+- T-430 Fellowship: draft the roadmap and funding case from the chapter plans
+- T-431 Rights audit: inventory every Ch1 asset with source and licence
+- T-433 Video capture mode: scripted camera paths and state toggles
+- T-499 Fix play falling into the void: Ch1 has no spawn marker, a Behaviour script is missing
+- T-500 Start enters Ch1 on the Z01 road instead of the old cave
+- T-501 Intro card and chapter card play before Ch1
+- T-502 Why do you walk? card at the start of Ch1
+- T-503 Ch1 reacting pilgrim lines and the dying pilgrim's token prop
+- T-504 Ch1 UI screens: pause and settings, shrine rest, death and load, zone name card, item gained notice
+- T-505 Full gamepad support: movement, camera, combat, interact and menus
+- T-506 Import intro card concept art into Assets for the Ch1 intro card
+- T-507 Three save slots: per-slot save files, last-chapter record and slot listing
+- T-508 Main menu live 3D scene: grounded active character in front of the last chapter's concept art
+- T-509 Main menu character switching across the 3 slots
+- T-510 Main menu second player: join shows their character on the same stage
+- T-511 Main menu scene QA: menu-scene scenarios in the ui suite
+- T-512 Ch1 crouch-and-sneak teaching section: low overhang then sneak past creatures
+- T-513 Ch1 jump teaching: a gap or low wall the player must jump
+- T-514 Ch1 guide gives the player a sword, then the Attack and Block lessons follow
+- T-515 Ch1 dodge teaching: a projectile or telegraphed hit that must be dodged
+- T-516 Main menu: Characters button disabled with no saved characters; no model without a character
+- T-517 Dev input: remove Enter hotkey; only / opens commands
+- T-518 Dialogue choices: Q for the dark option, mouse-clickable choices with key labels
+- T-519 Scene items pop in on the Ch1 road: find cause and push visible distance out
+- T-520 Guide compass: edge marker points to the guide when she is off screen
+- T-521 Guide: new model and staff, replacing the oversized prop
+- T-522 Main menu background: use concept main_menu_main_menu_bg_002.png
+- T-524 Gather the UI and HUD concept art into the repo for the screen rework
+- T-525 Controls window: Keyboard (default) and Controller tabs
+- T-526 Intro: hide HUD and tutorials during intro; fade HUD in after landing in game
+- T-528 Made with Unity logo: move to bottom-left, centred under the menu items
+- T-529 Character menu: default animation matches the idle animation
+- T-530 Intro options clickable with the mouse as well as the keyboard
+- T-531 Character creation screen after Start: spinnable model on the right, Male and Female
+- T-534 Rework menus and HUD to the new UI concept art, screen by screen
+- T-536 Intro still shows the WASD control hints
+- T-537 Main menu: opened menus draw behind the left fade
+- T-538 Intro: HUD and Move prompt gated on the real intro, once
+- T-539 No audio plays in Unity play mode
+- T-540 Editor and debug runs use the demo flow; main menu matches ui_ui_hud_001
+- T-541 UI skin: font, frames, focus; match main menu, HUD and dialogue concepts
+- T-542 UI QA shots stage in the old cave, not Ch1
+- T-543 Redo the player model swap from the raw Tripo meshes, no mesh edits
+- T-552 Main menu: full-screen background, layout fixes, menu music, character framing
+- T-553 Fix intro flow: drop old 'It's cold' popup and 'Why do you walk' card, restore reworded Intro
+- T-555 Menu vignette: real 3D foreground (artist prefab), perched crow, attunement look, flicker
+- T-556 Finish UI polish to the concept images
+- T-561 One-click Rebuild Everything menu item
+- T-564 Rename Area1 and ShadeAquifer code to Cave so it stops reading as the first area
+- T-565 Loading screen with flippable 3D light/dark coin on Begin, respawn and late AreaGate
+- T-566 Guide's dog: companion in Ch1, cast aside in the boss fight, take, leave or kill choice after
+- T-608 Rights: close every unresolved Ch1 asset for the fellowship
+- T-609 Ch1 outcome and body mark read per player, not from one global
+- T-610 Ch1 boss: shorter fight, fair phase 3, health bar, real end card
+- T-611 Reword Mend and co-op claims to match the build
+- T-613 Save reads never crash the Ch1 ending; corrupt saves are quarantined
+- T-614 Windows player build smoke test script
+- T-615 Accessibility quick wins: captions on, volume sliders
+- T-617 Ch1 zone mood: per-zone fog, grade, vignette and grain arc Z01 to Z06
+- T-618 Ch1 emotional beats: tender early moments, pilgrim stay or leave, prompt-only restore or kill
+- T-619 Rename lean and Shadow to attunement and Shade in code, and the Shade enemy to Shade ghoul
+- T-622 Co-op: Tendrils and Pulse only hit the tracked player; the attack pool is a fixed round-robin
+- T-624 No credits screen exists; CC BY audio and CGTrader assets need on-screen credit
+- T-628 No clean-PC checklist, and no quick way to reach the boss to test softlocks
+- T-631 Tripo, CGTrader, Mesh2Motion and nano banana terms are not read; several asset origins unknown
+- T-681 Six loose author notes: jump knockdown, guide pose, sit/stand locks, waymark line, parry slow-mo
+- T-682 Apply D-118, D-121 and D-119 to the build: boss inputs, Z02 spring, Z01 boar, Ansel letter
+- T-691 QA rebuild: authored vistas, beats, corruption stages, animation reset, named subsets
+- T-692 Labs: dev-only main menu screen that drops into a chosen Ch1 zone
+- T-693 Ch1 vista polish: ring stones, per-zone sky disc, toll house look, Z03-Z06 ground cover, Z02 reeds
+- T-694 Draw story: sweep docs and player strings to D-139 (Restore/Absorb, follow the light, the Snett)
+- T-695 Draw core: per-player DrawState, kneel, X/Y inputs, co-op resolution, strike and rest rules
+- T-696 Fixed pilgrims: bypass the creator, Elias/Alma picker, a locked pick is unavailable to the other
+- T-704 Restructure lumb code so the Atlas shows its things: Enemies, Shade Ghoul, audio ownership
+- T-705 Move NPC models under Cast folders so the Atlas finds them
+- T-706 Atlas: name Elias and Alma QA shots and the player prefab folders
+- T-710 Replace OnGUI HUDs and menus with UI Toolkit or uGUI
+- T-711 Route Camera.main lookups through SceneRefs
+- T-712 Add tests for Spawning and Interaction
+- T-713 Split Resources/Audio by owner and zone
+- T-717 Ch1 world rework follow-up: editor build, tests, light tuning, model swaps [monkey]
+- T-736 Torch is a right-hand weapon with a light/snuff button; remove Guide's built-in staff
+- T-737 Review tutorial prompts: show each only at its relevant moment, never over fights, dialogue or beats
+- T-738 Tana's exit after Z00 reads as a vanish: show her being taken, not a teleport
+- T-739 Torch tutorial prompt: tell the player which key snuffs and relights their torch
+- T-740 Z00: snuffing your own torch starts Tana's exit; remove the hold-E smother prompt
+- T-741 Z00 walk: a relit torch makes Tana warn, then a ghoul charges in from the fog
+
+## v0.8.3: Ch1 completion: boss arena and chapter audit (2026-12-13)
+Z05 arena bound, all outcomes open the exit, every Z00-Z05 transition audited and softlocks fixed
+
+- T-778 Chapter 1 completion audit: walk Z00 to the exit in code and fix every softlock, dead end and missing prompt
+
 ## v0.8.2: Ch1 opening: Tana lines, prompts, glimpses and audio gaps (2026-12-13)
 Tana's voice rules, onboarding prompts, dressing text, first-Draw beat and missing-audio captions
 
