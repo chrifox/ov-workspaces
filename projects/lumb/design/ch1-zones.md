@@ -2,6 +2,12 @@
 
 Status: current as of 2026-12-10 (terrain and landmarks reworked per `ch1-world-rework-plan.md` stage 2b)
 
+> **AMENDMENT 2026-12-14 (T-808, author feedback in `ch1-feedback-2026-12-14.md`). Wins over every amendment and line below that mentions the Snett, Z00, the opening run or the Tana fight.**
+> - There is no Snett and no Z00. A new game starts on the river bank at the west end of Z01 (spawn about (34,297)), wounded, with no weapons, torch or gear; Player 2 wakes a little way down the river (`spawn-p2`). A worn path runs from the bank up to the road at about (84,226) and on to cairn 1.
+> - The pilgrims came to fish and have never met Tana. No names are spoken at the wake. A fishing rod, a bait tin and two creels lie on the bank as props (marker kind `glimpse`, props `rod`, `bait-tin`, `creel`) with one line each: "Split cane. The line is still wet." / "Worms, mostly alive." / "One of you was luckier." No fishing mechanic.
+> - The Tana opening fight, the forced-sprint run, the run obstacles (`run-jump-1`, the tree fall), the pinned-guide crest and the chipped blade are deleted. Beats 2 to 2f and the Z01 fight beats below describe code that no longer exists; the Scruff lead (T-807), the dog guide (T-814) and the boss intro (T-815) replace them.
+> - Road ruts: the Mud texture has warped, broken, shallow ruts instead of evenly spaced stripes.
+
 > **AMENDMENT 2026-12-12 (D-161, author answers after the opening review). Wins over D-155 and every older line where they conflict.**
 > - Walk from the Snett to the fight: no protagonist inner text. Only inspectable item text (bread bundle, child's cup at the cart, boot) plus the five `OpeningWalkBeats`.
 > - Draw ending is restored: the cairn lights after the first Draw and Tana says one dry line in her own voice (six words or fewer, no explaining). The line is "That's a new one." (D-163). The first time she sees another cairn light she asks once, "It's you lighting them?", the only question she asks.
@@ -32,11 +38,10 @@ Per-zone geography, beats and shots for Chapter 1. Rules, boss, stones, keepsake
 
 ## Overview
 
-Zone names are carried by waymark stones, not by an automatic card. Route order: Z00, Z01, Z02, Z03, Z04, Z05. Z06 is an optional branch off Z02 that rejoins Z03. Shrines S1 to S5. Exit from Z05 to Ch2 The Climb. Main path about 18.5 min plus Z00 about 1 min; optional about 12 to 14 min (Z06 about 4 min, plus the Z01 hollow, the Z02 ford and far bank, the Z03 roof ledge and scar view, about 8 to 10 min together). Detours rejoin the road, add no enemies and give views, lore and keepsakes only.
+Zone names are carried by waymark stones, not by an automatic card. Route order: Z01, Z02, Z03, Z04, Z05. Z06 is an optional branch off Z02 that rejoins Z03. Shrines S1 to S5. Exit from Z05 to Ch2 The Climb. Main path about 18.5 min plus Z00 about 1 min; optional about 12 to 14 min (Z06 about 4 min, plus the Z01 hollow, the Z02 ford and far bank, the Z03 roof ledge and scar view, about 8 to 10 min together). Detours rejoin the road, add no enemies and give views, lore and keepsakes only.
 
 | Zone | Min | Main path | Enemy (purpose, tell, verb) | Optional | Teaches |
 |---|---|---|---|---|---|
-| Z00 | 1 | The Snett: Tana's decoy, smother, light-drop, scream (`coop-story-plan-final.md` section 5 rows 1-9) | scripted ghoul shadow and hand only | none | Hold Interact, sprint |
 | Z01 | 4.5 | Run with road glimpses; ghoul fight and the first Draw; S1 rest; walk; W1 stone and bow; boar | Ghoul hunts Tana, lured by her torch; tell: wet rasp, hunched sway, 0.8 s crouch and crack; verb dodge, block. Lone boar roots by the blood trail; tell: snort, scrape, 1.5 s head-low freeze; verb lock-on, dodge, swap | Scruff's hollow (per-player caches); crouch arch cache | Dodge, block, the Draw, swap, lock-on |
 | Z02 | 3 | Crouch arch; dying pilgrim deed; bloom gate; S2 rest; clean spring | NONE | Two sleeping boars (sneak, shoot or fight; more than 60 m before the spring, out of its sight) | Crouch, sneak, aimed shot |
 | Z03 | 4.5 | W2; patrol boar; yard sounder of 3 boars (the one group); S3 rest; reacting pilgrim (Orrin Pell); ruin ghoul | Patrol boar: stealth pass, gap-closer. Sounder: guards the yard, shield and lock-on cycling, co-op adds exactly one. Ruin ghoul: lured by a burning torch, shoot the torch to snuff it; kill only, no kneel | Waystation interior (boots, ledger), hearth holdout | Pick-off, swap under pressure |
@@ -46,7 +51,7 @@ Zone names are carried by waymark stones, not by an automatic card. Route order:
 
 ## Z01 Road start
 
-- Entry: the Snett (Z00), spawn marker `z00-spawn` at about x=26 inside the house (house spans x 14 to 38 on the run path). Exit: link to Z02 at about (198,224).
+- Entry: the river bank, spawn marker `spawn` at about (34,297). Exit: link to Z02 at about (198,224).
 - Geography: moraine. Four drumlin rolls of 2 to 4 m (the blind crest at x118, a north roll, a south roll, and the hollow-way roll at x about 208). A 3 to 4 m erratic stands by the road before S1 and a tall cairn marks S1. The road is cut 2 m deep through the x 208 roll (hollow way). A drystone wall runs through the south forest. The Z00 toll-house has a torch on a post by the door, the only warm point outside the hearth.
 - Shrine: S1 at the opening cairn, about (130,226).
 - Variants: dark and balanced. The only zone change is S1 (balanced: dry, worn stones; dark: black film on the pile). The deed does not change the zone, only the guide's reaction.

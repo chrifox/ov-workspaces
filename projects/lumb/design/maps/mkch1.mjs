@@ -6,7 +6,7 @@ const STEP = 0.25;
 const EXIT_RUN = 28;
 const zone = (id, name, elevation, tags, outline, major = false, params = {}) => ({ id, name, major, elevation, ceiling: 0, tags, outline, params });
 const zones = [
-  zone("Z01", "Road start", 0, ["shrine", "teach-move"], [[8, 196], [30, 176], [70, 166], [112, 172], [150, 186], [188, 204], [198, 224], [186, 244], [150, 256], [110, 268], [64, 272], [26, 262], [6, 238]], false, { hills_in_zone: 2 }),
+  zone("Z01", "Road start", 0, ["shrine", "teach-move"], [[8, 196], [30, 176], [70, 166], [112, 172], [150, 186], [188, 204], [198, 224], [186, 244], [150, 256], [110, 268], [100, 286], [76, 304], [40, 306], [14, 294], [6, 262], [6, 238]], false, { hills_in_zone: 2 }),
   zone("Z02", "Riverbend", 0, ["shrine"], [[248, 212], [270, 190], [310, 176], [360, 170], [410, 178], [448, 196], [462, 220], [446, 244], [408, 254], [360, 250], [320, 256], [280, 252], [256, 238]]),
   zone("Z03", "Waystation yard", 5, ["shrine", "combat-space", "dark-overtaken"], [[508, 160], [512, 120], [548, 104], [600, 100], [660, 100], [708, 108], [736, 134], [742, 176], [726, 214], [690, 236], [630, 242], [570, 238], [528, 222], [510, 194]], true),
   zone("Z04", "Hollow (dead ring)", 8, ["guide-traces", "dead-ring"], [[742, 66], [752, 40], [780, 22], [816, 20], [846, 38], [856, 68], [850, 100], [832, 124], [800, 134], [766, 128], [746, 102]], true),
@@ -41,7 +41,7 @@ const wander = (path, seed) => {
   return out;
 };
 const main = wander([[84, 226], [150, 216], [230, 224], [300, 230], [345, 226], [420, 212], [500, 196], [570, 186], [636, 180], [700, 166], [780, 126], [796, 118], [812, 108], [826, 100], [850, 104], [878, 114], [898, 106], [886, 94], [914, 86], [950, 74], [1004, 62], [1034, 58]], 1);
-const runPath = [[14, 226], [38, 229.5], [62, 222.5], [84, 226]];
+const runPath = [[30, 298], [50, 286], [64, 262], [76, 240], [84, 226]];
 const runAt = (x) => {
   const i = runPath.findIndex((b, k) => k > 0 && x <= b[0]);
   const a = runPath[i - 1];
@@ -162,20 +162,22 @@ const scene = {
     { type: "shrine", id: "S3", n: 3, zone: "Z03", at: [596, 200] },
     { type: "shrine", id: "S4", n: 4, zone: "Z06", at: [520, 60] },
     { type: "shrine", id: "S5", n: 5, zone: "Z05", at: [930, 96] },
+    {type:"shrine", id:"S1b", n:6, zone:"Z02", at:[262, 204]},
+    {type:"shrine", id:"S2b", n:7, zone:"Z02", at:[438, 222]},
+    {type:"shrine", id:"S2c", n:8, zone:"Z03", at:[528, 203]},
+    {type:"shrine", id:"S3b", n:9, zone:"Z03", at:[684, 204]},
+    {type:"shrine", id:"S3c", n:10, zone:"Z04", at:[775, 115]},
+    {type:"shrine", id:"S4b", n:11, zone:"Z05", at:[910, 110]},
     { type: "lookout", id: "L-arches", zone: "Z06", at: [482, 46], sees: "Ch 3 arches, about 650 m north-north-west" },
     { type: "boss", id: "B-guide", zone: "Z05", at: [972, 60], label: "Guide (boss, restore or kill)" },
-    { type: "marker", id: "spawn", kind: "spawn", zone: "Z01", at: runAt(26), clear: 12 },
-    { type: "marker", id: "z00-spawn", kind: "z00-spawn", zone: "Z01", at: runAt(26) },
-    { type: "marker", id: "z00-house", kind: "z00-house", zone: "Z01", at: [26, 228], size: [18, 12], door: runAt(35), note: "roofless Snett house, plank walls, front door east, back gap south" },
-    { type: "marker", id: "z00-hearth", kind: "z00-hearth", zone: "Z01", at: runAt(31) },
-    { type: "marker", id: "z00-exit", kind: "z00-exit", zone: "Z01", at: [30, 236], note: "gap in the south wall leading round to the road east of the house" },
-    { type: "marker", id: "run-jump-1", kind: "run-obstacle", zone: "Z01", at: runAt(48), verb: "jump", note: "fallen log, 0.6 m" },
-    { type: "marker", id: "run-jump-2", kind: "run-obstacle", zone: "Z01", at: onRoad([88, 226]), verb: "jump", note: "combo, log then two alders" },
+    { type: "marker", id: "spawn", kind: "spawn", zone: "Z01", at: [34, 297], clear: 8 },
+    { type: "marker", id: "spawn-p2", kind: "spawn-p2", zone: "Z01", at: [52, 303], clear: 6, note: "a little way down the river from the first pilgrim, same wounded state" },
+    { type: "marker", id: "prop-rod", kind: "glimpse", zone: "Z01", at: [38, 300], prop: "rod" },
+    { type: "marker", id: "prop-bait-tin", kind: "glimpse", zone: "Z01", at: [41, 298.5], prop: "bait-tin" },
+    { type: "marker", id: "prop-creel-1", kind: "glimpse", zone: "Z01", at: [30, 301], prop: "creel" },
+    { type: "marker", id: "prop-creel-2", kind: "glimpse", zone: "Z01", at: [56, 300], prop: "creel" },
     { type: "marker", id: "O1", kind: "obelisk", zone: "Z06", at: [492, 62], height: 30, note: "chapter obelisk, a far landmark for bearings that stands above the treeline or cavern roof" },
     { type: "marker", id: "guide-start", kind: "guide-start", zone: "Z01", at: [133, 228.4], clear: 15 },
-    { type: "marker", id: "opening-rise", kind: "blind-crest", zone: "Z01", at: [118, 226] },
-    { type: "marker", id: "guide-staff", kind: "prop", zone: "Z01", at: [131.4, 226.4] },
-    { type: "marker", id: "E-Z01-ghoul", kind: "encounter", zone: "Z01", at: [133.6, 227.2], count: 1, species: "ghoul", role: "scripted", aggro_radius: 24, deed: "spare-or-kill" },
     { type: "marker", id: "guide-gift", kind: "guide-gift", zone: "Z01", at: beside([174, 226], WAYMARK_SIDE - 2.5) },
     { type: "marker", id: "E-Z01-boar", kind: "encounter", zone: "Z01", at: [187, 222], count: 1, species: "boar", role: "weak", aggro_radius: 14, trail: [[172, 227], [180, 225], [187, 222]], note: "lone wounded boar on the blood trail after W1" },
     { type: "marker", id: "hollow-z01", kind: "hollow", zone: "Z01", at: beside([160, 226], -20), contains: ["lean-to", "torch", "letter", "keepsake"], keepsake: "kp-hollow-letter", note: "side hollow 20 m off the road after S1" },
@@ -198,6 +200,11 @@ const scene = {
     { type: "marker", id: "torch-z03-keeper", kind: "torch", zone: "Z03", at: [622, 130], lit: 0 },
     { type: "marker", id: "hearth", kind: "hearth", zone: "Z03", at: [634, 146] },
     { type: "marker", id: "E-Z03-patrol", kind: "encounter", zone: "Z03", at: [540, 225], count: 1, species: "boar", role: "standard", aggro_radius: 20, patrol: [[540, 225], [600, 232], [660, 236], [715, 215]] },
+    {type:"marker", id:"E-Z03-link-west", kind:"encounter", zone:"Z03", at:[472.6, 182], count:1, species:"boar", role:"standard", aggro_radius:20},
+    {type:"marker", id:"E-Z03-link-east", kind:"encounter", zone:"Z03", at:[507.4, 214.1], count:2, species:"boar", role:"standard", aggro_radius:20},
+    {type:"marker", id:"E-Z03-yard-west", kind:"encounter", zone:"Z03", at:[571.7, 170.2], count:1, species:"ghoul", role:"standard", aggro_radius:20},
+    {type:"marker", id:"E-Z03-yard-east", kind:"encounter", zone:"Z03", at:[703.9, 181.1], count:1, species:"boar", role:"standard", aggro_radius:20},
+    {type:"marker", id:"E-Z03-link-hollow", kind:"encounter", zone:"Z03", at:[767.1, 153.9], count:1, species:"ghoul", role:"standard", aggro_radius:20},
     { type: "marker", id: "seed-clean-spring", kind: "fair-play-seed", zone: "Z02", at: [322, 236.9], note: "a still spring at the road edge in plain sight: glass-still water, thin pale ice rim, black growth stops a pace from the basin" },
     { type: "marker", id: "pilgrim-ruin", kind: "reacting-pilgrim", zone: "Z03", at: [626, 134] },
     { type: "marker", id: "guide-halt", kind: "guide-halt", zone: "Z04", at: [800, 104] },

@@ -61,9 +61,10 @@ def ground_set(folder, n, seed):
 
 def mud_set(folder, n, seed):
     x = np.arange(n)[None, :] / n
-    wobble = (pnoise(n, 2.4, seed) - 0.5) * 0.08
-    ruts = np.sin(2 * np.pi * (2 * x + wobble))
-    rut = smoothstep(0.2, 1.0, ruts)
+    wobble = (pnoise(n, 1.3, seed) - 0.5) * 0.35 + (pnoise(n, 3.1, seed + 7) - 0.5) * 0.1
+    ruts = np.sin(2 * np.pi * (1.5 * x + wobble) + 1.7 * pnoise(n, 0.7, seed + 8))
+    broken = smoothstep(0.35, 0.7, pnoise(n, 1.6, seed + 9))
+    rut = smoothstep(0.35, 1.0, ruts) * broken * 0.45
     clods = ridged(n, 1.7, seed + 1)
     fine = pnoise(n, 1.0, seed + 2)
     height = 0.45 * (1 - rut) + 0.3 * normalise(clods) + 0.15 * normalise(blur(fine, 0.8)) + 0.1 * normalise(pnoise(n, 2.6, seed + 3))

@@ -1,0 +1,27 @@
+# Ch1 finds: lore and armour off the road (T-792)
+
+Code: `Ch1Finds` (positions, `Assets/Game/Regions/LowRoad`), `FindLore` (text, `Assets/Game/Menus`), `GearCatalog` armour tiers. Each find is a `Ch1PickupProp` placed 2 to 3 m off an existing marker, claimed once per player by deed `pickup-<id>`. Lore goes to the journal (`CollectionStore`, id `find_<id>`). Placeholder cube props until art exists. No new weapons: weapon types belong to the design ticket.
+
+## Lore finds (text is in `FindLore.cs`)
+
+| Id | Zone | Anchor marker | Place or character |
+|---|---|---|---|
+| find-erratic | Z01 | lm-z01-erratic | Tana |
+| find-ansel | Z01 | cue-z01-ledge | Ansel, the Hollow |
+| find-ford | Z02 | cue-z02-ford | Riverbend ford |
+| find-far-bank | Z02 | cue-z02-far-bank | Riverbend far bank |
+| find-ruin | Z03 | lm-z03-ruin | Waystation ruin |
+| find-well | Z03 | lm-z03-well | Waystation well |
+| find-waymark-4 | Z04 | W4 | the Hollow torch's maker |
+| find-cliff-foot | Z05 | W5 | Cliff Foot |
+| find-knoll-deer | Z06 | deer | Arch Knoll |
+
+## Armour (chest slot, existing StarterVest model, tinted)
+
+| Tier | Item | Id | Stats | Tint | Pickup |
+|---|---|---|---|---|---|
+| Light | Ragpicker's Vest | armour_light | Armor 4, MoveSpeedScale +0.04 | pale linen (0.78, 0.74, 0.64) | Z02, near cue-z02-far-bank |
+| Medium | Waymarker's Jerkin | armour_medium | Armor 9, MaxStamina +5 | brown leather (0.42, 0.30, 0.20) | Z04, near W4 |
+| Heavy | Knoll Plate | armour_heavy | Armor 16, MaxHealth +20, MoveSpeedScale -0.05 | dark iron leather (0.22, 0.23, 0.26) | Z06, `knoll-chest` |
+
+Worn armour replaces the chest clothing visual; inventory shows the item name.

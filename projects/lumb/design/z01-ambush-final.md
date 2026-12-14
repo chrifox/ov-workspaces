@@ -1,45 +1,43 @@
-# Z01 ambush, Tana voice, swap lesson (final, 2026-12-12)
+# Z01 ambush, Tana voice, hand slots (T-762, T-763)
 
-Sources: design/z01-ambush-director-plan.md (director), game-design review in experts/game-design/working.md (T-761). Game-design numbers win. All PROPOSAL; Draw ending, HP floor 1 and kneel stay as decided.
+## Ambush
+- G1 arrives and Tana trades blows with it from T0: she swings every 1.0 s for 10 damage (15% crit, 16), G1 bites back 0.2 s after each swing. Tana is knocked down at T9.5 solo, T12 co-op by G2 (the flank ghoul; the first living ghoul if G2 is dead), whether or not the player has already killed G1. G1 keeps pinning until released by any player hit on a ghoul, or by failsafe at 10 s solo, 8 s co-op. Release: 1.0 s stagger, 2 m knockback, retarget nearest player.
+- Solo: G2 flank at T4, G3 behind the player at T8 ("Behind you!"). Co-op: G2 T4, G3 at the player farthest from Tana T8, G4 at the player nearer Tana T12. Cap 4, each time jittered +-0.4 s.
+- Extra ghouls: HP 66 solo, 86 co-op, times the eased health scale.
+- Tana HP never drops below 25 while extras are pending or alive or while pinned. G1 has no HP floor and the player can kill it at any time. Tana's blows stop at 1 HP.
+- Essence: only G1 awards (first kill). Extras give 0 and no first-kill grant. Retry destroys every ghoul, clears pin and floors, and respawns.
+- Easing (silent, no text): after 1 failure ghoul damage x0.7 and HP x0.75 and the pin failsafe lasts 4 s longer; after 3 failures damage x0.5 and HP x0.6. The sword and shield pile takes a 0.4 s hold and works without aiming the centre ring.
 
-## Real tuning
-Ghoul 110 HP, 15 dmg, cycle 2.15 s. Player 100 HP, 100 stamina, light hit 10. Co-op HealthScale 1.6. Eased after 2 failures: ghoul HP x0.75, dmg x0.7 (applies to extras). Fist damage not found: assume 10, 0.75 s per swing; confirm.
+## Co-op robustness (T-773)
+- The fight, road teaching, audio, cast and level no longer read PlayerState.PrimaryController: they use PlayerRegistry.Anchor (nearest living player, else nearest). If P1 leaves or dies P2 carries on; a P2-only party still triggers the fight.
+- Ghoul targets are rebalanced every 0.5 s by OpeningTargets.Assign: one ghoul per living player (fewest assigned first, then nearest), downed players are never targets. Cap stays 4.
+- Retry fires only when every player is down. A single downed player is revivable.
+- If the ambush routine exits early the extras flag clears and the win check still runs.
 
-## Solo: 3 ghouls (G1 110 Draw ghoul, G2 66, G3 66)
-- T0 G1 engages Tana. Tana hits 10 per 1.0 s (15% crit 16); ghoul hit on her 9, she parries about half.
-- T4 G2 rises 9 m on the flank, targets Tana (dies about T11).
-- T8 G3 rises 8 m behind the player, first swing no earlier than T9.5, Tana says "Behind you!".
-- T9-10 G2 lands a hit, Tana staggers 0.8 s, G1 knocks her down: she is PINNED (G1 hits her 9 per 2.15 s, max 4 hits, her HP clamp 25, about 40 at release).
-- Release: any player hit or torch strike on G1 staggers it 1.0 s with 2 m knockback; Tana is up in 1.5 s. Failsafe: she throws it off at pin+10 s. Player chooses: peel G1 now or kill G3 first.
-- Expected player HP lost 35-50, worst 75. Player never clamped; existing death/retry path.
-- Attack cooldown jitter +/-0.4 s so swings never sync. Torch hit: lit torch = 1.0 s stagger plus small damage; unlit torch = small damage, no stagger (D-161).
-- Solo Draw by about T30.
+## Torch hits (T-773)
+- A lit torch hit deals TorchDamage (2.5) and staggers the target 1.0 s with 2 m knockback (WeaponLoadout.TorchStaggerSeconds, TorchKnockback). Per ghoul the stagger cannot chain faster than every 1.5 s (TorchStaggerCooldown).
+- An unlit torch hit deals the same damage and never staggers. It still releases the pin. Ember, flash and flare FX play only on a lit hit.
 
-## Co-op: 4 ghouls (G1 176, G2/G3/G4 86 each)
-- G3 targets the player farthest from Tana; G4 rises T12 targeting the nearer player. One ghoul per player, no focus fire. Cap 4, max one extra per player in first 30 s.
-- Pin at T12, failsafe pin+8 s. Tana damage unchanged. Expected HP lost 20-30 per player.
-- Downed player: existing revive; ghouls drop a downed target. Retry only when both are down. Pin release works from either player.
+## Dodge lesson (T-773)
+- OnboardingLesson.Dodge, "Press {Dodge} to roll out of the way.". Shows once when a ghoul within 6 m and facing the player begins its windup. Stays until the player dodges, the strike lands or the ghoul dies. Never blocks input, hidden while subtitle, dialogue, kneel or Draw busy, one prompt at a time, persisted in the done set.
+- With no torch in hand or bag (TorchAvailable false) the SwapBack gate does not hold Attack and Block.
 
-## Draw and economy
-1. G1 HP floor 40 while any of G2/G3/G4 lives (`HealthModel.MinHealth`, set each tick; no heal-after-hit), none once they are dead. Release by "none alive", not time. Entrance: ghouls are intangible only while buried (first half of the rise clip); a feeding ghoul is hittable and any damage interrupts the feed. Tana trades with the nearest living ghoul and her state is restaged on every retry.
-2. Extras and anything Tana kills: 0 essence, not in the 8 mandatory, not the first-kill-3 grant.
-3. Retry on death destroys and respawns all ambush ghouls, resets pin and clamps.
-4. Verify GripSeconds 30 starts at kneel/Draw, not T0.
-Testable: ghoulsAliveAtT10 == 2 solo, tanaPinned by T10, tanaHp >= 25, g1Hp >= 40 until others die, g1Hp == 1 at kneel.
+## Target lesson
+- OnboardingLesson.Target shows during the opening fight (its own busy check ignores the fight, still hidden by subtitle, dialogue, kneel, Draw and menus). It ranks Dodge, Torch, Equip, Target, then Block and Parry. A held torch counts as armed.
 
 ## Tana voice
-Remove the TanaScream cue from the fight. Effort grunt per swing (0.2-0.3 s, 3 variants, pitch +/-5%); hit-taken hard exhale (0.3 s), never a cry; flat swearing max one line per 6 s ("Bastard." / "Not now." / "Come on, then."), subtitle-only if no audio; orders max 4 words: "Torch up!" T0, "Behind you!" T8, "Hold it there!", "Keep him down." at kneel. 0.8 s guard-reset animation after stagger; always faces nearest ghoul; no flinch-away or hands-to-head. Cape and weapon untouched.
+- TanaScream is not played in the fight (Z00Director no longer starts it). Cue.TanaGrunt plays per Tana swing, Cue.TanaExhale when she is hit, with caption fallback. After a hit Tana cannot swing for 0.8 s (guard reset). Orders ("Torch up!", "Behind you!", "Hold it there!") are subtitles. Swears are throttled to one per 6 s.
 
-## Inputs
-Dpad left/right = previous/next slot; dpad down = mainhand action (light/snuff when torch held). Keyboard: mouse wheel = previous/next, T stays torch toggle. Torch strike uses the existing attack button; dpad down is toggle-only. Update the torch lesson `{Torch}` glyph.
-Swap costs a 0.4 s swap lock.
+## Hand slots
+- Order: Unarmed, Melee, Ranged, Torch. Empty slots are skipped. Unarmed is always available.
+- Pad: D-pad left previous, D-pad right next, D-pad down mainhand action (torch snuff and relight). Mouse wheel cycles. Keyboard T stays the torch toggle.
+- All swap sources share a 0.4 s lock.
+- Crouch and Crawl on pad move to the LB chord: LB + D-pad down, LB + D-pad left. Known collision: LB alone is Ability 1, so the chord also fires Ability 1 (no effect yet); fix when abilities ship.
 
-## Slots and swap lesson
-Slots: Melee, Ranged, Torch, plus Unarmed (selectable empty state). Cycle: Unarmed, Melee, Ranged, Torch. Empty slots skipped except Unarmed. Early bag: fists and torch only.
-Lesson: add OnboardingLesson.Swap after Relight; starts 1.0 s after Relight, only when NeedsCalm (no ghoul within 15 m).
-1. Prompt until done: "Scroll {Swap} to change what you hold." / gamepad "Press {SwapPrev} / {SwapNext} to change what you hold." via InputGlyphs.
-2. Done when the active slot changes once (WeaponSwapPressed). No timeout skip; re-show with pulse after 8 s idle.
-3. Second prompt "Swap again to go back to your torch." Gate for Attack/Block lessons: torch must be in hand.
-4. Paused while any ghoul is aggro'd; resume after the Draw.
-5. Persist in OnboardingLessons _done; never replay.
-Update design docs in the same change.
+## Swap lesson
+- Follows Relight. Opens once Relight is done, 1.0 s has passed, no ghoul is within 15 m and none is aggro. Persists in the done set.
+- Prompt: keyboard "Use {Swap} to change what you hold."; pad "Press {SwapPrev} or {Swap} to change what you hold." with D-pad glyphs from InputGlyphs.
+- Second step SwapBack: "Swap again to go back to your torch." Shows once the player has swapped away; done when the torch is in hand again.
+- While the torch is in hand and Swap is not done, or Swap is done but SwapBack is not and the torch is away, Attack and Block prompts wait.
+- If Swap or SwapBack is on screen for 8 s without progress, the prompt pulses.
+- Open: grunt clips are missing (subtitle only); fist damage uses the existing Fists profile.

@@ -7,14 +7,12 @@ const shot = (id, zone, eye, look, clear, corridor) => vista(id, zone, eye, bear
 const bearing = (eye, look) => Math.round(((Math.atan2(look[0] - eye[0], eye[1] - look[1]) * 180) / Math.PI + 360) % 360);
 const heading = (a, b) => Math.round((Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI);
 
-export const landmarks = ({ runAt }) => {
-  const door = runAt(38);
+export const landmarks = () => {
   const fordFrom = [304, 246];
   const fordTo = [310, 266];
   const hollowFrom = [158, 214];
   const hollowTo = [156, 204];
   return [
-    landmark("lm-z00-door-torch", "Z01", [door[0] + 2.5, door[1] - 2.5], "torch-post"),
     landmark("lm-z01-erratic", "Z01", [97, 211], "erratic", { size: [3.8, 3.2, 3.6], yaw: 20 }),
     landmark("lm-z01-wall", "Z01", [172, 250], "drystone-wall", { size: [40, 0.7, 1.1], yaw: -8 }),
     cue("cue-z01-hollow-track", "Z01", [157, 209], "trodden-track", { yaw: heading(hollowFrom, hollowTo), length: 11 }),
@@ -37,7 +35,7 @@ export const landmarks = ({ runAt }) => {
     landmark("lm-z06-tor-1", "Z06", [484, 58], "erratic", { size: [3, 2.6, 2.8], yaw: 35 }),
     landmark("lm-z06-tor-2", "Z06", [487, 64], "erratic", { size: [2.6, 2.4, 3.2], yaw: 110 }),
     landmark("lm-z06-tor-3", "Z06", [480, 68], "erratic", { size: [2.2, 2.2, 2.4], yaw: 200 }),
-    shot("vista-z00", "Z01", [18, 226], [33, 229.5], 3, [60, 8]),
+    shot("vista-start", "Z01", [40, 300], [66, 262], 3, [60, 8]),
     shot("vista-z01", "Z01", [118.5, 218.5], [172, 218], 4, [60, 10]),
     shot("vista-z02", "Z02", [305, 252], [372, 258], 8, [70, 12]),
     shot("vista-z03", "Z03", [616, 185], [640, 146], 5, [50, 10]),

@@ -265,8 +265,24 @@ criteria = ["New non-vacuous tests for the unverified audit rows", "Full EditMod
 [M-034]
 title    = "Player feedback 2026-12-13"
 goal     = "Address the first outside player's feedback: freedom from the guide, world believability, and more to find and fight"
+status   = "shipped"
+version  = "v0.10.0"
+shipped  = "2026-12-14"
+criteria = ["Every feedback point has a ticket landed or closed with a reason", "Author replays Ch1 opening to Z04 and judges it less guided and less empty"]
+
+[M-035]
+title    = "Ch1 rework 2026-12-14"
+goal     = "Rework Ch1 from the 2026-12-14 author feedback: wake injured at the river, Scruff leads, no regen, ghouls that rise unless the spade ends them, circling enemies, the Draw as a power over balance, darker corrupted look, dog guide and the sick-guide boss reveal"
 status   = "planned"
 version  = ""
 shipped  = ""
-criteria = ["Every feedback point has a ticket landed or closed with a reason", "Author replays Ch1 opening to Z04 and judges it less guided and less empty"]
+criteria = ["Each of the eleven tickets landed or deferred with a reason", "Author replays Ch1 from the river wake to the guide boss and judges it darker, riskier and less guided"]
+
+[M-036]
+title    = "Ch1 rework playtest"
+goal     = "Update the playtest bot and design/playtest.md for the M-035 Ch1 rework, run the automated playtest, and turn failures into bugfix tickets"
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Every playtest check matches the reworked Ch1 and design/playtest.md is current", "The playtest ran against main after M-035 landed and each failure is fixed or filed"]
 

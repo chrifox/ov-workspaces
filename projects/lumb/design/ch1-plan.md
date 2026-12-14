@@ -63,6 +63,14 @@ Co-op for Z00 (principle: nothing in Z00 is gated on a second player and nothing
 - Tests: Z00 state machine with 1 and 2 players: kit pickup independent, sprint unlock at the light-drop, no stranded player, P2 joins mid-Z00.
 - Risks for the worker: viewport claim and release on all paths; `Z00Director` must not assume one actor set (`FindAnyObjectByType` for Tana and Scruff, static `Hold` flag, `Put` only moves NPCs) and interactions take per-player input; spawn geometry for both players.
 
+## After the opening: Tana goes ahead (T-786, author sign-off 2026-12-14)
+
+- Once the player has sat and Tana has snapped her branch (`TanaBranch`), she says "My leg. Go on. Low Road's end." and walks the road alone. The guide no longer leads: `GuideFollower` is `Away`/`Apart`, with no stops, forks or catch-up.
+- A glow mark and an always-visible compass arrow (`GoalCue` on a `MeetingMark` at `GuideFollower.MeetingPoint`, the route end by the Z05 arena) point at the meeting place. There is no map screen in Ch1; the mark and compass are the map mark. Just before the injury line "My leg. Go on. Low Road's end." Tana hands each player a drawn map (keepsake `tana-map`, "Tana's Map", granted once per player by `TanaBranch.GiveMaps`, saved with keepsakes). It is not equippable; it shows under Misc in the inventory, and selecting it shows a placeholder sketch of the road with the Low Road end marked (`TanaMapSketch`, monkey art to replace, see `ch1-placeholders.md`). The compass cue is unchanged.
+- When no living player is within 30 m she is placed at the meeting point. Zone barks, beats and the dying pilgrim warning stay silent while she is apart (`Ch1Cast.GuideSilent`).
+- All zones are reachable in any order the geometry allows. Reaching within 12 m of her plays the existing line "Join me when you're ready." and ends the mark; the boss fight then runs as before. No corruption reveal is added.
+- Bench line: Z03 beat "Not that bench." is now "Don't sit. The cold's wrong." (no bench prop exists).
+
 ## Boss: Tana (cliff foot, about 26 m arena, about 3 min)
 
 - Code values stay: 360 HP (x PartyScaling), phases at 66% and 33%, 4 s transform, 1.6 s stagger per phase, `MinHealth` 1 so she cannot die in the fight. Windups 0.9 to 1.4 s (longer than the 0.8 s standard; kept, it is fairer).

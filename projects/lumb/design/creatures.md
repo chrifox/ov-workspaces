@@ -16,6 +16,7 @@ Monsters are warped animals, plus Shade ghouls (warped, corrupted humanoids, dar
 - **Wild game is ambient.** Deer, hares and ibex are clues and never hostile in balanced state. Warped versions (dark stag, light frozen hare) are enemies. Hunting balanced game gives no reward and is a small recorded deed.
 - **No companions, no mounts, no crafting from animals, no skinning loot.**
 - **No hostile dogs.** Dogs are never hostile (D-107).
+- **Eyes.** Every hostile creature has glowing eyes, readable in fog and dark (colour per archetype, at most about 12 glowing eyes in view, no real lights). Scruff's eyes glow warm amber in the dark, so friend or foe reads from behaviour and never from a growl.
 
 ## 2. Sound and absence (fair-play read)
 
@@ -35,7 +36,7 @@ Absence is a tell: no birds means stasis or die-off nearby.
 - **The crow** is the witness and scavenger at every waymark shrine from Ch1 to Ch6. It is the at-a-glance state read. Scavengers ignore the unaged hand in Ch1 Z04 (fair-play seed).
 - **The dog thread.** Ch1: Scruff, Tana's dog, follows her, is never targetable and is only ever friendly (`coop-story-plan-final.md` section 4). After the guide fight a player can take him only if she was Restored (D-077 as amended 2026-12-09: no kill option; after Absorb he is scared and cannot be taken; after Leave he stays with her); a taken dog follows through the Ch1 demo with the same wander and max-distance behaviour, no combat or damage. Ch4: the Counter-Pilgrim's dog, seen once (never fought, never a companion). Ch6: the tithe mastiff. Ch7: one living dog at the gate, the "oh" animal. Wolves stay separate lone ambushers in Ch2.
 
-## 4. Roster (about 16 archetypes)
+## 4. Roster (about 18 archetypes)
 
 | # | Archetype | Chapter | Balanced | Dark | Light |
 |---|---|---|---|---|---|
@@ -56,8 +57,17 @@ Absence is a tell: no birds means stasis or die-off nearby.
 | 15 | Warden hound pair | 7 | n/a | n/a | paired, attacks in sequence, final rhythm test |
 | 16 | Dark stag | 1-3 | deer, ambient | warped elite, lone, mutates once | frozen standing stag (light elite) |
 | 17 | Shade ghoul | 1+ | n/a | a lone, tall, gaunt humanoid the dark has finished; lurks in shade and is drawn out by light and heat; telegraphed claw rake that leaves a wound darker than it should be | n/a (no balanced version; its light counterpart is a stilled figure) |
+| 18 | Spider | 1, 4 | n/a | ambusher that stalks to the player's back and pounces; rarely attacks head on | n/a |
 
-Ch1's mandatory enemies are Shade ghouls, wild boars and the Z06 dark stag elite (ch1-plan.md). Every row needs one telegraph sentence (tell animation, sound cue) before build.
+Ch1's mandatory enemies are Shade ghouls, wild boars, spiders and the Z06 dark stag elite (ch1-plan.md). Every row needs one telegraph sentence (tell animation, sound cue) before build.
+
+### The spider
+
+- Already built for the Aquifer (`MobType.Spider`, `SpiderVariant`, the stealth-radius ambush and `Pounce`); Ch1 reuses that archetype and its rig.
+- A lone stalker, never a pack. It tries to get behind the player before it attacks and rarely attacks head on: it jumps the player or catches them unawares. When it is spotted it breaks off and retreats to cover.
+- Tell: a faint drip and skitter about 3 m behind the player, then a windup of at least 0.8 s before the jump (the 0.45 s `AmbushWindup` rises to this fair minimum in Ch1).
+- Eyes: a cluster of small glowing eyes, colour distinct from the ghoul's and Scruff's.
+- Dark state only in Ch1; no balanced or light version. Placement reuses the Ch1 encounter groups (T-816).
 
 ### The wild boar (Ch1)
 
