@@ -70,11 +70,23 @@
      268
     ],
     [
-     64,
-     272
+     100,
+     286
     ],
     [
-     26,
+     76,
+     304
+    ],
+    [
+     40,
+     306
+    ],
+    [
+     14,
+     294
+    ],
+    [
+     6,
      262
     ],
     [
@@ -2614,16 +2626,20 @@
    "role": "alt",
    "path": [
     [
-     14,
-     226
+     30,
+     298
     ],
     [
-     38,
-     229.5
+     50,
+     286
     ],
     [
-     62,
-     222.5
+     64,
+     262
+    ],
+    [
+     76,
+     240
     ],
     [
      84,
@@ -2793,6 +2809,90 @@
    ]
   },
   {
+   "type": "shrine",
+   "id": "S1b",
+   "n": 6,
+   "zone": "Z02",
+   "at": [
+    262,
+    204
+   ],
+   "centre": [
+    262,
+    204
+   ]
+  },
+  {
+   "type": "shrine",
+   "id": "S2b",
+   "n": 7,
+   "zone": "Z02",
+   "at": [
+    438,
+    222
+   ],
+   "centre": [
+    438,
+    222
+   ]
+  },
+  {
+   "type": "shrine",
+   "id": "S2c",
+   "n": 8,
+   "zone": "Z03",
+   "at": [
+    528,
+    203
+   ],
+   "centre": [
+    528,
+    203
+   ]
+  },
+  {
+   "type": "shrine",
+   "id": "S3b",
+   "n": 9,
+   "zone": "Z03",
+   "at": [
+    684,
+    204
+   ],
+   "centre": [
+    684,
+    204
+   ]
+  },
+  {
+   "type": "shrine",
+   "id": "S3c",
+   "n": 10,
+   "zone": "Z04",
+   "at": [
+    775,
+    115
+   ],
+   "centre": [
+    775,
+    115
+   ]
+  },
+  {
+   "type": "shrine",
+   "id": "S4b",
+   "n": 11,
+   "zone": "Z05",
+   "at": [
+    910,
+    110
+   ],
+   "centre": [
+    910,
+    110
+   ]
+  },
+  {
    "type": "lookout",
    "id": "L-arches",
    "zone": "Z06",
@@ -2826,111 +2926,89 @@
    "kind": "spawn",
    "zone": "Z01",
    "at": [
-    26,
-    227.8
+    34,
+    297
    ],
-   "clear": 12,
+   "clear": 8,
    "centre": [
-    26,
-    227.8
+    34,
+    297
    ]
   },
   {
    "type": "marker",
-   "id": "z00-spawn",
-   "kind": "z00-spawn",
+   "id": "spawn-p2",
+   "kind": "spawn-p2",
    "zone": "Z01",
    "at": [
-    26,
-    227.8
+    52,
+    303
    ],
+   "clear": 6,
+   "note": "a little way down the river from the first pilgrim, same wounded state",
    "centre": [
-    26,
-    227.8
+    52,
+    303
    ]
   },
   {
    "type": "marker",
-   "id": "z00-house",
-   "kind": "z00-house",
+   "id": "prop-rod",
+   "kind": "glimpse",
    "zone": "Z01",
    "at": [
-    26,
-    228
+    38,
+    300
    ],
-   "size": [
-    18,
-    12
-   ],
-   "door": [
-    35,
-    229.1
-   ],
-   "note": "roofless Snett house, plank walls, front door east, back gap south",
+   "prop": "rod",
    "centre": [
-    26,
-    228
+    38,
+    300
    ]
   },
   {
    "type": "marker",
-   "id": "z00-hearth",
-   "kind": "z00-hearth",
+   "id": "prop-bait-tin",
+   "kind": "glimpse",
    "zone": "Z01",
    "at": [
-    31,
-    228.5
+    41,
+    298.5
    ],
+   "prop": "bait-tin",
    "centre": [
-    31,
-    228.5
+    41,
+    298.5
    ]
   },
   {
    "type": "marker",
-   "id": "z00-exit",
-   "kind": "z00-exit",
+   "id": "prop-creel-1",
+   "kind": "glimpse",
    "zone": "Z01",
    "at": [
     30,
-    236
+    301
    ],
-   "note": "gap in the south wall leading round to the road east of the house",
+   "prop": "creel",
    "centre": [
     30,
-    236
+    301
    ]
   },
   {
    "type": "marker",
-   "id": "run-jump-1",
-   "kind": "run-obstacle",
+   "id": "prop-creel-2",
+   "kind": "glimpse",
    "zone": "Z01",
    "at": [
-    48,
-    226.6
+    56,
+    300
    ],
-   "verb": "jump",
-   "note": "fallen log, 0.6 m",
+   "prop": "creel",
    "centre": [
-    48,
-    226.6
-   ]
-  },
-  {
-   "type": "marker",
-   "id": "run-jump-2",
-   "kind": "run-obstacle",
-   "zone": "Z01",
-   "at": [
-    88,
-    225.8
-   ],
-   "verb": "jump",
-   "note": "combo, log then two alders",
-   "centre": [
-    88,
-    225.8
+    56,
+    300
    ]
   },
   {
@@ -2962,53 +3040,6 @@
    "centre": [
     133,
     228.4
-   ]
-  },
-  {
-   "type": "marker",
-   "id": "opening-rise",
-   "kind": "blind-crest",
-   "zone": "Z01",
-   "at": [
-    118,
-    226
-   ],
-   "centre": [
-    118,
-    226
-   ]
-  },
-  {
-   "type": "marker",
-   "id": "guide-staff",
-   "kind": "prop",
-   "zone": "Z01",
-   "at": [
-    131.4,
-    226.4
-   ],
-   "centre": [
-    131.4,
-    226.4
-   ]
-  },
-  {
-   "type": "marker",
-   "id": "E-Z01-ghoul",
-   "kind": "encounter",
-   "zone": "Z01",
-   "at": [
-    133.6,
-    227.2
-   ],
-   "count": 1,
-   "species": "ghoul",
-   "role": "scripted",
-   "aggro_radius": 24,
-   "deed": "spare-or-kill",
-   "centre": [
-    133.6,
-    227.2
    ]
   },
   {
@@ -3405,6 +3436,96 @@
   },
   {
    "type": "marker",
+   "id": "E-Z03-link-west",
+   "kind": "encounter",
+   "zone": "Z03",
+   "at": [
+    472.6,
+    182
+   ],
+   "count": 1,
+   "species": "boar",
+   "role": "standard",
+   "aggro_radius": 20,
+   "centre": [
+    472.6,
+    182
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "E-Z03-link-east",
+   "kind": "encounter",
+   "zone": "Z03",
+   "at": [
+    507.4,
+    214.1
+   ],
+   "count": 2,
+   "species": "boar",
+   "role": "standard",
+   "aggro_radius": 20,
+   "centre": [
+    507.4,
+    214.1
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "E-Z03-yard-west",
+   "kind": "encounter",
+   "zone": "Z03",
+   "at": [
+    571.7,
+    170.2
+   ],
+   "count": 1,
+   "species": "ghoul",
+   "role": "standard",
+   "aggro_radius": 20,
+   "centre": [
+    571.7,
+    170.2
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "E-Z03-yard-east",
+   "kind": "encounter",
+   "zone": "Z03",
+   "at": [
+    703.9,
+    181.1
+   ],
+   "count": 1,
+   "species": "boar",
+   "role": "standard",
+   "aggro_radius": 20,
+   "centre": [
+    703.9,
+    181.1
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "E-Z03-link-hollow",
+   "kind": "encounter",
+   "zone": "Z03",
+   "at": [
+    767.1,
+    153.9
+   ],
+   "count": 1,
+   "species": "ghoul",
+   "role": "standard",
+   "aggro_radius": 20,
+   "centre": [
+    767.1,
+    153.9
+   ]
+  },
+  {
+   "type": "marker",
    "id": "seed-clean-spring",
    "kind": "fair-play-seed",
    "zone": "Z02",
@@ -3712,21 +3833,6 @@
    "centre": [
     920.8,
     80
-   ]
-  },
-  {
-   "type": "marker",
-   "id": "lm-z00-door-torch",
-   "kind": "landmark",
-   "zone": "Z01",
-   "at": [
-    40.5,
-    227
-   ],
-   "model": "torch-post",
-   "centre": [
-    40.5,
-    227
    ]
   },
   {
@@ -4124,17 +4230,17 @@
   },
   {
    "type": "marker",
-   "id": "vista-z00",
+   "id": "vista-start",
    "kind": "vista",
    "zone": "Z01",
    "at": [
-    18,
-    226
+    40,
+    300
    ],
-   "yaw": 103,
+   "yaw": 34,
    "look": [
-    33,
-    229.5
+    66,
+    262
    ],
    "clear": 3,
    "corridor": [
@@ -4142,8 +4248,8 @@
     8
    ],
    "centre": [
-    18,
-    226
+    40,
+    300
    ]
   },
   {

@@ -1,5 +1,6 @@
 {
   "build": "reproportion",
+  "hole_fill": {"max_sides": 16},
   "rig_prefix": "mixamorig:",
   "source": {
     "fbx": "B:/Users/confo/ov-workspace/projects/lumb/refs/characters/out/female/PlayerFemale.fbx"
@@ -79,6 +80,7 @@
     "factor": 0.5
   },
   "smooth_pieces": [
+    {"piece": "Torso", "z": [0.6, 0.77], "iterations": 10, "factor": 0.5, "facing": 1},
     {
       "piece": "Torso",
       "z": [

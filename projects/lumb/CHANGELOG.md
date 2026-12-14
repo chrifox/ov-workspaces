@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.10.0: Player feedback 2026-12-13 (2026-12-14)
+Address the first outside player's feedback: freedom from the guide, world believability, and more to find and fight
+
+- T-785 NEWGAME-STALE-CAIRN failed: last visited cairn S4 is left over from the previous game: a new game...
+- T-786 Tana leaves after the opening and marks the Low Road end as the meeting point, freeing exploration
+- T-788 Audit Ch1 respawn cairn spacing and add cairns where the run back exceeds a set distance
+- T-789 Limit walkable slope for player, guide, dog and enemies, sliding back down steep faces
+- T-791 Fix the dog's twitchy, glitching animation: audit its rig and import, then correct it
+- T-792 Add Ch1 lore finds and new weapons and armour pieces to discover off the road
+- T-794 Add an intro backstory telling the player who they are and what they are doing
+
 ## v0.9.0: Ch1 automated gate tests and test report (2026-12-13)
 Gate tests for every unverified Ch1 transition, run in batchmode, with a report the author can read
 

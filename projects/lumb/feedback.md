@@ -279,3 +279,14 @@ ok
 ## FB-045 2026-12-13 7257f0c13162f1161bbdf2f8008961248c0ed87d
 ok
 
+## FB-046 2026-12-14 7e5389e9a85dfcb50f296fc7ca6622998176a9fe
+looks and feels bad still, arrow doesn't always fly, it should go from the players hand (right now it looks as though it comes from the camera)
+doesn't seem to do any damage
+fix and make better
+Handed to overseer
+## FB-047 2026-12-14 46ca77cfb26ee441c850a7b2596234b4c0925c72
+ok
+
+## FB-048 2026-12-14 89876dd64ab5d0e7327844b73cdb7b1a6e77f6a3
+ok
+

@@ -80,14 +80,14 @@ class Layer:
     clump: Optional[tuple] = None
 
 
-Z00 = (26.0, 228.0)
+BANK = (34.0, 298.0)
 WINDTHROW = (92.0, 250.0)
 FEN = (RING[0], RING[1], 0.0, 6.5)
 
 LAYERS = {
     "Z01": (
-        Layer("nettle", 12, (0.9, 1.6), spacing=1.1, seed=1, keep=0.35, region=Z00 + (12.0, 32.0)),
-        Layer("bramble", 7, (1.2, 2.2), spacing=2.2, seed=2, keep=0.4, region=Z00 + (18.0, 33.0)),
+        Layer("nettle", 12, (0.9, 1.6), spacing=1.1, seed=1, keep=0.35, region=BANK + (12.0, 32.0)),
+        Layer("bramble", 7, (1.2, 2.2), spacing=2.2, seed=2, keep=0.4, region=BANK + (18.0, 33.0)),
         Layer("spruce", 3.5, (0.85, 1.2), power=0.8, solid=True, x_ramp=(190, 100), clump=STAND),
         Layer("pine", 1.5, (0.85, 1.2), solid=True, x_ramp=(170, 90), veteran=(0.05, 1.3), clump=STAND),
         Layer("birch", 2, (0.85, 1.3), solid=True, clump=STAND),

@@ -335,7 +335,7 @@ assets = ["Assets/Game/Player/Resources/PlayerModel.prefab", "Assets/Game/Player
 
 [node.cast]
 name = "Cast"
-code = ["Assets/Game/Cast", "Assets/Game/Regions/LowRoad", "Assets/Game/Regions/Cave/SmithAnimator.cs"]
+code = ["Assets/Game/Cast", "Assets/Game/Regions/LowRoad", "Assets/Game/Regions/Aquifer/SmithAnimator.cs"]
 assets = ["Assets/Game/Cast/Resources"]
 made_of = ["cast-guide","cast-smith","cast-scruff"]
 
@@ -388,8 +388,8 @@ code = ["Assets/Game/Rendering"]
 assets = ["Assets/Resources/Rendering"]
 
 [node.ch4-cave]
-name = "Cave and village (Ch4, not in demo)"
-code = ["Assets/Game/Regions/Cave", "Assets/Game/Regions/Cliff", "Assets/Game/Regions/Climb", "Assets/Game/Regions/Gate", "Assets/Game/Regions/Palette"]
+name = "Aquifer and village (Ch4, not in demo)"
+code = ["Assets/Game/Regions/Aquifer", "Assets/Game/Regions/Cliff", "Assets/Game/Regions/Climb", "Assets/Game/Regions/Gate", "Assets/Game/Regions/Palette"]
 assets = ["Assets/Resources/Ch4"]
 
 [node.ch1-assets]
@@ -406,5 +406,5 @@ code = [
   "Assets/Game/Opening", "Assets/Game/Performance", "Assets/Game/Progression", "Assets/Game/QaScenarios", "Assets/Game/Sandbox",
   "Assets/Game/Save", "Assets/Game/Senses", "Assets/Game/SkillTreeUI", "Assets/Game/Skills", "Assets/Game/Slice",
   "Assets/Game/Spawning", "Assets/Game/Teaching",
-  "Assets/Game/Regions/CaveRegion.cs", "Assets/Game/Regions/RegionRestoration.cs",
+  "Assets/Game/Regions/AquiferRegion.cs", "Assets/Game/Regions/RegionRestoration.cs",
 ]
