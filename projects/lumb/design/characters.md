@@ -17,7 +17,7 @@ Status: current as of 2026-12-10. Source: D-139, D-144 and `coop-story-plan-fina
 
 | | |
 |---|---|
-| Look | Nordic Viking-age man, 180 cm, athletic and weathered. Blond shoulder-length hair with one or two side braids, the rest tied back; full blond beard, short to medium. Weathered road clothes, a bedroll slung across the back, round shoulders, wide planted stance. Plain, ragged, nothing heroic |
+| Look | Nordic Viking-age man, 180 cm, about 30, slim, lean and toned from labour, not muscular; rugged, tired, poor, ragged and weathered, never polished. Blond hair short at the sides and back or fully tied back, one or two side braids, nothing long and loose; full blond beard, short to medium. Weathered road clothes, a bedroll slung across the back, round shoulders, wide planted stance. Plain, ragged, nothing heroic |
 | Silhouette | The bedroll gives a bar across the back and a wide shape at 40 m. Reads heavy, grounded |
 | Accent | Rust-orange on three surfaces: sash, wraps, strap. Warm and muted, never the bright orange of a torch |
 | Tally stick | Hangs from a belt hook on the left hip |
@@ -29,7 +29,7 @@ Status: current as of 2026-12-10. Source: D-139, D-144 and `coop-story-plan-fina
 
 | | |
 |---|---|
-| Look | Nordic Viking-age woman, 175 cm, athletic and weathered. Long blond braids, one thick back braid or two crown braids. Weathered road clothes, a short hooded mantle, narrower frame. Plain, ragged, nothing heroic |
+| Look | Nordic Viking-age woman, 175 cm, about 30, slim, lean and toned from labour, not muscular; fierce, tired and weathered yet attractive, no scars, never polished. Blond hair fully braided, one thick back braid or two crown braids, no long loose hair. Weathered road clothes, a short hooded mantle, narrower frame. Plain, ragged, nothing heroic |
 | Silhouette | The hooded mantle gives a peaked head and a short cape line at 40 m. Reads narrower and upright |
 | Accent | Deeper blue-teal about 2F6F8F on three surfaces: mantle trim, wraps, strap. It must never be confused with cairn teal 7FD6C8 (bright, luminous, pulsing). Alma's colour is dull cloth, never emissive |
 | Tally stick | Hangs on a neck cord |
@@ -55,10 +55,10 @@ The solo line uses the name of whichever pilgrim the player picked. Names of the
 
 ## Concept art needed (for an artist or Tripo)
 
-Rules for all: grimdark but readable, semi-realistic stylised, clothed concepts show no faces in close-up (hooded or turned), no lanterns, no heroic gold light, moon-blue rim. Briefs 13 to 16 in `art-requirements.md` section 5 hold the detail.
+Rules for all: grimdark but readable, semi-realistic stylised and painterly, clothed concepts show no faces in close-up (hooded or turned), no lanterns, no heroic gold light, moon-blue rim. Briefs 13 to 16 in `art-requirements.md` section 5 hold the detail.
 
-1. Elias base model: 180 cm, plain briefs only, T-pose; full body front, side and back plus head close-ups front, side and back (blond braids, full beard). Board group Base models.
-2. Alma base model: 175 cm, plain briefs and strapless bandeau (nothing over the shoulders), T-pose; same six views (blond braids). Board group Base models.
+1. Elias base model: 180 cm, slim and weathered, plain worn briefs only, T-pose; full body front, side and back plus head close-ups front, side and back (blond braids, full beard). Board group Base models.
+2. Alma base model: 175 cm, slim and weathered, plain worn briefs and strapless bandeau (nothing over the shoulders), T-pose; same six views (blond braids). Board group Base models.
 3. Both: 40 m silhouette strip, from behind, against a pale dusk road, accent only readable as one colour band each.
 4. Accent placement sheet: rust-orange (sash, wraps, strap) and blue-teal 2F6F8F (mantle trim, wraps, strap) next to a swatch of cairn teal 7FD6C8 to prove they differ.
 5. Props: bedroll (tied, untied, laid at the Snett), short hooded mantle, kit (sword, shield), belt hook and neck cord with the stick.

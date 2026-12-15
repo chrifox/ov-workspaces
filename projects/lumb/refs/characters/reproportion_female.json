@@ -1,6 +1,7 @@
 {
   "build": "reproportion",
   "hole_fill": {"max_sides": 16},
+  "tpose": {"reference": "B:/Users/confo/repos/lumb/Assets/Art/Player/Mixamo/SwordShield_Idle.fbx"},
   "rig_prefix": "mixamorig:",
   "source": {
     "fbx": "B:/Users/confo/ov-workspace/projects/lumb/refs/characters/out/female/PlayerFemale.fbx"

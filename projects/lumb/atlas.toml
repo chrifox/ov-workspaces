@@ -5,252 +5,294 @@ hide = ["refs/audio/", "refs/opening_audio/", "Assets/Game/Regions"]
 [node.lumb]
 name = "World"
 level = "world"
-made_of = ["area-ch1","area-ch2","area-ch3","area-ch4","area-ch5","area-ch6","area-ch7"]
 concept = ["concept_art/world_map_v2.svg"]
 design = ["design/story.md", "design/world.json"]
 
 [node.area-ch1]
 name = "Area 1: The Low Road"
+used_by = ["lumb"]
 level = "area"
-made_of = ["ch1-z00","ch1-z01","ch1-z02","ch1-z03","ch1-z04","ch1-z05","ch1-z06"]
 concept = ["concept_art/world_map_v2_ch1.svg"]
 design = ["design/ch1-plan.md","design/ch1-zones.md"]
 qa = ["* | Ch1 area"]
 
-[node.ch1-z00]
-name = "Toll-house"
-level = "zone"
-qa = ["* | Z00 Toll-house"]
-
 [node.ch1-z01]
 name = "Road Start"
+used_by = ["area-ch1"]
 level = "zone"
 qa = ["* | Z01 Road Start"]
 
 [node.ch1-z02]
 name = "Riverbend"
+used_by = ["area-ch1"]
 level = "zone"
 qa = ["* | Z02 Riverbend"]
 
 [node.ch1-z03]
 name = "Waystation Yard"
+used_by = ["area-ch1"]
 level = "zone"
 qa = ["* | Z03 Waystation Yard"]
 
 [node.ch1-z04]
 name = "Hollow"
+used_by = ["area-ch1"]
 level = "zone"
 qa = ["* | Z04 Hollow"]
 
 [node.ch1-z05]
 name = "Cliff Foot"
+used_by = ["area-ch1"]
 level = "zone"
 qa = ["* | Z05 Cliff Foot"]
 
 [node.ch1-z06]
 name = "Arch Knoll"
+used_by = ["area-ch1"]
 level = "zone"
 qa = ["* | Z06 Arch Knoll"]
 
 [node.area-ch2]
 name = "Area 2: The Climb"
+used_by = ["lumb"]
+proof = false
 level = "area"
-made_of = ["ch2-z01","ch2-z02","ch2-z03","ch2-z04","ch2-z05","ch2-z06"]
 concept = ["concept_art/world_map_v2_ch2.svg"]
 design = ["design/ch2-climb.md"]
 
 [node.ch2-z01]
 name = "Cliff Foot Ledge"
+used_by = ["area-ch2"]
 level = "zone"
 
 [node.ch2-z02]
 name = "Lower Switchbacks"
+used_by = ["area-ch2"]
 level = "zone"
 
 [node.ch2-z03]
 name = "Ledge Settlement"
+used_by = ["area-ch2"]
 level = "zone"
 
 [node.ch2-z04]
 name = "Chimney Stair"
+used_by = ["area-ch2"]
 level = "zone"
 
 [node.ch2-z05]
 name = "Resting Shrine"
+used_by = ["area-ch2"]
 level = "zone"
 
 [node.ch2-z06]
 name = "Nest"
+used_by = ["area-ch2"]
 level = "zone"
 
 [node.area-ch3]
 name = "Area 3: The Arches"
+used_by = ["lumb"]
+proof = false
 level = "area"
-made_of = ["ch3-z01","ch3-z02","ch3-z03","ch3-z04","ch3-z05","ch3-z06"]
 concept = ["concept_art/world_map_v2_ch3.svg"]
 design = ["design/ch3-arches.md"]
 
 [node.ch3-z01]
 name = "Rim Road"
+used_by = ["area-ch3"]
 level = "zone"
 
 [node.ch3-z02]
 name = "Barred Bridge"
+used_by = ["area-ch3"]
 level = "zone"
 
 [node.ch3-z03]
 name = "Safe Ground Loop"
+used_by = ["area-ch3"]
 level = "zone"
 
 [node.ch3-z04]
 name = "Still Valley"
+used_by = ["area-ch3"]
 level = "zone"
 
 [node.ch3-z05]
 name = "Apprentice"
+used_by = ["area-ch3"]
 level = "zone"
 
 [node.ch3-z06]
 name = "Failing Arch"
+used_by = ["area-ch3"]
 level = "zone"
 
 [node.area-ch4]
 name = "Area 4: The Aquifer"
+used_by = ["lumb"]
+proof = false
 level = "area"
-made_of = ["ch4-z01","ch4-z02a","ch4-z02b","ch4-z02c","ch4-z03","ch4-z04","ch4-z05","ch4-z06"]
 concept = ["concept_art/world_map_v2_ch4.svg"]
 design = ["design/ch4-aquifer.md"]
 
 [node.ch4-z01]
 name = "Landing Pool"
+used_by = ["area-ch4"]
 level = "zone"
 
 [node.ch4-z02a]
 name = "High Gallery"
+used_by = ["area-ch4"]
 level = "zone"
 
 [node.ch4-z02b]
 name = "Middle Gallery"
+used_by = ["area-ch4"]
 level = "zone"
 
 [node.ch4-z02c]
 name = "Low Sump"
+used_by = ["area-ch4"]
 level = "zone"
 
 [node.ch4-z03]
 name = "Ferryman's Crossing"
+used_by = ["area-ch4"]
 level = "zone"
 
 [node.ch4-z04]
 name = "Drowned Cathedral"
+used_by = ["area-ch4"]
 level = "zone"
 
 [node.ch4-z05]
 name = "Sump Gate"
+used_by = ["area-ch4"]
 level = "zone"
 
 [node.ch4-z06]
 name = "Upwelling"
+used_by = ["area-ch4"]
 level = "zone"
 
 [node.area-ch5]
 name = "Area 5: The Escape"
+used_by = ["lumb"]
+proof = false
 level = "area"
-made_of = ["ch5-z01","ch5-z02","ch5-z03","ch5-z04","ch5-z05","ch5-z06"]
 concept = ["concept_art/world_map_v2_ch5.svg"]
 design = ["design/ch5-escape.md"]
 
 [node.ch5-z01]
 name = "Collapse Hall"
+used_by = ["area-ch5"]
 level = "zone"
 
 [node.ch5-z02]
 name = "Fault Stairs"
+used_by = ["area-ch5"]
 level = "zone"
 
 [node.ch5-z03]
 name = "Crack"
+used_by = ["area-ch5"]
 level = "zone"
 
 [node.ch5-z04]
 name = "Cistern Climb"
+used_by = ["area-ch5"]
 level = "zone"
 
 [node.ch5-z05]
 name = "Surge"
+used_by = ["area-ch5"]
 level = "zone"
 
 [node.ch5-z06]
 name = "Daylight Mouth"
+used_by = ["area-ch5"]
 level = "zone"
 
 [node.area-ch6]
 name = "Area 6: The Tithe Terraces"
+used_by = ["lumb"]
+proof = false
 level = "area"
-made_of = ["ch6-z01","ch6-z02","ch6-z03","ch6-z04","ch6-z05","ch6-z06","ch6-z07"]
 concept = ["concept_art/world_map_v2_ch6.svg"]
 design = ["design/ch6-tithe-terraces.md"]
 
 [node.ch6-z01]
 name = "Queue Foot"
+used_by = ["area-ch6"]
 level = "zone"
 
 [node.ch6-z02]
 name = "Stilled Line"
+used_by = ["area-ch6"]
 level = "zone"
 
 [node.ch6-z03]
 name = "Tithe Stalls"
+used_by = ["area-ch6"]
 level = "zone"
 
 [node.ch6-z04]
 name = "Gate of Terraces"
+used_by = ["area-ch6"]
 level = "zone"
 
 [node.ch6-z05]
 name = "Lower Terrace"
+used_by = ["area-ch6"]
 level = "zone"
 
 [node.ch6-z06]
 name = "Forge"
+used_by = ["area-ch6"]
 level = "zone"
 
 [node.ch6-z07]
 name = "High Terrace"
+used_by = ["area-ch6"]
 level = "zone"
 
 [node.area-ch7]
 name = "Area 7: Kvarstad Gate"
+used_by = ["lumb"]
+proof = false
 level = "area"
-made_of = ["ch7-z01","ch7-z02","ch7-z03","ch7-z04"]
 concept = ["concept_art/world_map_v2_ch7.svg"]
 design = ["design/ch7-bastion-gate.md"]
 
 [node.ch7-z01]
 name = "Gate Court"
+used_by = ["area-ch7"]
 level = "zone"
 
 [node.ch7-z02]
 name = "Keepsake Hall"
+used_by = ["area-ch7"]
 level = "zone"
 
 [node.ch7-z03]
 name = "Keeper's Stair"
+used_by = ["area-ch7"]
 level = "zone"
 
 [node.ch7-z04]
 name = "Arch"
+used_by = ["area-ch7"]
 level = "zone"
 
 [node.player-chars]
 name = "Player"
 code = ["Assets/Game/Player"]
 assets = ["Assets/Art/Player"]
-made_of = ["player-male","player-female"]
 
 [node.player-male]
 name = "Elias"
-made_of = ["worn-boots","worn-trousers","worn-vest","worn-wraps","wield-sword","wield-shield","wield-staff","wield-bow"]
+used_by = ["player-chars"]
 assets = [
   "Assets/Art/Player/Male",
   "Assets/Art/Player/PlayerMale.fbx",
@@ -260,7 +302,7 @@ qa = ["* | Elias*"]
 
 [node.player-female]
 name = "Alma"
-made_of = ["worn-boots-f","worn-trousers-f","worn-vest-f","worn-wraps-f","wield-sword","wield-shield","wield-staff","wield-bow"]
+used_by = ["player-chars"]
 assets = [
   "Assets/Art/Player/Female",
   "Assets/Art/Player/PlayerFemale.fbx",
@@ -270,66 +312,79 @@ qa = ["* | Alma*"]
 
 [node.worn-boots]
 name = "Boots"
+used_by = ["player-male"]
 level = "equipment (worn)"
 assets = ["Assets/Resources/Clothing/StarterBoots.fbx"]
 
 [node.worn-boots-f]
 name = "Boots"
+used_by = ["player-female"]
 level = "equipment (worn)"
 assets = ["Assets/Resources/Clothing/StarterBoots_Female.fbx"]
 
 [node.worn-trousers]
 name = "Trousers"
+used_by = ["player-male"]
 level = "equipment (worn)"
 assets = ["Assets/Resources/Clothing/StarterTrousers.fbx"]
 
 [node.worn-trousers-f]
 name = "Trousers"
+used_by = ["player-female"]
 level = "equipment (worn)"
 assets = ["Assets/Resources/Clothing/StarterTrousers_Female.fbx"]
 
 [node.worn-vest]
 name = "Vest"
+used_by = ["player-male"]
 level = "equipment (worn)"
 assets = ["Assets/Resources/Clothing/StarterVest.fbx"]
 
 [node.worn-vest-f]
 name = "Vest"
+used_by = ["player-female"]
 level = "equipment (worn)"
 assets = ["Assets/Resources/Clothing/StarterVest_Female.fbx"]
 
 [node.worn-wraps]
 name = "Wraps"
+used_by = ["player-male"]
 level = "equipment (worn)"
 assets = ["Assets/Resources/Clothing/StarterWraps.fbx"]
 
 [node.worn-wraps-f]
 name = "Wraps"
+used_by = ["player-female"]
 level = "equipment (worn)"
 assets = ["Assets/Resources/Clothing/StarterWraps_Female.fbx"]
 
 [node.wield-sword]
 name = "Sword"
+used_by = ["player-male", "player-female"]
 level = "equipment (wielded)"
 assets = ["Assets/Resources/Weapons/Sword.fbx"]
 
 [node.wield-shield]
 name = "Shield"
+used_by = ["player-male", "player-female"]
 level = "equipment (wielded)"
 assets = ["Assets/Resources/Weapons/Shield.fbx"]
 
 [node.wield-staff]
 name = "Staff"
+used_by = ["player-male", "player-female"]
 level = "equipment (wielded)"
 assets = ["Assets/Resources/Weapons/Staff.fbx"]
 
 [node.wield-bow]
 name = "Bow"
+used_by = ["player-male", "player-female"]
 level = "equipment (wielded)"
 assets = ["Assets/Resources/Weapons/Bow_Wooden.fbx"]
 
 [node.player-shared]
 name = "Player shared"
+proof = false
 code = ["Assets/Game/Player"]
 assets = ["Assets/Game/Player/Resources/PlayerModel.prefab", "Assets/Game/Player/Resources/Audio"]
 
@@ -337,19 +392,22 @@ assets = ["Assets/Game/Player/Resources/PlayerModel.prefab", "Assets/Game/Player
 name = "Cast"
 code = ["Assets/Game/Cast", "Assets/Game/Regions/LowRoad", "Assets/Game/Regions/Aquifer/SmithAnimator.cs"]
 assets = ["Assets/Game/Cast/Resources"]
-made_of = ["cast-guide","cast-smith","cast-scruff"]
 
 [node.cast-guide]
 name = "Tana and the Guide"
+used_by = ["cast"]
 assets = ["Assets/Game/Cast/Resources/Cast/Tana", "Assets/Game/Cast/Resources/Audio"]
 qa = ["* | Guide*"]
 
 [node.cast-smith]
 name = "Smith"
+proof = false
+used_by = ["cast"]
 assets = ["Assets/Game/Cast/Resources/Cast/Smith"]
 
 [node.cast-scruff]
 name = "Scruff"
+used_by = ["cast"]
 assets = ["Assets/Game/Cast/Resources/Cast/Scruff"]
 qa = ["* | Scruff*"]
 
@@ -369,6 +427,7 @@ assets = ["Assets/Scenery"]
 
 [node.world-audio]
 name = "World audio"
+proof = false
 code = ["Assets/Game/Audio"]
 assets = ["Assets/Game/Audio/World"]
 
@@ -379,25 +438,30 @@ assets = ["Assets/Game/Menus/Resources", "Assets/Resources/UI", "Assets/Resource
 
 [node.streaming]
 name = "Streaming"
+proof = false
 code = ["Assets/Game/Streaming"]
 assets = ["Assets/Game/Streaming/Resources"]
 
 [node.rendering]
 name = "Rendering"
+proof = false
 code = ["Assets/Game/Rendering"]
 assets = ["Assets/Resources/Rendering"]
 
 [node.ch4-cave]
 name = "Aquifer and village (Ch4, not in demo)"
+proof = false
 code = ["Assets/Game/Regions/Aquifer", "Assets/Game/Regions/Cliff", "Assets/Game/Regions/Climb", "Assets/Game/Regions/Gate", "Assets/Game/Regions/Palette"]
 assets = ["Assets/Resources/Ch4"]
 
 [node.ch1-assets]
 name = "Ch1 scene assets"
+proof = false
 assets = ["Assets/Resources/Ch1"]
 
 [node.systems]
 name = "Game systems"
+proof = false
 code = [
   "Assets/Game/Affinity", "Assets/Game/Attributes", "Assets/Game/Balance", "Assets/Game/Branding", "Assets/Game/Build",
   "Assets/Game/Capture", "Assets/Game/CharacterScreen", "Assets/Game/Collectibles", "Assets/Game/Combat", "Assets/Game/Debug",
@@ -408,3 +472,103 @@ code = [
   "Assets/Game/Spawning", "Assets/Game/Teaching",
   "Assets/Game/Regions/AquiferRegion.cs", "Assets/Game/Regions/RegionRestoration.cs",
 ]
+
+[node.anim-movement]
+name = "Movement (idle, locomotion, crouch, crawl)"
+used_by = ["player-male", "player-female"]
+level = "animation"
+
+[node.anim-jump-climb]
+name = "Jump, fall and climb"
+used_by = ["player-male", "player-female"]
+level = "animation"
+
+[node.anim-combat]
+name = "Combat (attack, bow, guard, parry, dodge, power)"
+used_by = ["player-male", "player-female", "cast-guide"]
+level = "animation"
+
+[node.anim-damage-death]
+name = "Damage and death (hit, knockdown, dizzy, dead, get up)"
+used_by = ["player-male", "player-female", "cast-guide"]
+level = "animation"
+
+[node.anim-interaction]
+name = "Interaction (interact, loot, hold, kneel, locked)"
+used_by = ["player-male", "player-female"]
+level = "animation"
+
+[node.anim-scruff-movement]
+name = "Scruff movement (idle, walk, trot, run, sneak, jump, fall, swim)"
+used_by = ["cast-scruff"]
+level = "animation"
+
+[node.anim-scruff-reactions]
+name = "Scruff reactions (alert, bark, howl, bite, death)"
+used_by = ["cast-scruff"]
+level = "animation"
+
+[node.anim-scruff-rest]
+name = "Scruff rest and play (sit, sleep, scratch, shake off, play bow)"
+used_by = ["cast-scruff"]
+level = "animation"
+
+[node.creature-crow]
+name = "Crow"
+used_by = ["creatures"]
+level = "character"
+
+[node.creature-stag]
+name = "Stag"
+used_by = ["creatures"]
+level = "character"
+
+[node.enemy-ghoul]
+name = "Ghoul"
+used_by = ["enemies"]
+level = "character"
+
+[node.enemy-spider]
+name = "Spider (Gloomcrawler)"
+used_by = ["enemies"]
+level = "character"
+
+[node.enemy-boar]
+name = "Boar"
+used_by = ["enemies"]
+level = "character"
+
+[node.enemy-cur]
+name = "Cur"
+used_by = ["enemies"]
+level = "character"
+
+[node.enemy-lamprey]
+name = "Lamprey"
+used_by = ["enemies"]
+level = "character"
+
+[node.anim-creature-idle]
+name = "Idle and rest (idle, sleep, graze, eating, crouch)"
+used_by = ["creature-crow", "creature-stag", "enemy-ghoul", "enemy-spider", "enemy-boar", "enemy-cur", "enemy-lamprey"]
+level = "animation"
+
+[node.anim-creature-move]
+name = "Moving (walk, run, hop, jump, take off, land)"
+used_by = ["creature-crow", "creature-stag", "enemy-ghoul", "enemy-spider", "enemy-boar", "enemy-cur", "enemy-lamprey"]
+level = "animation"
+
+[node.anim-creature-attack]
+name = "Attacking (attack, bite, threat)"
+used_by = ["creature-crow", "creature-stag", "enemy-ghoul", "enemy-spider", "enemy-boar", "enemy-cur", "enemy-lamprey"]
+level = "animation"
+
+[node.anim-creature-hurt]
+name = "Hit and death"
+used_by = ["creature-crow", "creature-stag", "enemy-ghoul", "enemy-spider", "enemy-boar", "enemy-cur", "enemy-lamprey"]
+level = "animation"
+
+[node.anim-guide-boss]
+name = "Guide boss moves (knockback, pinned, shield bash, shield toss, sleeping)"
+used_by = ["cast-guide"]
+level = "animation"

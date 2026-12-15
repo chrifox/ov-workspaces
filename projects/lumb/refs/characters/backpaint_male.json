@@ -1,0 +1,13 @@
+{
+  "build": "backpaint",
+  "source": {
+    "fbx": "B:/Users/confo/repos/lumb/Assets/Art/Player/PlayerMale.fbx",
+    "albedo": "B:/Users/confo/repos/lumb/Assets/Art/Player/Male/male_albedo.png"
+  },
+  "output": { "albedo": "B:/Users/confo/ov-workspace/projects/lumb/refs/characters/out/backpaint/male_albedo.png" },
+  "mesh": "Torso",
+  "facing": [0.0, 0.3],
+  "radius": 6,
+  "sign": 1,
+  "detail": 0.6
+}

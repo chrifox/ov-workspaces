@@ -58,7 +58,7 @@ Build notes:
 Co-op for Z00 (principle: nothing in Z00 is gated on a second player and nothing is solo-only; two players are two people Tana turns to):
 - Presence: both players are placed by `Ch1Level.Start` at spawn plus 1.5 m right (`SecondPlayerOffset`), before the intro cards end, so P2 exists from frame one (no race). The `z00-spawn` marker needs 1.5 m clear to its right inside the house, away from the hearth. When Z00 is skipped (Continue, no director) `FaceOpening` must teleport both players consistently.
 - Camera: the game is split screen with one camera per player (`PlayerViewports`); there is no shared camera. Z00 may claim one shared full-screen viewport with `PlayerViewports.Claim` (as `OpeningDirector` does) for the fixed shot, and releases it at the run handoff on every exit path (restart, finish). Do not rely on `CoopFraming`. Check P2's HUD and prompt while the claim is active.
-- Tana's lines play once for the pair (gaze to the nearer pilgrim); Scruff follows Tana, never a player, until the boss ending (after Restore a player can take him; see `creatures.md` section on the dog thread).
+- Scruff is the Ch1 guide (D-165, T-807): he leads to cairn 1 (`ScruffLead`) and then guides along the road (`GuideFollower` route carrier `ScruffRoute`), following the nearest player; Tana does not escort. After Restore a player can take him; after Absorb he stays by her coat; after Leave he stays with her (`creatures.md` section 3).
 - Nobody is stranded or punished: a player still inside when the light drops gets the same sprint unlock. Any death restarts Z00 for both. Drop-in (`AddNew`, `Rejoin`) works mid-Z00 and spawns at P1.
 - Tests: Z00 state machine with 1 and 2 players: kit pickup independent, sprint unlock at the light-drop, no stranded player, P2 joins mid-Z00.
 - Risks for the worker: viewport claim and release on all paths; `Z00Director` must not assume one actor set (`FindAnyObjectByType` for Tana and Scruff, static `Hold` flag, `Put` only moves NPCs) and interactions take per-player input; spawn geometry for both players.
@@ -73,6 +73,7 @@ Co-op for Z00 (principle: nothing in Z00 is gated on a second player and nothing
 
 ## Boss: Tana (cliff foot, about 26 m arena, about 3 min)
 
+- Player fragility (T-806): 60 HP, no regeneration (cairn rest only), hits of 25 to 40 including Tana's, no health bar, wounds shown by screen-edge darkening and a slowed run.
 - Code values stay: 360 HP (x PartyScaling), phases at 66% and 33%, 4 s transform, 1.6 s stagger per phase, `MinHealth` 1 so she cannot die in the fight. Windups 0.9 to 1.4 s (longer than the 0.8 s standard; kept, it is fairer).
 - Attacks: Sweep and Overhead (parry; Overhead is the slow tell), Lunge (dodge, gap-closer), Tendrils (ground line, dodge), Pulse (ground ring, leave it). Pool: P1 Sweep/Overhead; P2 adds Lunge and Tendrils; P3 adds Pulse and trims to 4 attacks.
 - Weapons: sword and shield carry the damage and parry Sweep and Overhead. Bow punishes the Tendrils and Pulse recovery; it cannot finish her.
