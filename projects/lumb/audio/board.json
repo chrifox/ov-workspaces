@@ -356,8 +356,7 @@
       "title": "Bow draw",
       "kind": "sfx",
       "brief": "Wood creak and string stretch, 0.8 s, matches the draw time. Ch1 expansion (T-659).",
-      "acquired": false,
-      "bare": true,
+      "acquired": true,
       "area": "Player"
     },
     {
@@ -565,8 +564,7 @@
       "title": "Scruff bark",
       "kind": "sfx",
       "brief": "Single dog bark, medium, 0.5 s. Plays once at the hollow. Replaces a deleted clip. Ch1 expansion (T-659).",
-      "acquired": false,
-      "bare": true,
+      "acquired": true,
       "area": "Scruff and Tana"
     },
     {
