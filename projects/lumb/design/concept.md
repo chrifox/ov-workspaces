@@ -72,7 +72,7 @@ Deeds come from every part of play:
 - **Places and states:** which way you leave a region.
 
 Rules:
-- Choices are never labelled. The player sees consequences and reactions, not tags or meters.
+- Choices carry no moral or attunement tags and no meters. Prompts name the action (Restore, Absorb, Leave) and the player sees consequences and reactions (D-166, co-op story plan).
 - Attunement has visible stages with distinct body, gear and NPC reactions (face, posture, skin, eyes, hair, clothing wear) on a few thresholds, not a smooth meter.
 - Some deeds leave permanent marks that stay regardless of later attunement.
 - The three attunements are equal builds: equal on average and different in shape (D-086). Both extremes are traps the player can read on their own body.

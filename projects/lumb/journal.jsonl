@@ -3429,3 +3429,4 @@
 {"seq":3429,"at":"2026-12-15T11:09:21Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-840-reviewer-1797332939864"},"ticket":"T-840","type":"status","from":"review","to":"done","note":"ov: T-840 done","files":null}
 {"seq":3430,"at":"2026-12-15T11:25:05Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-842","type":"created","from":"","to":"draft","note":"[unverified] Z03-GOLDEN soft-lock: stuck: moved under 1 m with no new flag or deed for 20 s: 2/...","files":null}
 {"seq":3431,"at":"2026-12-15T11:25:05Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-843","type":"created","from":"","to":"draft","note":"[unverified] Z04-GOLDEN soft-lock: hit the 180 s zone cap: 2/4 flags and deeds earned by play; ...","files":null}
+{"seq":3432,"at":"2026-12-15T11:34:57Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-634","type":"status","from":"ready","to":"done","note":"ov: T-634 done","files":null}
