@@ -6,17 +6,8 @@ Agency: premise and stakes are authored, method is the player's. Deeds over mete
 Feel: heavy, serious, rare wonder; lighting carries it. Light and shade are both surrender, neither good nor evil; corruption harms the world, not out of malice. Depth over breadth.
 Non-goals: open world, alignment meter, attunement point-buy or respec, loot treadmill, secret or voiced protagonist, character creation, photoreal art, party companions in v1.
 
-## Now: M-036 Ch1 rework playtest
-1 of 2 tickets done.
-
-Goal: Update the playtest bot and design/playtest.md for the M-035 Ch1 rework, run the automated playtest, and turn failures into bugfix tickets
-
-Exit criteria:
-- Every playtest check matches the reworked Ch1 and design/playtest.md is current
-- The playtest ran against main after M-035 landed and each failure is fixed or filed
-
-Open:
-- T-818 [ready] Run the Ch1 playtest in Unity batchmode against main after M-035 and file failures as drafts
+## Now
+No active milestone.
 
 ## Milestones
 - M-001 Early prototype: shipped v0.1.0 on 2026-11-20 (7/7)
@@ -54,10 +45,10 @@ Open:
 - M-033 Ch1 automated gate tests and test report: shipped v0.9.0 on 2026-12-13 (115/117)
 - M-034 Player feedback 2026-12-13: shipped v0.10.0 on 2026-12-14 (7/7)
 - M-035 Ch1 rework 2026-12-14: shipped v0.11.0 on 2026-12-15 (7/7)
-- M-036 Ch1 rework playtest: active (1/2)
+- M-036 Ch1 rework playtest: shipped v0.12.0 on 2026-12-15 (1/2)
 
 ## Waiting for you
-0 tickets, 0 draft specs. Unassigned open tickets: 2.
+0 tickets, 0 draft specs. Unassigned open tickets: 5.
 
 ## Recent decisions
 - D-161 2026-12-12 Author, 2026-12-12 (opening review answers; amends D-155, supersedes its one-ghoul line). (1) Walk from the Snett: item text only, no protagonist inner text. (2) Restore the Draw ending, with the Tana line reworded to her voice. (3) Solo opening keeps 3 ghouls: messy, gritty, believable, Tana capable and overpowered. (4) Solo kit torch only; co-op P2 sword and shield equipped plus torch in bag. (5) Lit torch: stagger plus small damage; unlit: small damage, no stagger; after Tana is downed player 1 picks up her gear. (6) Dodge taught by a prompt on the first ghoul lunge. (7) Tana has no staff at the start; after the fight she snaps a branch at the cairn once recovered. Docs amended in ch1-zones, ch1-plan, coop-story-plan-final, z01-ambush-final.

@@ -281,8 +281,8 @@ criteria = ["Each of the eleven tickets landed or deferred with a reason", "Auth
 [M-036]
 title    = "Ch1 rework playtest"
 goal     = "Update the playtest bot and design/playtest.md for the M-035 Ch1 rework, run the automated playtest, and turn failures into bugfix tickets"
-status   = "active"
-version  = ""
-shipped  = ""
+status   = "shipped"
+version  = "v0.12.0"
+shipped  = "2026-12-15"
 criteria = ["Every playtest check matches the reworked Ch1 and design/playtest.md is current", "The playtest ran against main after M-035 landed and each failure is fixed or filed"]
 
