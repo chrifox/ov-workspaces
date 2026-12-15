@@ -529,7 +529,7 @@ used_by = ["enemies"]
 level = "character"
 
 [node.enemy-spider]
-name = "Spider (Gloomcrawler)"
+name = "Spider"
 used_by = ["enemies"]
 level = "character"
 
