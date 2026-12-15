@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.11.0: Ch1 rework 2026-12-14 (2026-12-15)
+Rework Ch1 from the 2026-12-14 author feedback: wake injured at the river, Scruff leads, no regen, ghouls that rise unless the spade ends them, circling enemies, the Draw as a power over balance, darker corrupted look, dog guide and the sick-guide boss reveal
+
+- T-806 Remove health regen, lower player health, make blows near-fatal, show wounds instead of health bars
+- T-807 Scruff comes out of the dark with glowing eyes and leads the player to cairn 1
+- T-809 Look pass 1: darker, bruised violet-teal haze per zone using the existing Ch1 look tables
+- T-810 Ghoul Downed/revive state and the gravedigger's spade that ends ghouls for good
+- T-811 First Draw on cairn 1 as a place: Restore, Absorb or Leave, with a hidden ledger shift
+- T-813 Enemy circling AI: non-attackers orbit and token holders are exposed after each swing
+- T-815 Guide boss intro: found sick, dialogue, transformation scene and the Scruff throw
+
 ## v0.10.0: Player feedback 2026-12-13 (2026-12-14)
 Address the first outside player's feedback: freedom from the guide, world believability, and more to find and fight
 

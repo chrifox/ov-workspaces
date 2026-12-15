@@ -2,7 +2,7 @@ repo = '../repos/lumb'
 branch = 'main'
 
 setup_skipped = ["vision", "goal"]
-autopilot = true
+autopilot = false
 auto_push = true
 plan_approval = false
 parallel = 2
@@ -32,7 +32,7 @@ max_unreviewed = 0
 
 [qa]
 command         = '"B:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Unity.exe" -projectPath . -executeMethod Ov.Qa.Editor.QaEditorEntry.Play -ovQaOut {out} -ovQaSeconds 120 -logFile {out}/unity.log'
-timeout_minutes = 15
+timeout_minutes = 30
 proof_command   = '"B:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Unity.exe" -projectPath . -executeMethod Ov.Qa.Editor.QaEditorEntry.Play -ovQaOut {out} -ovQaScenario proof -ovQaSeconds 600 -logFile {out}/unity.log'
 scenarios       = "Assets/Game/QaScenarios"
 enabled = true

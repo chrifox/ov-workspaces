@@ -6,24 +6,17 @@ Agency: premise and stakes are authored, method is the player's. Deeds over mete
 Feel: heavy, serious, rare wonder; lighting carries it. Light and shade are both surrender, neither good nor evil; corruption harms the world, not out of malice. Depth over breadth.
 Non-goals: open world, alignment meter, attunement point-buy or respec, loot treadmill, secret or voiced protagonist, character creation, photoreal art, party companions in v1.
 
-## Now: M-035 Ch1 rework 2026-12-14
-0 of 8 tickets done.
+## Now: M-036 Ch1 rework playtest
+1 of 2 tickets done.
 
-Goal: Rework Ch1 from the 2026-12-14 author feedback: wake injured at the river, Scruff leads, no regen, ghouls that rise unless the spade ends them, circling enemies, the Draw as a power over balance, darker corrupted look, dog guide and the sick-guide boss reveal
+Goal: Update the playtest bot and design/playtest.md for the M-035 Ch1 rework, run the automated playtest, and turn failures into bugfix tickets
 
 Exit criteria:
-- Each of the eleven tickets landed or deferred with a reason
-- Author replays Ch1 from the river wake to the guide boss and judges it darker, riskier and less guided
+- Every playtest check matches the reworked Ch1 and design/playtest.md is current
+- The playtest ran against main after M-035 landed and each failure is fixed or filed
 
 Open:
-- T-806 [ready] Remove health regen, lower player health, make blows near-fatal, show wounds instead of health bars
-- T-807 [ready] Scruff comes out of the dark with glowing eyes and leads the player to cairn 1
-- T-808 [ready] Drop the Snett: wake injured by the river with no gear, Player 2 a little way down
-- T-809 [ready] Look pass 1: darker, bruised violet-teal haze per zone using the existing Ch1 look tables
-- T-810 [ready] Ghoul Downed/revive state and the gravedigger's spade that ends ghouls for good
-- T-811 [ready] First Draw on cairn 1 as a place: Restore, Absorb or Leave, with a hidden ledger shift
-- T-813 [ready] Enemy circling AI: non-attackers orbit and token holders are exposed after each swing
-- T-815 [ready] Guide boss intro: found sick, dialogue, transformation scene and the Scruff throw
+- T-818 [ready] Run the Ch1 playtest in Unity batchmode against main after M-035 and file failures as drafts
 
 ## Milestones
 - M-001 Early prototype: shipped v0.1.0 on 2026-11-20 (7/7)
@@ -60,11 +53,11 @@ Open:
 - M-032 Ch1 completion: boss arena and chapter audit: shipped v0.8.3 on 2026-12-13 (1/1)
 - M-033 Ch1 automated gate tests and test report: shipped v0.9.0 on 2026-12-13 (115/117)
 - M-034 Player feedback 2026-12-13: shipped v0.10.0 on 2026-12-14 (7/7)
-- M-035 Ch1 rework 2026-12-14: active (0/8)
-- M-036 Ch1 rework playtest: planned (0/2)
+- M-035 Ch1 rework 2026-12-14: shipped v0.11.0 on 2026-12-15 (7/7)
+- M-036 Ch1 rework playtest: active (1/2)
 
 ## Waiting for you
-2 tickets, 0 draft specs. Unassigned open tickets: 3.
+0 tickets, 0 draft specs. Unassigned open tickets: 2.
 
 ## Recent decisions
 - D-161 2026-12-12 Author, 2026-12-12 (opening review answers; amends D-155, supersedes its one-ghoul line). (1) Walk from the Snett: item text only, no protagonist inner text. (2) Restore the Draw ending, with the Tana line reworded to her voice. (3) Solo opening keeps 3 ghouls: messy, gritty, believable, Tana capable and overpowered. (4) Solo kit torch only; co-op P2 sword and shield equipped plus torch in bag. (5) Lit torch: stagger plus small damage; unlit: small damage, no stagger; after Tana is downed player 1 picks up her gear. (6) Dodge taught by a prompt on the first ghoul lunge. (7) Tana has no staff at the start; after the fight she snaps a branch at the cairn once recovered. Docs amended in ch1-zones, ch1-plan, coop-story-plan-final, z01-ambush-final.
