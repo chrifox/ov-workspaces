@@ -1935,15 +1935,27 @@
           "label": "Elias, base model",
           "status": "approved",
           "brief": "Elias: a Nordic man of about 30, 180 cm tall, with a rugged, tired, weathered face and a worn, haggard look, a poor working pilgrim: slim and lean, toned with some definition from hard labour but not muscular, underfed and weathered, ragged and unpolished with sun-worn skin, scars on the body only and none on the face, uneven stubble, hair unstyled and slightly frayed, matte painted skin with no gloss. Blond hair worn short at the sides and back or fully tied back, with one thick braid, nothing long and loose, and a full blond beard of short to medium length. Wearing only plain, worn, patched cloth briefs, nothing else: no top, no cloak, no belt, no straps, no boots, no props, gear or armour. Bare hands and feet, hands open with fingers separated and thumbs angled off the palm. T-pose: arms straight out, palms down, feet shoulder-width, facing front. One sheet with two rows at the same scale on a plain flat neutral grey backdrop with no scenery: top row full body front, side and back; bottom row head and shoulders close-up front, side and back, neutral expression, mouth closed, eyes open looking forward, beard, braids, ears and neck fully visible. Proportions identical in every view. Soft even studio light, no cast shadow, no glow, no particles.",
-          "image": "characters_pilgrim_base_models_002.jpeg",
+          "image": "characters_pilgrim_base_models_001.png",
           "profile": "character-base"
+        },
+        {
+          "label": "Elias, base model 002",
+          "status": "rejected",
+          "brief": "",
+          "image": "characters_pilgrim_base_models_002.jpeg"
         },
         {
           "label": "Alma, base model",
           "status": "approved",
           "brief": "Alma: a Nordic woman of about 30, 175 cm tall, with a fierce, tired, weathered face that is still attractive, strong cheekbones and a steady hard gaze, a poor working pilgrim: slim and lean, toned with some definition from hard labour but not muscular, underfed and weathered, ragged and unpolished with sun-worn skin, no scars, cuts or marks anywhere on her body or face, hair unstyled and slightly frayed, matte painted skin with no gloss. Blond hair fully braided, no long loose hair and no loose strands, the braids hanging clear of the shoulders and chest so the body and neck read. Wearing only plain, worn, patched cloth briefs and a strapless bandeau, nothing else: no straps or cloth over the shoulders, no cloak, no belt, no boots, no props, gear or armour. Bare hands and feet, hands open with fingers separated and thumbs angled off the palm. T-pose: arms straight out, palms down, feet shoulder-width, facing front. One sheet with two rows at the same scale on a plain flat neutral grey backdrop with no scenery: top row full body front, side and back; bottom row head and shoulders close-up front, side and back, neutral expression, mouth closed, eyes open looking forward, ears, hairline, braids and neck fully visible. Proportions identical in every view. Soft even studio light, no cast shadow, no glow, no particles.",
-          "image": "characters_pilgrim_base_models_001.jpeg",
+          "image": "characters_pilgrim_base_models_002.png",
           "profile": "character-base"
+        },
+        {
+          "label": "Alma, base model 002",
+          "status": "rejected",
+          "brief": "",
+          "image": "characters_pilgrim_base_models_001.jpeg"
         }
       ]
     },
@@ -3551,6 +3563,12 @@
           "status": "rejected",
           "brief": "",
           "image": "main_menu_main_menu_bg_001.png"
+        },
+        {
+          "label": "Start screen 003",
+          "status": "approved",
+          "brief": "",
+          "image": "main_menu_main_menu_bg_003.png"
         }
       ]
     },

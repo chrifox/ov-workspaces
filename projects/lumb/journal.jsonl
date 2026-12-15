@@ -3431,3 +3431,8 @@
 {"seq":3431,"at":"2026-12-15T11:25:05Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-843","type":"created","from":"","to":"draft","note":"[unverified] Z04-GOLDEN soft-lock: hit the 180 s zone cap: 2/4 flags and deeds earned by play; ...","files":null}
 {"seq":3432,"at":"2026-12-15T11:34:57Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-634","type":"status","from":"ready","to":"done","note":"ov: T-634 done","files":null}
 {"seq":3433,"at":"2026-12-15T11:37:52Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-735","type":"status","from":"ready","to":"deleted","note":"ov: T-735 deleted","files":null}
+{"seq":3434,"at":"2026-12-15T13:35:47Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-844","type":"created","from":"","to":"draft","note":"Source the 25 missing Ch1 sound effects, then close the rights audit","files":null}
+{"seq":3435,"at":"2026-12-15T13:35:50Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-844","type":"status","from":"draft","to":"ready","note":"ov: T-844 ready","files":null}
+{"seq":3436,"at":"2026-12-15T13:35:50Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-844","type":"status","from":"ready","to":"active","note":"ov: T-844 active (worker-844)","files":null}
+{"seq":3437,"at":"2026-12-15T16:28:05Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-844","type":"status","from":"active","to":"ready","note":"ov: T-844 ready (worker run died)","files":null}
+{"seq":3438,"at":"2026-12-15T17:24:45Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-844","type":"status","from":"ready","to":"deleted","note":"ov: T-844 deleted","files":null}
