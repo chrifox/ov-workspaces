@@ -59,7 +59,7 @@ A chapter's rows are added only when its scene is in the build. Until then they 
 - Caption: `<concept image stem> | <what>`; `NO-ART` when no concept shot exists. `QaView` appends (Front)/(Side).
 - Actors: keep current QaStage/QaView settings (FOV 60, grey background, flat light). Balanced state everywhere except corruption and rest dark/light.
 - World: balanced state, mist as built. Single resolution for all suites. Screen-space UI is hidden for world shots (D-135).
-- Cairns are dark until the first Draw (D-139), so vistas show the dark cairn; the lit teal cairn appears in the beats below.
+- Cairns are dark until the first Draw (D-139), so vistas show the dark cairn; the lit teal cairn appears in the beats below. Lore (D-165): the Draw also acts on a place, not only a kneeling person; cairn 1 carries black film and takes Restore (lit teal, shade moves downstream), Absorb (film cleared, veins darken) or Leave (stays dark).
 
 ### Vista rules
 
