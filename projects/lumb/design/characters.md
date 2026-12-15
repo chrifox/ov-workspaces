@@ -8,7 +8,7 @@ Status: current as of 2026-12-10. Source: D-139, D-144 and `coop-story-plan-fina
 - Silent and unvoiced, always. No spoken lines, no thoughts on screen, no narrated reason for walking. Origin is one object, the tally stick (D-139).
 - They are not kin and not strangers. Nothing on screen says how they know each other. The couch supplies the bond; no shared backstory, no lines, no staged hug.
 - They play identically. Any mechanical difference between them would imply a class. Sex of the rig changes only the model and the walk and run clips.
-- No faces in close-up, no MetaHuman, no new bodies. They are told apart at 40 m by silhouette plus one accent colour, never by face.
+- No faces in close-up on camera in the game, no MetaHuman, no new bodies. Head close-ups exist only as model references (see Concept art needed). They are told apart at 40 m by silhouette plus one accent colour, never by face.
 - Tint, decal, prop, material state or particle on the existing rigs only.
 - Marks sit on the drawing arm: scar (one pale raised line, cap 2, cleared at a rest or by a Restore), vein (dark thread from the palm, one segment per Absorb, never cleared, neutral black-blue, never an accent colour). Restore leaves no mark.
 - Both Draws share one gesture (Spell_Simple Enter, Idle, Exit; standing, arm outstretched); only colour and VFX differ. A partner who does not Draw turns and lowers the head.
@@ -17,25 +17,25 @@ Status: current as of 2026-12-10. Source: D-139, D-144 and `coop-story-plan-fina
 
 | | |
 |---|---|
-| Look | Weathered road clothes, a bedroll slung across the back, round shoulders, wide planted stance. Plain, ragged, nothing heroic |
+| Look | Nordic Viking-age man, 180 cm, athletic and weathered. Blond shoulder-length hair with one or two side braids, the rest tied back; full blond beard, short to medium. Weathered road clothes, a bedroll slung across the back, round shoulders, wide planted stance. Plain, ragged, nothing heroic |
 | Silhouette | The bedroll gives a bar across the back and a wide shape at 40 m. Reads heavy, grounded |
 | Accent | Rust-orange on three surfaces: sash, wraps, strap. Warm and muted, never the bright orange of a torch |
 | Tally stick | Hangs from a belt hook on the left hip |
 | Draw arm | Right (scar and vein sit on the right forearm) |
 | Posture | Squared, weight back on the heels when waiting; low, hand open for Restore; rocks back one step when Absorbing |
-| Never | Speaks, laughs, flinches on camera, shows a face in close-up, plays differently from Alma |
+| Never | Speaks, laughs, flinches on camera, plays differently from Alma |
 
 ## Alma (female rig)
 
 | | |
 |---|---|
-| Look | Weathered road clothes, a short hooded mantle, narrower frame. Plain, ragged, nothing heroic |
+| Look | Nordic Viking-age woman, 175 cm, athletic and weathered. Long blond braids, one thick back braid or two crown braids. Weathered road clothes, a short hooded mantle, narrower frame. Plain, ragged, nothing heroic |
 | Silhouette | The hooded mantle gives a peaked head and a short cape line at 40 m. Reads narrower and upright |
 | Accent | Deeper blue-teal about 2F6F8F on three surfaces: mantle trim, wraps, strap. It must never be confused with cairn teal 7FD6C8 (bright, luminous, pulsing). Alma's colour is dull cloth, never emissive |
 | Tally stick | Hangs on a neck cord |
 | Draw arm | Left (scar and vein sit on the left forearm) |
 | Posture | Upright, hands low; low, hand open for Restore; rocks back one step when Absorbing |
-| Never | Speaks, laughs, flinches on camera, shows a face in close-up, plays differently from Elias |
+| Never | Speaks, laughs, flinches on camera, plays differently from Elias |
 
 ## Tally sticks
 
@@ -55,10 +55,10 @@ The solo line uses the name of whichever pilgrim the player picked. Names of the
 
 ## Concept art needed (for an artist or Tripo)
 
-Rules for all: grimdark but readable, semi-realistic stylised, no faces in close-up (hooded or turned), no lanterns, no heroic gold light, moon-blue rim. Briefs 13 to 16 in `art-requirements.md` section 5 hold the detail.
+Rules for all: grimdark but readable, semi-realistic stylised, clothed concepts show no faces in close-up (hooded or turned), no lanterns, no heroic gold light, moon-blue rim. Briefs 13 to 16 in `art-requirements.md` section 5 hold the detail.
 
-1. Elias: front, back, 3/4 and side, full body, balanced state.
-2. Alma: front, back, 3/4 and side, full body, balanced state.
+1. Elias base model: 180 cm, plain briefs only, T-pose; full body front, side and back plus head close-ups front, side and back (blond braids, full beard). Board group Base models.
+2. Alma base model: 175 cm, plain briefs and strapless bandeau (nothing over the shoulders), T-pose; same six views (blond braids). Board group Base models.
 3. Both: 40 m silhouette strip, from behind, against a pale dusk road, accent only readable as one colour band each.
 4. Accent placement sheet: rust-orange (sash, wraps, strap) and blue-teal 2F6F8F (mantle trim, wraps, strap) next to a swatch of cairn teal 7FD6C8 to prove they differ.
 5. Props: bedroll (tied, untied, laid at the Snett), short hooded mantle, kit (sword, shield), belt hook and neck cord with the stick.
