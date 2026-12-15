@@ -15,14 +15,16 @@ Status: own = made by us with our tools; licensed = licence text in the repo; un
 | Spider enemies (placeholder for the Ch1 roster) | Assets/Resources/Creatures | Quaternius | none recorded | CC0 1.0 per Assets/Resources/Creatures/Quaternius_License.txt | licensed |
 | Weapons | Assets/Resources/Weapons | Quaternius | none recorded | CC0 1.0 per Assets/Resources/Weapons/Quaternius_License.txt | licensed |
 | Main menu music main_menu.mp3 | Assets/Resources/Audio | "Defending the Village" by Benjamin Botkin, uppbeat.io | none | Uppbeat licence terms not recorded in the repo (Botkin_Credit.txt gives credit only) | unknown |
-| Footsteps (dirt 1-5, stone 1-6), jump_start, jump_land, water_splash, submerged, take_item, restore, arrow_impact, arrow_release, bell_toll, boss_enter, ambience_loop (wav) | Assets/Resources/Audio | not recorded | not recorded | not recorded | unknown |
+| Sound effects and ambience cut from Freesound clips | Assets/Game/*/Resources/Audio | Per-clip source URL, author and licence in refs/audio/proof-log.csv (CC0 or CC BY); credit lines in Assets/Game/Menus/Resources/Audio/AUDIO_CREDITS.txt, shown on the credits screen | unity-tools audio/clean_cue.py | CC0, CC BY 3.0 and CC BY 4.0, read on each Freesound page | licensed |
+| Chest, Well | Assets/Resources/Chest, Cave/Well.FBX | CGTrader free models, sources confirmed 2026-12-06 (D-093, D-095); Well by masius (D-094) | none | CGTrader free licence, terms text not yet saved; chest designer not yet recorded | licensed, credit incomplete |
+| Shovel (Gravedigger's spade) | Assets/Scenery/Resources/Ch1/Props/Ch1_Spade.fbx | "Shovel" by Teslov, sketchfab.com/3d-models/shovel-2301339e2f1c4418837e0b3b534ce02d, converted from glTF with Blender 2026-12-15 | Blender 5.3 | CC-BY-4.0, text beside the model, credit in CreditsText | licensed |
 | menu_click, menu_back, menu_confirm, parry, sword_swing, heartbeat, spider_hurt, spider_death (mp3), spider_chitter (ogg) | Assets/Resources/Audio | not recorded | not recorded | not recorded | unknown |
 | Lumb logo and glyph | Assets/Art/Branding, Assets/Resources/Branding | not recorded | not recorded | not recorded | unknown |
 | Concept art | projects/lumb/concept_art | not shipped in the build | not recorded | not recorded | unknown (not in the build) |
 
 ## Unknown, needs a human
 
-1. Every audio file except the menu music credit: find the source and licence.
+1. Audio: the remaining unknown rows are the pre-2026-12-06 clips, which were deleted and replaced from Freesound (see AUDIO_CREDITS.txt). Menu click, back and confirm are CC0 Freesound as of 2026-12-08.
 2. Main menu music: confirm the Uppbeat licence covers a commercial release.
 3. Guide rig and animations: resolved as own (T-432, 2026-12-03).
 4. Logo and glyph: confirm origin.
