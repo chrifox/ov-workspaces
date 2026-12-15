@@ -365,8 +365,7 @@
       "title": "Weapon swap",
       "kind": "sfx",
       "brief": "Cloth and leather shift, a short sheathe or unsling, 0.4 s. Plays on the swap key. Ch1 expansion (T-659).",
-      "acquired": false,
-      "bare": true,
+      "acquired": true,
       "area": "Player"
     },
     {
@@ -583,8 +582,7 @@
       "title": "Boar hoof scrape",
       "kind": "sfx",
       "brief": "Hoof dragging dirt twice, 1 s. The tell before the charge (plays about 1.5 s before it). Ch1 expansion (T-659).",
-      "acquired": false,
-      "bare": true,
+      "acquired": true,
       "area": "Boar"
     },
     {
@@ -613,8 +611,7 @@
       "title": "Boar death",
       "kind": "sfx",
       "brief": "Low wheeze and collapse, 1.5 s. Ch1 expansion (T-659).",
-      "acquired": false,
-      "bare": true,
+      "acquired": true,
       "area": "Boar"
     },
     {
