@@ -2,12 +2,12 @@ repo = '../repos/lumb'
 branch = 'main'
 
 setup_skipped = ["vision", "goal"]
-autopilot = false
+autopilot = true
 auto_push = true
 plan_approval = false
 parallel = 2
 get_a_guy_in = true
-autopilot_milestone = "M-034"
+autopilot_milestone = "M-035"
 [stack.unity]
 kind      = "unity"
 dir       = "."
@@ -33,12 +33,9 @@ max_unreviewed = 0
 [qa]
 command         = '"B:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Unity.exe" -projectPath . -executeMethod Ov.Qa.Editor.QaEditorEntry.Play -ovQaOut {out} -ovQaSeconds 120 -logFile {out}/unity.log'
 timeout_minutes = 15
+proof_command   = '"B:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Unity.exe" -projectPath . -executeMethod Ov.Qa.Editor.QaEditorEntry.Play -ovQaOut {out} -ovQaScenario proof -ovQaSeconds 600 -logFile {out}/unity.log'
 scenarios       = "Assets/Game/QaScenarios"
 enabled = true
 
 [qa.audit]
 enabled = true
-
-[qa.web]
-url = "http://localhost:5757"
-storage_state = ".cache/auth/web.json"
