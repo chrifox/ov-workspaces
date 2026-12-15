@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.12.0: Ch1 rework playtest (2026-12-15)
+Update the playtest bot and design/playtest.md for the M-035 Ch1 rework, run the automated playtest, and turn failures into bugfix tickets
+
+- T-817 Update playtest bot checks and playtest.md for the reworked Ch1 opening, Scruff and guide
+
 ## v0.11.0: Ch1 rework 2026-12-14 (2026-12-15)
 Rework Ch1 from the 2026-12-14 author feedback: wake injured at the river, Scruff leads, no regen, ghouls that rise unless the spade ends them, circling enemies, the Draw as a power over balance, darker corrupted look, dog guide and the sick-guide boss reveal
 

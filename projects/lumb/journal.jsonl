@@ -2815,3 +2815,617 @@
 {"seq":2815,"at":"2026-12-15T06:47:46Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-823","type":"created","from":"","to":"draft","note":"[unverified] Exception in Z01: UnityException: CreateImpl is not allowed to be called from a Mo...","files":null}
 {"seq":2816,"at":"2026-12-15T06:48:37Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-822","type":"status","from":"draft","to":"closed","note":"ov: T-822 closed","files":null}
 {"seq":2817,"at":"2026-12-15T06:48:37Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-823","type":"status","from":"draft","to":"closed","note":"ov: T-823 closed","files":null}
+{"seq":2818,"at":"2026-12-15T07:15:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-824","type":"created","from":"","to":"draft","note":"[unverified] Z01-GOLDEN soft-lock: hit the 180 s zone cap: 0/4 flags and deeds earned by play; ...","files":null}
+{"seq":2819,"at":"2026-12-15T07:15:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-825","type":"created","from":"","to":"draft","note":"[unverified] Z02-GOLDEN soft-lock: stuck: moved under 1 m with no new flag or deed for 20 s: 2/...","files":null}
+{"seq":2820,"at":"2026-12-15T07:15:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-826","type":"created","from":"","to":"draft","note":"[unverified] Z03-GOLDEN soft-lock: hit the 180 s zone cap: 2/3 flags and deeds earned by play; ...","files":null}
+{"seq":2821,"at":"2026-12-15T07:15:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-827","type":"created","from":"","to":"draft","note":"[unverified] Z05-GOLDEN soft-lock: hit the 180 s zone cap: 3/4 flags and deeds earned by play; ...","files":null}
+{"seq":2822,"at":"2026-12-15T07:15:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-828","type":"created","from":"","to":"draft","note":"[unverified] Z01-GIFT-OFFER soft-lock: stuck: moved under 1 m with no new flag or deed for 20 s...","files":null}
+{"seq":2823,"at":"2026-12-15T07:15:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-829","type":"created","from":"","to":"draft","note":"[unverified] Z03-RUIN-TORCH soft-lock: hit the 180 s zone cap: torch out and ghoul roused 0.60 ...","files":null}
+{"seq":2824,"at":"2026-12-15T07:34:47Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-819","type":"field","from":"","to":"","note":"ov: T-819 edited","files":null}
+{"seq":2825,"at":"2026-12-15T07:34:49Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-819","type":"status","from":"ready","to":"active","note":"ov: T-819 active (worker-819)","files":null}
+{"seq":2826,"at":"2026-12-15T07:35:19Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-824","type":"field","from":"","to":"","note":"ov: T-824 edited","files":null}
+{"seq":2827,"at":"2026-12-15T07:35:30Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-824","type":"status","from":"draft","to":"ready","note":"ov: T-824 ready","files":null}
+{"seq":2828,"at":"2026-12-15T07:35:41Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-828","type":"status","from":"draft","to":"closed","note":"ov: T-828 closed","files":null}
+{"seq":2829,"at":"2026-12-15T07:35:41Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-826","type":"field","from":"","to":"","note":"ov: T-826 edited","files":null}
+{"seq":2830,"at":"2026-12-15T07:35:41Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-829","type":"status","from":"draft","to":"closed","note":"ov: T-829 closed","files":null}
+{"seq":2831,"at":"2026-12-15T07:35:41Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-827","type":"field","from":"","to":"","note":"ov: T-827 edited","files":null}
+{"seq":2832,"at":"2026-12-15T07:35:42Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-820","type":"field","from":"","to":"","note":"ov: T-820 edited","files":null}
+{"seq":2833,"at":"2026-12-15T07:35:42Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-825","type":"field","from":"","to":"","note":"ov: T-825 edited","files":null}
+{"seq":2834,"at":"2026-12-15T07:35:42Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-825","type":"status","from":"draft","to":"ready","note":"ov: T-825 ready","files":null}
+{"seq":2835,"at":"2026-12-15T07:35:42Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-826","type":"status","from":"draft","to":"ready","note":"ov: T-826 ready","files":null}
+{"seq":2836,"at":"2026-12-15T07:35:42Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-827","type":"status","from":"draft","to":"ready","note":"ov: T-827 ready","files":null}
+{"seq":2837,"at":"2026-12-15T07:35:42Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-818","type":"field","from":"","to":"","note":"ov: T-818 edited","files":null}
+{"seq":2838,"at":"2026-12-15T07:44:29Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-819-worker-1797320089899"},"ticket":"T-735","type":"field","from":"","to":"","note":"","files":null}
+{"seq":2839,"at":"2026-12-15T07:45:23Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-819-worker-1797320089899"},"ticket":"T-819","type":"status","from":"active","to":"review","note":"ov: T-819 review","files":null}
+{"seq":2840,"at":"2026-12-15T07:45:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-819","type":"field","from":"","to":"","note":"ov: T-819 session","files":null}
+{"seq":2841,"at":"2026-12-15T07:45:47Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-819-reviewer-1797320728182"},"ticket":"T-819","type":"landed","from":"","to":"6e7babd768b2686a3ab3a8db3892f6481925a0c1","note":"T-819: Fix falling through the world when Continue loads a save at cairn S1","files":["Assets/Game/Regions/LowRoad/Ch1Ground.cs","Assets/Game/Regions/LowRoad/Ch1Level.cs"]}
+{"seq":2842,"at":"2026-12-15T07:45:52Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-819-reviewer-1797320728182"},"ticket":"T-819","type":"status","from":"review","to":"done","note":"ov: T-819 done","files":null}
+{"seq":2843,"at":"2026-12-15T08:14:19Z","actor":{"kind":"agent","id":"overseer","run":"lumb-overseer-overseer-1797322440770"},"ticket":"T-824","type":"status","from":"ready","to":"active","note":"ov: T-824 active (worker-824)","files":null}
+{"seq":2844,"at":"2026-12-15T08:20:41Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-357","type":"status","from":"done","to":"deleted","note":"ov: T-357 deleted","files":null}
+{"seq":2845,"at":"2026-12-15T08:20:41Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-293","type":"status","from":"done","to":"deleted","note":"ov: T-293 deleted","files":null}
+{"seq":2846,"at":"2026-12-15T08:20:41Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-024","type":"status","from":"done","to":"deleted","note":"ov: T-024 deleted","files":null}
+{"seq":2847,"at":"2026-12-15T08:20:41Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-021","type":"status","from":"done","to":"deleted","note":"ov: T-021 deleted","files":null}
+{"seq":2848,"at":"2026-12-15T08:20:41Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-337","type":"status","from":"done","to":"deleted","note":"ov: T-337 deleted","files":null}
+{"seq":2849,"at":"2026-12-15T08:20:41Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-334","type":"status","from":"done","to":"deleted","note":"ov: T-334 deleted","files":null}
+{"seq":2850,"at":"2026-12-15T08:20:41Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-333","type":"status","from":"done","to":"deleted","note":"ov: T-333 deleted","files":null}
+{"seq":2851,"at":"2026-12-15T08:20:41Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-332","type":"status","from":"done","to":"deleted","note":"ov: T-332 deleted","files":null}
+{"seq":2852,"at":"2026-12-15T08:20:41Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-338","type":"status","from":"done","to":"deleted","note":"ov: T-338 deleted","files":null}
+{"seq":2853,"at":"2026-12-15T08:20:41Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-339","type":"status","from":"done","to":"deleted","note":"ov: T-339 deleted","files":null}
+{"seq":2854,"at":"2026-12-15T08:20:41Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-340","type":"status","from":"done","to":"deleted","note":"ov: T-340 deleted","files":null}
+{"seq":2855,"at":"2026-12-15T08:20:41Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-328","type":"status","from":"done","to":"deleted","note":"ov: T-328 deleted","files":null}
+{"seq":2856,"at":"2026-12-15T08:20:41Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-356","type":"status","from":"done","to":"deleted","note":"ov: T-356 deleted","files":null}
+{"seq":2857,"at":"2026-12-15T08:20:41Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-326","type":"status","from":"done","to":"deleted","note":"ov: T-326 deleted","files":null}
+{"seq":2858,"at":"2026-12-15T08:20:42Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-323","type":"status","from":"done","to":"deleted","note":"ov: T-323 deleted","files":null}
+{"seq":2859,"at":"2026-12-15T08:20:42Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-023","type":"status","from":"done","to":"deleted","note":"ov: T-023 deleted","files":null}
+{"seq":2860,"at":"2026-12-15T08:20:42Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-025","type":"status","from":"done","to":"deleted","note":"ov: T-025 deleted","files":null}
+{"seq":2861,"at":"2026-12-15T08:20:42Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-321","type":"status","from":"done","to":"deleted","note":"ov: T-321 deleted","files":null}
+{"seq":2862,"at":"2026-12-15T08:20:42Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-099","type":"status","from":"done","to":"deleted","note":"ov: T-099 deleted","files":null}
+{"seq":2863,"at":"2026-12-15T08:20:42Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-028","type":"status","from":"done","to":"deleted","note":"ov: T-028 deleted","files":null}
+{"seq":2864,"at":"2026-12-15T08:20:42Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-029","type":"status","from":"done","to":"deleted","note":"ov: T-029 deleted","files":null}
+{"seq":2865,"at":"2026-12-15T08:20:42Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-030","type":"status","from":"done","to":"deleted","note":"ov: T-030 deleted","files":null}
+{"seq":2866,"at":"2026-12-15T08:20:42Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-031","type":"status","from":"done","to":"deleted","note":"ov: T-031 deleted","files":null}
+{"seq":2867,"at":"2026-12-15T08:20:42Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-032","type":"status","from":"done","to":"deleted","note":"ov: T-032 deleted","files":null}
+{"seq":2868,"at":"2026-12-15T08:20:42Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-033","type":"status","from":"done","to":"deleted","note":"ov: T-033 deleted","files":null}
+{"seq":2869,"at":"2026-12-15T08:20:43Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-034","type":"status","from":"done","to":"deleted","note":"ov: T-034 deleted","files":null}
+{"seq":2870,"at":"2026-12-15T08:20:43Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-035","type":"status","from":"done","to":"deleted","note":"ov: T-035 deleted","files":null}
+{"seq":2871,"at":"2026-12-15T08:20:43Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-036","type":"status","from":"done","to":"deleted","note":"ov: T-036 deleted","files":null}
+{"seq":2872,"at":"2026-12-15T08:20:43Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-037","type":"status","from":"done","to":"deleted","note":"ov: T-037 deleted","files":null}
+{"seq":2873,"at":"2026-12-15T08:20:43Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-038","type":"status","from":"done","to":"deleted","note":"ov: T-038 deleted","files":null}
+{"seq":2874,"at":"2026-12-15T08:20:43Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-039","type":"status","from":"done","to":"deleted","note":"ov: T-039 deleted","files":null}
+{"seq":2875,"at":"2026-12-15T08:20:43Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-040","type":"status","from":"done","to":"deleted","note":"ov: T-040 deleted","files":null}
+{"seq":2876,"at":"2026-12-15T08:20:43Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-041","type":"status","from":"done","to":"deleted","note":"ov: T-041 deleted","files":null}
+{"seq":2877,"at":"2026-12-15T08:20:43Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-042","type":"status","from":"done","to":"deleted","note":"ov: T-042 deleted","files":null}
+{"seq":2878,"at":"2026-12-15T08:20:43Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-043","type":"status","from":"done","to":"deleted","note":"ov: T-043 deleted","files":null}
+{"seq":2879,"at":"2026-12-15T08:20:43Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-044","type":"status","from":"done","to":"deleted","note":"ov: T-044 deleted","files":null}
+{"seq":2880,"at":"2026-12-15T08:20:44Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-045","type":"status","from":"done","to":"deleted","note":"ov: T-045 deleted","files":null}
+{"seq":2881,"at":"2026-12-15T08:20:44Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-046","type":"status","from":"done","to":"deleted","note":"ov: T-046 deleted","files":null}
+{"seq":2882,"at":"2026-12-15T08:20:44Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-047","type":"status","from":"done","to":"deleted","note":"ov: T-047 deleted","files":null}
+{"seq":2883,"at":"2026-12-15T08:20:44Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-048","type":"status","from":"done","to":"deleted","note":"ov: T-048 deleted","files":null}
+{"seq":2884,"at":"2026-12-15T08:20:44Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-049","type":"status","from":"done","to":"deleted","note":"ov: T-049 deleted","files":null}
+{"seq":2885,"at":"2026-12-15T08:20:44Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-050","type":"status","from":"done","to":"deleted","note":"ov: T-050 deleted","files":null}
+{"seq":2886,"at":"2026-12-15T08:20:44Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-051","type":"status","from":"done","to":"deleted","note":"ov: T-051 deleted","files":null}
+{"seq":2887,"at":"2026-12-15T08:20:44Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-052","type":"status","from":"done","to":"deleted","note":"ov: T-052 deleted","files":null}
+{"seq":2888,"at":"2026-12-15T08:20:44Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-053","type":"status","from":"done","to":"deleted","note":"ov: T-053 deleted","files":null}
+{"seq":2889,"at":"2026-12-15T08:20:44Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-054","type":"status","from":"done","to":"deleted","note":"ov: T-054 deleted","files":null}
+{"seq":2890,"at":"2026-12-15T08:20:44Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-055","type":"status","from":"done","to":"deleted","note":"ov: T-055 deleted","files":null}
+{"seq":2891,"at":"2026-12-15T08:20:44Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-056","type":"status","from":"done","to":"deleted","note":"ov: T-056 deleted","files":null}
+{"seq":2892,"at":"2026-12-15T08:20:45Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-057","type":"status","from":"done","to":"deleted","note":"ov: T-057 deleted","files":null}
+{"seq":2893,"at":"2026-12-15T08:20:45Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-058","type":"status","from":"done","to":"deleted","note":"ov: T-058 deleted","files":null}
+{"seq":2894,"at":"2026-12-15T08:20:45Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-059","type":"status","from":"done","to":"deleted","note":"ov: T-059 deleted","files":null}
+{"seq":2895,"at":"2026-12-15T08:20:45Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-060","type":"status","from":"done","to":"deleted","note":"ov: T-060 deleted","files":null}
+{"seq":2896,"at":"2026-12-15T08:20:45Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-361","type":"status","from":"done","to":"deleted","note":"ov: T-361 deleted","files":null}
+{"seq":2897,"at":"2026-12-15T08:20:45Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-318","type":"status","from":"done","to":"deleted","note":"ov: T-318 deleted","files":null}
+{"seq":2898,"at":"2026-12-15T08:20:45Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-362","type":"status","from":"done","to":"deleted","note":"ov: T-362 deleted","files":null}
+{"seq":2899,"at":"2026-12-15T08:20:45Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-316","type":"status","from":"done","to":"deleted","note":"ov: T-316 deleted","files":null}
+{"seq":2900,"at":"2026-12-15T08:20:45Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-065","type":"status","from":"done","to":"deleted","note":"ov: T-065 deleted","files":null}
+{"seq":2901,"at":"2026-12-15T08:20:45Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-066","type":"status","from":"done","to":"deleted","note":"ov: T-066 deleted","files":null}
+{"seq":2902,"at":"2026-12-15T08:20:45Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-315","type":"status","from":"done","to":"deleted","note":"ov: T-315 deleted","files":null}
+{"seq":2903,"at":"2026-12-15T08:20:45Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-068","type":"status","from":"done","to":"deleted","note":"ov: T-068 deleted","files":null}
+{"seq":2904,"at":"2026-12-15T08:20:46Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-313","type":"status","from":"done","to":"deleted","note":"ov: T-313 deleted","files":null}
+{"seq":2905,"at":"2026-12-15T08:20:46Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-070","type":"status","from":"done","to":"deleted","note":"ov: T-070 deleted","files":null}
+{"seq":2906,"at":"2026-12-15T08:20:46Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-312","type":"status","from":"done","to":"deleted","note":"ov: T-312 deleted","files":null}
+{"seq":2907,"at":"2026-12-15T08:20:46Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-311","type":"status","from":"done","to":"deleted","note":"ov: T-311 deleted","files":null}
+{"seq":2908,"at":"2026-12-15T08:20:46Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-073","type":"status","from":"done","to":"deleted","note":"ov: T-073 deleted","files":null}
+{"seq":2909,"at":"2026-12-15T08:20:46Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-074","type":"status","from":"done","to":"deleted","note":"ov: T-074 deleted","files":null}
+{"seq":2910,"at":"2026-12-15T08:20:46Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-075","type":"status","from":"done","to":"deleted","note":"ov: T-075 deleted","files":null}
+{"seq":2911,"at":"2026-12-15T08:20:46Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-310","type":"status","from":"done","to":"deleted","note":"ov: T-310 deleted","files":null}
+{"seq":2912,"at":"2026-12-15T08:20:46Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-309","type":"status","from":"done","to":"deleted","note":"ov: T-309 deleted","files":null}
+{"seq":2913,"at":"2026-12-15T08:20:46Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-308","type":"status","from":"done","to":"deleted","note":"ov: T-308 deleted","files":null}
+{"seq":2914,"at":"2026-12-15T08:20:46Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-307","type":"status","from":"done","to":"deleted","note":"ov: T-307 deleted","files":null}
+{"seq":2915,"at":"2026-12-15T08:20:47Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-306","type":"status","from":"done","to":"deleted","note":"ov: T-306 deleted","files":null}
+{"seq":2916,"at":"2026-12-15T08:20:47Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-363","type":"status","from":"done","to":"deleted","note":"ov: T-363 deleted","files":null}
+{"seq":2917,"at":"2026-12-15T08:20:47Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-285","type":"status","from":"done","to":"deleted","note":"ov: T-285 deleted","files":null}
+{"seq":2918,"at":"2026-12-15T08:20:47Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-303","type":"status","from":"done","to":"deleted","note":"ov: T-303 deleted","files":null}
+{"seq":2919,"at":"2026-12-15T08:20:47Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-302","type":"status","from":"done","to":"deleted","note":"ov: T-302 deleted","files":null}
+{"seq":2920,"at":"2026-12-15T08:20:47Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-085","type":"status","from":"done","to":"deleted","note":"ov: T-085 deleted","files":null}
+{"seq":2921,"at":"2026-12-15T08:20:47Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-086","type":"status","from":"done","to":"deleted","note":"ov: T-086 deleted","files":null}
+{"seq":2922,"at":"2026-12-15T08:20:47Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-087","type":"status","from":"done","to":"deleted","note":"ov: T-087 deleted","files":null}
+{"seq":2923,"at":"2026-12-15T08:20:47Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-088","type":"status","from":"done","to":"deleted","note":"ov: T-088 deleted","files":null}
+{"seq":2924,"at":"2026-12-15T08:20:47Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-089","type":"status","from":"done","to":"deleted","note":"ov: T-089 deleted","files":null}
+{"seq":2925,"at":"2026-12-15T08:20:47Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-090","type":"status","from":"done","to":"deleted","note":"ov: T-090 deleted","files":null}
+{"seq":2926,"at":"2026-12-15T08:20:47Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-091","type":"status","from":"done","to":"deleted","note":"ov: T-091 deleted","files":null}
+{"seq":2927,"at":"2026-12-15T08:20:48Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-092","type":"status","from":"done","to":"deleted","note":"ov: T-092 deleted","files":null}
+{"seq":2928,"at":"2026-12-15T08:20:48Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-093","type":"status","from":"done","to":"deleted","note":"ov: T-093 deleted","files":null}
+{"seq":2929,"at":"2026-12-15T08:20:48Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-094","type":"status","from":"done","to":"deleted","note":"ov: T-094 deleted","files":null}
+{"seq":2930,"at":"2026-12-15T08:20:48Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-095","type":"status","from":"done","to":"deleted","note":"ov: T-095 deleted","files":null}
+{"seq":2931,"at":"2026-12-15T08:20:48Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-301","type":"status","from":"done","to":"deleted","note":"ov: T-301 deleted","files":null}
+{"seq":2932,"at":"2026-12-15T08:20:48Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-097","type":"status","from":"done","to":"deleted","note":"ov: T-097 deleted","files":null}
+{"seq":2933,"at":"2026-12-15T08:20:48Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-098","type":"status","from":"done","to":"deleted","note":"ov: T-098 deleted","files":null}
+{"seq":2934,"at":"2026-12-15T08:20:48Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-360","type":"status","from":"done","to":"deleted","note":"ov: T-360 deleted","files":null}
+{"seq":2935,"at":"2026-12-15T08:20:48Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-100","type":"status","from":"done","to":"deleted","note":"ov: T-100 deleted","files":null}
+{"seq":2936,"at":"2026-12-15T08:20:48Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-101","type":"status","from":"done","to":"deleted","note":"ov: T-101 deleted","files":null}
+{"seq":2937,"at":"2026-12-15T08:20:48Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-300","type":"status","from":"done","to":"deleted","note":"ov: T-300 deleted","files":null}
+{"seq":2938,"at":"2026-12-15T08:20:48Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-103","type":"status","from":"done","to":"deleted","note":"ov: T-103 deleted","files":null}
+{"seq":2939,"at":"2026-12-15T08:20:49Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-104","type":"status","from":"done","to":"deleted","note":"ov: T-104 deleted","files":null}
+{"seq":2940,"at":"2026-12-15T08:20:49Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-105","type":"status","from":"done","to":"deleted","note":"ov: T-105 deleted","files":null}
+{"seq":2941,"at":"2026-12-15T08:20:49Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-106","type":"status","from":"done","to":"deleted","note":"ov: T-106 deleted","files":null}
+{"seq":2942,"at":"2026-12-15T08:20:49Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-107","type":"status","from":"done","to":"deleted","note":"ov: T-107 deleted","files":null}
+{"seq":2943,"at":"2026-12-15T08:20:49Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-108","type":"status","from":"done","to":"deleted","note":"ov: T-108 deleted","files":null}
+{"seq":2944,"at":"2026-12-15T08:20:49Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-109","type":"status","from":"done","to":"deleted","note":"ov: T-109 deleted","files":null}
+{"seq":2945,"at":"2026-12-15T08:20:49Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-110","type":"status","from":"done","to":"deleted","note":"ov: T-110 deleted","files":null}
+{"seq":2946,"at":"2026-12-15T08:20:49Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-111","type":"status","from":"done","to":"deleted","note":"ov: T-111 deleted","files":null}
+{"seq":2947,"at":"2026-12-15T08:20:49Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-112","type":"status","from":"done","to":"deleted","note":"ov: T-112 deleted","files":null}
+{"seq":2948,"at":"2026-12-15T08:20:49Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-113","type":"status","from":"done","to":"deleted","note":"ov: T-113 deleted","files":null}
+{"seq":2949,"at":"2026-12-15T08:20:49Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-114","type":"status","from":"done","to":"deleted","note":"ov: T-114 deleted","files":null}
+{"seq":2950,"at":"2026-12-15T08:20:50Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-115","type":"status","from":"done","to":"deleted","note":"ov: T-115 deleted","files":null}
+{"seq":2951,"at":"2026-12-15T08:20:50Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-116","type":"status","from":"done","to":"deleted","note":"ov: T-116 deleted","files":null}
+{"seq":2952,"at":"2026-12-15T08:20:50Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-117","type":"status","from":"done","to":"deleted","note":"ov: T-117 deleted","files":null}
+{"seq":2953,"at":"2026-12-15T08:20:50Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-118","type":"status","from":"done","to":"deleted","note":"ov: T-118 deleted","files":null}
+{"seq":2954,"at":"2026-12-15T08:20:50Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-119","type":"status","from":"done","to":"deleted","note":"ov: T-119 deleted","files":null}
+{"seq":2955,"at":"2026-12-15T08:20:50Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-120","type":"status","from":"done","to":"deleted","note":"ov: T-120 deleted","files":null}
+{"seq":2956,"at":"2026-12-15T08:20:50Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-121","type":"status","from":"done","to":"deleted","note":"ov: T-121 deleted","files":null}
+{"seq":2957,"at":"2026-12-15T08:20:50Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-122","type":"status","from":"done","to":"deleted","note":"ov: T-122 deleted","files":null}
+{"seq":2958,"at":"2026-12-15T08:20:50Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-123","type":"status","from":"done","to":"deleted","note":"ov: T-123 deleted","files":null}
+{"seq":2959,"at":"2026-12-15T08:20:50Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-124","type":"status","from":"done","to":"deleted","note":"ov: T-124 deleted","files":null}
+{"seq":2960,"at":"2026-12-15T08:20:50Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-125","type":"status","from":"done","to":"deleted","note":"ov: T-125 deleted","files":null}
+{"seq":2961,"at":"2026-12-15T08:20:50Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-126","type":"status","from":"done","to":"deleted","note":"ov: T-126 deleted","files":null}
+{"seq":2962,"at":"2026-12-15T08:20:51Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-127","type":"status","from":"done","to":"deleted","note":"ov: T-127 deleted","files":null}
+{"seq":2963,"at":"2026-12-15T08:20:51Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-128","type":"status","from":"done","to":"deleted","note":"ov: T-128 deleted","files":null}
+{"seq":2964,"at":"2026-12-15T08:20:51Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-129","type":"status","from":"done","to":"deleted","note":"ov: T-129 deleted","files":null}
+{"seq":2965,"at":"2026-12-15T08:20:51Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-130","type":"status","from":"done","to":"deleted","note":"ov: T-130 deleted","files":null}
+{"seq":2966,"at":"2026-12-15T08:20:51Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-131","type":"status","from":"done","to":"deleted","note":"ov: T-131 deleted","files":null}
+{"seq":2967,"at":"2026-12-15T08:20:51Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-132","type":"status","from":"done","to":"deleted","note":"ov: T-132 deleted","files":null}
+{"seq":2968,"at":"2026-12-15T08:20:51Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-133","type":"status","from":"done","to":"deleted","note":"ov: T-133 deleted","files":null}
+{"seq":2969,"at":"2026-12-15T08:20:51Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-134","type":"status","from":"done","to":"deleted","note":"ov: T-134 deleted","files":null}
+{"seq":2970,"at":"2026-12-15T08:20:51Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-135","type":"status","from":"done","to":"deleted","note":"ov: T-135 deleted","files":null}
+{"seq":2971,"at":"2026-12-15T08:20:51Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-136","type":"status","from":"done","to":"deleted","note":"ov: T-136 deleted","files":null}
+{"seq":2972,"at":"2026-12-15T08:20:51Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-137","type":"status","from":"done","to":"deleted","note":"ov: T-137 deleted","files":null}
+{"seq":2973,"at":"2026-12-15T08:20:51Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-138","type":"status","from":"done","to":"deleted","note":"ov: T-138 deleted","files":null}
+{"seq":2974,"at":"2026-12-15T08:20:52Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-139","type":"status","from":"done","to":"deleted","note":"ov: T-139 deleted","files":null}
+{"seq":2975,"at":"2026-12-15T08:20:52Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-140","type":"status","from":"done","to":"deleted","note":"ov: T-140 deleted","files":null}
+{"seq":2976,"at":"2026-12-15T08:20:52Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-141","type":"status","from":"done","to":"deleted","note":"ov: T-141 deleted","files":null}
+{"seq":2977,"at":"2026-12-15T08:20:52Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-299","type":"status","from":"done","to":"deleted","note":"ov: T-299 deleted","files":null}
+{"seq":2978,"at":"2026-12-15T08:20:52Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-298","type":"status","from":"done","to":"deleted","note":"ov: T-298 deleted","files":null}
+{"seq":2979,"at":"2026-12-15T08:20:52Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-297","type":"status","from":"done","to":"deleted","note":"ov: T-297 deleted","files":null}
+{"seq":2980,"at":"2026-12-15T08:20:52Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-296","type":"status","from":"done","to":"deleted","note":"ov: T-296 deleted","files":null}
+{"seq":2981,"at":"2026-12-15T08:20:52Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-284","type":"status","from":"done","to":"deleted","note":"ov: T-284 deleted","files":null}
+{"seq":2982,"at":"2026-12-15T08:20:52Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-286","type":"status","from":"done","to":"deleted","note":"ov: T-286 deleted","files":null}
+{"seq":2983,"at":"2026-12-15T08:20:52Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-292","type":"status","from":"done","to":"deleted","note":"ov: T-292 deleted","files":null}
+{"seq":2984,"at":"2026-12-15T08:20:52Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-291","type":"status","from":"done","to":"deleted","note":"ov: T-291 deleted","files":null}
+{"seq":2985,"at":"2026-12-15T08:20:52Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-283","type":"status","from":"done","to":"deleted","note":"ov: T-283 deleted","files":null}
+{"seq":2986,"at":"2026-12-15T08:20:53Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-151","type":"status","from":"done","to":"deleted","note":"ov: T-151 deleted","files":null}
+{"seq":2987,"at":"2026-12-15T08:20:53Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-152","type":"status","from":"done","to":"deleted","note":"ov: T-152 deleted","files":null}
+{"seq":2988,"at":"2026-12-15T08:20:53Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-153","type":"status","from":"done","to":"deleted","note":"ov: T-153 deleted","files":null}
+{"seq":2989,"at":"2026-12-15T08:20:53Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-154","type":"status","from":"done","to":"deleted","note":"ov: T-154 deleted","files":null}
+{"seq":2990,"at":"2026-12-15T08:20:53Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-155","type":"status","from":"done","to":"deleted","note":"ov: T-155 deleted","files":null}
+{"seq":2991,"at":"2026-12-15T08:20:53Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-156","type":"status","from":"done","to":"deleted","note":"ov: T-156 deleted","files":null}
+{"seq":2992,"at":"2026-12-15T08:20:53Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-157","type":"status","from":"done","to":"deleted","note":"ov: T-157 deleted","files":null}
+{"seq":2993,"at":"2026-12-15T08:20:53Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-158","type":"status","from":"done","to":"deleted","note":"ov: T-158 deleted","files":null}
+{"seq":2994,"at":"2026-12-15T08:20:53Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-159","type":"status","from":"done","to":"deleted","note":"ov: T-159 deleted","files":null}
+{"seq":2995,"at":"2026-12-15T08:20:53Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-160","type":"status","from":"done","to":"deleted","note":"ov: T-160 deleted","files":null}
+{"seq":2996,"at":"2026-12-15T08:20:53Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-161","type":"status","from":"done","to":"deleted","note":"ov: T-161 deleted","files":null}
+{"seq":2997,"at":"2026-12-15T08:20:53Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-162","type":"status","from":"done","to":"deleted","note":"ov: T-162 deleted","files":null}
+{"seq":2998,"at":"2026-12-15T08:20:54Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-163","type":"status","from":"done","to":"deleted","note":"ov: T-163 deleted","files":null}
+{"seq":2999,"at":"2026-12-15T08:20:54Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-164","type":"status","from":"done","to":"deleted","note":"ov: T-164 deleted","files":null}
+{"seq":3000,"at":"2026-12-15T08:20:54Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-165","type":"status","from":"done","to":"deleted","note":"ov: T-165 deleted","files":null}
+{"seq":3001,"at":"2026-12-15T08:20:54Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-166","type":"status","from":"done","to":"deleted","note":"ov: T-166 deleted","files":null}
+{"seq":3002,"at":"2026-12-15T08:20:54Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-290","type":"status","from":"done","to":"deleted","note":"ov: T-290 deleted","files":null}
+{"seq":3003,"at":"2026-12-15T08:20:54Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-289","type":"status","from":"done","to":"deleted","note":"ov: T-289 deleted","files":null}
+{"seq":3004,"at":"2026-12-15T08:20:54Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-288","type":"status","from":"done","to":"deleted","note":"ov: T-288 deleted","files":null}
+{"seq":3005,"at":"2026-12-15T08:20:54Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-336","type":"status","from":"done","to":"deleted","note":"ov: T-336 deleted","files":null}
+{"seq":3006,"at":"2026-12-15T08:20:54Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-287","type":"status","from":"done","to":"deleted","note":"ov: T-287 deleted","files":null}
+{"seq":3007,"at":"2026-12-15T08:20:54Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-172","type":"status","from":"done","to":"deleted","note":"ov: T-172 deleted","files":null}
+{"seq":3008,"at":"2026-12-15T08:20:54Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-173","type":"status","from":"done","to":"deleted","note":"ov: T-173 deleted","files":null}
+{"seq":3009,"at":"2026-12-15T08:20:55Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-174","type":"status","from":"done","to":"deleted","note":"ov: T-174 deleted","files":null}
+{"seq":3010,"at":"2026-12-15T08:20:55Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-175","type":"status","from":"done","to":"deleted","note":"ov: T-175 deleted","files":null}
+{"seq":3011,"at":"2026-12-15T08:20:55Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-176","type":"status","from":"done","to":"deleted","note":"ov: T-176 deleted","files":null}
+{"seq":3012,"at":"2026-12-15T08:20:55Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-282","type":"status","from":"done","to":"deleted","note":"ov: T-282 deleted","files":null}
+{"seq":3013,"at":"2026-12-15T08:20:55Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-178","type":"status","from":"done","to":"deleted","note":"ov: T-178 deleted","files":null}
+{"seq":3014,"at":"2026-12-15T08:20:55Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-179","type":"status","from":"done","to":"deleted","note":"ov: T-179 deleted","files":null}
+{"seq":3015,"at":"2026-12-15T08:20:55Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-180","type":"status","from":"done","to":"deleted","note":"ov: T-180 deleted","files":null}
+{"seq":3016,"at":"2026-12-15T08:20:55Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-181","type":"status","from":"done","to":"deleted","note":"ov: T-181 deleted","files":null}
+{"seq":3017,"at":"2026-12-15T08:20:55Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-182","type":"status","from":"done","to":"deleted","note":"ov: T-182 deleted","files":null}
+{"seq":3018,"at":"2026-12-15T08:20:55Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-183","type":"status","from":"done","to":"deleted","note":"ov: T-183 deleted","files":null}
+{"seq":3019,"at":"2026-12-15T08:20:55Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-184","type":"status","from":"done","to":"deleted","note":"ov: T-184 deleted","files":null}
+{"seq":3020,"at":"2026-12-15T08:20:55Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-185","type":"status","from":"done","to":"deleted","note":"ov: T-185 deleted","files":null}
+{"seq":3021,"at":"2026-12-15T08:20:56Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-186","type":"status","from":"done","to":"deleted","note":"ov: T-186 deleted","files":null}
+{"seq":3022,"at":"2026-12-15T08:20:56Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-187","type":"status","from":"done","to":"deleted","note":"ov: T-187 deleted","files":null}
+{"seq":3023,"at":"2026-12-15T08:20:56Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-188","type":"status","from":"done","to":"deleted","note":"ov: T-188 deleted","files":null}
+{"seq":3024,"at":"2026-12-15T08:20:56Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-189","type":"status","from":"done","to":"deleted","note":"ov: T-189 deleted","files":null}
+{"seq":3025,"at":"2026-12-15T08:20:56Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-190","type":"status","from":"done","to":"deleted","note":"ov: T-190 deleted","files":null}
+{"seq":3026,"at":"2026-12-15T08:20:56Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-191","type":"status","from":"done","to":"deleted","note":"ov: T-191 deleted","files":null}
+{"seq":3027,"at":"2026-12-15T08:20:56Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-192","type":"status","from":"done","to":"deleted","note":"ov: T-192 deleted","files":null}
+{"seq":3028,"at":"2026-12-15T08:20:56Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-193","type":"status","from":"done","to":"deleted","note":"ov: T-193 deleted","files":null}
+{"seq":3029,"at":"2026-12-15T08:20:56Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-194","type":"status","from":"done","to":"deleted","note":"ov: T-194 deleted","files":null}
+{"seq":3030,"at":"2026-12-15T08:20:56Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-195","type":"status","from":"done","to":"deleted","note":"ov: T-195 deleted","files":null}
+{"seq":3031,"at":"2026-12-15T08:20:56Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-196","type":"status","from":"done","to":"deleted","note":"ov: T-196 deleted","files":null}
+{"seq":3032,"at":"2026-12-15T08:20:56Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-197","type":"status","from":"done","to":"deleted","note":"ov: T-197 deleted","files":null}
+{"seq":3033,"at":"2026-12-15T08:20:57Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-198","type":"status","from":"done","to":"deleted","note":"ov: T-198 deleted","files":null}
+{"seq":3034,"at":"2026-12-15T08:20:57Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-281","type":"status","from":"done","to":"deleted","note":"ov: T-281 deleted","files":null}
+{"seq":3035,"at":"2026-12-15T08:20:57Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-280","type":"status","from":"done","to":"deleted","note":"ov: T-280 deleted","files":null}
+{"seq":3036,"at":"2026-12-15T08:20:57Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-366","type":"status","from":"done","to":"deleted","note":"ov: T-366 deleted","files":null}
+{"seq":3037,"at":"2026-12-15T08:20:57Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-278","type":"status","from":"done","to":"deleted","note":"ov: T-278 deleted","files":null}
+{"seq":3038,"at":"2026-12-15T08:20:57Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-203","type":"status","from":"done","to":"deleted","note":"ov: T-203 deleted","files":null}
+{"seq":3039,"at":"2026-12-15T08:20:57Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-204","type":"status","from":"done","to":"deleted","note":"ov: T-204 deleted","files":null}
+{"seq":3040,"at":"2026-12-15T08:20:57Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-205","type":"status","from":"done","to":"deleted","note":"ov: T-205 deleted","files":null}
+{"seq":3041,"at":"2026-12-15T08:20:57Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-206","type":"status","from":"done","to":"deleted","note":"ov: T-206 deleted","files":null}
+{"seq":3042,"at":"2026-12-15T08:20:57Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-207","type":"status","from":"done","to":"deleted","note":"ov: T-207 deleted","files":null}
+{"seq":3043,"at":"2026-12-15T08:20:57Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-277","type":"status","from":"done","to":"deleted","note":"ov: T-277 deleted","files":null}
+{"seq":3044,"at":"2026-12-15T08:20:57Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-209","type":"status","from":"done","to":"deleted","note":"ov: T-209 deleted","files":null}
+{"seq":3045,"at":"2026-12-15T08:20:58Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-211","type":"status","from":"done","to":"deleted","note":"ov: T-211 deleted","files":null}
+{"seq":3046,"at":"2026-12-15T08:20:58Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-212","type":"status","from":"done","to":"deleted","note":"ov: T-212 deleted","files":null}
+{"seq":3047,"at":"2026-12-15T08:20:58Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-213","type":"status","from":"done","to":"deleted","note":"ov: T-213 deleted","files":null}
+{"seq":3048,"at":"2026-12-15T08:20:58Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-214","type":"status","from":"done","to":"deleted","note":"ov: T-214 deleted","files":null}
+{"seq":3049,"at":"2026-12-15T08:20:58Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-215","type":"status","from":"done","to":"deleted","note":"ov: T-215 deleted","files":null}
+{"seq":3050,"at":"2026-12-15T08:20:58Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-216","type":"status","from":"done","to":"deleted","note":"ov: T-216 deleted","files":null}
+{"seq":3051,"at":"2026-12-15T08:20:58Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-217","type":"status","from":"done","to":"deleted","note":"ov: T-217 deleted","files":null}
+{"seq":3052,"at":"2026-12-15T08:20:58Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-218","type":"status","from":"done","to":"deleted","note":"ov: T-218 deleted","files":null}
+{"seq":3053,"at":"2026-12-15T08:20:58Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-219","type":"status","from":"done","to":"deleted","note":"ov: T-219 deleted","files":null}
+{"seq":3054,"at":"2026-12-15T08:20:58Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-220","type":"status","from":"done","to":"deleted","note":"ov: T-220 deleted","files":null}
+{"seq":3055,"at":"2026-12-15T08:20:58Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-221","type":"status","from":"done","to":"deleted","note":"ov: T-221 deleted","files":null}
+{"seq":3056,"at":"2026-12-15T08:20:59Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-222","type":"status","from":"done","to":"deleted","note":"ov: T-222 deleted","files":null}
+{"seq":3057,"at":"2026-12-15T08:20:59Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-276","type":"status","from":"done","to":"deleted","note":"ov: T-276 deleted","files":null}
+{"seq":3058,"at":"2026-12-15T08:20:59Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-275","type":"status","from":"done","to":"deleted","note":"ov: T-275 deleted","files":null}
+{"seq":3059,"at":"2026-12-15T08:20:59Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-225","type":"status","from":"done","to":"deleted","note":"ov: T-225 deleted","files":null}
+{"seq":3060,"at":"2026-12-15T08:20:59Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-226","type":"status","from":"done","to":"deleted","note":"ov: T-226 deleted","files":null}
+{"seq":3061,"at":"2026-12-15T08:20:59Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-227","type":"status","from":"done","to":"deleted","note":"ov: T-227 deleted","files":null}
+{"seq":3062,"at":"2026-12-15T08:20:59Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-228","type":"status","from":"done","to":"deleted","note":"ov: T-228 deleted","files":null}
+{"seq":3063,"at":"2026-12-15T08:20:59Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-229","type":"status","from":"done","to":"deleted","note":"ov: T-229 deleted","files":null}
+{"seq":3064,"at":"2026-12-15T08:20:59Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-230","type":"status","from":"done","to":"deleted","note":"ov: T-230 deleted","files":null}
+{"seq":3065,"at":"2026-12-15T08:20:59Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-231","type":"status","from":"done","to":"deleted","note":"ov: T-231 deleted","files":null}
+{"seq":3066,"at":"2026-12-15T08:20:59Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-232","type":"status","from":"done","to":"deleted","note":"ov: T-232 deleted","files":null}
+{"seq":3067,"at":"2026-12-15T08:20:59Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-233","type":"status","from":"done","to":"deleted","note":"ov: T-233 deleted","files":null}
+{"seq":3068,"at":"2026-12-15T08:21:00Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-274","type":"status","from":"done","to":"deleted","note":"ov: T-274 deleted","files":null}
+{"seq":3069,"at":"2026-12-15T08:21:00Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-235","type":"status","from":"done","to":"deleted","note":"ov: T-235 deleted","files":null}
+{"seq":3070,"at":"2026-12-15T08:21:00Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-236","type":"status","from":"done","to":"deleted","note":"ov: T-236 deleted","files":null}
+{"seq":3071,"at":"2026-12-15T08:21:00Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-272","type":"status","from":"done","to":"deleted","note":"ov: T-272 deleted","files":null}
+{"seq":3072,"at":"2026-12-15T08:21:00Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-271","type":"status","from":"done","to":"deleted","note":"ov: T-271 deleted","files":null}
+{"seq":3073,"at":"2026-12-15T08:21:00Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-239","type":"status","from":"done","to":"deleted","note":"ov: T-239 deleted","files":null}
+{"seq":3074,"at":"2026-12-15T08:21:00Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-269","type":"status","from":"done","to":"deleted","note":"ov: T-269 deleted","files":null}
+{"seq":3075,"at":"2026-12-15T08:21:00Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-268","type":"status","from":"done","to":"deleted","note":"ov: T-268 deleted","files":null}
+{"seq":3076,"at":"2026-12-15T08:21:00Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-267","type":"status","from":"done","to":"deleted","note":"ov: T-267 deleted","files":null}
+{"seq":3077,"at":"2026-12-15T08:21:00Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-244","type":"status","from":"done","to":"deleted","note":"ov: T-244 deleted","files":null}
+{"seq":3078,"at":"2026-12-15T08:21:00Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-245","type":"status","from":"done","to":"deleted","note":"ov: T-245 deleted","files":null}
+{"seq":3079,"at":"2026-12-15T08:21:00Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-266","type":"status","from":"done","to":"deleted","note":"ov: T-266 deleted","files":null}
+{"seq":3080,"at":"2026-12-15T08:21:01Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-247","type":"status","from":"done","to":"deleted","note":"ov: T-247 deleted","files":null}
+{"seq":3081,"at":"2026-12-15T08:21:01Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-248","type":"status","from":"done","to":"deleted","note":"ov: T-248 deleted","files":null}
+{"seq":3082,"at":"2026-12-15T08:21:01Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-249","type":"status","from":"done","to":"deleted","note":"ov: T-249 deleted","files":null}
+{"seq":3083,"at":"2026-12-15T08:21:01Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-250","type":"status","from":"done","to":"deleted","note":"ov: T-250 deleted","files":null}
+{"seq":3084,"at":"2026-12-15T08:21:01Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-265","type":"status","from":"done","to":"deleted","note":"ov: T-265 deleted","files":null}
+{"seq":3085,"at":"2026-12-15T08:21:01Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-264","type":"status","from":"done","to":"deleted","note":"ov: T-264 deleted","files":null}
+{"seq":3086,"at":"2026-12-15T08:21:01Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-253","type":"status","from":"done","to":"deleted","note":"ov: T-253 deleted","files":null}
+{"seq":3087,"at":"2026-12-15T08:21:01Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-368","type":"status","from":"done","to":"deleted","note":"ov: T-368 deleted","files":null}
+{"seq":3088,"at":"2026-12-15T08:21:01Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-255","type":"status","from":"done","to":"deleted","note":"ov: T-255 deleted","files":null}
+{"seq":3089,"at":"2026-12-15T08:21:01Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-257","type":"status","from":"done","to":"deleted","note":"ov: T-257 deleted","files":null}
+{"seq":3090,"at":"2026-12-15T08:21:01Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-258","type":"status","from":"done","to":"deleted","note":"ov: T-258 deleted","files":null}
+{"seq":3091,"at":"2026-12-15T08:21:01Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-259","type":"status","from":"done","to":"deleted","note":"ov: T-259 deleted","files":null}
+{"seq":3092,"at":"2026-12-15T08:21:02Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-260","type":"status","from":"done","to":"deleted","note":"ov: T-260 deleted","files":null}
+{"seq":3093,"at":"2026-12-15T08:21:02Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-261","type":"status","from":"done","to":"deleted","note":"ov: T-261 deleted","files":null}
+{"seq":3094,"at":"2026-12-15T08:21:02Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-262","type":"status","from":"done","to":"deleted","note":"ov: T-262 deleted","files":null}
+{"seq":3095,"at":"2026-12-15T08:21:02Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-263","type":"status","from":"done","to":"deleted","note":"ov: T-263 deleted","files":null}
+{"seq":3096,"at":"2026-12-15T08:21:02Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-364","type":"status","from":"done","to":"deleted","note":"ov: T-364 deleted","files":null}
+{"seq":3097,"at":"2026-12-15T08:21:02Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-367","type":"status","from":"done","to":"deleted","note":"ov: T-367 deleted","files":null}
+{"seq":3098,"at":"2026-12-15T08:21:02Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-365","type":"status","from":"done","to":"deleted","note":"ov: T-365 deleted","files":null}
+{"seq":3099,"at":"2026-12-15T08:21:02Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-384","type":"status","from":"done","to":"deleted","note":"ov: T-384 deleted","files":null}
+{"seq":3100,"at":"2026-12-15T08:21:02Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-392","type":"status","from":"done","to":"deleted","note":"ov: T-392 deleted","files":null}
+{"seq":3101,"at":"2026-12-15T08:21:02Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-402","type":"status","from":"done","to":"deleted","note":"ov: T-402 deleted","files":null}
+{"seq":3102,"at":"2026-12-15T08:21:02Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-403","type":"status","from":"done","to":"deleted","note":"ov: T-403 deleted","files":null}
+{"seq":3103,"at":"2026-12-15T08:21:03Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-404","type":"status","from":"done","to":"deleted","note":"ov: T-404 deleted","files":null}
+{"seq":3104,"at":"2026-12-15T08:21:03Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-405","type":"status","from":"done","to":"deleted","note":"ov: T-405 deleted","files":null}
+{"seq":3105,"at":"2026-12-15T08:21:03Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-395","type":"status","from":"done","to":"deleted","note":"ov: T-395 deleted","files":null}
+{"seq":3106,"at":"2026-12-15T08:21:03Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-396","type":"status","from":"done","to":"deleted","note":"ov: T-396 deleted","files":null}
+{"seq":3107,"at":"2026-12-15T08:21:03Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-407","type":"status","from":"done","to":"deleted","note":"ov: T-407 deleted","files":null}
+{"seq":3108,"at":"2026-12-15T08:21:03Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-397","type":"status","from":"done","to":"deleted","note":"ov: T-397 deleted","files":null}
+{"seq":3109,"at":"2026-12-15T08:21:03Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-399","type":"status","from":"done","to":"deleted","note":"ov: T-399 deleted","files":null}
+{"seq":3110,"at":"2026-12-15T08:21:03Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-398","type":"status","from":"done","to":"deleted","note":"ov: T-398 deleted","files":null}
+{"seq":3111,"at":"2026-12-15T08:21:03Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-408","type":"status","from":"done","to":"deleted","note":"ov: T-408 deleted","files":null}
+{"seq":3112,"at":"2026-12-15T08:21:03Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-400","type":"status","from":"done","to":"deleted","note":"ov: T-400 deleted","files":null}
+{"seq":3113,"at":"2026-12-15T08:21:03Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-409","type":"status","from":"done","to":"deleted","note":"ov: T-409 deleted","files":null}
+{"seq":3114,"at":"2026-12-15T08:21:03Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-401","type":"status","from":"done","to":"deleted","note":"ov: T-401 deleted","files":null}
+{"seq":3115,"at":"2026-12-15T08:21:04Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-420","type":"status","from":"done","to":"deleted","note":"ov: T-420 deleted","files":null}
+{"seq":3116,"at":"2026-12-15T08:21:04Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-410","type":"status","from":"done","to":"deleted","note":"ov: T-410 deleted","files":null}
+{"seq":3117,"at":"2026-12-15T08:21:04Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-412","type":"status","from":"done","to":"deleted","note":"ov: T-412 deleted","files":null}
+{"seq":3118,"at":"2026-12-15T08:21:04Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-411","type":"status","from":"done","to":"deleted","note":"ov: T-411 deleted","files":null}
+{"seq":3119,"at":"2026-12-15T08:21:04Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-415","type":"status","from":"done","to":"deleted","note":"ov: T-415 deleted","files":null}
+{"seq":3120,"at":"2026-12-15T08:21:04Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-418","type":"status","from":"done","to":"deleted","note":"ov: T-418 deleted","files":null}
+{"seq":3121,"at":"2026-12-15T08:21:04Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-422","type":"status","from":"done","to":"deleted","note":"ov: T-422 deleted","files":null}
+{"seq":3122,"at":"2026-12-15T08:21:04Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-423","type":"status","from":"done","to":"deleted","note":"ov: T-423 deleted","files":null}
+{"seq":3123,"at":"2026-12-15T08:21:04Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-419","type":"status","from":"done","to":"deleted","note":"ov: T-419 deleted","files":null}
+{"seq":3124,"at":"2026-12-15T08:21:04Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-424","type":"status","from":"done","to":"deleted","note":"ov: T-424 deleted","files":null}
+{"seq":3125,"at":"2026-12-15T08:21:04Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-475","type":"status","from":"done","to":"deleted","note":"ov: T-475 deleted","files":null}
+{"seq":3126,"at":"2026-12-15T08:21:05Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-476","type":"status","from":"done","to":"deleted","note":"ov: T-476 deleted","files":null}
+{"seq":3127,"at":"2026-12-15T08:21:05Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-438","type":"status","from":"done","to":"deleted","note":"ov: T-438 deleted","files":null}
+{"seq":3128,"at":"2026-12-15T08:21:05Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-440","type":"status","from":"done","to":"deleted","note":"ov: T-440 deleted","files":null}
+{"seq":3129,"at":"2026-12-15T08:21:05Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-439","type":"status","from":"done","to":"deleted","note":"ov: T-439 deleted","files":null}
+{"seq":3130,"at":"2026-12-15T08:21:05Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-441","type":"status","from":"done","to":"deleted","note":"ov: T-441 deleted","files":null}
+{"seq":3131,"at":"2026-12-15T08:21:05Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-442","type":"status","from":"done","to":"deleted","note":"ov: T-442 deleted","files":null}
+{"seq":3132,"at":"2026-12-15T08:21:05Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-444","type":"status","from":"done","to":"deleted","note":"ov: T-444 deleted","files":null}
+{"seq":3133,"at":"2026-12-15T08:21:05Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-445","type":"status","from":"done","to":"deleted","note":"ov: T-445 deleted","files":null}
+{"seq":3134,"at":"2026-12-15T08:21:05Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-446","type":"status","from":"done","to":"deleted","note":"ov: T-446 deleted","files":null}
+{"seq":3135,"at":"2026-12-15T08:21:05Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-447","type":"status","from":"done","to":"deleted","note":"ov: T-447 deleted","files":null}
+{"seq":3136,"at":"2026-12-15T08:21:05Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-448","type":"status","from":"done","to":"deleted","note":"ov: T-448 deleted","files":null}
+{"seq":3137,"at":"2026-12-15T08:21:05Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-449","type":"status","from":"done","to":"deleted","note":"ov: T-449 deleted","files":null}
+{"seq":3138,"at":"2026-12-15T08:21:05Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-479","type":"status","from":"done","to":"deleted","note":"ov: T-479 deleted","files":null}
+{"seq":3139,"at":"2026-12-15T08:21:06Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-450","type":"status","from":"done","to":"deleted","note":"ov: T-450 deleted","files":null}
+{"seq":3140,"at":"2026-12-15T08:21:06Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-451","type":"status","from":"done","to":"deleted","note":"ov: T-451 deleted","files":null}
+{"seq":3141,"at":"2026-12-15T08:21:06Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-452","type":"status","from":"done","to":"deleted","note":"ov: T-452 deleted","files":null}
+{"seq":3142,"at":"2026-12-15T08:21:06Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-454","type":"status","from":"done","to":"deleted","note":"ov: T-454 deleted","files":null}
+{"seq":3143,"at":"2026-12-15T08:21:06Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-455","type":"status","from":"done","to":"deleted","note":"ov: T-455 deleted","files":null}
+{"seq":3144,"at":"2026-12-15T08:21:06Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-453","type":"status","from":"done","to":"deleted","note":"ov: T-453 deleted","files":null}
+{"seq":3145,"at":"2026-12-15T08:21:06Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-456","type":"status","from":"done","to":"deleted","note":"ov: T-456 deleted","files":null}
+{"seq":3146,"at":"2026-12-15T08:21:06Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-478","type":"status","from":"done","to":"deleted","note":"ov: T-478 deleted","files":null}
+{"seq":3147,"at":"2026-12-15T08:21:06Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-457","type":"status","from":"done","to":"deleted","note":"ov: T-457 deleted","files":null}
+{"seq":3148,"at":"2026-12-15T08:21:06Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-458","type":"status","from":"done","to":"deleted","note":"ov: T-458 deleted","files":null}
+{"seq":3149,"at":"2026-12-15T08:21:06Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-459","type":"status","from":"done","to":"deleted","note":"ov: T-459 deleted","files":null}
+{"seq":3150,"at":"2026-12-15T08:21:07Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-460","type":"status","from":"done","to":"deleted","note":"ov: T-460 deleted","files":null}
+{"seq":3151,"at":"2026-12-15T08:21:07Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-461","type":"status","from":"done","to":"deleted","note":"ov: T-461 deleted","files":null}
+{"seq":3152,"at":"2026-12-15T08:21:07Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-462","type":"status","from":"done","to":"deleted","note":"ov: T-462 deleted","files":null}
+{"seq":3153,"at":"2026-12-15T08:21:07Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-465","type":"status","from":"done","to":"deleted","note":"ov: T-465 deleted","files":null}
+{"seq":3154,"at":"2026-12-15T08:21:07Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-480","type":"status","from":"done","to":"deleted","note":"ov: T-480 deleted","files":null}
+{"seq":3155,"at":"2026-12-15T08:21:07Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-463","type":"status","from":"done","to":"deleted","note":"ov: T-463 deleted","files":null}
+{"seq":3156,"at":"2026-12-15T08:21:07Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-467","type":"status","from":"done","to":"deleted","note":"ov: T-467 deleted","files":null}
+{"seq":3157,"at":"2026-12-15T08:21:07Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-470","type":"status","from":"done","to":"deleted","note":"ov: T-470 deleted","files":null}
+{"seq":3158,"at":"2026-12-15T08:21:07Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-469","type":"status","from":"done","to":"deleted","note":"ov: T-469 deleted","files":null}
+{"seq":3159,"at":"2026-12-15T08:21:07Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-468","type":"status","from":"done","to":"deleted","note":"ov: T-468 deleted","files":null}
+{"seq":3160,"at":"2026-12-15T08:21:08Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-498","type":"status","from":"done","to":"deleted","note":"ov: T-498 deleted","files":null}
+{"seq":3161,"at":"2026-12-15T08:21:08Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-474","type":"status","from":"done","to":"deleted","note":"ov: T-474 deleted","files":null}
+{"seq":3162,"at":"2026-12-15T08:21:08Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-437","type":"status","from":"done","to":"deleted","note":"ov: T-437 deleted","files":null}
+{"seq":3163,"at":"2026-12-15T08:21:08Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-549","type":"status","from":"done","to":"deleted","note":"ov: T-549 deleted","files":null}
+{"seq":3164,"at":"2026-12-15T08:21:08Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-551","type":"status","from":"done","to":"deleted","note":"ov: T-551 deleted","files":null}
+{"seq":3165,"at":"2026-12-15T08:21:08Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-550","type":"status","from":"done","to":"deleted","note":"ov: T-550 deleted","files":null}
+{"seq":3166,"at":"2026-12-15T08:21:08Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-578","type":"status","from":"done","to":"deleted","note":"ov: T-578 deleted","files":null}
+{"seq":3167,"at":"2026-12-15T08:21:08Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-579","type":"status","from":"done","to":"deleted","note":"ov: T-579 deleted","files":null}
+{"seq":3168,"at":"2026-12-15T08:21:08Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-583","type":"status","from":"done","to":"deleted","note":"ov: T-583 deleted","files":null}
+{"seq":3169,"at":"2026-12-15T08:21:08Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-584","type":"status","from":"done","to":"deleted","note":"ov: T-584 deleted","files":null}
+{"seq":3170,"at":"2026-12-15T08:21:08Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-580","type":"status","from":"done","to":"deleted","note":"ov: T-580 deleted","files":null}
+{"seq":3171,"at":"2026-12-15T08:21:08Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-581","type":"status","from":"done","to":"deleted","note":"ov: T-581 deleted","files":null}
+{"seq":3172,"at":"2026-12-15T08:21:09Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-585","type":"status","from":"done","to":"deleted","note":"ov: T-585 deleted","files":null}
+{"seq":3173,"at":"2026-12-15T08:21:09Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-586","type":"status","from":"done","to":"deleted","note":"ov: T-586 deleted","files":null}
+{"seq":3174,"at":"2026-12-15T08:21:09Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-589","type":"status","from":"done","to":"deleted","note":"ov: T-589 deleted","files":null}
+{"seq":3175,"at":"2026-12-15T08:21:09Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-588","type":"status","from":"done","to":"deleted","note":"ov: T-588 deleted","files":null}
+{"seq":3176,"at":"2026-12-15T08:21:09Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-587","type":"status","from":"done","to":"deleted","note":"ov: T-587 deleted","files":null}
+{"seq":3177,"at":"2026-12-15T08:21:09Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-590","type":"status","from":"done","to":"deleted","note":"ov: T-590 deleted","files":null}
+{"seq":3178,"at":"2026-12-15T08:21:09Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-592","type":"status","from":"done","to":"deleted","note":"ov: T-592 deleted","files":null}
+{"seq":3179,"at":"2026-12-15T08:21:09Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-591","type":"status","from":"done","to":"deleted","note":"ov: T-591 deleted","files":null}
+{"seq":3180,"at":"2026-12-15T08:21:09Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-595","type":"status","from":"done","to":"deleted","note":"ov: T-595 deleted","files":null}
+{"seq":3181,"at":"2026-12-15T08:21:09Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-593","type":"status","from":"done","to":"deleted","note":"ov: T-593 deleted","files":null}
+{"seq":3182,"at":"2026-12-15T08:21:09Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-596","type":"status","from":"done","to":"deleted","note":"ov: T-596 deleted","files":null}
+{"seq":3183,"at":"2026-12-15T08:21:09Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-597","type":"status","from":"done","to":"deleted","note":"ov: T-597 deleted","files":null}
+{"seq":3184,"at":"2026-12-15T08:21:09Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-598","type":"status","from":"done","to":"deleted","note":"ov: T-598 deleted","files":null}
+{"seq":3185,"at":"2026-12-15T08:21:10Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-599","type":"status","from":"done","to":"deleted","note":"ov: T-599 deleted","files":null}
+{"seq":3186,"at":"2026-12-15T08:21:10Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-600","type":"status","from":"done","to":"deleted","note":"ov: T-600 deleted","files":null}
+{"seq":3187,"at":"2026-12-15T08:21:10Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-601","type":"status","from":"done","to":"deleted","note":"ov: T-601 deleted","files":null}
+{"seq":3188,"at":"2026-12-15T08:21:10Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-602","type":"status","from":"done","to":"deleted","note":"ov: T-602 deleted","files":null}
+{"seq":3189,"at":"2026-12-15T08:21:10Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-605","type":"status","from":"done","to":"deleted","note":"ov: T-605 deleted","files":null}
+{"seq":3190,"at":"2026-12-15T08:21:10Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-603","type":"status","from":"done","to":"deleted","note":"ov: T-603 deleted","files":null}
+{"seq":3191,"at":"2026-12-15T08:21:10Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-604","type":"status","from":"done","to":"deleted","note":"ov: T-604 deleted","files":null}
+{"seq":3192,"at":"2026-12-15T08:21:10Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-606","type":"status","from":"done","to":"deleted","note":"ov: T-606 deleted","files":null}
+{"seq":3193,"at":"2026-12-15T08:21:10Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-607","type":"status","from":"done","to":"deleted","note":"ov: T-607 deleted","files":null}
+{"seq":3194,"at":"2026-12-15T08:21:10Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-582","type":"status","from":"done","to":"deleted","note":"ov: T-582 deleted","files":null}
+{"seq":3195,"at":"2026-12-15T08:21:10Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-616","type":"status","from":"done","to":"deleted","note":"ov: T-616 deleted","files":null}
+{"seq":3196,"at":"2026-12-15T08:21:11Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-621","type":"status","from":"done","to":"deleted","note":"ov: T-621 deleted","files":null}
+{"seq":3197,"at":"2026-12-15T08:21:11Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-612","type":"status","from":"done","to":"deleted","note":"ov: T-612 deleted","files":null}
+{"seq":3198,"at":"2026-12-15T08:21:11Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-662","type":"status","from":"done","to":"deleted","note":"ov: T-662 deleted","files":null}
+{"seq":3199,"at":"2026-12-15T08:21:11Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-635","type":"status","from":"done","to":"deleted","note":"ov: T-635 deleted","files":null}
+{"seq":3200,"at":"2026-12-15T08:21:11Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-637","type":"status","from":"done","to":"deleted","note":"ov: T-637 deleted","files":null}
+{"seq":3201,"at":"2026-12-15T08:21:11Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-654","type":"status","from":"done","to":"deleted","note":"ov: T-654 deleted","files":null}
+{"seq":3202,"at":"2026-12-15T08:21:11Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-636","type":"status","from":"done","to":"deleted","note":"ov: T-636 deleted","files":null}
+{"seq":3203,"at":"2026-12-15T08:21:11Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-655","type":"status","from":"done","to":"deleted","note":"ov: T-655 deleted","files":null}
+{"seq":3204,"at":"2026-12-15T08:21:11Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-666","type":"status","from":"done","to":"deleted","note":"ov: T-666 deleted","files":null}
+{"seq":3205,"at":"2026-12-15T08:21:11Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-663","type":"status","from":"done","to":"deleted","note":"ov: T-663 deleted","files":null}
+{"seq":3206,"at":"2026-12-15T08:21:11Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-640","type":"status","from":"done","to":"deleted","note":"ov: T-640 deleted","files":null}
+{"seq":3207,"at":"2026-12-15T08:21:11Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-643","type":"status","from":"done","to":"deleted","note":"ov: T-643 deleted","files":null}
+{"seq":3208,"at":"2026-12-15T08:21:12Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-674","type":"status","from":"done","to":"deleted","note":"ov: T-674 deleted","files":null}
+{"seq":3209,"at":"2026-12-15T08:21:12Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-667","type":"status","from":"done","to":"deleted","note":"ov: T-667 deleted","files":null}
+{"seq":3210,"at":"2026-12-15T08:21:12Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-661","type":"status","from":"done","to":"deleted","note":"ov: T-661 deleted","files":null}
+{"seq":3211,"at":"2026-12-15T08:21:12Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-668","type":"status","from":"done","to":"deleted","note":"ov: T-668 deleted","files":null}
+{"seq":3212,"at":"2026-12-15T08:21:12Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-669","type":"status","from":"done","to":"deleted","note":"ov: T-669 deleted","files":null}
+{"seq":3213,"at":"2026-12-15T08:21:12Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-670","type":"status","from":"done","to":"deleted","note":"ov: T-670 deleted","files":null}
+{"seq":3214,"at":"2026-12-15T08:21:12Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-675","type":"status","from":"done","to":"deleted","note":"ov: T-675 deleted","files":null}
+{"seq":3215,"at":"2026-12-15T08:21:12Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-676","type":"status","from":"done","to":"deleted","note":"ov: T-676 deleted","files":null}
+{"seq":3216,"at":"2026-12-15T08:21:12Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-680","type":"status","from":"done","to":"deleted","note":"ov: T-680 deleted","files":null}
+{"seq":3217,"at":"2026-12-15T08:21:12Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-678","type":"status","from":"done","to":"deleted","note":"ov: T-678 deleted","files":null}
+{"seq":3218,"at":"2026-12-15T08:21:12Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-684","type":"status","from":"done","to":"deleted","note":"ov: T-684 deleted","files":null}
+{"seq":3219,"at":"2026-12-15T08:21:13Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-686","type":"status","from":"done","to":"deleted","note":"ov: T-686 deleted","files":null}
+{"seq":3220,"at":"2026-12-15T08:21:13Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-685","type":"status","from":"done","to":"deleted","note":"ov: T-685 deleted","files":null}
+{"seq":3221,"at":"2026-12-15T08:21:13Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-688","type":"status","from":"done","to":"deleted","note":"ov: T-688 deleted","files":null}
+{"seq":3222,"at":"2026-12-15T08:21:13Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-689","type":"status","from":"done","to":"deleted","note":"ov: T-689 deleted","files":null}
+{"seq":3223,"at":"2026-12-15T08:21:13Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-690","type":"status","from":"done","to":"deleted","note":"ov: T-690 deleted","files":null}
+{"seq":3224,"at":"2026-12-15T08:21:13Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-719","type":"status","from":"done","to":"deleted","note":"ov: T-719 deleted","files":null}
+{"seq":3225,"at":"2026-12-15T08:21:13Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-728","type":"status","from":"done","to":"deleted","note":"ov: T-728 deleted","files":null}
+{"seq":3226,"at":"2026-12-15T08:21:13Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-729","type":"status","from":"done","to":"deleted","note":"ov: T-729 deleted","files":null}
+{"seq":3227,"at":"2026-12-15T08:21:13Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-724","type":"status","from":"done","to":"deleted","note":"ov: T-724 deleted","files":null}
+{"seq":3228,"at":"2026-12-15T08:21:13Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-731","type":"status","from":"done","to":"deleted","note":"ov: T-731 deleted","files":null}
+{"seq":3229,"at":"2026-12-15T08:21:13Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-725","type":"status","from":"done","to":"deleted","note":"ov: T-725 deleted","files":null}
+{"seq":3230,"at":"2026-12-15T08:21:13Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-726","type":"status","from":"done","to":"deleted","note":"ov: T-726 deleted","files":null}
+{"seq":3231,"at":"2026-12-15T08:21:14Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-742","type":"status","from":"done","to":"deleted","note":"ov: T-742 deleted","files":null}
+{"seq":3232,"at":"2026-12-15T08:21:14Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-744","type":"status","from":"done","to":"deleted","note":"ov: T-744 deleted","files":null}
+{"seq":3233,"at":"2026-12-15T08:21:14Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-743","type":"status","from":"done","to":"deleted","note":"ov: T-743 deleted","files":null}
+{"seq":3234,"at":"2026-12-15T08:21:14Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-749","type":"status","from":"done","to":"deleted","note":"ov: T-749 deleted","files":null}
+{"seq":3235,"at":"2026-12-15T08:21:14Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-746","type":"status","from":"done","to":"deleted","note":"ov: T-746 deleted","files":null}
+{"seq":3236,"at":"2026-12-15T08:21:14Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-747","type":"status","from":"done","to":"deleted","note":"ov: T-747 deleted","files":null}
+{"seq":3237,"at":"2026-12-15T08:21:14Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-751","type":"status","from":"done","to":"deleted","note":"ov: T-751 deleted","files":null}
+{"seq":3238,"at":"2026-12-15T08:21:14Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-242","type":"status","from":"closed","to":"deleted","note":"ov: T-242 deleted","files":null}
+{"seq":3239,"at":"2026-12-15T08:21:14Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-320","type":"status","from":"closed","to":"deleted","note":"ov: T-320 deleted","files":null}
+{"seq":3240,"at":"2026-12-15T08:21:14Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-177","type":"status","from":"closed","to":"deleted","note":"ov: T-177 deleted","files":null}
+{"seq":3241,"at":"2026-12-15T08:21:14Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-171","type":"status","from":"closed","to":"deleted","note":"ov: T-171 deleted","files":null}
+{"seq":3242,"at":"2026-12-15T08:21:14Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-170","type":"status","from":"closed","to":"deleted","note":"ov: T-170 deleted","files":null}
+{"seq":3243,"at":"2026-12-15T08:21:15Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-358","type":"status","from":"closed","to":"deleted","note":"ov: T-358 deleted","files":null}
+{"seq":3244,"at":"2026-12-15T08:21:15Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-022","type":"status","from":"closed","to":"deleted","note":"ov: T-022 deleted","files":null}
+{"seq":3245,"at":"2026-12-15T08:21:15Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-169","type":"status","from":"closed","to":"deleted","note":"ov: T-169 deleted","files":null}
+{"seq":3246,"at":"2026-12-15T08:21:15Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-331","type":"status","from":"closed","to":"deleted","note":"ov: T-331 deleted","files":null}
+{"seq":3247,"at":"2026-12-15T08:21:15Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-330","type":"status","from":"closed","to":"deleted","note":"ov: T-330 deleted","files":null}
+{"seq":3248,"at":"2026-12-15T08:21:15Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-168","type":"status","from":"closed","to":"deleted","note":"ov: T-168 deleted","files":null}
+{"seq":3249,"at":"2026-12-15T08:21:15Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-167","type":"status","from":"closed","to":"deleted","note":"ov: T-167 deleted","files":null}
+{"seq":3250,"at":"2026-12-15T08:21:15Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-150","type":"status","from":"closed","to":"deleted","note":"ov: T-150 deleted","files":null}
+{"seq":3251,"at":"2026-12-15T08:21:15Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-329","type":"status","from":"closed","to":"deleted","note":"ov: T-329 deleted","files":null}
+{"seq":3252,"at":"2026-12-15T08:21:15Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-149","type":"status","from":"closed","to":"deleted","note":"ov: T-149 deleted","files":null}
+{"seq":3253,"at":"2026-12-15T08:21:15Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-148","type":"status","from":"closed","to":"deleted","note":"ov: T-148 deleted","files":null}
+{"seq":3254,"at":"2026-12-15T08:21:15Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-147","type":"status","from":"closed","to":"deleted","note":"ov: T-147 deleted","files":null}
+{"seq":3255,"at":"2026-12-15T08:21:16Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-341","type":"status","from":"closed","to":"deleted","note":"ov: T-341 deleted","files":null}
+{"seq":3256,"at":"2026-12-15T08:21:16Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-200","type":"status","from":"closed","to":"deleted","note":"ov: T-200 deleted","files":null}
+{"seq":3257,"at":"2026-12-15T08:21:16Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-201","type":"status","from":"closed","to":"deleted","note":"ov: T-201 deleted","files":null}
+{"seq":3258,"at":"2026-12-15T08:21:16Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-342","type":"status","from":"closed","to":"deleted","note":"ov: T-342 deleted","files":null}
+{"seq":3259,"at":"2026-12-15T08:21:16Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-335","type":"status","from":"closed","to":"deleted","note":"ov: T-335 deleted","files":null}
+{"seq":3260,"at":"2026-12-15T08:21:16Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-202","type":"status","from":"closed","to":"deleted","note":"ov: T-202 deleted","files":null}
+{"seq":3261,"at":"2026-12-15T08:21:16Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-208","type":"status","from":"closed","to":"deleted","note":"ov: T-208 deleted","files":null}
+{"seq":3262,"at":"2026-12-15T08:21:16Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-223","type":"status","from":"closed","to":"deleted","note":"ov: T-223 deleted","files":null}
+{"seq":3263,"at":"2026-12-15T08:21:16Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-224","type":"status","from":"closed","to":"deleted","note":"ov: T-224 deleted","files":null}
+{"seq":3264,"at":"2026-12-15T08:21:16Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-343","type":"status","from":"closed","to":"deleted","note":"ov: T-343 deleted","files":null}
+{"seq":3265,"at":"2026-12-15T08:21:16Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-234","type":"status","from":"closed","to":"deleted","note":"ov: T-234 deleted","files":null}
+{"seq":3266,"at":"2026-12-15T08:21:16Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-344","type":"status","from":"closed","to":"deleted","note":"ov: T-344 deleted","files":null}
+{"seq":3267,"at":"2026-12-15T08:21:17Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-345","type":"status","from":"closed","to":"deleted","note":"ov: T-345 deleted","files":null}
+{"seq":3268,"at":"2026-12-15T08:21:17Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-346","type":"status","from":"closed","to":"deleted","note":"ov: T-346 deleted","files":null}
+{"seq":3269,"at":"2026-12-15T08:21:17Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-146","type":"status","from":"closed","to":"deleted","note":"ov: T-146 deleted","files":null}
+{"seq":3270,"at":"2026-12-15T08:21:17Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-145","type":"status","from":"closed","to":"deleted","note":"ov: T-145 deleted","files":null}
+{"seq":3271,"at":"2026-12-15T08:21:17Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-144","type":"status","from":"closed","to":"deleted","note":"ov: T-144 deleted","files":null}
+{"seq":3272,"at":"2026-12-15T08:21:17Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-143","type":"status","from":"closed","to":"deleted","note":"ov: T-143 deleted","files":null}
+{"seq":3273,"at":"2026-12-15T08:21:17Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-142","type":"status","from":"closed","to":"deleted","note":"ov: T-142 deleted","files":null}
+{"seq":3274,"at":"2026-12-15T08:21:17Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-102","type":"status","from":"closed","to":"deleted","note":"ov: T-102 deleted","files":null}
+{"seq":3275,"at":"2026-12-15T08:21:17Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-347","type":"status","from":"closed","to":"deleted","note":"ov: T-347 deleted","files":null}
+{"seq":3276,"at":"2026-12-15T08:21:17Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-096","type":"status","from":"closed","to":"deleted","note":"ov: T-096 deleted","files":null}
+{"seq":3277,"at":"2026-12-15T08:21:17Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-084","type":"status","from":"closed","to":"deleted","note":"ov: T-084 deleted","files":null}
+{"seq":3278,"at":"2026-12-15T08:21:17Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-083","type":"status","from":"closed","to":"deleted","note":"ov: T-083 deleted","files":null}
+{"seq":3279,"at":"2026-12-15T08:21:18Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-082","type":"status","from":"closed","to":"deleted","note":"ov: T-082 deleted","files":null}
+{"seq":3280,"at":"2026-12-15T08:21:18Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-081","type":"status","from":"closed","to":"deleted","note":"ov: T-081 deleted","files":null}
+{"seq":3281,"at":"2026-12-15T08:21:18Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-080","type":"status","from":"closed","to":"deleted","note":"ov: T-080 deleted","files":null}
+{"seq":3282,"at":"2026-12-15T08:21:18Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-079","type":"status","from":"closed","to":"deleted","note":"ov: T-079 deleted","files":null}
+{"seq":3283,"at":"2026-12-15T08:21:18Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-078","type":"status","from":"closed","to":"deleted","note":"ov: T-078 deleted","files":null}
+{"seq":3284,"at":"2026-12-15T08:21:18Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-077","type":"status","from":"closed","to":"deleted","note":"ov: T-077 deleted","files":null}
+{"seq":3285,"at":"2026-12-15T08:21:18Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-076","type":"status","from":"closed","to":"deleted","note":"ov: T-076 deleted","files":null}
+{"seq":3286,"at":"2026-12-15T08:21:18Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-072","type":"status","from":"closed","to":"deleted","note":"ov: T-072 deleted","files":null}
+{"seq":3287,"at":"2026-12-15T08:21:18Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-071","type":"status","from":"closed","to":"deleted","note":"ov: T-071 deleted","files":null}
+{"seq":3288,"at":"2026-12-15T08:21:18Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-069","type":"status","from":"closed","to":"deleted","note":"ov: T-069 deleted","files":null}
+{"seq":3289,"at":"2026-12-15T08:21:18Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-067","type":"status","from":"closed","to":"deleted","note":"ov: T-067 deleted","files":null}
+{"seq":3290,"at":"2026-12-15T08:21:19Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-064","type":"status","from":"closed","to":"deleted","note":"ov: T-064 deleted","files":null}
+{"seq":3291,"at":"2026-12-15T08:21:19Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-063","type":"status","from":"closed","to":"deleted","note":"ov: T-063 deleted","files":null}
+{"seq":3292,"at":"2026-12-15T08:21:19Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-062","type":"status","from":"closed","to":"deleted","note":"ov: T-062 deleted","files":null}
+{"seq":3293,"at":"2026-12-15T08:21:19Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-061","type":"status","from":"closed","to":"deleted","note":"ov: T-061 deleted","files":null}
+{"seq":3294,"at":"2026-12-15T08:21:19Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-027","type":"status","from":"closed","to":"deleted","note":"ov: T-027 deleted","files":null}
+{"seq":3295,"at":"2026-12-15T08:21:19Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-026","type":"status","from":"closed","to":"deleted","note":"ov: T-026 deleted","files":null}
+{"seq":3296,"at":"2026-12-15T08:21:19Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-008","type":"status","from":"closed","to":"deleted","note":"ov: T-008 deleted","files":null}
+{"seq":3297,"at":"2026-12-15T08:21:19Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-237","type":"status","from":"closed","to":"deleted","note":"ov: T-237 deleted","files":null}
+{"seq":3298,"at":"2026-12-15T08:21:19Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-348","type":"status","from":"closed","to":"deleted","note":"ov: T-348 deleted","files":null}
+{"seq":3299,"at":"2026-12-15T08:21:19Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-238","type":"status","from":"closed","to":"deleted","note":"ov: T-238 deleted","files":null}
+{"seq":3300,"at":"2026-12-15T08:21:19Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-240","type":"status","from":"closed","to":"deleted","note":"ov: T-240 deleted","files":null}
+{"seq":3301,"at":"2026-12-15T08:21:19Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-241","type":"status","from":"closed","to":"deleted","note":"ov: T-241 deleted","files":null}
+{"seq":3302,"at":"2026-12-15T08:21:19Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-246","type":"status","from":"closed","to":"deleted","note":"ov: T-246 deleted","files":null}
+{"seq":3303,"at":"2026-12-15T08:21:20Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-349","type":"status","from":"closed","to":"deleted","note":"ov: T-349 deleted","files":null}
+{"seq":3304,"at":"2026-12-15T08:21:20Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-350","type":"status","from":"closed","to":"deleted","note":"ov: T-350 deleted","files":null}
+{"seq":3305,"at":"2026-12-15T08:21:20Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-351","type":"status","from":"closed","to":"deleted","note":"ov: T-351 deleted","files":null}
+{"seq":3306,"at":"2026-12-15T08:21:20Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-352","type":"status","from":"closed","to":"deleted","note":"ov: T-352 deleted","files":null}
+{"seq":3307,"at":"2026-12-15T08:21:20Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-353","type":"status","from":"closed","to":"deleted","note":"ov: T-353 deleted","files":null}
+{"seq":3308,"at":"2026-12-15T08:21:20Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-251","type":"status","from":"closed","to":"deleted","note":"ov: T-251 deleted","files":null}
+{"seq":3309,"at":"2026-12-15T08:21:20Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-354","type":"status","from":"closed","to":"deleted","note":"ov: T-354 deleted","files":null}
+{"seq":3310,"at":"2026-12-15T08:21:20Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-355","type":"status","from":"closed","to":"deleted","note":"ov: T-355 deleted","files":null}
+{"seq":3311,"at":"2026-12-15T08:21:20Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-327","type":"status","from":"closed","to":"deleted","note":"ov: T-327 deleted","files":null}
+{"seq":3312,"at":"2026-12-15T08:21:20Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-322","type":"status","from":"closed","to":"deleted","note":"ov: T-322 deleted","files":null}
+{"seq":3313,"at":"2026-12-15T08:21:20Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-199","type":"status","from":"closed","to":"deleted","note":"ov: T-199 deleted","files":null}
+{"seq":3314,"at":"2026-12-15T08:21:20Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-319","type":"status","from":"closed","to":"deleted","note":"ov: T-319 deleted","files":null}
+{"seq":3315,"at":"2026-12-15T08:21:21Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-317","type":"status","from":"closed","to":"deleted","note":"ov: T-317 deleted","files":null}
+{"seq":3316,"at":"2026-12-15T08:21:21Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-305","type":"status","from":"closed","to":"deleted","note":"ov: T-305 deleted","files":null}
+{"seq":3317,"at":"2026-12-15T08:21:21Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-304","type":"status","from":"closed","to":"deleted","note":"ov: T-304 deleted","files":null}
+{"seq":3318,"at":"2026-12-15T08:21:21Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-294","type":"status","from":"closed","to":"deleted","note":"ov: T-294 deleted","files":null}
+{"seq":3319,"at":"2026-12-15T08:21:21Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-279","type":"status","from":"closed","to":"deleted","note":"ov: T-279 deleted","files":null}
+{"seq":3320,"at":"2026-12-15T08:26:03Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-824","type":"field","from":"","to":"","note":"ov: T-824 session","files":null}
+{"seq":3321,"at":"2026-12-15T08:26:03Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-824","type":"status","from":"active","to":"ready","note":"ov: T-824 requeued (turn cap)","files":null}
+{"seq":3322,"at":"2026-12-15T08:26:11Z","actor":{"kind":"agent","id":"overseer","run":"lumb-overseer-overseer-1797323140749"},"ticket":"T-818","type":"field","from":"","to":"","note":"ov: T-818 edited","files":null}
+{"seq":3323,"at":"2026-12-15T08:26:11Z","actor":{"kind":"agent","id":"overseer","run":"lumb-overseer-overseer-1797323140749"},"ticket":"T-827","type":"field","from":"","to":"","note":"ov: T-827 edited","files":null}
+{"seq":3324,"at":"2026-12-15T08:26:12Z","actor":{"kind":"agent","id":"overseer","run":"lumb-overseer-overseer-1797323140749"},"ticket":"T-820","type":"status","from":"ready","to":"closed","note":"ov: T-820 closed","files":null}
+{"seq":3325,"at":"2026-12-15T08:26:12Z","actor":{"kind":"agent","id":"overseer","run":"lumb-overseer-overseer-1797323140749"},"ticket":"T-825","type":"status","from":"ready","to":"closed","note":"ov: T-825 closed","files":null}
+{"seq":3326,"at":"2026-12-15T08:26:12Z","actor":{"kind":"agent","id":"overseer","run":"lumb-overseer-overseer-1797323140749"},"ticket":"T-826","type":"status","from":"ready","to":"closed","note":"ov: T-826 closed","files":null}
+{"seq":3327,"at":"2026-12-15T08:26:14Z","actor":{"kind":"agent","id":"overseer","run":"lumb-overseer-overseer-1797323140749"},"ticket":"T-824","type":"status","from":"ready","to":"active","note":"ov: T-824 active (worker-824)","files":null}
+{"seq":3328,"at":"2026-12-15T08:26:59Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-824-worker-1797323174615"},"ticket":"T-735","type":"field","from":"","to":"","note":"","files":null}
+{"seq":3329,"at":"2026-12-15T08:27:33Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-824-worker-1797323174615"},"ticket":"T-824","type":"status","from":"active","to":"review","note":"ov: T-824 review","files":null}
+{"seq":3330,"at":"2026-12-15T08:27:40Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-824","type":"observed","from":"review","to":"review","note":"edited outside ov","files":null}
+{"seq":3331,"at":"2026-12-15T08:27:42Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-824-reviewer-1797323258067"},"ticket":"T-735","type":"field","from":"","to":"","note":"","files":null}
+{"seq":3332,"at":"2026-12-15T08:27:56Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-824-reviewer-1797323258067"},"ticket":"T-824","type":"landed","from":"","to":"1f1235a9fb995d408428a4dd8cb103f887eed4ed","note":"T-824: Z01 golden path: bot reaches cairn S1 instead of running past it to S3c","files":["Assets/Game/Playtest/PlaytestWorld.cs","Assets/Game/Playtest/Z01GoldenCheck.cs"]}
+{"seq":3333,"at":"2026-12-15T08:28:00Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-824-reviewer-1797323258067"},"ticket":"T-824","type":"status","from":"review","to":"done","note":"ov: T-824 done","files":null}
+{"seq":3334,"at":"2026-12-15T08:28:00Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-827","type":"status","from":"ready","to":"active","note":"ov: T-827 active (worker-827)","files":null}
+{"seq":3335,"at":"2026-12-15T08:32:40Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-827-worker-1797323280955"},"ticket":"T-735","type":"field","from":"","to":"","note":"","files":null}
+{"seq":3336,"at":"2026-12-15T08:32:56Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-827-worker-1797323280955"},"ticket":"T-827","type":"status","from":"active","to":"review","note":"ov: T-827 review","files":null}
+{"seq":3337,"at":"2026-12-15T08:32:56Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-827","type":"field","from":"","to":"","note":"ov: T-827 session","files":null}
+{"seq":3338,"at":"2026-12-15T08:33:02Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-827-reviewer-1797323577786"},"ticket":"T-735","type":"field","from":"","to":"","note":"","files":null}
+{"seq":3339,"at":"2026-12-15T08:33:17Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-827-reviewer-1797323577786"},"ticket":"T-827","type":"landed","from":"","to":"09fdd800cedbf9166e6fa9ba90b5894b7d1a4b33","note":"T-827: Ch1 golden paths Z02 to Z05: bot earns S2, ends ghoul with spade, takes keepsakes, takes dog","files":["Assets/Game/Playtest/BotAim.cs","Assets/Game/Playtest/Errand.cs","Assets/Game/Playtest/ErrandRunner.cs","Assets/Game/Playtest/Errands.cs","Assets/Game/Playtest/PlaytestSpots.cs","Assets/Game/Playtest/PlaytestTuning.cs","Assets/Game/Playtest/RuinTorchCheck.cs","Assets/Game/Playtest/SpadeEndCheck.cs","Assets/Game/Playtest/Z02GoldenCheck.cs","Assets/Game/Playtest/Z03GoldenCheck.cs","Assets/Game/Playtest/Z05GoldenCheck.cs"]}
+{"seq":3340,"at":"2026-12-15T08:33:21Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-827-reviewer-1797323577786"},"ticket":"T-827","type":"status","from":"review","to":"done","note":"ov: T-827 done","files":null}
+{"seq":3341,"at":"2026-12-15T09:03:00Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-830","type":"created","from":"","to":"draft","note":"[unverified] CONTINUE-S1 soft-lock: hit the 180 s zone cap: walking to cairn S1; last cairn vis...","files":null}
+{"seq":3342,"at":"2026-12-15T09:03:00Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-831","type":"created","from":"","to":"draft","note":"[unverified] Z03-GOLDEN soft-lock: hit the 180 s zone cap: 2/3 flags and deeds earned by play; ...","files":null}
+{"seq":3343,"at":"2026-12-15T09:03:00Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-832","type":"created","from":"","to":"draft","note":"[unverified] Z05-GOLDEN soft-lock: hit the 180 s zone cap: 3/4 flags and deeds earned by play; ...","files":null}
+{"seq":3344,"at":"2026-12-15T09:03:00Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-833","type":"created","from":"","to":"draft","note":"[unverified] Z04-HALT failed: halt beat or guide-halt marker not found","files":null}
+{"seq":3345,"at":"2026-12-15T09:03:00Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-834","type":"created","from":"","to":"draft","note":"[unverified] Z03-RUIN-TORCH soft-lock: hit the 180 s zone cap: torch out and ghoul roused 0.62 ...","files":null}
+{"seq":3346,"at":"2026-12-15T09:03:14Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-831","type":"field","from":"","to":"","note":"ov: T-831 edited","files":null}
+{"seq":3347,"at":"2026-12-15T09:03:15Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-834","type":"status","from":"draft","to":"closed","note":"ov: T-834 closed","files":null}
+{"seq":3348,"at":"2026-12-15T09:03:15Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-832","type":"field","from":"","to":"","note":"ov: T-832 edited","files":null}
+{"seq":3349,"at":"2026-12-15T09:03:15Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-833","type":"field","from":"","to":"","note":"ov: T-833 edited","files":null}
+{"seq":3350,"at":"2026-12-15T09:03:15Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-830","type":"field","from":"","to":"","note":"ov: T-830 edited","files":null}
+{"seq":3351,"at":"2026-12-15T09:03:15Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-830","type":"status","from":"draft","to":"ready","note":"ov: T-830 ready","files":null}
+{"seq":3352,"at":"2026-12-15T09:03:15Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-831","type":"status","from":"draft","to":"ready","note":"ov: T-831 ready","files":null}
+{"seq":3353,"at":"2026-12-15T09:03:15Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-832","type":"status","from":"draft","to":"ready","note":"ov: T-832 ready","files":null}
+{"seq":3354,"at":"2026-12-15T09:03:15Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-833","type":"status","from":"draft","to":"ready","note":"ov: T-833 ready","files":null}
+{"seq":3355,"at":"2026-12-15T09:03:16Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-818","type":"field","from":"","to":"","note":"ov: T-818 edited","files":null}
+{"seq":3356,"at":"2026-12-15T09:06:27Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-831","type":"status","from":"ready","to":"active","note":"ov: T-831 active (worker-831)","files":null}
+{"seq":3357,"at":"2026-12-15T09:15:41Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-831-worker-1797325587187"},"ticket":"T-831","type":"status","from":"active","to":"review","note":"ov: T-831 review","files":null}
+{"seq":3358,"at":"2026-12-15T09:15:44Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-831","type":"field","from":"","to":"","note":"ov: T-831 session","files":null}
+{"seq":3359,"at":"2026-12-15T09:16:01Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-831-reviewer-1797326144915"},"ticket":"T-831","type":"landed","from":"","to":"3d95c20e54788975e4db52faf96a2c0234a1d01b","note":"T-831: Z03: bot ends the ruin ghoul with the spade","files":["Assets/Game/Playtest/PlaytestSpots.cs"]}
+{"seq":3360,"at":"2026-12-15T09:16:05Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-831-reviewer-1797326144915"},"ticket":"T-831","type":"status","from":"review","to":"done","note":"ov: T-831 done","files":null}
+{"seq":3361,"at":"2026-12-15T09:20:42Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-832","type":"status","from":"ready","to":"active","note":"ov: T-832 active (worker-832)","files":null}
+{"seq":3362,"at":"2026-12-15T09:23:15Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-832-worker-1797326442046"},"ticket":"T-735","type":"field","from":"","to":"","note":"","files":null}
+{"seq":3363,"at":"2026-12-15T09:23:50Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-832-worker-1797326442046"},"ticket":"T-832","type":"status","from":"active","to":"review","note":"ov: T-832 review","files":null}
+{"seq":3364,"at":"2026-12-15T09:23:52Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-832","type":"field","from":"","to":"","note":"ov: T-832 session","files":null}
+{"seq":3365,"at":"2026-12-15T09:24:09Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-832-reviewer-1797326632809"},"ticket":"T-832","type":"landed","from":"","to":"bddfc94c181798ef60d0f62f5805e1942e2b2a86","note":"T-832: Z05: bot settles the dog and records guide-dog","files":["Assets/Game/Playtest/ErrandRunner.cs"]}
+{"seq":3366,"at":"2026-12-15T09:24:14Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-832-reviewer-1797326632809"},"ticket":"T-832","type":"status","from":"review","to":"done","note":"ov: T-832 done","files":null}
+{"seq":3367,"at":"2026-12-15T09:25:27Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-833","type":"status","from":"ready","to":"active","note":"ov: T-833 active (worker-833)","files":null}
+{"seq":3368,"at":"2026-12-15T09:27:15Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-833-worker-1797326727180"},"ticket":"T-735","type":"field","from":"","to":"","note":"","files":null}
+{"seq":3369,"at":"2026-12-15T09:28:09Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-833-worker-1797326727180"},"ticket":"T-833","type":"status","from":"active","to":"review","note":"ov: T-833 review","files":null}
+{"seq":3370,"at":"2026-12-15T09:28:11Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-833","type":"field","from":"","to":"","note":"ov: T-833 session","files":null}
+{"seq":3371,"at":"2026-12-15T09:28:28Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-833-reviewer-1797326891913"},"ticket":"T-833","type":"landed","from":"","to":"217139f673d73efd617be957560ac7073923800f","note":"T-833: Z04-HALT: halt beat and guide-halt marker are found","files":["Assets/Game/Playtest/PlaytestWorld.cs"]}
+{"seq":3372,"at":"2026-12-15T09:28:32Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-833-reviewer-1797326891913"},"ticket":"T-833","type":"status","from":"review","to":"done","note":"ov: T-833 done","files":null}
+{"seq":3373,"at":"2026-12-15T09:30:11Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-830","type":"status","from":"ready","to":"active","note":"ov: T-830 active (worker-830)","files":null}
+{"seq":3374,"at":"2026-12-15T09:32:20Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-830-worker-1797327011913"},"ticket":"T-735","type":"field","from":"","to":"","note":"","files":null}
+{"seq":3375,"at":"2026-12-15T09:33:07Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-830-worker-1797327011913"},"ticket":"T-830","type":"status","from":"active","to":"review","note":"ov: T-830 review","files":null}
+{"seq":3376,"at":"2026-12-15T09:33:10Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-830","type":"field","from":"","to":"","note":"ov: T-830 session","files":null}
+{"seq":3377,"at":"2026-12-15T09:33:30Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-830-reviewer-1797327191030"},"ticket":"T-830","type":"landed","from":"","to":"4a7485ed1bc0228050888be8345f00b4cb2f622a","note":"T-830: Continue at S1: bot reaches cairn S1 after loading","files":["Assets/Game/Playtest/ContinueCheck.cs","Assets/Game/Playtest/Errands.cs","Assets/Game/Playtest/Z01GoldenCheck.cs"]}
+{"seq":3378,"at":"2026-12-15T09:33:34Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-830-reviewer-1797327191030"},"ticket":"T-830","type":"status","from":"review","to":"done","note":"ov: T-830 done","files":null}
+{"seq":3379,"at":"2026-12-15T09:54:36Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-835","type":"created","from":"","to":"draft","note":"[unverified] CONTINUE-S1 soft-lock: fell out of the world: last on the ground at (128.4, 1.7, 1...","files":null}
+{"seq":3380,"at":"2026-12-15T09:54:36Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-836","type":"created","from":"","to":"draft","note":"[unverified] Z03-GOLDEN soft-lock: stuck: moved under 1 m with no new flag or deed for 20 s: 2/...","files":null}
+{"seq":3381,"at":"2026-12-15T09:54:36Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-837","type":"created","from":"","to":"draft","note":"[unverified] Z05-GOLDEN soft-lock: hit the 180 s zone cap: 3/4 flags and deeds earned by play; ...","files":null}
+{"seq":3382,"at":"2026-12-15T09:54:36Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-838","type":"created","from":"","to":"draft","note":"[unverified] Z03-RUIN-TORCH soft-lock: stuck: moved under 1 m with no new flag or deed for 20 s...","files":null}
+{"seq":3383,"at":"2026-12-15T09:55:13Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-835","type":"field","from":"","to":"","note":"ov: T-835 edited","files":null}
+{"seq":3384,"at":"2026-12-15T09:55:13Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-836","type":"field","from":"","to":"","note":"ov: T-836 edited","files":null}
+{"seq":3385,"at":"2026-12-15T09:55:13Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-838","type":"status","from":"draft","to":"closed","note":"ov: T-838 closed","files":null}
+{"seq":3386,"at":"2026-12-15T09:55:13Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-837","type":"field","from":"","to":"","note":"ov: T-837 edited","files":null}
+{"seq":3387,"at":"2026-12-15T09:55:13Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-835","type":"status","from":"draft","to":"ready","note":"ov: T-835 ready","files":null}
+{"seq":3388,"at":"2026-12-15T09:55:13Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-836","type":"status","from":"draft","to":"ready","note":"ov: T-836 ready","files":null}
+{"seq":3389,"at":"2026-12-15T09:55:14Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-837","type":"status","from":"draft","to":"ready","note":"ov: T-837 ready","files":null}
+{"seq":3390,"at":"2026-12-15T09:55:14Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-818","type":"field","from":"","to":"","note":"ov: T-818 edited","files":null}
+{"seq":3391,"at":"2026-12-15T09:55:14Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-835","type":"status","from":"ready","to":"active","note":"ov: T-835 active (worker-835)","files":null}
+{"seq":3392,"at":"2026-12-15T10:03:47Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-835-worker-1797328514537"},"ticket":"T-735","type":"field","from":"","to":"","note":"","files":null}
+{"seq":3393,"at":"2026-12-15T10:04:14Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-835-worker-1797328514537"},"ticket":"T-835","type":"status","from":"active","to":"review","note":"ov: T-835 review","files":null}
+{"seq":3394,"at":"2026-12-15T10:04:18Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-835","type":"field","from":"","to":"","note":"ov: T-835 session","files":null}
+{"seq":3395,"at":"2026-12-15T10:04:22Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-835-reviewer-1797329058317"},"ticket":"T-735","type":"field","from":"","to":"","note":"","files":null}
+{"seq":3396,"at":"2026-12-15T10:04:40Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-835-reviewer-1797329058317"},"ticket":"T-835","type":"landed","from":"","to":"f1348a370f9a6f17f28200aaf83a49674e784755","note":"T-835: Continue at S1 still drops the player under the terrain","files":["Assets/Game/Regions/LowRoad/Ch1Level.cs","Assets/Game/Regions/LowRoad/Rest/Ch1Respawn.cs"]}
+{"seq":3397,"at":"2026-12-15T10:04:44Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-835-reviewer-1797329058317"},"ticket":"T-835","type":"status","from":"review","to":"done","note":"ov: T-835 done","files":null}
+{"seq":3398,"at":"2026-12-15T10:08:13Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-836","type":"status","from":"ready","to":"active","note":"ov: T-836 active (worker-836)","files":null}
+{"seq":3399,"at":"2026-12-15T10:13:22Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-836-worker-1797329293030"},"ticket":"T-836","type":"status","from":"active","to":"review","note":"ov: T-836 review","files":null}
+{"seq":3400,"at":"2026-12-15T10:13:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-836","type":"field","from":"","to":"","note":"ov: T-836 session","files":null}
+{"seq":3401,"at":"2026-12-15T10:13:31Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-836-reviewer-1797329606199"},"ticket":"T-735","type":"field","from":"","to":"","note":"","files":null}
+{"seq":3402,"at":"2026-12-15T10:13:46Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-836-reviewer-1797329606199"},"ticket":"T-836","type":"landed","from":"","to":"9a9201b0373422d49de7dc80220d06eb4853c53f","note":"T-836: Z03: ruin ghoul never ends, bot stands still at the ruin","files":["Assets/Game/Playtest/Errands.cs"]}
+{"seq":3403,"at":"2026-12-15T10:13:51Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-836-reviewer-1797329606199"},"ticket":"T-836","type":"status","from":"review","to":"done","note":"ov: T-836 done","files":null}
+{"seq":3404,"at":"2026-12-15T10:17:43Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-837","type":"status","from":"ready","to":"active","note":"ov: T-837 active (worker-837)","files":null}
+{"seq":3405,"at":"2026-12-15T10:24:12Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-837-worker-1797329863558"},"ticket":"T-735","type":"field","from":"","to":"","note":"","files":null}
+{"seq":3406,"at":"2026-12-15T10:25:03Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-837-worker-1797329863558"},"ticket":"T-837","type":"status","from":"active","to":"review","note":"ov: T-837 review","files":null}
+{"seq":3407,"at":"2026-12-15T10:25:07Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-837","type":"field","from":"","to":"","note":"ov: T-837 session","files":null}
+{"seq":3408,"at":"2026-12-15T10:25:10Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-837-reviewer-1797330307105"},"ticket":"T-735","type":"field","from":"","to":"","note":"","files":null}
+{"seq":3409,"at":"2026-12-15T10:25:26Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-837-reviewer-1797330307105"},"ticket":"T-837","type":"landed","from":"","to":"02214c2823ff0b04a24843b8ed1c668717926a6c","note":"T-837: Z05: bot still cannot settle the dog","files":["Assets/Game/Playtest/ErrandRunner.cs","Assets/Game/Playtest/PlaytestTuning.cs"]}
+{"seq":3410,"at":"2026-12-15T10:25:30Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-837-reviewer-1797330307105"},"ticket":"T-837","type":"status","from":"review","to":"done","note":"ov: T-837 done","files":null}
+{"seq":3411,"at":"2026-12-15T10:47:13Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-839","type":"created","from":"","to":"draft","note":"[unverified] Z03-GOLDEN soft-lock: stuck: moved under 1 m with no new flag or deed for 20 s: 2/...","files":null}
+{"seq":3412,"at":"2026-12-15T10:47:13Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-840","type":"created","from":"","to":"draft","note":"[unverified] Z04-GOLDEN soft-lock: hit the 180 s zone cap: 3/4 flags and deeds earned by play; ...","files":null}
+{"seq":3413,"at":"2026-12-15T10:47:13Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-841","type":"created","from":"","to":"draft","note":"[unverified] Z03-RUIN-TORCH soft-lock: stuck: moved under 1 m with no new flag or deed for 20 s...","files":null}
+{"seq":3414,"at":"2026-12-15T10:47:42Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-839","type":"field","from":"","to":"","note":"ov: T-839 edited","files":null}
+{"seq":3415,"at":"2026-12-15T10:47:42Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-841","type":"status","from":"draft","to":"closed","note":"ov: T-841 closed","files":null}
+{"seq":3416,"at":"2026-12-15T10:47:42Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-840","type":"field","from":"","to":"","note":"ov: T-840 edited","files":null}
+{"seq":3417,"at":"2026-12-15T10:47:43Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-839","type":"status","from":"draft","to":"ready","note":"ov: T-839 ready","files":null}
+{"seq":3418,"at":"2026-12-15T10:47:43Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-840","type":"status","from":"draft","to":"ready","note":"ov: T-840 ready","files":null}
+{"seq":3419,"at":"2026-12-15T10:47:43Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-818","type":"field","from":"","to":"","note":"ov: T-818 edited","files":null}
+{"seq":3420,"at":"2026-12-15T10:47:43Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-839","type":"status","from":"ready","to":"active","note":"ov: T-839 active (worker-839)","files":null}
+{"seq":3421,"at":"2026-12-15T10:56:40Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-839-worker-1797331663546"},"ticket":"T-839","type":"status","from":"active","to":"review","note":"ov: T-839 review","files":null}
+{"seq":3422,"at":"2026-12-15T10:56:44Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-839","type":"field","from":"","to":"","note":"ov: T-839 session","files":null}
+{"seq":3423,"at":"2026-12-15T10:57:05Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-839-reviewer-1797332204537"},"ticket":"T-839","type":"landed","from":"","to":"e1cd676e8edaa5543ba1f06d06b8605a2d2a130f","note":"T-839: Z03: ghoul is never Downed, so the spade errand stands idle","files":["Assets/Game/Playtest/SpadeEndCheck.cs","Assets/Game/Regions/LowRoad/SpadeModel.meta"]}
+{"seq":3424,"at":"2026-12-15T10:57:10Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-839-reviewer-1797332204537"},"ticket":"T-839","type":"status","from":"review","to":"done","note":"ov: T-839 done","files":null}
+{"seq":3425,"at":"2026-12-15T11:00:29Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-840","type":"status","from":"ready","to":"active","note":"ov: T-840 active (worker-840)","files":null}
+{"seq":3426,"at":"2026-12-15T11:08:57Z","actor":{"kind":"agent","id":"worker","run":"lumb-T-840-worker-1797332429711"},"ticket":"T-840","type":"status","from":"active","to":"review","note":"ov: T-840 review","files":null}
+{"seq":3427,"at":"2026-12-15T11:08:59Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-840","type":"field","from":"","to":"","note":"ov: T-840 session","files":null}
+{"seq":3428,"at":"2026-12-15T11:09:17Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-840-reviewer-1797332939864"},"ticket":"T-840","type":"landed","from":"","to":"5913af2db00813b733f60f01f053c2f475f85c0a","note":"T-840: Z04: bot takes the keepsake from body-2","files":["Assets/Game/Playtest/PlaytestTuning.cs"]}
+{"seq":3429,"at":"2026-12-15T11:09:21Z","actor":{"kind":"agent","id":"reviewer","run":"lumb-T-840-reviewer-1797332939864"},"ticket":"T-840","type":"status","from":"review","to":"done","note":"ov: T-840 done","files":null}
+{"seq":3430,"at":"2026-12-15T11:25:05Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-842","type":"created","from":"","to":"draft","note":"[unverified] Z03-GOLDEN soft-lock: stuck: moved under 1 m with no new flag or deed for 20 s: 2/...","files":null}
+{"seq":3431,"at":"2026-12-15T11:25:05Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-843","type":"created","from":"","to":"draft","note":"[unverified] Z04-GOLDEN soft-lock: hit the 180 s zone cap: 2/4 flags and deeds earned by play; ...","files":null}
