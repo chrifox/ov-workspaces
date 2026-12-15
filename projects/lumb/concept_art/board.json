@@ -63,6 +63,13 @@
         "preprompt": "Style: a clean, controlled painterly concept render of a single game object, made as input for image-to-3D model generation. Grimdark, worn and muted, but readable: crisp edges, clear materials (wood grain, dull iron, old leather, coarse cloth, stone), surface wear and stains shown as texture, not as dramatic lighting. Not loose, not impasto, no heavy brush noise, no film grain.\nSubject: one object only, centred, fully visible, nothing cropped, nothing overlapping, nothing hidden behind another part. Parts that must be modelled separately are drawn separated.\nBackdrop: plain seamless flat neutral mid-grey, no texture, no vignette, no ground, no horizon.\nLighting: soft, even, diffuse studio light from the front. No cast shadow, no ground shadow, no rim light, no glow, no chiaroscuro, no mist, no atmosphere, no motion blur, no effects.\nViews: strict orthographic turnaround on one image, front, side and back at the same scale and the same height, aligned on a common baseline, with the object in its neutral modelling pose (garments hollow as if worn, tools upright or flat, creatures and characters in a T-pose). Add a three-quarter view only when the brief asks. Proportions identical in every view.\nDetail: small close-up panels of stitching, joins, carving or other fine detail, set clear of the main views.\nNo text, labels, arrows, hands, figures or props, except a scale panel when the brief asks for one, kept clearly apart from the main views.\nNo emblem, no cross, no lantern, no glow, no ornament.",
         "camera": "Orthographic, straight-on front, side and back, equal scale, no perspective.",
         "expectations": "The image must be usable as a 3D generator input as it stands: silhouette complete in every view, no shadow or background merged into the object, colours and materials readable, the same object in every view. Wear and stains are painted into the surface, never into the lighting."
+      },
+      {
+        "id": "character-base",
+        "name": "Character base (naked body and head, for 3D generation)",
+        "preprompt": "Style: a clean, controlled, realistic concept render of one human character, made as input for image-to-3D body and head model generation. Natural, believable anatomy and proportions, matte skin with fine pores and no gloss, no sheen, no sweat. Not loose, not impasto, no heavy brush noise, no film grain, not stylised, not cartoon.\nSubject: one character only, centred, fully visible, nothing cropped, nothing overlapping. T-pose: arms straight out to the sides, palms down, hands open with fingers separated and thumbs angled off the palm, feet shoulder-width apart, facing front.\nBackdrop: plain seamless flat neutral mid-grey, no texture, no vignette, no ground, no horizon.\nLighting: soft, even, diffuse studio light from the front. No cast shadow, no ground shadow, no rim light, no glow, no chiaroscuro, no mist, no atmosphere, no effects.\nLayout: one sheet, two rows at the same scale. Top row: full body, front, side and back, aligned on a common baseline, strict orthographic. Bottom row: head and shoulders close-up, front, side and back, aligned on a common eye line, strict orthographic, neutral expression, mouth closed, eyes open looking straight ahead, ears, hairline, hair and neck fully visible, nothing covering the head. Proportions and hair identical in every view.\nNo text, labels, arrows, props, gear, armour, jewellery or hats. Clothing only as the brief states.",
+        "camera": "Orthographic, straight-on front, side and back, equal scale, no perspective; head close-ups at the same three angles.",
+        "expectations": "The image must be usable as a 3D generator input as it stands: silhouette complete in every view, hands readable with separated fingers, the head readable in all three close-ups, no shadow or background merged into the body, skin and hair colours readable and the same in every view."
       }
     ]
   },
@@ -1914,6 +1921,27 @@
           "status": "approved",
           "brief": "",
           "image": "characters_pilgrim_004.png"
+        }
+      ]
+    },
+    {
+      "id": "pilgrim-base-models",
+      "title": "Base models",
+      "purpose": "Naked-base references for the player body and head models: Elias and Alma in a T-pose in plain underwear, full body and head close-ups, front, side and back.",
+      "round": "Round 3",
+      "chapter": "characters",
+      "shots": [
+        {
+          "label": "Elias, base model",
+          "status": "needed",
+          "brief": "Elias: a Nordic Viking-age man, 180 cm tall, athletic and weathered, not a bodybuilder, natural realistic anatomy, matte skin with pores and no gloss. Blond shoulder-length hair with one or two thick side braids and the rest tied back, and a full blond beard of short to medium length. Wearing only plain cloth briefs, nothing else: no top, no cloak, no belt, no straps, no boots, no props, gear or armour. Bare hands and feet, hands open with fingers separated and thumbs angled off the palm. T-pose: arms straight out, palms down, feet shoulder-width, facing front. One sheet with two rows at the same scale on a plain flat neutral grey backdrop with no scenery: top row full body front, side and back; bottom row head and shoulders close-up front, side and back, neutral expression, mouth closed, eyes open looking forward, beard, braids, ears and neck fully visible. Proportions identical in every view. Soft even studio light, no cast shadow, no glow, no particles.",
+          "profile": "character-base"
+        },
+        {
+          "label": "Alma, base model",
+          "status": "needed",
+          "brief": "Alma: a Nordic Viking-age woman, 175 cm tall, athletic and weathered, natural realistic anatomy, matte skin with pores and no gloss. Long blond hair in braids, either one thick braid down the back or two crown braids, hanging clear of the shoulders and chest so the body and neck read. Wearing only plain cloth briefs and a strapless bandeau, nothing else: no straps or cloth over the shoulders, no cloak, no belt, no boots, no props, gear or armour. Bare hands and feet, hands open with fingers separated and thumbs angled off the palm. T-pose: arms straight out, palms down, feet shoulder-width, facing front. One sheet with two rows at the same scale on a plain flat neutral grey backdrop with no scenery: top row full body front, side and back; bottom row head and shoulders close-up front, side and back, neutral expression, mouth closed, eyes open looking forward, ears, hairline, braids and neck fully visible. Proportions identical in every view. Soft even studio light, no cast shadow, no glow, no particles.",
+          "profile": "character-base"
         }
       ]
     },
