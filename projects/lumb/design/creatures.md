@@ -67,11 +67,11 @@ Ch1's mandatory enemies are Shade ghouls, wild boars, spiders and the Z06 dark s
 ### The spider
 
 - Already built for the Aquifer (`MobType.Spider`, `SpiderVariant`, the stealth-radius ambush and `Pounce`); Ch1 reuses that archetype and its rig.
-- A lone stalker, never a pack. It tries to get behind the player before it attacks and rarely attacks head on: it jumps the player or catches them unawares. When it is spotted it breaks off and retreats to cover.
+- A lone stalker, never a pack. It tries to get behind the player before it attacks and rarely attacks head on: it jumps the player or catches them unawares. Once spotted it keeps circling and never retreats mid-fight; any chase is dropped only when the player is over 40 m away and still moving off.
 - Tell: a faint drip and skitter about 3 m behind the player, then a windup of at least 0.8 s before the jump (the 0.45 s `AmbushWindup` rises to this fair minimum in Ch1).
 - Eyes: a cluster of small glowing eyes, colour distinct from the ghoul's and Scruff's.
 - Dark state only in Ch1; no balanced or light version. Placement reuses the Ch1 encounter groups (T-816).
-- **Circling (T-813).** `OrbitKind.Spider`: it orbits at about 5 m with a bias toward the player's back and only claims an attack token once it is behind the player (angle from the player's facing of 60 degrees or more) or after 8 s of stalking (`SpiderPatience`), so head-on attacks are rare. If the player faces it within 10 m before it is behind, it backs off (`SpiderRetreatSpeed`) only while it is closer than the stalk band; at the band it circles toward the player's back instead, so a spider in front never oscillates in and out of range and its patience keeps counting. Ch1 pounce windup is `Ch1AmbushWindup` 0.8 s; the Aquifer keeps 0.45 s.
+- **Circling (T-813).** `OrbitKind.Spider`: it orbits at about 5 m with a bias toward the player's back and only claims an attack token once it is behind the player (angle from the player's facing of 60 degrees or more) or after 8 s of stalking (`SpiderPatience`), so head-on attacks are rare. It never backs off when the player faces it: it keeps circling toward the player's back, so its patience keeps counting. Ch1 pounce windup is `Ch1AmbushWindup` 0.8 s; the Aquifer keeps 0.45 s.
 
 ### The wild boar (Ch1)
 
