@@ -124,7 +124,7 @@ AA 3D vignette, not a flat painting: one artist-built prefab `Resources/MenuStag
 | Cairn light | point `#7FD6C8`, about 2.2 to 4, range 5 to 6, 0.35 m above the base core, soft shadows on; cairn rim point light behind and beside the pilgrim, range 3.5, no shadows; ground glow quad 1.6 m, additive, `#3FD6C4` alpha 0.18, same pulse |
 | Cairn pulse | 7 to 9 s sine, intensity 1.0 to 0.75, 5% noise; ReduceMotion holds the mean |
 | Ambient | trilight sky `#26364A`, equator `#141C26`, ground `#0A0E12`; shadow floor never pure black |
-| Fog | exponential density 0.035, colour `#16222B`; ground mist opacity 0.35 |
+| Fog | exponential density 0.035, colour `#16222B`; ground mist opacity 0.50 (cap 0.45), density 0.02, colour (0.11, 0.16, 0.25), top 0.3 m above eye (raised 2026-12-16: the 0.30 and 0.012 pass was invisible once black stopped being lifted to grey); none in the inventory character preview |
 | Post | Tonemapping (Neutral), exposure about -0.2 EV, contrast +8 to +15, saturation -15, lift cold blue `#0B1014`, bloom threshold 1.2 and intensity 0.35 tinted `#7FD6C8` (only the cairn and moon-lit edges bloom), vignette 0.22 to 0.3 (centred on the cairn, left third 6 to 8%, never pure black), grain 0.15 to 0.2 (dithered, against fog banding). The menu has no Volume today, so add post in code or on the stage camera |
 | Palette (dark to light) | `#0B1015` blackened slate, `#1A2630` dark slate, `#2E5058` smoke teal, `#3FD6C4` cairn teal (cracks only), `#B4C6D6` moon-bone |
 

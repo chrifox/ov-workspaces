@@ -12,6 +12,7 @@ sprint should persist until player releases key (later running out of stamina wi
 crouch not working
 add a dodge/roll
 Handed to overseer
+Addressed: addressed
 
 ## FB-004 2026-11-18 805d93b26bbb26b8e57df76ae831c4987489906b
 ok
@@ -35,6 +36,7 @@ visible health "mana" and stamina bars
 pickup sword and shield (for demo can be auto equipped, inventory is not in scope)
 need button to reset enemies and button to set the "active|inactive"
 Handed to overseer
+Addressed: addressed
 
 ## FB-009 2026-11-21 da39856c500a63f151d359d7da83d27269eee2ea
 Issues found in testing
@@ -80,6 +82,8 @@ can't verify combat animations with weapon/shield due to them not being accessib
 hitting monsters should deal damage to them (hitboxes/collision may need polish)
 add esc to pause game (open window heading "Paused" with a button to "Resume")
 Handed to overseer
+Addressed: addressed
+
 ## FB-012 2026-11-21 fd11174ba15eb166caf04cefd42c719ab1e12ddd
 player bars should stay left aligned
 monster bars are facing the wrong camera
@@ -129,6 +133,8 @@ monsters should collide with/pathfind around (or over if possible) objects in th
 player should not be able to "move" monsters by walking into them, player should be moved by monsters instead
 when player is dead lock the mouse camera controls, allow instead use of A/D keys to turn left and right but lock vertical angle to the default
 Handed to overseer
+Addressed: addressed
+
 ## FB-016 2026-11-22 cffc9f3902901d23b4da6c4f88ec68697326f1f8
 ok
 
@@ -156,6 +162,8 @@ UX
 Question for you
 - Is the grey bar perhaps the XP bar? If so, items 2 and 8 are the same fix.
 Handed to overseer
+Addressed: addressed
+
 ## FB-019 2026-11-22 839615bc440a44b3c7dbfef1c7e5446d1b9e4e6b
 Combat and camera
 - Boss camera: when the player gets too close to the boss, the boss fills the screen and the player can't see what's happening. The camera needs to handle close contact with large enemies.
@@ -288,5 +296,11 @@ Handed to overseer
 ok
 
 ## FB-048 2026-12-14 89876dd64ab5d0e7327844b73cdb7b1a6e77f6a3
+ok
+
+## FB-049 2026-12-16 0bd9c186c18accb915d78bf84f19bd5d011c0b9d
+ok
+
+## FB-050 2026-12-16 90746d51db1cc43ad42b09f73f5a040359c5e0ca
 ok
 

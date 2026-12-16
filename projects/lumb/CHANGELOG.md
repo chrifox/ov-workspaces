@@ -1,5 +1,23 @@
 # Changelog
 
+## v0.13.0: Architecture cleanup (2026-12-16)
+Lumb modules follow the shared, feature, content, entry layers and the architecture score has no dependency direction or size findings
+
+- T-861 Move the shipping main menu out of Sandbox into a MainMenu module (M)
+- T-862 Clear upward imports of Regions.Aquifer and Sandbox from shared and feature modules (M)
+- T-863 Split Regions.LowRoad into Look, Rest, Encounters, Guide, Dressing and a level root assembly (L)
+- T-864 Invert Save with an ISaveSection registry and add version migration (M)
+- T-865 Separate gameplay from interface: Hud observes Player, Enemies and Creatures models (M)
+- T-866 Add an input actions asset and generated wrapper, replace direct device reads (L)
+- T-868 Replace public static hooks and scene searches with a per-player context (L)
+- T-879 First-run brightness calibration screen that sets the Brightness setting (S)
+
+## v0.12.1: Playtest feedback 2026-12-16 (2026-12-16)
+
+- T-845 Ch1 Z01 scene: Scruff leash, Tana glimpse, first cairn visible, bow pickup
+- T-849 Remove leftover dialogue lines from the old story
+- T-852 Review boar packs and combat against the spawn rules
+
 ## v0.12.0: Ch1 rework playtest (2026-12-15)
 Update the playtest bot and design/playtest.md for the M-035 Ch1 rework, run the automated playtest, and turn failures into bugfix tickets
 

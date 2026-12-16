@@ -3219,6 +3219,21 @@
   },
   {
    "type": "marker",
+   "id": "glimpse-pack",
+   "kind": "glimpse",
+   "zone": "Z01",
+   "at": [
+    40,
+    220
+   ],
+   "prop": "pack",
+   "centre": [
+    40,
+    220
+   ]
+  },
+  {
+   "type": "marker",
    "id": "glimpse-banner",
    "kind": "glimpse",
    "zone": "Z01",

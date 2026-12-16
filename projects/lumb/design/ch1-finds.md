@@ -22,6 +22,6 @@ Code: `Ch1Finds` (positions, `Assets/Game/Regions/LowRoad`), `FindLore` (text, `
 |---|---|---|---|---|---|
 | Light | Ragpicker's Vest | armour_light | Armor 4, MoveSpeedScale +0.04 | pale linen (0.78, 0.74, 0.64) | Z02, near cue-z02-far-bank |
 | Medium | Waymarker's Jerkin | armour_medium | Armor 9, MaxStamina +5 | brown leather (0.42, 0.30, 0.20) | Z04, near W4 |
-| Heavy | Knoll Plate | armour_heavy | Armor 16, MaxHealth +20, MoveSpeedScale -0.05 | dark iron leather (0.22, 0.23, 0.26) | Z06, `knoll-chest` |
+| Heavy | Knoll Plate | armour_heavy | Armor 16, MoveSpeedScale -0.05 | dark iron leather (0.22, 0.23, 0.26) | Z06, `knoll-chest` |
 
 Worn armour replaces the chest clothing visual; inventory shows the item name.

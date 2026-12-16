@@ -286,3 +286,27 @@ version  = "v0.12.0"
 shipped  = "2026-12-15"
 criteria = ["Every playtest check matches the reworked Ch1 and design/playtest.md is current", "The playtest ran against main after M-035 landed and each failure is fixed or filed"]
 
+[M-037]
+title    = "Playtest feedback 2026-12-16"
+goal     = ""
+status   = "shipped"
+version  = "v0.12.1"
+shipped  = "2026-12-16"
+criteria = []
+
+[M-038]
+title    = "Architecture cleanup"
+goal     = "Lumb modules follow the shared, feature, content, entry layers and the architecture score has no dependency direction or size findings"
+status   = "shipped"
+version  = "v0.13.0"
+shipped  = "2026-12-16"
+criteria = ["ov Architecture page shows no direction findings for Regions, Save, Menus or Build", "No module over 80 source files", "Save migrates every older version"]
+
+[M-039]
+title    = "Playtest feedback 2026-12-16 B"
+goal     = "Fix the second 2026-12-16 playtest feedback: Scruff guidance, intro fade, menu smoke, enemy awareness, blood, jump, waymark and bow, HUD and tree, Elias and Alma pose"
+status   = "active"
+version  = ""
+shipped  = ""
+criteria = ["Each ticket landed or deferred with a reason", "Author replays Ch1 opening to the first cairn without losing Scruff or seeing debug boxes"]
+

@@ -79,6 +79,7 @@ Ordering reason: data-only first, C# and models last, each stage shippable on it
 **Stage 3: landmarks, models, markers (C# and art, about 2 to 3 days).**
 - `landmark` and `vista` marker kinds: unity-tools plan_svg and legend, `Ch1SceneLoader`, tests; sky-glow marker per vista for Kvarstad.
 - Models (primitives first, replace later): ruined house with well and iron cresset for Z03, grave slab (rough 0.5 to 0.7 m boulder with one flat carved face, 3 variants, lower than a waymark) for Z04, spruce, pine and birch silhouettes, moss and lichen trunk variants, bilberry ground shrub, big stump or root plate, bracket fungi, cliff-face rock material. Human ticket (asset sourcing, ask before heavy Blender runs) for any model that must come from outside; primitives cover the gap.
+- Pines (2026-12-16): the woodland generator (`refs/ch1/woodland.py`) still emits `pine`, and the game renders that kind with the spruce model at pine height and a slimmer girth (`Ch1DressingModels.TreeModels`), since the cylinder and sphere pine read as a ball on a stick. A real pine model dropped at `Resources/Ch1/Dressing/pine` needs only its own entry in that table; regenerating the woodland changes nothing.
 - Detours built in the scene: Z01 hollow with layout pull and ledge view, Z02 ford and far-bank view, Z03 roof ledge and scar view, Z04 rim walk, Z06 stronger lookout. Scar made visible from Z03 (fog and rim light per the recipe).
 - New POI glow category colour distinct from loot and lore, used only at close range.
 
