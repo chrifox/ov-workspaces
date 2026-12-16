@@ -111,7 +111,7 @@ Protagonists never speak. Every line max 6 words. **Spoken-line cap: 30 for all 
 
 | # | Time | Beat | Action and exact lines | 1P | 2P |
 |---|---|---|---|---|---|
-| 21 | | Boar | 60-90 s silence, then boar (lock-on prompt, existing). Hollow optional: Scruff whines at the treeline; lean-to, snuffed torch, letter "Left at first light." Not Tana's hand. No button | one cache | per-player caches |
+| 21 | | Boar | 60-90 s silence, then boar (lock-on prompt, existing). Hollow optional: Scruff whines at the treeline; lean-to (scenery, no prompt), snuffed torch, letter "Left at first light." Not Tana's hand. No button | one cache | per-player caches |
 | 22 | | W1 bow | Bow and quiver on the stone. "A bow, left by the road. The string holds." | swap prompt once | each holds Interact for their own bow |
 | 23 | | Z02 (silent) | Spring (reads clean, D-121), river. A pilgrim kneeling on the road, dark in his veins. NOT a Draw target. Sit (hold ~8 s, no power, no cost), take the bone tally ("Bone tally. Not yours."), or leave. | alone | independent choices, each recorded |
 | 24 | | Z03 | No entry line. Orrin reacts to the Z02 deed (below). S3: scripted silent rest at the ring rim; players scout. Ruin ghoul lured by a torch; kills only, no kneel. Pip, if held, forces a stagger | one line | "One stayed. One didn't." |

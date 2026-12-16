@@ -473,29 +473,64 @@ code = [
   "Assets/Game/Regions/AquiferRegion.cs", "Assets/Game/Regions/RegionRestoration.cs",
 ]
 
-[node.anim-movement]
-name = "Movement (idle, locomotion, crouch, crawl)"
-used_by = ["player-male", "player-female"]
+[node.anim-player-male-movement]
+name = "Elias movement (idle, locomotion, crouch, crawl)"
+used_by = ["player-male"]
 level = "animation"
 
-[node.anim-jump-climb]
-name = "Jump, fall and climb"
-used_by = ["player-male", "player-female"]
+[node.anim-player-male-jump-climb]
+name = "Elias jump, fall and climb"
+used_by = ["player-male"]
 level = "animation"
 
-[node.anim-combat]
-name = "Combat (attack, bow, guard, parry, dodge, power)"
-used_by = ["player-male", "player-female", "cast-guide"]
+[node.anim-player-male-combat]
+name = "Elias combat (attack, bow, guard, parry, dodge, power)"
+used_by = ["player-male"]
 level = "animation"
 
-[node.anim-damage-death]
-name = "Damage and death (hit, knockdown, dizzy, dead, get up)"
-used_by = ["player-male", "player-female", "cast-guide"]
+[node.anim-player-male-damage-death]
+name = "Elias damage and death (hit, knockdown, dizzy, dead, get up)"
+used_by = ["player-male"]
 level = "animation"
 
-[node.anim-interaction]
-name = "Interaction (interact, loot, hold, kneel, locked)"
-used_by = ["player-male", "player-female"]
+[node.anim-player-male-interaction]
+name = "Elias interaction (interact, loot, hold, kneel, locked)"
+used_by = ["player-male"]
+level = "animation"
+
+[node.anim-player-female-movement]
+name = "Alma movement (idle, locomotion, crouch, crawl)"
+used_by = ["player-female"]
+level = "animation"
+
+[node.anim-player-female-jump-climb]
+name = "Alma jump, fall and climb"
+used_by = ["player-female"]
+level = "animation"
+
+[node.anim-player-female-combat]
+name = "Alma combat (attack, bow, guard, parry, dodge, power)"
+used_by = ["player-female"]
+level = "animation"
+
+[node.anim-player-female-damage-death]
+name = "Alma damage and death (hit, knockdown, dizzy, dead, get up)"
+used_by = ["player-female"]
+level = "animation"
+
+[node.anim-player-female-interaction]
+name = "Alma interaction (interact, loot, hold, kneel, locked)"
+used_by = ["player-female"]
+level = "animation"
+
+[node.anim-cast-guide-combat]
+name = "Guide combat (attack, bow, guard, parry, dodge, power)"
+used_by = ["cast-guide"]
+level = "animation"
+
+[node.anim-cast-guide-damage-death]
+name = "Guide damage and death (hit, knockdown, dizzy, dead, get up)"
+used_by = ["cast-guide"]
 level = "animation"
 
 [node.anim-scruff-movement]
@@ -548,24 +583,144 @@ name = "Lamprey"
 used_by = ["enemies"]
 level = "character"
 
-[node.anim-creature-idle]
-name = "Idle and rest (idle, sleep, graze, eating, crouch)"
-used_by = ["creature-crow", "creature-stag", "enemy-ghoul", "enemy-spider", "enemy-boar", "enemy-cur", "enemy-lamprey"]
+[node.anim-creature-crow-idle]
+name = "Crow idle and rest (idle, sleep, graze, eating, crouch)"
+used_by = ["creature-crow"]
 level = "animation"
 
-[node.anim-creature-move]
-name = "Moving (walk, run, hop, jump, take off, land)"
-used_by = ["creature-crow", "creature-stag", "enemy-ghoul", "enemy-spider", "enemy-boar", "enemy-cur", "enemy-lamprey"]
+[node.anim-creature-crow-move]
+name = "Crow moving (walk, run, hop, jump, take off, land)"
+used_by = ["creature-crow"]
 level = "animation"
 
-[node.anim-creature-attack]
-name = "Attacking (attack, bite, threat)"
-used_by = ["creature-crow", "creature-stag", "enemy-ghoul", "enemy-spider", "enemy-boar", "enemy-cur", "enemy-lamprey"]
+[node.anim-creature-crow-attack]
+name = "Crow attacking (attack, bite, threat)"
+used_by = ["creature-crow"]
 level = "animation"
 
-[node.anim-creature-hurt]
-name = "Hit and death"
-used_by = ["creature-crow", "creature-stag", "enemy-ghoul", "enemy-spider", "enemy-boar", "enemy-cur", "enemy-lamprey"]
+[node.anim-creature-crow-hurt]
+name = "Crow hit and death"
+used_by = ["creature-crow"]
+level = "animation"
+
+[node.anim-creature-stag-idle]
+name = "Stag idle and rest (idle, sleep, graze, eating, crouch)"
+used_by = ["creature-stag"]
+level = "animation"
+
+[node.anim-creature-stag-move]
+name = "Stag moving (walk, run, hop, jump, take off, land)"
+used_by = ["creature-stag"]
+level = "animation"
+
+[node.anim-creature-stag-attack]
+name = "Stag attacking (attack, bite, threat)"
+used_by = ["creature-stag"]
+level = "animation"
+
+[node.anim-creature-stag-hurt]
+name = "Stag hit and death"
+used_by = ["creature-stag"]
+level = "animation"
+
+[node.anim-enemy-ghoul-idle]
+name = "Ghoul idle and rest (idle, sleep, graze, eating, crouch)"
+used_by = ["enemy-ghoul"]
+level = "animation"
+
+[node.anim-enemy-ghoul-move]
+name = "Ghoul moving (walk, run, hop, jump, take off, land)"
+used_by = ["enemy-ghoul"]
+level = "animation"
+
+[node.anim-enemy-ghoul-attack]
+name = "Ghoul attacking (attack, bite, threat)"
+used_by = ["enemy-ghoul"]
+level = "animation"
+
+[node.anim-enemy-ghoul-hurt]
+name = "Ghoul hit and death"
+used_by = ["enemy-ghoul"]
+level = "animation"
+
+[node.anim-enemy-spider-idle]
+name = "Spider idle and rest (idle, sleep, graze, eating, crouch)"
+used_by = ["enemy-spider"]
+level = "animation"
+
+[node.anim-enemy-spider-move]
+name = "Spider moving (walk, run, hop, jump, take off, land)"
+used_by = ["enemy-spider"]
+level = "animation"
+
+[node.anim-enemy-spider-attack]
+name = "Spider attacking (attack, bite, threat)"
+used_by = ["enemy-spider"]
+level = "animation"
+
+[node.anim-enemy-spider-hurt]
+name = "Spider hit and death"
+used_by = ["enemy-spider"]
+level = "animation"
+
+[node.anim-enemy-boar-idle]
+name = "Boar idle and rest (idle, sleep, graze, eating, crouch)"
+used_by = ["enemy-boar"]
+level = "animation"
+
+[node.anim-enemy-boar-move]
+name = "Boar moving (walk, run, hop, jump, take off, land)"
+used_by = ["enemy-boar"]
+level = "animation"
+
+[node.anim-enemy-boar-attack]
+name = "Boar attacking (attack, bite, threat)"
+used_by = ["enemy-boar"]
+level = "animation"
+
+[node.anim-enemy-boar-hurt]
+name = "Boar hit and death"
+used_by = ["enemy-boar"]
+level = "animation"
+
+[node.anim-enemy-cur-idle]
+name = "Cur idle and rest (idle, sleep, graze, eating, crouch)"
+used_by = ["enemy-cur"]
+level = "animation"
+
+[node.anim-enemy-cur-move]
+name = "Cur moving (walk, run, hop, jump, take off, land)"
+used_by = ["enemy-cur"]
+level = "animation"
+
+[node.anim-enemy-cur-attack]
+name = "Cur attacking (attack, bite, threat)"
+used_by = ["enemy-cur"]
+level = "animation"
+
+[node.anim-enemy-cur-hurt]
+name = "Cur hit and death"
+used_by = ["enemy-cur"]
+level = "animation"
+
+[node.anim-enemy-lamprey-idle]
+name = "Lamprey idle and rest (idle, sleep, graze, eating, crouch)"
+used_by = ["enemy-lamprey"]
+level = "animation"
+
+[node.anim-enemy-lamprey-move]
+name = "Lamprey moving (walk, run, hop, jump, take off, land)"
+used_by = ["enemy-lamprey"]
+level = "animation"
+
+[node.anim-enemy-lamprey-attack]
+name = "Lamprey attacking (attack, bite, threat)"
+used_by = ["enemy-lamprey"]
+level = "animation"
+
+[node.anim-enemy-lamprey-hurt]
+name = "Lamprey hit and death"
+used_by = ["enemy-lamprey"]
 level = "animation"
 
 [node.anim-guide-boss]

@@ -3943,3 +3943,4 @@
 {"seq":3943,"at":"2026-12-16T20:00:08Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-878","type":"status","from":"ready","to":"done","note":"ov: T-878 done","files":null}
 {"seq":3944,"at":"2026-12-16T20:12:44Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-885","type":"created","from":"","to":"draft","note":"Measure Ch1 performance, memory and player build size per zone and keep the report","files":null}
 {"seq":3945,"at":"2026-12-16T20:12:48Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-886","type":"created","from":"","to":"draft","note":"Add an audio mixer and a settings menu with graphics options and rebinding","files":null}
+{"seq":3946,"at":"2026-12-16T20:15:05Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-886","type":"field","from":"","to":"","note":"ov: T-886 edited","files":null}
