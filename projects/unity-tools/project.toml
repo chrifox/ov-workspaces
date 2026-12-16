@@ -4,6 +4,7 @@ setup_skipped = ["vision", "goal"]
 group = ""
 
 autopilot = false
+autopilot_plan_only = false
 [stack.py]
 kind      = "python"
 dir       = "."
