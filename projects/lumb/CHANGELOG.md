@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.13.1: Playtest feedback 2026-12-16 B (2026-12-16)
+Fix the second 2026-12-16 playtest feedback: Scruff guidance, intro fade, menu smoke, enemy awareness, blood, jump, waymark and bow, HUD and tree, Elias and Alma pose
+
+- T-870 Scruff guidance: boot stop, teal marker, cairn glow, catch-up (L)
+- T-871 Intro cards: one black from chapter card to wake fade (S)
+- T-872 Main menu smoke and corruption tendrils from the in-game builders (M)
+- T-873 Enemy awareness and debug: shot enemies hunt, hitboxes dev-only, no stray spider, right tutorial (M)
+- T-874 Blood: textured droplets, mist and decals instead of red quads (M)
+- T-875 Jump hang time with coyote and buffer (S)
+- T-877 HUD shows only essence; passive node cost in tree detail (S)
+- T-880 Enemy rim light so enemies read by silhouette in the darkest zones (S)
+
 ## v0.13.0: Architecture cleanup (2026-12-16)
 Lumb modules follow the shared, feature, content, entry layers and the architecture score has no dependency direction or size findings
 

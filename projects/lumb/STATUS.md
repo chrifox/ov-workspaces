@@ -6,25 +6,8 @@ Agency: premise and stakes are authored, method is the player's. Deeds over mete
 Feel: heavy, serious, rare wonder; lighting carries it. Light and shade are both surrender, neither good nor evil; corruption harms the world, not out of malice. Depth over breadth.
 Non-goals: open world, alignment meter, attunement point-buy or respec, loot treadmill, secret or voiced protagonist, character creation, photoreal art, party companions in v1.
 
-## Now: M-039 Playtest feedback 2026-12-16 B
-0 of 9 tickets done.
-
-Goal: Fix the second 2026-12-16 playtest feedback: Scruff guidance, intro fade, menu smoke, enemy awareness, blood, jump, waymark and bow, HUD and tree, Elias and Alma pose
-
-Exit criteria:
-- Each ticket landed or deferred with a reason
-- Author replays Ch1 opening to the first cairn without losing Scruff or seeing debug boxes
-
-Open:
-- T-870 [ready] Scruff guidance: boot stop, teal marker, cairn glow, catch-up (L)
-- T-871 [ready] Intro cards: one black from chapter card to wake fade (S)
-- T-872 [ready] Main menu smoke and corruption tendrils from the in-game builders (M)
-- T-873 [ready] Enemy awareness and debug: shot enemies hunt, hitboxes dev-only, no stray spider, right tutorial (M)
-- T-874 [ready] Blood: textured droplets, mist and decals instead of red quads (M)
-- T-875 [ready] Jump hang time with coyote and buffer (S)
-- T-877 [ready] HUD shows only essence; passive node cost in tree detail (S)
-- T-878 [ready] Elias and Alma pose: neck hump and eye pinholes (L)
-- T-880 [ready] Enemy rim light so enemies read by silhouette in the darkest zones (S)
+## Now
+No active milestone.
 
 ## Milestones
 - M-001 Early prototype: shipped v0.1.0 on 2026-11-20 (0/0)
@@ -65,10 +48,10 @@ Open:
 - M-036 Ch1 rework playtest: shipped v0.12.0 on 2026-12-15 (1/1)
 - M-037 Playtest feedback 2026-12-16: shipped v0.12.1 on 2026-12-16 (3/3)
 - M-038 Architecture cleanup: shipped v0.13.0 on 2026-12-16 (8/8)
-- M-039 Playtest feedback 2026-12-16 B: active (0/9)
+- M-039 Playtest feedback 2026-12-16 B: shipped v0.13.1 on 2026-12-16 (8/10)
 
 ## Waiting for you
-0 tickets, 0 draft specs. Unassigned open tickets: 1.
+0 tickets, 0 draft specs. Unassigned open tickets: 0.
 
 ## Recent decisions
 - D-167 2026-12-15 Author, player model review: add the player-views scenario (character suite, thin subset class PlayerViews in Assets/Game/QaScenarios/Character): Elias and Alma at rest, front, left side, back and three-quarter, plus face, right hand, left hand and feet close-ups from 2 angles each, one shot per view (24 shots, no GIF). Allowed as a named exception to the front-and-left-only rule and the closed list of subset classes in the 2026-12-08 revision (D-134); the new player models need the back, face, hand and foot views for review. Qa-plan.md updated.

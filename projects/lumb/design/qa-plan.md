@@ -100,7 +100,7 @@ Beat rows are separate rows tagged `beat`, for scene direction against concept a
 | B03 | The scream, her light gone | Z00-Z01 | scripted | wide, low |
 | B04 | Cairn tableau, Tana pinned, ghoul astride | Z01 | scripted | wide from crest |
 | B05 | Settle at the lit cairn (after the first Draw) | Z01 | cheap | two-shot |
-| B06 | Bow on the roadside at W1 | Z01 | cheap | two-shot, stone behind, bow glowing in the foreground |
+| B06 | Bow on the roadside between the cairn and W1 | Z01 | cheap | two-shot, stone behind, bow glowing in the foreground |
 | B07 | Boar tell | Z01 | needs boar model | low, side-on |
 | B08 | Clean spring | Z02 | cheap | wide, no text |
 | B09 | Waystation yard | Z03 | cheap | wide establishing |

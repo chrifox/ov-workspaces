@@ -305,8 +305,8 @@ criteria = ["ov Architecture page shows no direction findings for Regions, Save,
 [M-039]
 title    = "Playtest feedback 2026-12-16 B"
 goal     = "Fix the second 2026-12-16 playtest feedback: Scruff guidance, intro fade, menu smoke, enemy awareness, blood, jump, waymark and bow, HUD and tree, Elias and Alma pose"
-status   = "active"
-version  = ""
-shipped  = ""
+status   = "shipped"
+version  = "v0.13.1"
+shipped  = "2026-12-16"
 criteria = ["Each ticket landed or deferred with a reason", "Author replays Ch1 opening to the first cairn without losing Scruff or seeing debug boxes"]
 
