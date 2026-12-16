@@ -239,7 +239,7 @@
       "title": "Arrow impact",
       "kind": "sfx",
       "brief": "arrow_impact.wav",
-      "acquired": true,
+      "acquired": false,
       "area": "Player"
     },
     {
@@ -535,15 +535,6 @@
       "title": "Tana pain breathing",
       "kind": "sfx",
       "brief": "tana_pain_breathing.mp3",
-      "acquired": true,
-      "area": "Scruff and Tana"
-    },
-    {
-      "id": "have_tana_scream",
-      "group": "Sound effects",
-      "title": "Tana scream",
-      "kind": "sfx",
-      "brief": "tana_scream.wav",
       "acquired": true,
       "area": "Scruff and Tana"
     },

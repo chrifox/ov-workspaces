@@ -41,18 +41,6 @@ Status: current as of 2026-12-10. Source: D-139, D-144 and `coop-story-plan-fina
 
 Alder rod, branded BLEKLUND (the river village, D-145; the plan text still says SALLOW from before the rename). Inspect view (2 s): one deep crossed notch (year 100, "due") and about 50 shallower notches in another hand. Item text: "Half a tally. The city keeps the other." One pilgrim: a single stick with a blank mark beside the notch ("room for a second", not a death). Two pilgrims: two sticks cut from one rod, grain matching, each with its own glyph. Each stick lies by its bedroll at the Snett. It is the origin object (D-139) and the Ch7 halves-meet payoff.
 
-## How Tana addresses them
-
-Names are spoken by Tana only, at most three times in all of Ch1, never in UI, never by the pilgrims.
-
-| Beat | Solo | Co-op |
-|---|---|---|
-| 1 Wake at the Snett | "Elias. Up. Quiet." / "Alma. Up. Quiet." | "Elias. Alma. Up. Quiet." |
-| 2 Boss kneel | "Elias. Now." / "Alma. Now." | Both names, nobody singled out |
-| 3 Boss resolved | Restore, or she keeps guiding: the name at the cliff foot. Absorb: her last word is the name, cliff foot silent. Leave: dropped | Both names, one breath |
-
-The solo line uses the name of whichever pilgrim the player picked. Names of the dead go on stones; the living are named at the start and at the foot.
-
 ## Concept art needed (for an artist or Tripo)
 
 Rules for all: grimdark but readable, semi-realistic stylised and painterly, clothed concepts show no faces in close-up (hooded or turned), no lanterns, no heroic gold light, moon-blue rim. Briefs 13 to 16 in `art-requirements.md` section 5 hold the detail.

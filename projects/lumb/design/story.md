@@ -70,7 +70,7 @@ Kvarstad is the largest risk. Game 1 shows one district and a vista, not a full 
 
 ### Chapter 1 and backstory notes (D-062, D-063, D-139)
 
-- **Opening (D-139).** Ch1 opens in the shelter the Snett at night and follows "follow the light": Tana lights a torch on purpose as a decoy, smothers the hearth, says "Stay.", and walks the ghoul away; her light drops, a scream, the pilgrims run to the cairn. Amended 2026-12-10 (D-155): Tana carries a torch and shield and the player a torch; she is separated for a staged reason and the ghoul disarms her at the fight. The beat sheet, lines and the first Draw at the cairn ghoul are in `coop-story-plan-final.md` sections 5 and 6. Zones: `ch1-zones.md`; plan and stones: `ch1-plan.md`.
+- **Opening (D-165).** Elias and Alma wake injured and gearless by the river; Scruff leads them to cairn 1 and is the Ch1 guide; Tana is found late and is the boss. Zones: `ch1-zones.md`; plan and stones: `ch1-plan.md`; boss and first Draw: `coop-story-plan-final.md` sections 4 and 6.
 - **Attunement in Ch1 (D-063, D-139).** Restore = return (balance), absorb = change (shade), leave = skip. Ch1 has no keep (light) deed by design, so no light attunement is reachable until Ch3 and the light valley lands as a real temptation (Keep is a Ch3+ world deed at an object, never a button). The dying pilgrim's keepsake is stat-less; a real temptation buff for change deeds is a later design. There is no opposite-pull (restoring dark does not lean light).
 - **Geography.** The valley closes at a sheer cliff face. The guide boss is fought at the cliff foot (Z05) and the trail up the cliff is Ch2. The Ch1 map has no cliff edge.
 - **Why the guide corrupts and the player does not.** The guide has walked this road many times leading pilgrims, and each trip left a mark hidden under her wraps. The dark rouses those old marks, so the corruption rises with the road. The player is on a first walk and carries none.
@@ -168,7 +168,7 @@ The game opens on action, with no lore cards. The old 11 intro cards' lore is ke
 | 6, 7 (term overdue) | The term ended and was extended | The Ch2 settlement elder, the Counter-Pilgrim (Ch3 and Ch4), the smith (Ch6) and the tithe | Ch2 to Ch6 |
 | 10 | "Someone always pays" | The first Restore (the dark moves into the land) and the Counter-Pilgrim; Mend moves a wound | Ch1 to Ch2 |
 | 11 | "Keep to the road." | Tana's refrain (a plan line), stone inscriptions, and its return in Ch7 | Ch1 and Ch7 |
-| 12 (optional) | "THE ROAD LIGHTS FOR ONE WHO CAN DRAW." | The Snett lintel; Road Lore entry at the S1 light-up | Ch1 |
+| 12 (optional) | "THE ROAD LIGHTS FOR ONE WHO CAN DRAW." | Road Lore entry at the S1 light-up | Ch1 |
 
 Cards 6 and 7 are not told early: later generations only know the promise, and the player finds the price at the tithe (D-062).
 
@@ -177,7 +177,7 @@ Cards 6 and 7 are not told early: later generations only know the promise, and t
 Elias and Alma are fixed, silent and shown by an object, not a creator. Detail in `characters.md`.
 
 **Now possible**
-- Cutscene staging: known silhouettes, accents and rigs let a beat be framed with a pilgrim in shot (waking, the wait at the Snett, the kneel, the look-back), always from behind or turned, never a face close-up.
+- Cutscene staging: known silhouettes, accents and rigs let a beat be framed with a pilgrim in shot (waking, the kneel, the look-back), always from behind or turned, never a face close-up.
 - Tana naming them: at most three times in Ch1, by her only, never in UI (plan section 2).
 - The tally stick as the origin object: one deep notch and about 50 shallower ones say the story; the Ch7 halves-meet payoff needs a known stick.
 - The Counter-Pilgrim (Ansel) reading each pilgrim's Draw history by gaze and posture: in 1P he reads the last Ch1 Draw (post-demo, two coat props); in 2P he reads each pilgrim separately.

@@ -188,6 +188,7 @@ const scene = {
     { type: "marker", id: "glimpse-cup", kind: "glimpse", zone: "Z01", at: [32.5, 217.5], prop: "cup" },
     { type: "marker", id: "glimpse-bread", kind: "glimpse", zone: "Z01", at: [47, 222], prop: "bread" },
     { type: "marker", id: "glimpse-boot", kind: "glimpse", zone: "Z01", at: [56, 214], prop: "boot" },
+    { type: "marker", id: "glimpse-pack", kind: "glimpse", zone: "Z01", at: [40, 220], prop: "pack" },
     { type: "marker", id: "glimpse-banner", kind: "glimpse", zone: "Z01", at: [78, 238], prop: "banner" },
     { type: "marker", id: "deed-dying-pilgrim", kind: "deed", zone: "Z02", at: beside([230, 221.5], -7), options: ["stay", "take-token", "leave"] },
     { type: "marker", id: "fork-z01-road", kind: "fork", zone: "Z01", at: onRoad([222, 226]) },

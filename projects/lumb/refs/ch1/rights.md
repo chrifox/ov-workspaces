@@ -19,12 +19,13 @@ Status: own = made by us with our tools; licensed = licence text in the repo; un
 | Chest, Well | Assets/Scenery/Resources/Chest, Cave/Well.FBX | Chest: "Free Stylized Chest 3D Model" by solvkart, CGTrader #2528669. Well: "StoneWell" by Masius, CGTrader #352008. Product pages read 2026-12-15 | none | Royalty Free License (no AI), shown on both product pages; terms in refs/rights/terms/cgtrader.md. Embedded in the game as Incorporated Product, files not redistributed | licensed |
 | Shovel (Gravedigger's spade) | Assets/Scenery/Resources/Ch1/Props/Ch1_Spade.fbx | "Shovel" by Teslov, sketchfab.com/3d-models/shovel-2301339e2f1c4418837e0b3b534ce02d, converted from glTF with Blender 2026-12-15 | Blender 5.3 | CC-BY-4.0, text beside the model, credit in CreditsText | licensed |
 | menu_click, menu_back, menu_confirm, parry, sword_swing, heartbeat, spider_hurt, spider_death (mp3), spider_chitter (ogg) | Assets/Resources/Audio | not recorded | not recorded | not recorded | unknown |
+| arrow_release.wav | Assets/Game/Player/Resources/Audio | not recorded (listed as deleted in AUDIO_CREDITS.txt 2026-12-06, back in the repo since T-640) | not recorded | not recorded | unknown |
 | Lumb logo and glyph | Assets/Art/Branding, Assets/Resources/Branding | not recorded | not recorded | not recorded | unknown |
 | Concept art | projects/lumb/concept_art | not shipped in the build | not recorded | not recorded | unknown (not in the build) |
 
 ## Unknown, needs a human
 
-1. Audio: the remaining unknown rows are the pre-2026-12-06 clips, which were deleted and replaced from Freesound (see AUDIO_CREDITS.txt). Menu click, back and confirm are CC0 Freesound as of 2026-12-08.
+1. Audio: arrow_impact.wav was removed 2026-12-16 (T-848) for the same reason and no replacement is imported yet; the remaining unknown rows are the pre-2026-12-06 clips, which were deleted and replaced from Freesound (see AUDIO_CREDITS.txt). Menu click, back and confirm are CC0 Freesound as of 2026-12-08.
 2. Main menu music: confirm the Uppbeat licence covers a commercial release.
 3. Guide rig and animations: resolved as own (T-432, 2026-12-03).
 4. Logo and glyph: confirm origin.

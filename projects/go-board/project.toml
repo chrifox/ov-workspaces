@@ -16,6 +16,12 @@ dead      = "staticcheck -checks U1000 ./..."
 tests     = ["*_test.go"]
 manifests = ["go.mod"]
 source    = [".go"]
+[stack.main.architecture]
+entry = ["cmd", "internal/core", "internal/server"]
+shared = ["internal/toml", "internal/glob", "internal/gitx", "internal/lock", "internal/textedit", "internal/proc"]
+features = ["internal"]
+forbidden = ["utils", "helpers", "models"]
+module_files = 60
 
 [generated]
 tracked = ["web/dist/"]
