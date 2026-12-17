@@ -32,6 +32,7 @@ ANCHOR_MARKER = "boss-dog-aside"
 ANCHOR_KIND = "spruce"
 ANCHOR_SCALE = 1.3
 ANCHOR_CLEAR = 6.0
+FALL_POOL_CLEAR = 1.0
 ANCHOR_ZONE = "Z05"
 TREE_KINDS = ("alder", "birch", "pine", "spruce", "willow")
 OBSTACLES = ((36.0, 229.0), (54.0, 225.8), (88.0, 225.4), (96.0, 224.2))
@@ -377,6 +378,19 @@ def anchor_tree(scene, props):
     return kept + [{"zone": ANCHOR_ZONE, "kind": ANCHOR_KIND, "at": list(at), "yaw": 0, "scale": ANCHOR_SCALE}]
 
 
+def fall_pool(fall):
+    yaw = math.radians(fall["yaw"])
+    ux, uy = math.sin(yaw), -math.cos(yaw)
+    rx, ry = fall["pool"]["radii"]
+    span = math.hypot(rx * ux, ry * uy)
+    return (fall["foot"][0] - rx * rx * ux / span, fall["foot"][1] - ry * ry * uy / span), rx + FALL_POOL_CLEAR, ry + FALL_POOL_CLEAR
+
+
+def clear_fall_pools(props, scene):
+    pools = [fall_pool(f) for f in scene["features"] if f["type"] == "fall"]
+    return [p for p in props if all(math.hypot((p["at"][0] - c[0]) / rx, (p["at"][1] - c[1]) / ry) > 1.0 for c, rx, ry in pools)]
+
+
 def main():
     scene = json.load(open(sys.argv[1]))
     dressing = json.load(open(sys.argv[2]))["props"]
@@ -393,7 +407,7 @@ def main():
     props += place_reeds(scene, world)
     existing = [p for p in props + dressing if p["kind"] in ecology.RADIUS]
     props += ecology.place(scene, existing, scatter, Z_ORIGIN)
-    props = anchor_tree(scene, sight.keep_props(props))
+    props = clear_fall_pools(anchor_tree(scene, sight.keep_props(props)), scene)
     if len(sys.argv) > 5:
         with open(sys.argv[5], "w", newline="\n") as out:
             json.dump({"props": scatter}, out, separators=(",", ":"))

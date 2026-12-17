@@ -15,6 +15,7 @@ Code: `Ch1Finds` (positions, `Assets/Game/Regions/LowRoad`), `FindLore` (text, `
 | find-waymark-4 | Z04 | W4 | the Hollow torch's maker |
 | find-cliff-foot | Z05 | W5 | Cliff Foot |
 | find-knoll-deer | Z06 | deer | Arch Knoll |
+| find-fall-cave | off road, south of Z04 | none: placed by `Ch1FallCave` on the room floor of the cave behind `fall-river-head` | whoever fished the pool |
 
 ## Armour (chest slot, existing StarterVest model, tinted)
 
