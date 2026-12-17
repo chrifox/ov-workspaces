@@ -21,8 +21,20 @@ export const z01Relief = (main) => [
   ...roadCut(main, 192, 228, 1.8),
 ];
 
+const RIVER_CORE_DEPTH = 0.85;
 export const z02Relief = (river, main) => [
-  { type: "stream", path: river, width: 13, bank: 2, label: "river, flows west from the aquifer outflow below the Climb" },
+  { type: "stream", path: river, width: 13, bank: 2, core: { depth: RIVER_CORE_DEPTH }, label: "river, flows west from the aquifer outflow below the Climb" },
+  {
+    type: "fall",
+    id: "fall-river-head",
+    foot: [870, 274.5],
+    yaw: 90,
+    width: 6,
+    pool: { radii: [9, 7.5], depth: 2.5 },
+    ledge: 0.4,
+    cave: { width: 5, height: 3.2 },
+    label: "river head fall: plunge pool (the only swim) and the cave ledge behind the sheet",
+  },
   relief(river, 55, -3.5),
   {
     type: "cutbank",
