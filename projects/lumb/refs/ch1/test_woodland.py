@@ -119,5 +119,16 @@ class _NoSight:
         return props
 
 
+class FallPoolTests(unittest.TestCase):
+    def test_props_in_a_fall_pool_are_dropped_and_the_bank_keeps_its_own(self):
+        import woodland
+        scene = {"features": [{"type": "fall", "foot": [870, 274.5], "yaw": 90, "pool": {"radii": [9, 7.5]}}]}
+        centre, rx, ry = woodland.fall_pool(scene["features"][0])
+        self.assertEqual((round(centre[0], 3), round(centre[1], 3)), (861.0, 274.5))
+        props = [{"at": [861, 274.5]}, {"at": [869.5, 274.5]}, {"at": [861, 282.8]}, {"at": [861, 284]}, {"at": [840, 274.5]}]
+        self.assertEqual(woodland.clear_fall_pools(props, scene), props[3:])
+        self.assertEqual(woodland.clear_fall_pools(props, {"features": []}), props)
+
+
 if __name__ == "__main__":
     unittest.main()
