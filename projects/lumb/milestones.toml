@@ -310,3 +310,19 @@ version  = "v0.13.1"
 shipped  = "2026-12-16"
 criteria = ["Each ticket landed or deferred with a reason", "Author replays Ch1 opening to the first cairn without losing Scruff or seeing debug boxes"]
 
+[M-040]
+title    = "Playtest feedback 2026-12-18"
+goal     = "Fix the 12 playtest items: music, arrows, Mend HUD, spade model, heartbeat, passive tree text, dying pilgrim, prayer cord, weapons in chests, ring of the dead, dialogue pass, collection tracker"
+status   = "active"
+version  = ""
+shipped  = ""
+criteria = []
+
+[M-041]
+title    = "Bigger jobs and nice to haves 2026-12-18"
+goal     = "Boss polish, more spiders and ghouls, stag fix or removal, bloom gate and clear spring clarity, mobs reset only on death, performance graphs"
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = []
+

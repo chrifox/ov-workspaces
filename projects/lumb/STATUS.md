@@ -6,8 +6,30 @@ Agency: premise and stakes are authored, method is the player's. Deeds over mete
 Feel: heavy, serious, rare wonder; lighting carries it. Light and shade are both surrender, neither good nor evil; corruption harms the world, not out of malice. Depth over breadth.
 Non-goals: open world, alignment meter, attunement point-buy or respec, loot treadmill, secret or voiced protagonist, character creation, photoreal art, party companions in v1.
 
-## Now
-No active milestone.
+## Now: M-040 Playtest feedback 2026-12-18
+0 of 18 tickets done.
+
+Goal: Fix the 12 playtest items: music, arrows, Mend HUD, spade model, heartbeat, passive tree text, dying pilgrim, prayer cord, weapons in chests, ring of the dead, dialogue pass, collection tracker
+
+Open:
+- T-887 [draft] Music cuts out mid-play
+- T-888 [draft] Arrow supply: running out must never soft-lock the player
+- T-889 [draft] Mend HUD: visible cooldown and uses remaining
+- T-890 [draft] Gravedigger's spade uses the real model
+- T-891 [draft] Wounded heartbeat must not play in menus
+- T-892 [draft] Passive tree: remove the Select to add text
+- T-893 [draft] Dying pilgrim: his own lines, not the guide's
+- T-894 [draft] Prayer cord (neck): give it an effect or attribute values
+- T-895 [draft] Hide the other weapons in hidden chests around Ch1
+- T-896 [draft] Ring of the dead: make the player understand what to do
+- T-897 [draft] Player-sense pass on dialogue, lore notes and lootables
+- T-898 [draft] Collection tracker in the journal with silhouettes
+- T-899 [draft] Boss fight polish: telegraphed attacks, animation and mechanics pass
+- T-900 [draft] More Ch1 monsters: place spiders and ghouls across the map
+- T-901 [draft] Stag: hide or fix for demo, flee instead of fight, drop Shade antler on death
+- T-902 [draft] Bloom gate and clear spring: explain what they are and why they are there
+- T-903 [draft] Rest at a cairn no longer respawns monsters; they reset only on player death
+- T-904 [draft] Performance graphs in settings: frame time and memory overlay, toggleable
 
 ## Milestones
 - M-001 Early prototype: shipped v0.1.0 on 2026-11-20 (0/0)
@@ -25,7 +47,7 @@ No active milestone.
 - M-013 Ch1 story beats, showpieces and UI: shipped v0.6.6 on 2026-12-03 (0/0)
 - M-014 Ch1 release candidate: shipped v0.6.7 on 2026-12-03 (0/0)
 - M-015 Chapter streaming: shipped v0.6.8 on 2026-12-03 (0/0)
-- M-016 Ch1 human work: art, audio, decisions, playtest and submission: shipped v0.6.9 on 2026-12-03 (1/2)
+- M-016 Ch1 human work: art, audio, decisions, playtest and submission: shipped v0.6.9 on 2026-12-03 (1/1)
 - M-017 Local co-op: two players on one screen: shipped v0.6.10 on 2026-12-05 (0/0)
 - M-018 Ch1 AA polish: fully polished playable demo: shipped v0.6.11 on 2026-12-05 (0/0)
 - M-019 Ch2 The Climb: code scaffold from design: shipped v0.6.12 on 2026-12-05 (0/0)
@@ -48,14 +70,16 @@ No active milestone.
 - M-036 Ch1 rework playtest: shipped v0.12.0 on 2026-12-15 (1/1)
 - M-037 Playtest feedback 2026-12-16: shipped v0.12.1 on 2026-12-16 (3/3)
 - M-038 Architecture cleanup: shipped v0.13.0 on 2026-12-16 (8/8)
-- M-039 Playtest feedback 2026-12-16 B: shipped v0.13.1 on 2026-12-16 (8/10)
+- M-039 Playtest feedback 2026-12-16 B: shipped v0.13.1 on 2026-12-16 (10/10)
+- M-040 Playtest feedback 2026-12-18: active (0/18)
+- M-041 Bigger jobs and nice to haves 2026-12-18: planned (0/0)
 
 ## Waiting for you
-0 tickets, 0 draft specs. Unassigned open tickets: 0.
+0 tickets, 0 draft specs. Unassigned open tickets: 2.
 
 ## Recent decisions
-- D-167 2026-12-15 Author, player model review: add the player-views scenario (character suite, thin subset class PlayerViews in Assets/Game/QaScenarios/Character): Elias and Alma at rest, front, left side, back and three-quarter, plus face, right hand, left hand and feet close-ups from 2 angles each, one shot per view (24 shots, no GIF). Allowed as a named exception to the front-and-left-only rule and the closed list of subset classes in the 2026-12-08 revision (D-134); the new player models need the back, face, hand and foot views for review. Qa-plan.md updated.
 - D-168 2026-12-15 Author, worn clothing proofs: add the proof-worn scenario (suite proof, thin class ProofWorn in Assets/Game/QaScenarios/Proof, runner WornScenario): Elias and Alma dressed in StarterLoadout.Worn, one proof per worn piece (Threadbare Shirt, Threadbare Trousers on the body front and left side; Wrist Wraps hands and Strap Sandals feet close-ups), nodes worn-vest, worn-trousers, worn-wraps, worn-boots and their -f twins. Allowed as a named exception to the closed list of subset classes in the 2026-12-08 revision (D-134) because the 8 equipment (worn) atlas nodes had no proof and the other scenarios shoot an undressed body.
 - D-170 2026-12-16 [T-847] The Ch1 bow is no longer handed over when the player nears the sneak trigger: it lies on the roadside by waymark W1 as a world prop (Ch1BowPickup, a Ch1PickupProp) with the standard CorpseGlow loot glow, and each player takes their own with Interact (per-player deed pickup-w1-bow). Taking it sets ch1_starter_gift_bow and unblocks the attack, block and dodge lessons, so those lessons wait on the pickup. The guide bark BowGiftLine and the GiftOffer playtest check are removed; the Z01 golden check takes the bow with an errand. Rejected: keeping a timed fallback grant, because the ticket asks for no auto-pickup.
 - D-171 2026-12-16 Author, combat hit shapes and arena (combat.md Q5 to Q8): hit volumes are capsule segments in a bone's local space (HitShape) swept between frames, hurtboxes are per-part capsules on their own layer, the player weapon is a grip-to-tip capsule, and Chapter 1 enemies strike with the limb each clip uses (EnemyHitShapes). The reach sphere and the animation-event hit window are deleted. A dev-only combat arena (Assets/Game/Sandbox/Arena, editor only) loads encounters from data files and gives the overlay, per-hit measurements, telegraph flags, tuning panel, movement trace and bot runs; QA suite combat and proofs proof-combat, proof-combat-shots load it. The combat suite is a named exception to the closed suite list in qa-plan.md.
 - D-172 2026-12-16 Author, wounds replace the health pool (combat.md Q1 to Q4, section 6): a hit lands as one wound at the part struck (leg, arm, torso), each site with its own penalty; the player is downed at the wound limit (base 3, stat WoundLimit replaces MaxHealth, raised by Vitality and Scar Tissue); every landed hit staggers by hit size and only a dodge cancels it; Mend turns the newest wound into a scar on the Mender (cap 2, -10% maximum stamina each) or a partner in reach presses Mend to take the wound; a Restore closes one wound instead of healing 35%. Amends D-140 and the Mend limits in attunement-rules.md section 6 (25% of the wound, never below 1 health are gone). Enemies and bosses keep health pools.
+- D-173 2026-12-17 Author, 2026-12-17: the staff is not a player weapon (only the guide carries one; its attack clip stays for the guide boss) and Focus is gone: no Focus attribute, focus pool or mana bar. The passive tree has four attribute arms plus Mending; melee damage, move speed, dodge cooldown and crit chance are wired to play (crit rolled per swing or arrow, x1.5). design/passive-tree-proposal.md is now design/passive-tree.md and replaces the old passive-tree.md. Amends D-159.
