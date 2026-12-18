@@ -2,6 +2,8 @@
 
 Draft 2026-12-10, reviewed 2026-12-10. Story code freeze 2026-12-14, submission 2026-12-17. Done is defined by what the player sees and feels. The technical layers only support it. A ticket is done when the gate items it names are green in a gate report for its commit, not when its prose reads well.
 
+> **2026-12-18.** Co-op is switched off for the demo (author 2026-12-18): single player only, no join prompt, no Add player 2, no second pad join. The switch is `CoopTuning.EnabledByDefault` in `Assets/Game/Player/CoopTuning.cs`; set it to `true` to bring co-op back. The co-op code and its tests stay in the repo. The co-op run in Playable item 2 and the two-player injected input item are not part of the demo.
+
 ## Player experience (primary)
 
 1. Look: no pink or default materials, missing textures, floating or sunk props, popping, or blown-out or crushed exposure, in dark, balanced and light. (SETTLED 2026-12-10) Automated defect checks only. Whether a zone matches its intended look is the author's manual judgement, ad hoc, with no ticket and not a gate condition: concept art is not a reference because the ideas have moved on and regenerating it costs money. Revisit when there is a better reference.

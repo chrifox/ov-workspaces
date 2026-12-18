@@ -2,6 +2,8 @@
 
 Status: current as of 2026-12-09
 
+> **DEMO 2026-12-18.** Co-op is switched off for the demo (author 2026-12-18): single player only, no join prompt, no Add player 2, no second pad join. The switch is `CoopTuning.EnabledByDefault` in `Assets/Game/Player/CoopTuning.cs`; set it to `true` to bring co-op back. The co-op code and its tests stay in the repo. Every co-op line below is parked until then.
+
 > **AMENDMENT 2026-12-15 (D-165). Wins over every line below that conflicts.** The Snett, Z00, the Tana opening fight, the Z01 guaranteed Draw ghoul, the button chain and every Tana escort bark are dropped. Players wake injured and gearless by the river, Scruff leads to cairn 1 and is the Ch1 guide, Tana is found late and is the boss. Zone detail: `ch1-zones.md`; full text: `ch1-feedback-2026-12-14.md`. Sections 6 to 13 were written for the dropped opening and are not yet reconciled.
 
 Fixed by the author (2026-12-09): the Draw, Elias and Alma, Bleklund and the tally stick, cairn light rules, the restored and absorbed ghoul, the power economy, solo pick and co-op must-differ. This plan never reopens them. Numbers are [guess]. Anything new is marked PROPOSAL. Freeze 12-14, submit 12-17.
@@ -178,7 +180,7 @@ Build: new per-player `DrawState` (pips, scars, vein segments), not saved. Guide
 | Encounter | All absorb 1P | All restore 1P | Mixed 2P |
 |---|---|---|---|
 | Z01 ghoul (110 HP; 176 in 2P) | +1 pip, scar 1; S1 heals, scar stays to S2 | heal ~35 (redundant), ring 12 m | absorber 1 pip, scar; restorer recovery |
-| Boss Tana (360 HP; 576 in 2P) | enter 1 pip, 100 HP after S5; absorb: scar into Ch2 | enter 0 pips; restore heals | absorber scar; restorer records |
+| Boss Tana (840 HP; 1344 in 2P) | enter 1 pip, 100 HP after S5; absorb: scar into Ch2 | enter 0 pips; restore heals | absorber scar; restorer records |
 
 **Knobs:** pip payoff (raise if absorb share under 40%, lower over 80%; tune the x2 strike against the heal first); restore value (raise if restore under 20% or players say it does nothing); scar (-10%, cap 2; lower if players skip rests).
 

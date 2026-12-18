@@ -8,7 +8,7 @@ Status: PROPOSAL 2026-12-10. Nothing started, no tickets created. Sources: five 
 2. No "look here" glows. Pull comes from layout, landmarks and unique areas; players find things themselves. Glow stays for close-range loot, lore and POI with distinct colours per category (the loot glow exists in code). Resolves the Z01 hollow: no glow, no marker, as `ch1-zones.md` says, but the hollow must be pulled by layout (sightline, ledge, a broken fence, a trodden track, a pale tree at its mouth).
 3. Scope: everything before submission 12-17, including new models and landmark marker C#. Risk accepted against the 12-14 story code freeze; stages below order the work so data-only stages land first.
 4. Optional time may grow: main path stays about 18.5 min, optional rises from about 8 to about 12 to 14 min. Detours rejoin the road, add no enemies, reward views, lore and keepsakes only.
-5. Z04 waymark stones are replaced (waymark model is for roadside signposting only): primitives now, grave-slab model requested.
+5. Z04 waymark stones are replaced (waymark model is for roadside signposting only): the seven slabs use the tombstone model (`Ch1Tombstone`, 2026-12-18); mounds and stakes are still primitives.
 
 Defaults I applied (shout if wrong): Z02 ford is shallow and under 20 m so Tana walks it; nothing is added at the Z04 unaged hand and it is never framed; Z03 keeps one scar landmark only; Z06 stays optional.
 
@@ -69,7 +69,7 @@ Ordering reason: data-only first, C# and models last, each stage shippable on it
 **Stage 1: look and cameras (data only, about 1 to 2 days).**
 - `Ch1ZoneLook` table and `Ch1LightingProfile` values per the recipe; two-layer fog; moon rim light; warm accents as point lights (hearth, cresset, torch).
 - Raise and reframe the manifest vista eyes (`QaManifest.cs`), update qa-plan.md table to match, add a Z04 shot that excludes the unaged hand.
-- Z04 ring: replace waymark-model stones in `Ch1CastBuilder` with leaning, half-buried primitive slabs (about 0.35 x 0.9 x 0.15 m, 5 to 15 degree lean, mossy stone material) or plank stakes with a hung boot; keep keepsakes; the waymark model is then only used by roadside stones.
+- Z04 ring: replace waymark-model stones in `Ch1CastBuilder` with leaning, half-buried slabs (built 2026-12-18 with the tombstone model, `Ch1Tombstone`: 0.5 to 0.7 m showing, 0.3 m sunk so the plinth is buried, 5 to 15 degree lean, a light moss wash per stone, not solid) or plank stakes with a hung boot; keep keepsakes; the waymark model is then only used by roadside stones.
 - Dressing: per-zone species weights and counts in `ch1.dressing.json`, clumping, size range 0.4 to 1.6 with a few veterans, clearings (windthrow, bog, stone field), fallen logs and root plates, per-zone ground litter and moss colour. Regenerate `ch1.woodland.json` via `refs/ch1/woodland.py`.
 
 **Stage 2: generator and scene (Python plus `mkch1.mjs`, about 2 to 3 days, parallel with Stage 1).**
@@ -78,7 +78,7 @@ Ordering reason: data-only first, C# and models last, each stage shippable on it
 
 **Stage 3: landmarks, models, markers (C# and art, about 2 to 3 days).**
 - `landmark` and `vista` marker kinds: unity-tools plan_svg and legend, `Ch1SceneLoader`, tests; sky-glow marker per vista for Kvarstad.
-- Models (primitives first, replace later): ruined house with well and iron cresset for Z03, grave slab (rough 0.5 to 0.7 m boulder with one flat carved face, 3 variants, lower than a waymark) for Z04, spruce, pine and birch silhouettes, moss and lichen trunk variants, bilberry ground shrub, big stump or root plate, bracket fungi, cliff-face rock material. Human ticket (asset sourcing, ask before heavy Blender runs) for any model that must come from outside; primitives cover the gap.
+- Models (primitives first, replace later): ruined house with well and iron cresset for Z03, grave slab for Z04 (done 2026-12-18: one rounded headstone model, "CC0 - Tombstone" by plaggy, CC BY 4.0, sunk to 0.5 to 0.7 m, lower than a waymark; no variants), spruce, pine and birch silhouettes, moss and lichen trunk variants, bilberry ground shrub, big stump or root plate, bracket fungi, cliff-face rock material. Human ticket (asset sourcing, ask before heavy Blender runs) for any model that must come from outside; primitives cover the gap.
 - Pines (2026-12-16): the woodland generator (`refs/ch1/woodland.py`) still emits `pine`, and the game renders that kind with the spruce model at pine height and a slimmer girth (`Ch1DressingModels.TreeModels`), since the cylinder and sphere pine read as a ball on a stick. A real pine model dropped at `Resources/Ch1/Dressing/pine` needs only its own entry in that table; regenerating the woodland changes nothing.
 - Detours built in the scene: Z01 hollow with layout pull and ledge view, Z02 ford and far-bank view, Z03 roof ledge and scar view, Z04 rim walk, Z06 stronger lookout. Scar made visible from Z03 (fog and rim light per the recipe).
 - New POI glow category colour distinct from loot and lore, used only at close range.

@@ -1,5 +1,33 @@
 # Changelog
 
+## v0.14.0: Bigger jobs and nice to haves 2026-12-18 (2026-12-18)
+Boss polish, more spiders and ghouls, remove stag and deer from the demo, bloom gate and clean spring clarity, performance graphs
+
+- T-899 Boss fight polish: telegraphed attacks, animation and mechanics pass
+- T-901 Ch1 encounters: remove hostile stag and passive deer, add six spider and ghoul groups
+- T-902 Bloom gate and clear spring: explain what they are and why they are there
+- T-904 Performance graphs in settings: frame time and memory overlay, toggleable
+- T-905 Fix the existing EditMode failures and open health warnings
+- T-906 Fix the combat and combat-spider QA scenarios that time out after 60 seconds
+- T-907 Fix FingerPose.Awake duplicate-key exception in the player views QA scenario
+- T-908 Fix small text and low contrast flagged by QA in the HUD, main menu and journal tab
+- T-909 Fix spider ambush QA scenarios: no enemy hit lands on a standing player in 20 s
+- T-910 Fix the QA ui scenario timing out after 60 seconds
+- T-911 Fix remaining QA contrast findings and the main menu bracket drawn partly off screen
+- T-913 Brightness slider is not clickable and does not change brightness smoothly
+- T-914 Notice plates keep Charcoal RGB; wound and scar notices wrap and fit their box
+- T-915 Spade: place beside the grave, fix held grip with axe animations, add lore note about ghouls
+- T-916 Scruff: leash pace, goal walking, and sneak-ahead beat before the boars wake
+- T-917 Chest does not open, has no open/close audio and no loot window; regression
+- T-918 Block and parry must require a shield
+- T-919 Player starts with 12 arrows instead of 22
+- T-920 Torch animations do not show the correct combo
+- T-921 Melee weapons still cannot hit anything: expert hitbox review and fix
+- T-922 Boar leaks white squares onto the ground
+- T-925 First boar pops in out of nowhere when the player reaches the area
+- T-926 Spiders fear fire: back off and screech when the player wields or swings the torch
+- T-927 Play the shrine_rest bell when the player rests at a cairn
+
 ## v0.13.2: Playtest feedback 2026-12-18 (2026-12-18)
 Fix the 12 playtest items: music, arrows, Mend HUD, spade model, heartbeat, passive tree text, dying pilgrim, prayer cord, weapons in chests, ring of the dead, dialogue pass, collection tracker
 
