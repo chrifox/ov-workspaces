@@ -18,7 +18,8 @@ Replaces the attributes and the restoration tree (D-158, D-159). Scope: Chapter 
 - One tree. Centre start node ("The Road"), owned free.
 - Five arms around the centre: Vitality, Endurance, Agility, Luck and Mending (old restoration tree). Each attribute arm is 3 smalls, then a fork into 2 notables, then a sealed keystone stub, so every arm has one real choice.
 - Bridge nodes join neighbouring arms (a small giving two stats), so a player can path across to a hybrid build. Every node is reachable from the start.
-- Rings: Chapter 1 is the inner ring, later chapters add outward, so no coordinates ever move.
+- Rings: Chapter 1 is the inner ring, later chapters add outward. Node ids never change, so a layout change never touches a save.
+- Angles (0 is screen right, 90 is up): the arms sit 72 degrees apart, mirrored left and right about the vertical: Mending 270 (straight down, the long arm), Vitality 342, Endurance 54, Agility 126, Luck 198. Notables fork 14 degrees either side of their arm. Bridges sit halfway between their two arms: Mending+Vitality 306, Vitality+Endurance 18, Agility+Luck 162, Luck+Mending 234. The missing Endurance+Agility bridge would fall on the mirror axis at 90, so the picture stays symmetric.
 - Sealed stubs show a name and "Further up the road" only, so the player sees the tree is bigger. Ideas on file: Borrowed Wound (Mend has no cooldown, but its scars last until the next obelisk), What Is Owed (+8% damage per scar, Restore cannot clear scars). A cost is a scar, exposure or a lost option, never "-10% damage".
 - Costs: small 10, notable 20, keystone 30 (sealed).
 
@@ -49,7 +50,7 @@ Per-point attribute effects (`Stats/DefaultStatTable.json`): Vitality +0.5 wound
 ## 5. Tree tab
 
 - One Tree tab replaces Skills and Attributes. Shrine entries: Rest, Tree, Abilities, Character. Spend at a shrine.
-- Layout: radial from authored polar coordinates; tree 65%, fixed detail panel 35%. The detail panel header shows the focused node's name on the left and its cost ("Cost 10", or "Paid 10" once owned) on the right; below it are kind and arm, effect, state and before and after stat values counted on top of the other pending nodes.
+- Layout: radial from authored polar coordinates, scaled so the bounding box of all nodes fits the tree area and is centred in it (`TreeFit`); tree 65%, fixed detail panel 35%. The detail panel header shows the focused node's name on the left and its cost ("Cost 10", or "Paid 10" once owned) on the right; below it are kind and arm, effect, state and before and after stat values counted on top of the other pending nodes. A node the player can reach but not afford has no state line; the cost and the essence readout already say it.
 - Nodes are circles: small, notable and keystone differ by size; a sealed keystone carries an x.
 - States: owned is a solid amber disc; pending is a teal disc with a dark centre dot; affordable is a hollow amber ring; reachable but too dear is a hollow grey ring; out of reach is small and dim; sealed is small and red. The focused node has a white ring. Links between owned nodes are amber, links to a pending node teal.
 - Move: stick, d-pad, arrows or WASD move focus along links; hovering a node with the mouse focuses it too. LB/RB keep tab switching.

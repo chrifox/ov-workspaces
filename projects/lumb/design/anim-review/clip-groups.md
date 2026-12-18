@@ -22,8 +22,8 @@ Attack layer indexes (`AttackClip`, appended after the Mesh2Motion ones, `Attack
 
 - Dagger (weapon id dagger, the filleting knife): 3-step chain Stab_2 (12), Stab_2_2 (13), Stab_3 (14, finisher scaling as the sword's).
 - Mace (id mace): Club_Combo_1..3 (16..18). Axe (id axe): Axe_Combo_1..3 (19..21). Spear (id spear): Stab_4 (15), single repeating stab.
-- Torch: Torch_Attack02 (22) then Torch_Combo05_1 (23). Torch_AttackStab and Combo05 parts 2 and 3 stay unwired.
-- Sword 0..2, fists 3 and 4, staff 6 unchanged. Any other melee weapon (spade) repeats Sword_Attack (0).
+- Torch: Torch_Attack02 (22) then Torch_Combo05_1 (23). Torch_AttackStab and Combo05 parts 2 and 3 stay unwired. T-920 audit: the table (AttackPlan.TorchChain), AttackClipNames and the builder state order all give 22 then 23, looping to step 0; TorchSwingTests pins it, including a timed-out combo and a sword equipped under the torch. No mapping fault found, so a wrong-looking combo comes from the clips themselves (Combo05_1 is a vertical swing like Attack02): visual only, author to scrub.
+- Sword 0..2, fists 3 and 4, staff 6 unchanged. The spade plays the axe chain (19 to 21, T-915); any other melee weapon repeats Sword_Attack (0).
 - Importer trims (`MixamoWeaponClipPostprocessor`): Stab_2 0.15-0.45 and 0.50-0.75 (second is Stab_2_2), Stab_3 0.05-0.40, Torch_Attack02 0.10-0.48, all from the expert fractions: scrub to refine. Stab_2 and Torch_ clips are mirrored by the importer, so the Animator states are not mirrored again.
 - Player hit shape: grip to blade tip, stretched along the blade to at least 0.6 x the weapon's reach (`CombatTuning.WeaponHitReachShare`) so a short knife still reaches.
 
@@ -60,4 +60,4 @@ SwordShield_Kick (author likes it, will use it later). Not wired to any weapon.
 
 ## Player weapon families (T-895)
 
-`AttackPlan` picks the chain by `WeaponDefinition.Family`: family `sword` (sword, falchion) plays the three-step sword combo; family `dagger` (dagger, shortsword, Filleting knife) plays clips 12 to 14 (Stab chain); `axe` plays 19 to 21; `mace` plays 16 to 18; the spade repeats the generic swing.
+`AttackPlan` picks the chain by `WeaponDefinition.Family`: family `sword` (sword, falchion) plays the three-step sword combo; family `dagger` (dagger, shortsword, Filleting knife) plays clips 12 to 14 (Stab chain); `axe` plays 19 to 21; `mace` plays 16 to 18; family `spade` also plays 19 to 21 but stays out of the Axe weapon type.

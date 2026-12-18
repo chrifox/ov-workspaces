@@ -22,6 +22,7 @@ Four suites, one scenario class each, all reading `QaManifest.cs` (Assets/Game/Q
 | `player-weapon-anims` | character | review set: every imported `SwordShield_*` and `Longbow_*` clip on Elias with sword, shield or bow in hand (57 rows, front + left, GIF when animated); remove once the clips are wired into the controller | 5 min |
 | `player-views` | character | Elias and Alma rigs at rest: front, left side, back, three-quarter (turned to the right of the shot), plus face, right hand, left hand and feet each from 2 angles (24 shots; D-167) | 1 min |
 | `proof-worn` | proof | Elias and Alma dressed in the starting clothes: Threadbare Shirt and Trousers front + left, Wrist Wraps (hands) and Strap Sandals (feet) close-ups; runs only in proof mode (D-168) | 1 min |
+| `player-scars` | character | Elias and Alma with scar marks: one scar at each site (arm, leg, torso), arm plus torso, and two at the same site for each; front, right side and left side (42 shots); checks the mark count on the body | 1 min |
 | `player-corruption` | character | one shot per stage, male rig (Elias), front + left | 1 min |
 | `player-corruption-ramp` | character | the 7 s ramp clip (not in the default) | |
 | `ch1-creatures` | cast | every Ch1 archetype in the build, plus Scruff the dog | 3 min |
@@ -100,7 +101,7 @@ Beat rows are separate rows tagged `beat`, for scene direction against concept a
 | B03 | The scream, her light gone | Z00-Z01 | scripted | wide, low |
 | B04 | Cairn tableau, Tana pinned, ghoul astride | Z01 | scripted | wide from crest |
 | B05 | Settle at the lit cairn (after the first Draw) | Z01 | cheap | two-shot |
-| B06 | Bow beside the lean-to in Scruff's hollow | Z01 | cheap | two-shot, stone behind, bow glowing in the foreground |
+| B06 | Bow chest in Scruff's hollow | Z01 | cheap | two-shot, stone behind, chest glowing in the foreground |
 | B07 | Boar tell | Z01 | needs boar model | low, side-on |
 | B08 | Clean spring | Z02 | cheap | wide, no text |
 | B09 | Waystation yard | Z03 | cheap | wide establishing |
@@ -143,6 +144,8 @@ Checks and traps:
 
 ## 6. ui
 
+The four co-op rows (`QaUiRow.Coop`: main menu stage co-op, create your character co-op, split-screen HUD, split-screen pause menu) are skipped while co-op is switched off for the demo (`CoopTuning.EnabledByDefault` in `Assets/Game/Player/CoopTuning.cs`, author 2026-12-18).
+
 One shot per screen: main menu (live 3D stage, default starter state, one shot only; left third must stay clear, character grounded, Ch1 backdrop; no aspect, character-count or slot variants; look per `art-requirements.md` section 6), controls screen, HUD, pause menu, character menu, loot window, dialogue card, boss Draw prompt (Restore / Absorb), shrine rest, objective prompt, threat arrows, chapter end card; HUD rows (HUD, split-screen HUD, loot window, death and load, dialogue card, boss prompt, shrine rest, zone card, item notice, threat arrows) are shot on plain black with only the element under test drawn (`QaHudBackdrop.Isolate`): the Ch1 look is switched off so it cannot turn the sky back on, the skybox is cleared, post-processing is off so black stays black, cameras draw the UI layer only, and every root canvas not named in the row's `QaUiRow.ShownCanvases` is deactivated for the shot and put back after it (so the tutorial card, subtitle, pad notice and the rest of the HUD never appear in another row's shot). World rows re-apply the Ch1 look state before every shot and report a finding when no live look exists, so the dark area smoke, mist, rot and tendrils show in every pass. Every HUD row also gets its own black camera at the lowest depth, so a row with no game camera (threat arrows, which loads no chapter) cannot show the previous frame, and the HUD fade-in hold is reset so elements are shot at full strength. The boss prompt row stands the smith 2 m from the player, hands the HUD the player and marks the arena as entered, since the prompt only shows inside the Aquifer arena within 3 m; the pilgrim picker (Elias or Alma at the title; co-op shows the taken rig greyed) when the screen exists. `ui-menus` and `ui-play` split them. The dev console and Labs are out of scope.
 
 ## 7. Rules
@@ -154,7 +157,7 @@ One shot per screen: main menu (live 3D stage, default starter state, one shot o
 5. Characters, NPCs and creatures: front and left side only. No third-person, three-quarter or sweep shots.
 6. Animations: always at balanced spread 0. Standard runs take one shot per angle at the clip's peak frame. Animated runs record one GIF per angle covering the whole animation; combos (sword, fists, bow draw, hold and release) are one clip.
 7. If something else seems to need coverage, `ov ask`; do not add it.
-8. Scenery, gear, loot, traversal and perception scenarios are out of scope and deleted. Combat is covered only by the `combat` suite of the dev-only combat arena (combat.md section 7 and Q8, 2026-12-16): one static scenario per encounter file (`combat-lone-ghoul`, `combat-lone-boar`, `combat-boar-family`, `combat-spider-ambush`, `combat-spider-ambush-side`, `combat-spider-ambush-ledge`, `combat-spider-ambush-hide`, `combat-spider-hang-headdown`, `combat-spider-hang-upsidedown`, `combat-spider-regular`; the fixed 60 s static limit cannot hold more than one), `combat-shots`, plus `proof-combat` and `proof-combat-shots` in the proof suite. It is the one exception to rules 1 and 2.
+8. Scenery, gear, loot, traversal and perception scenarios are out of scope and deleted. Combat is covered only by the `combat` suite of the dev-only combat arena (combat.md section 7 and Q8, 2026-12-16): one static scenario per encounter file (`combat-lone-ghoul`, `combat-lone-boar`, `combat-boar-family`, `combat-spider-ambush`, `combat-spider-ambush-side`, `combat-spider-ambush-ledge`, `combat-spider-ambush-hide`, `combat-spider-hang-headdown`, `combat-spider-hang-upsidedown`, `combat-spider-regular`; the fixed 60 s static limit cannot hold more than one), `combat-melee-ghoul`, `combat-melee-boar` and `combat-melee-spider` (T-921: the sword lands a hit, asserted from hit counts), `combat-shots`, plus `proof-combat` and `proof-combat-shots` in the proof suite. It is the one exception to rules 1 and 2.
 9. Nobody runs QA to verify; the author looks in the editor.
 
 ## 8. Labs (dev builds and Unity play mode only)

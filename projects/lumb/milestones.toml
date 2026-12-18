@@ -321,8 +321,16 @@ criteria = []
 [M-041]
 title    = "Bigger jobs and nice to haves 2026-12-18"
 goal     = "Boss polish, more spiders and ghouls, remove stag and deer from the demo, bloom gate and clean spring clarity, performance graphs"
-status   = "active"
+status   = "shipped"
+version  = "v0.14.0"
+shipped  = "2026-12-18"
+criteria = []
+
+[M-042]
+title    = "Demo polish: first minute, scars and enemy wounds"
+goal     = "Make the first 60 seconds of the demo AAA-polished and finish the wound and scar systems after the demo code freeze."
+status   = "planned"
 version  = ""
 shipped  = ""
-criteria = []
+criteria = ["Main menu, wake sequence and first prompts are polished and verified by the author", "Scars and enemy wounds are designed and built"]
 

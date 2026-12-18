@@ -382,6 +382,53 @@ used_by = ["player-male", "player-female"]
 level = "equipment (wielded)"
 assets = ["Assets/Resources/Weapons/Bow_Wooden.fbx"]
 
+[node.wield-falchion]
+name = "Falchion"
+used_by = ["player-male", "player-female"]
+level = "equipment (wielded)"
+assets = ["Assets/Game/Player/Resources/Weapons/Sword_2.fbx"]
+
+[node.wield-shortsword]
+name = "Shortsword"
+used_by = ["player-male", "player-female"]
+level = "equipment (wielded)"
+assets = ["Assets/Game/Player/Resources/Weapons/Shortsword.fbx"]
+
+[node.wield-dagger]
+name = "Dagger and filleting knife"
+used_by = ["player-male", "player-female"]
+level = "equipment (wielded)"
+assets = ["Assets/Game/Player/Resources/Weapons/Dagger_2.fbx"]
+
+[node.wield-axe]
+name = "Axe and heater shield"
+used_by = ["player-male", "player-female"]
+level = "equipment (wielded)"
+assets = ["Assets/Game/Player/Resources/Weapons/Axe_Small.fbx"]
+
+[node.wield-mace]
+name = "Mace"
+used_by = ["player-male", "player-female"]
+level = "equipment (wielded)"
+assets = ["Assets/Game/Player/Resources/Weapons/Hammer_Small.fbx"]
+
+[node.wield-spade]
+name = "Gravedigger's spade"
+used_by = ["player-male", "player-female"]
+level = "equipment (wielded)"
+assets = ["Assets/Game/Player/Resources/Weapons/Ch1_Spade.fbx"]
+
+[node.wield-small-shield]
+name = "Small shield"
+used_by = ["player-male", "player-female"]
+level = "equipment (wielded)"
+assets = ["Assets/Game/Player/Resources/Weapons/Shield.fbx"]
+
+[node.wield-torch]
+name = "Torch"
+used_by = ["player-male", "player-female"]
+level = "equipment (wielded)"
+
 [node.player-shared]
 name = "Player shared"
 proof = false

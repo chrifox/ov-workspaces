@@ -332,7 +332,7 @@
       "area": "Player",
       "title": "Death",
       "kind": "sfx",
-      "brief": "Player death hit. 3 variants.",
+      "brief": "Boss falls: deep bass rumble, 5.8 s, fades out. Plays on the guide boss Kill ending just before the kill hush. Replaces the player death hit (the death screen uses the bell toll).",
       "acquired": true
     },
     {
@@ -450,7 +450,7 @@
       "title": "Bloom shot",
       "kind": "sfx",
       "brief": "Wet soft pop with a faint chime when the glowing bloom is shot, 0.6 s. Ch1 expansion (T-659).",
-      "acquired": false,
+      "acquired": true,
       "bare": true
     },
     {
@@ -460,7 +460,7 @@
       "title": "Growth gate opens",
       "kind": "sfx",
       "brief": "Black growth shrivelling and cracking apart, 2 s, ends in quiet. Ch1 expansion (T-659).",
-      "acquired": false,
+      "acquired": true,
       "bare": true
     },
     {
@@ -519,8 +519,8 @@
       "area": "World and items",
       "title": "Kill hush",
       "kind": "sfx",
-      "brief": "One short dull thud, then total silence for 2 s. Not a sting. Ch1 expansion (T-659).",
-      "acquired": false,
+      "brief": "Spacy exhale that fades out in 2.6 s into the 2 s silence after the Kill ending. Not a sting. Ch1 expansion (T-659).",
+      "acquired": true,
       "bare": true
     },
     {
@@ -728,9 +728,27 @@
       "area": "Boss",
       "title": "Restore: black drains",
       "kind": "sfx",
-      "brief": "Dark sound draining down into the ground, 4 s, then quiet. Plays under the 3 s hold. Ch1 expansion (T-659).",
-      "acquired": false,
+      "brief": "Soft magic fade-out, 2 s, then quiet. Plays on the Restore ending as the black drains. Ch1 expansion (T-659).",
+      "acquired": true,
       "bare": true
+    },
+    {
+      "id": "sfx_spider_screech",
+      "group": "Sound effects",
+      "area": "Spider",
+      "title": "Spider screech",
+      "kind": "sfx",
+      "brief": "Short insect screech, 0.5 s. Plays when a spider notices the player (spider alert); the chitter stays as the attack tell.",
+      "acquired": true
+    },
+    {
+      "id": "sfx_stone_scrape",
+      "group": "Sound effects",
+      "area": "World and items",
+      "title": "Grave slab slides open",
+      "kind": "sfx",
+      "brief": "Heavy stone slab dragged across stone, 1.7 s. Plays when the player pushes the spade grave slab open. Not wired yet: needs the grave push interaction.",
+      "acquired": true
     }
   ]
 }
