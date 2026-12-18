@@ -93,7 +93,7 @@ Silent, unvoiced, existing rigs. No creator, no MetaHuman, no faces in close-up.
 - **Saying rule:** read, never lectured. Tana never says "draw". Optional Road Lore entry 12 at the S1 light-up.
 - **Why light repels:** a lit cairn is a place the dark was just moved. Nothing left to want. Warmth and breath are the nearest living thing, so ghouls hunt torches, hearths and bodies.
 - **Act 1 misread (spoiler guard):** the player concludes light is safe and good. Allowed in Ch1: "lights for", "repels", "it listens", W2 "It keeps." Forbidden: safe, holy, blessed, any NPC praising the light or a restore, frost, held tone. Ch3 completes the saying: "WHAT IT LIGHTS, IT KEEPS."
-- **Roster (demo):** Tana, Scruff, the lost pilgrim, Ansel stone, Z02 dying pilgrim (all silent), Orrin Pell (Z03).
+- **Roster (demo):** Tana, Scruff, the lost pilgrim, Ansel stone (silent), Z02 dying pilgrim (up to 4 short lines per player as a world subtitle, `PilgrimLines`, no narration card), Orrin Pell (Z03).
 
 ## 4. Tana and Scruff
 
@@ -115,8 +115,8 @@ Protagonists never speak. Every line max 6 words. **Spoken-line cap: 30 for all 
 | 22 | | W1 bow | Bow and quiver on the stone. "A bow, left by the road. The string holds." | swap prompt once | each holds Interact for their own bow |
 | 23 | | Z02 (silent) | Spring (reads clean, D-121), river. A pilgrim kneeling on the road, dark in his veins. NOT a Draw target. Sit (hold ~8 s, no power, no cost), take the bone tally ("Bone tally. Not yours."), or leave. | alone | independent choices, each recorded |
 | 24 | | Z03 | No entry line. Orrin reacts to the Z02 deed (below). S3: scripted silent rest at the ring rim; players scout. Ruin ghoul lured by a torch; kills only, no kneel. Pip, if held, forces a stagger | one line | "One stayed. One didn't." |
-| 25 | | Z04 | Three bodies (bootlace, whistle, wooden horse), take or leave. No cairn. Scruff halts and looks at the ring, then leads on | halt shared | each takes own |
-| 26 | | Z06 (cut first, +4 min) | Skyline arch, knoll, S4. No Draw on the stag | | |
+| 25 | | Z04 | Three bodies (Bootlace, Whistle, Wooden horse), each a prompt row: Take it, Lay it back, Leave. No cairn. Scruff halts and looks at the ring, then sits by the nearest undecided body until it is decided or the player is 25 m off, then leads on | halt shared | each takes own |
+| 26 | | Z06 (cut first, +4 min) | Skyline arch, knoll, S4. One spider guard | | |
 | 27 | | Z05, S5 | One-frame look-back. S5 clears scar, keeps pips | rest | both rest on own prompts |
 | 28 | | Boss | Phase barks to Scruff: "Back." / "Not you. Not-- go." Kneel at 1 HP: "Now." Restore, absorb or Leave as section 4 | | |
 | 29 | | Cliff foot, look-back (6 s, skippable after 1 s, one shared viewport) | Chain of teal cairns down the valley; restore rings wide, absorb narrow. Restore: cliff scar one band thicker, faint stain at the Z02 river, a warm point at S5 (optional). Absorb: rings narrow, new vein in the foreground, Scruff sits by the coat and staff. Mixed: absorb result, one vein hand and one clean hand. Leave: kneeling black figure and a dog, light gutters | | |

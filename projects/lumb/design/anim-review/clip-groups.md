@@ -57,3 +57,7 @@ Torch_Idle01 is kept as the torch idle. InspectUp and InspectDown are interactio
 ## Kept, no home yet
 
 SwordShield_Kick (author likes it, will use it later). Not wired to any weapon.
+
+## Player weapon families (T-895)
+
+`AttackPlan` picks the chain by `WeaponDefinition.Family`: family `sword` (sword, falchion) plays the three-step sword combo; family `dagger` (dagger, shortsword, Filleting knife) plays clips 12 to 14 (Stab chain); `axe` plays 19 to 21; `mace` plays 16 to 18; the spade repeats the generic swing.

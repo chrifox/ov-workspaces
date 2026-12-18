@@ -31,9 +31,9 @@ Zone names are carried by waymark stones, not by an automatic card. Route order:
 | Z01 | 4.5 | Run with road glimpses; ghoul fight and the first Draw; S1 rest; walk; W1 stone and bow; boar | Ghoul hunts Tana, lured by her torch; tell: wet rasp, hunched sway, 0.8 s crouch and crack; verb dodge, block. Lone boar roots by the blood trail; tell: snort, scrape, 1.5 s head-low freeze; verb lock-on, dodge, swap | Scruff's hollow (per-player caches); crouch arch cache | Dodge, block, the Draw, swap, lock-on |
 | Z02 | 3 | Crouch arch; dying pilgrim deed; bloom gate; S2 rest; clean spring | NONE | Two sleeping boars (sneak, shoot or fight; more than 60 m before the spring, out of its sight) | Crouch, sneak, aimed shot |
 | Z03 | 4.5 | W2; patrol boar; yard sounder of 3 boars (the one group); S3 rest; reacting pilgrim (Orrin Pell); ruin ghoul | Patrol boar: stealth pass, gap-closer. Sounder: guards the yard, shield and lock-on cycling, co-op adds exactly one. Ruin ghoul: lured by a burning torch, shoot the torch to snuff it; kill only, no kneel | Waystation interior (boots, ledger), hearth holdout | Pick-off, swap under pressure |
-| Z04 | 2.5 | Near-silence ring; 3-body Remembrance deed; Scruff halts and looks at the ring (guide turn, T-807); one lone edge ghoul | Edge ghoul breaks the silence; shield timing plus bow kiting (first cut if time runs short: count becomes 7) | none | Remembrance |
+| Z04 | 2.5 | Near-silence ring (music keeps playing and dips to 0.35 at the ring, bed is the room tone or a quiet AmbTone; see ch1-plan.md Audio rules); 3-body Remembrance deed; Scruff halts and looks at the ring (guide turn, T-807); one lone edge ghoul | Edge ghoul breaks the silence; shield timing plus bow kiting (first cut if time runs short: count becomes 7) | none | Remembrance |
 | Z05 | 4 | S5 rest and one lit torch at the arena edge (no explanation of who lit it); Tana grinds out her own torch at the ring edge (`coop-story-plan-final.md` section 5 row 27); boss; look-back | Tana | none | Exam |
-| Z06 | +4 | Branch from Z02 | Dark stag elite, one telegraphed mutation | Lookout, deer deed, knoll chest | Mastery |
+| Z06 | +4 | Branch from Z02 | One spider guard (`X-Z06-knoll`) | Lookout, knoll chest | Mastery |
 
 ## Z01 Road start
 
@@ -73,12 +73,13 @@ Ledger flags, flags only with one callback each: player deaths in the fight, for
 | # | Beat | What happens | Shot | Status |
 |---|---|---|---|---|
 | 1 | Teach | Forest closes in, first quiet stretch, first guide tell: tremor and a dark vein on the wrist | Riverbend (`low_road_riverbend_001`) | approved |
-| 2 | Seed: spring (reads clean) | A spring on the road edge at about (322,237), in plain sight. A leak of the Still (D-047 light is stasis, D-090 ice look), not clean water and not a blessing (D-062, D-121): liquid but glass-still with a thin pale ice rim, no trickle or birds while the river murmurs, black growth stops in a ring a pace from the basin, cress evenly green. No inspect text, no stone line, no cause stated. The river runs 15 to 25 m south of the road along Z02 so it can be seen and heard, and its water is dark, so the contrast needs no line. Z04 unaged hand is the second leak | Clean spring (board name) | approved (`riverbend`) |
+| 2 | Seed: spring (reads clean) | A clean spring at marker (322,237), moved toward the road to at most 6 m from the road centre line (`Ch1SpringLayout.SpringRoadOffset`) so it sits at the road edge, in plain sight. A leak of the Still (D-047 light is stasis, D-090 ice look), not clean water and not a blessing (D-062, D-121): liquid but glass-still with a thin pale ice rim, no trickle or birds while the river murmurs, black growth stops in a ring a pace from the basin, cress evenly green. No inspect text, no stone line, no cause stated. The river runs 15 to 25 m south of the road along Z02 so it can be seen and heard, and its water is dark, so the contrast needs no line. Z04 unaged hand is the second leak | Clean spring (board name) | approved (`riverbend`) |
+| 2b | Teach: weak point | Bloom gate at marker `bloom-gate-z02` (about (310,230)) across the main road, wall width = road width + 1.5 m shoulder each side. Within 15 m of an unbroken bloom the prompt "The pale bloom holds the growth together. Strike it or shoot it." shows; any damage to the pale bloom opens the gate: `Cue.BloomOpen` plays, the collider drops at once and the spikes wither over 2.5 s. The lesson completes when the bloom breaks. An open gate on load shows the withered state silently | none | new |
 | 2a | River sound | The river bed (`amb_river`) fades in with distance from 95 m and is full at 14 m. | none | new |
 | 3 | Shrine | S2 | Waymark shrine, second use | approved (reuse S1 art) |
 | 3a | Teach: sneak | Two sleeping boars 3 to 4 m off the road, marker `E-Z02-sneak` (ambush) at x about 262 or less (more than 60 m from the spring and out of its sight). Crouching (1.5 m) passes unnoticed, walking (3 m) or sprinting (4.5 m) wakes them. The Sneak prompt shows within 22 m and completes 8 m past them. If they wake they give up at the leash radius and the prompt re-shows on the next approach | Sleeping creatures beside the road | new |
 | 5 | Branch | Path forks to the arch knoll (Z06) | none | none needed |
-| 8 | Deed: dying pilgrim | At the roadside, left of the road, at about (231,217), after the first waymark stone, so the two moments stay separate. Not a Draw target (no power, no cost). Stay (return: hold about 8 s, kneel animation, stand when leaving), take their token (change), leave (skip), or kill them with a weapon or arrow (change, the same lean as taking the token; the pilgrim has 1 health, can be struck only while still dying, and Orrin Pell reads it as a kill). The token is a stat-less keepsake (D-063). Orrin Pell reacts in Z03 | Dying pilgrim at the roadside | approved (`road-start` beat 3, 3a) |
+| 8 | Deed: dying pilgrim | At the roadside, left of the road, at about (231,217), after the first waymark stone, so the two moments stay separate. Not a Draw target (no power, no cost). Within 3.5 m (hidden past 4 m) each player sees, per player, his lines one at a time as a grey-white subtitle with a carved dash, no plate, 20 px, distinct from the guide's (`PilgrimLines`): "Water. Please.", "Don't leave me cold.", "It was hers. Keep it warm.", "Take it. Someone should."; once the token is gone only "Water. Please." and "Stay. Only a while.". Under it a prompt row with active-device glyphs (`Interface/Option1..3`: keys 1, 2, 3 or d-pad left, up, right): Sit with him (return: hold about 8 s, kneel animation, stand when leaving), Take the token (change; slot hidden once taken), Walk on (skip). Killing him with a weapon or arrow is unchanged (change, the same lean as taking the token; 1 health, struck only while still dying; Orrin Pell reads it as a kill). No narration card. The token is a stat-less keepsake (D-063). Orrin Pell reacts in Z03 | Dying pilgrim at the roadside | approved (`road-start` beat 3, 3a) |
 | 9 | Teach: crouch | At the sleeping boars, marker `E-Z02-sneak` at (260,218). The Crouch prompt (key only) shows within 22 m and completes 8 m past them without waking them. The low arch and its lintel are removed (T-744); its spot at about (223,222.5) is the road fork marker `fork-z01-road`, and the cache `cache-arch` stays beside it. Crouch only: crawl is not in the game. Slide is removed (Ctrl stays Crouch) | none | new |
 
 No mandatory enemy in Z02 (marker `E-Z02` removed). Open: the board has no combat shot for the first fight; decide whether the Combat QA scenario is enough.
@@ -109,11 +110,11 @@ Open: the board has no combat shot for the Z03 fights.
 
 | # | Beat | What happens | Shot | Status |
 |---|---|---|---|---|
-| 1 | Teach | Ring of the pilgrims the guide led before, lying among stone waymarks and small objects; three bodies with keepsakes (bootlace, whistle, wooden horse) | Hollow, dead ring (`low_road_hollow_002`) | approved (check it shows the stone marks) |
+| 1 | Teach | Ring of the pilgrims the guide led before, lying among stone waymarks and small objects. Three remains on markers `body-1..3`, each with its keepsake prop beside the hand (Bootlace, a 12 cm coiled cord mesh built in code; Whistle; Wooden horse), glowing while that player is undecided. Interact (Kneel, opens within 3 m, closes past 3.5 m) opens one prompt row with device glyphs: Take it (prop hidden for that player, `PickupKeepsake`), Lay it back (prop set on the chest, `StoneScratch`), Leave (soft cue only); deeds `ch1-z04-body-N` with options `take`, `return`, `leave`, unchanged. The unaged hand body is not one of the three | Hollow, dead ring (`low_road_hollow_002`) | approved (check it shows the stone marks) |
 | 2 | Guide halt | Guide leaves the road and stops at (800,104) facing the ring, corruption at its peak, speaks, then walks on about 30 m ahead up the road without waiting or turning to watch the player | Guide stage 3 in the ring | approved (`low_road_guide_014`) |
 | 3 | Seed: unaged hand | One of the dead, at (790,86), has a hand with no age or decay. Reads as peaceful (D-062). Never inspected or touched | Unaged hand, close | approved (`hollow`) |
 | 4 | Lookout | None here | none | none |
-| 5 | Guide turn | Scruff halts among the dead at (800,104) and looks at the ring (T-807), then leads on to Z05; the route ends at the boss arena (960,76). The ring has one waymark stone, W4 at (770.4,125.9); W4b is removed (T-746) | Guide stage 3 in the ring | new |
+| 5 | Guide turn | Scruff halts among the dead at (800,104) and looks at the ring (T-807). After the halt Scruff walks to the nearest body the nearest player has not decided, sits 1.5 m from it and moves on when it is decided or that player is 25 m away (`ScruffRingVisit`), then leads on to Z05; the route ends at the boss arena (960,76). The ring has one waymark stone, W4 at (770.4,125.9); W4b is removed (T-746) | Guide stage 3 in the ring | new |
 
 ## Z05 Cliff foot (guide boss)
 
@@ -143,9 +144,22 @@ The look-back is short and local; the full payoff view is the first Ch2 switchba
 | # | Beat | What happens | Shot | Status |
 |---|---|---|---|---|
 | 1 | Teach | A knoll with a stone arch off the main path | Arch knoll (`low_road_arch_knoll_001`) | approved |
-| 2 | Encounter | One dark stag elite at (470,62), one telegraphed mutation; no Draw on the stag; deer deed and knoll chest are optional | Combat scenario | see Open |
+| 2 | Encounter | One spider guard (`X-Z06-knoll`); the stag and the deer were cut (T-901); the knoll chest is optional | Combat scenario | see Open |
 | 3 | Shrine | S4 | Waymark shrine | approved (reuse) |
 | 4 | Lookout | A view forward to the Ch3 arches, about 650 m north-north-west, plus the faint Kvarstad glow on the horizon | Lookout: the arches ahead (`low_road_arch_knoll_002`) | approved |
+
+## Table encounter groups (T-901)
+
+Six fixed groups in `Ch1ExtraEncounters` (8 bodies, spiders and ghouls only, none in Z01 or Z05), placed from existing anchor markers plus a map offset, 15 to 25 m off the main road (Z06 is off the road), aggro 14 to 20, within 60 m of a cairn, 30 m or more from S1 to S5 and the secrets, ghouls 25 m or more from any cairn. They respawn on rest and each body pays one first-kill award. The Z06 stag and the deer are cut.
+
+| Group | Zone | Bodies | Purpose | Tell | Verb |
+|---|---|---|---|---|---|
+| `X-Z02-bank` | Z02 | 2 spiders | The quiet bank above the road is not empty after the first boar pair | Silk strands across the reeds, faint clicking before they drop | Hold the road, shoot or dodge the pounce, fight them one at a time |
+| `X-Z02-ford` | Z02 | 1 ghoul | A lone ghoul past the last Riverbend cairn shows what waits in Z03 | A hunched shape standing in the shallows, facing the water | Walk wide or lure it onto the road and punish its slow swing |
+| `X-Z03-stones` | Z03 | 1 spider | One spider on the ruin approach before the yard groups | Dead brush and a pale web strung between two cairn stones | Leave it, or dodge its leap and answer the recovery |
+| `X-Z03-well` | Z03 | 2 ghouls | Two ghouls west of the well make the player choose which to pull | Wet footprints in and out of the dry well yard | Pull one with a shot, finish it, take the second |
+| `X-Z04-hand` | Z04 | 1 spider | A spider over the preserved hand: Z04 loot is watched | A web hanging over the clearing with a bundle in it | Approach from the side the web does not cover, fight it in the open |
+| `X-Z06-knoll` | Z06 | 1 spider | Z06 keeps a guard now the stag is gone, so the knoll chest is earned | Gnawed bones and silk on the tor stones below the knoll | Fight it away from the chest or loot later |
 
 ## Ch1 shots still missing
 

@@ -127,7 +127,8 @@ Rules:
 | Chapter | Choice | Options | Immediate | Callback |
 |---|---|---|---|---|
 | 1 | The kneeling ghoul at the first cairn (Z01) | Restore, Absorb (always ends in a Draw; no leave) | The cairn lights; the restored ghoul wakes and sits with the Bone Button, the absorbed one leaves residue and a crumbling coat | Tana's gaze and the cairn line; ledger |
-| 1 | The dying pilgrim (Z02) | sit with them (return), take their keepsake (change), leave | No power or cost; Tana is silent | Orrin Pell (Z03) reads it; pilgrims remember it |
+| 1 | The dying pilgrim (Z02) | Sit with him (return), Take the token (change), Walk on (leave), or kill him (change); a prompt row with device glyphs, he speaks up to 4 short lines per player (`PilgrimLines`) | No power or cost; Tana is silent | Orrin Pell (Z03) reads it; pilgrims remember it |
+| 1 | The ring remains (Z04) | Per body (Bootlace, Whistle, Wooden horse): Take it (change), Lay it back (return, the keepsake is set on the chest), Leave; one prompt row per body, deeds `ch1-z04-body-1..3` | No power or cost; Scruff sits by the nearest undecided body after the halt | The keepsake log; the Collection tab |
 | 1 | The guide, corrupted in real time | Restore, Absorb, Leave (leave her kneeling) | Draw marks (absorb: vein segment and scar; restore: clears a scar); attunement look (D-063): restore a pale scarred arm and clear eyes, absorb a dark vein, dim eyes and slight shadow, leave none; a themed ability (see Boss abilities); the valley seen in its new state from a look-back at the exit | Pilgrims further up speak of it; the Ch2 first-switchback lookout shows it |
 | 2 | The adapted settlement (772,522) | restore, leave, skip | Zone state around it | To be drafted |
 | 3 | The smith's apprentice | Restore, Absorb, Leave | Zone state in the Arches | The smith in chapter 6 |

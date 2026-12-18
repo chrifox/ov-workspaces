@@ -135,7 +135,7 @@ Checks and traps:
 
 ## 5. cast
 
-- Creatures: every archetype in the build, in each state its roster row defines (balanced, dark, light; skip "n/a"), front and left side. Ch1: crow, lamprey, stag, boar when built, the ghoul, and Scruff the dog.
+- Creatures: every archetype in the build, in each state its roster row defines (balanced, dark, light; skip "n/a"), front and left side. Ch1: crow, lamprey, boar when built, the ghoul, and Scruff the dog.
 - Creature animations: idle, move, telegraphed attack, hit, death, front and left side, balanced. Dark and light get an extra attack clip only where `creatures.md` gives them a different attack set. Ghoul kneel (Kneeling_Tired) and the restored ghoul seated (Sit_Ground_Idle) when built.
 - The guide Tana: stage 1, stage 2, stage 3, restored, absorbed, left kneeling. Front and left side.
 - Ghoul end states (restored seated figure with the button; residue and crumbling empty coat) get rows when built.
@@ -154,7 +154,7 @@ One shot per screen: main menu (live 3D stage, default starter state, one shot o
 5. Characters, NPCs and creatures: front and left side only. No third-person, three-quarter or sweep shots.
 6. Animations: always at balanced spread 0. Standard runs take one shot per angle at the clip's peak frame. Animated runs record one GIF per angle covering the whole animation; combos (sword, fists, bow draw, hold and release) are one clip.
 7. If something else seems to need coverage, `ov ask`; do not add it.
-8. Scenery, gear, loot, traversal and perception scenarios are out of scope and deleted. Combat is covered only by the `combat` suite of the dev-only combat arena (combat.md section 7 and Q8, 2026-12-16): `combat`, `combat-ghoul`, `combat-boar`, `combat-spider`, `combat-stag`, `combat-shots`, plus `proof-combat` and `proof-combat-shots` in the proof suite. It is the one exception to rules 1 and 2.
+8. Scenery, gear, loot, traversal and perception scenarios are out of scope and deleted. Combat is covered only by the `combat` suite of the dev-only combat arena (combat.md section 7 and Q8, 2026-12-16): one static scenario per encounter file (`combat-lone-ghoul`, `combat-lone-boar`, `combat-boar-family`, `combat-spider-ambush`, `combat-spider-ambush-side`, `combat-spider-ambush-ledge`, `combat-spider-ambush-hide`, `combat-spider-hang-headdown`, `combat-spider-hang-upsidedown`, `combat-spider-regular`; the fixed 60 s static limit cannot hold more than one), `combat-shots`, plus `proof-combat` and `proof-combat-shots` in the proof suite. It is the one exception to rules 1 and 2.
 9. Nobody runs QA to verify; the author looks in the editor.
 
 ## 8. Labs (dev builds and Unity play mode only)

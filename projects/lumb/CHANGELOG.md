@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.13.2: Playtest feedback 2026-12-18 (2026-12-18)
+Fix the 12 playtest items: music, arrows, Mend HUD, spade model, heartbeat, passive tree text, dying pilgrim, prayer cord, weapons in chests, ring of the dead, dialogue pass, collection tracker
+
+- T-887 Music cuts out mid-play
+- T-888 Arrow supply: running out must never soft-lock the player
+- T-892 Passive tree: remove the Select to add text
+- T-895 Hide the other weapons in hidden chests around Ch1
+
 ## v0.13.1: Playtest feedback 2026-12-16 B (2026-12-16)
 Fix the second 2026-12-16 playtest feedback: Scruff guidance, intro fade, menu smoke, enemy awareness, blood, jump, waymark and bow, HUD and tree, Elias and Alma pose
 

@@ -49,7 +49,7 @@ A = assert, R = rubric frames scored by the Reviewer. Workers expand each row in
 | C-UI | screen (qa-plan.md section 6) | A: opens, navigable and closable on keyboard and gamepad, no missing glyph, no clipped text | all |
 | CP-item | beat, zone, deed, ending in the plans | A: its event is logged in at least one PL run | logged |
 | PL-1..5 | run | A: menu to end card to menu with no bot stall or teleport | completes |
-| ST-FPS | zone, plus the boss fight | A: frame time as in Stable | in budget |
+| ST-FPS | zone, plus the boss fight | A: frame time as in Stable; budgets live in `Lumb.Hud.FrameBudget`, which the on-screen PerformanceOverlay (Settings, Display, "Performance graphs", off by default, top-left frame time and memory graphs) draws as its target and limit lines | in budget |
 | ST-LOG | run | A: exceptions and errors in the log | 0 |
 | CL-PH | scene | A: every primitive stand-in carries a marker naming what it is and is tinted; no NPC on the player mesh; no default UI sprite or font, no TODO or lorem text | 0 hits |
 | CL-SND | audio event | A: plays a clip, right mixer group, peak below 0 dBFS, not silent | all |
