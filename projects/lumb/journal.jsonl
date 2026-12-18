@@ -4003,3 +4003,74 @@
 {"seq":4003,"at":"2026-12-18T00:45:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-885","type":"field","from":"","to":"","note":"ov: T-885 plan drafting","files":null}
 {"seq":4004,"at":"2026-12-18T00:45:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-886","type":"field","from":"","to":"","note":"ov: T-886 plan drafting","files":null}
 {"seq":4005,"at":"2026-12-18T00:45:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-887","type":"field","from":"","to":"","note":"ov: T-887 plan drafting","files":null}
+{"seq":4006,"at":"2026-12-18T00:46:02Z","actor":{"kind":"agent","id":"planner","run":"lumb-T-885-planner-1797554733461"},"ticket":"T-885","type":"field","from":"","to":"","note":"ov: T-885 plan approved","files":null}
+{"seq":4007,"at":"2026-12-18T00:46:07Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-885","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":4008,"at":"2026-12-18T00:46:13Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-888","type":"field","from":"","to":"","note":"ov: T-888 plan drafting","files":null}
+{"seq":4009,"at":"2026-12-18T00:46:14Z","actor":{"kind":"agent","id":"planner","run":"lumb-T-887-planner-1797554733508"},"ticket":"T-887","type":"field","from":"","to":"","note":"ov: T-887 plan approved","files":null}
+{"seq":4010,"at":"2026-12-18T00:46:18Z","actor":{"kind":"agent","id":"planner","run":"lumb-T-886-planner-1797554733485"},"ticket":"T-886","type":"field","from":"","to":"","note":"ov: T-886 plan approved","files":null}
+{"seq":4011,"at":"2026-12-18T00:46:19Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-887","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":4012,"at":"2026-12-18T00:46:25Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-886","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":4013,"at":"2026-12-18T00:46:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-889","type":"field","from":"","to":"","note":"ov: T-889 plan drafting","files":null}
+{"seq":4014,"at":"2026-12-18T00:46:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-890","type":"field","from":"","to":"","note":"ov: T-890 plan drafting","files":null}
+{"seq":4015,"at":"2026-12-18T00:47:06Z","actor":{"kind":"agent","id":"planner","run":"lumb-T-889-planner-1797554793468"},"ticket":"T-889","type":"field","from":"","to":"","note":"ov: T-889 plan approved","files":null}
+{"seq":4016,"at":"2026-12-18T00:47:10Z","actor":{"kind":"agent","id":"planner","run":"lumb-T-888-planner-1797554773462"},"ticket":"T-888","type":"field","from":"","to":"","note":"ov: T-888 plan approved","files":null}
+{"seq":4017,"at":"2026-12-18T00:47:11Z","actor":{"kind":"agent","id":"planner","run":"lumb-T-890-planner-1797554793494"},"ticket":"T-890","type":"field","from":"","to":"","note":"ov: T-890 plan approved","files":null}
+{"seq":4018,"at":"2026-12-18T00:47:12Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-889","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":4019,"at":"2026-12-18T00:47:13Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-891","type":"field","from":"","to":"","note":"ov: T-891 plan drafting","files":null}
+{"seq":4020,"at":"2026-12-18T00:47:13Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-892","type":"field","from":"","to":"","note":"ov: T-892 plan drafting","files":null}
+{"seq":4021,"at":"2026-12-18T00:47:17Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-888","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":4022,"at":"2026-12-18T00:47:17Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-890","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":4023,"at":"2026-12-18T00:47:30Z","actor":{"kind":"agent","id":"planner","run":"lumb-T-892-planner-1797554833497"},"ticket":"T-892","type":"field","from":"","to":"","note":"ov: T-892 plan approved","files":null}
+{"seq":4024,"at":"2026-12-18T00:47:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-893","type":"field","from":"","to":"","note":"ov: T-893 plan drafting","files":null}
+{"seq":4025,"at":"2026-12-18T00:47:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-894","type":"field","from":"","to":"","note":"ov: T-894 plan drafting","files":null}
+{"seq":4026,"at":"2026-12-18T00:47:35Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-892","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":4027,"at":"2026-12-18T00:47:47Z","actor":{"kind":"agent","id":"planner","run":"lumb-T-891-planner-1797554833470"},"ticket":"T-891","type":"field","from":"","to":"","note":"ov: T-891 plan approved","files":null}
+{"seq":4028,"at":"2026-12-18T00:47:53Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-895","type":"field","from":"","to":"","note":"ov: T-895 plan drafting","files":null}
+{"seq":4029,"at":"2026-12-18T00:47:53Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-891","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":4030,"at":"2026-12-18T00:48:22Z","actor":{"kind":"agent","id":"planner","run":"lumb-T-893-planner-1797554853469"},"ticket":"T-893","type":"field","from":"","to":"","note":"ov: T-893 plan approved","files":null}
+{"seq":4031,"at":"2026-12-18T00:48:26Z","actor":{"kind":"agent","id":"planner","run":"lumb-T-894-planner-1797554853498"},"ticket":"T-894","type":"field","from":"","to":"","note":"ov: T-894 plan approved","files":null}
+{"seq":4032,"at":"2026-12-18T00:48:29Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-893","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":4033,"at":"2026-12-18T00:48:29Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-894","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":4034,"at":"2026-12-18T00:48:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-896","type":"field","from":"","to":"","note":"ov: T-896 plan drafting","files":null}
+{"seq":4035,"at":"2026-12-18T00:48:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-897","type":"field","from":"","to":"","note":"ov: T-897 plan drafting","files":null}
+{"seq":4036,"at":"2026-12-18T00:48:33Z","actor":{"kind":"agent","id":"planner","run":"lumb-T-895-planner-1797554873465"},"ticket":"T-895","type":"field","from":"","to":"","note":"ov: T-895 plan approved","files":null}
+{"seq":4037,"at":"2026-12-18T00:48:41Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-895","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":4038,"at":"2026-12-18T00:48:53Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-898","type":"field","from":"","to":"","note":"ov: T-898 plan drafting","files":null}
+{"seq":4039,"at":"2026-12-18T00:49:25Z","actor":{"kind":"agent","id":"planner","run":"lumb-T-897-planner-1797554913485"},"ticket":"T-897","type":"field","from":"","to":"","note":"ov: T-897 plan approved","files":null}
+{"seq":4040,"at":"2026-12-18T00:49:29Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-897","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":4041,"at":"2026-12-18T00:49:35Z","actor":{"kind":"agent","id":"planner","run":"lumb-T-896-planner-1797554913464"},"ticket":"T-896","type":"field","from":"","to":"","note":"ov: T-896 plan approved","files":null}
+{"seq":4042,"at":"2026-12-18T00:49:41Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-896","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":4043,"at":"2026-12-18T00:49:42Z","actor":{"kind":"agent","id":"planner","run":"lumb-T-898-planner-1797554933462"},"ticket":"T-898","type":"field","from":"","to":"","note":"ov: T-898 plan approved","files":null}
+{"seq":4044,"at":"2026-12-18T00:49:47Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-898","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":4045,"at":"2026-12-18T00:52:12Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-547","type":"status","from":"hold","to":"deleted","note":"ov: T-547 deleted","files":null}
+{"seq":4046,"at":"2026-12-18T00:52:21Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-884","type":"status","from":"ready","to":"done","note":"ov: T-884 done","files":null}
+{"seq":4047,"at":"2026-12-18T00:53:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-887","type":"field","from":"","to":"","note":"ov: T-887 assigned to M-040","files":null}
+{"seq":4048,"at":"2026-12-18T00:53:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-888","type":"field","from":"","to":"","note":"ov: T-888 assigned to M-040","files":null}
+{"seq":4049,"at":"2026-12-18T00:53:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-889","type":"field","from":"","to":"","note":"ov: T-889 assigned to M-040","files":null}
+{"seq":4050,"at":"2026-12-18T00:53:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-890","type":"field","from":"","to":"","note":"ov: T-890 assigned to M-040","files":null}
+{"seq":4051,"at":"2026-12-18T00:53:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-891","type":"field","from":"","to":"","note":"ov: T-891 assigned to M-040","files":null}
+{"seq":4052,"at":"2026-12-18T00:53:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-892","type":"field","from":"","to":"","note":"ov: T-892 assigned to M-040","files":null}
+{"seq":4053,"at":"2026-12-18T00:53:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-893","type":"field","from":"","to":"","note":"ov: T-893 assigned to M-040","files":null}
+{"seq":4054,"at":"2026-12-18T00:53:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-894","type":"field","from":"","to":"","note":"ov: T-894 assigned to M-040","files":null}
+{"seq":4055,"at":"2026-12-18T00:53:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-895","type":"field","from":"","to":"","note":"ov: T-895 assigned to M-040","files":null}
+{"seq":4056,"at":"2026-12-18T00:53:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-896","type":"field","from":"","to":"","note":"ov: T-896 assigned to M-040","files":null}
+{"seq":4057,"at":"2026-12-18T00:53:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-897","type":"field","from":"","to":"","note":"ov: T-897 assigned to M-040","files":null}
+{"seq":4058,"at":"2026-12-18T00:53:26Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-898","type":"field","from":"","to":"","note":"ov: T-898 assigned to M-040","files":null}
+{"seq":4059,"at":"2026-12-18T00:54:25Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-899","type":"created","from":"","to":"draft","note":"Boss fight polish: telegraphed attacks, animation and mechanics pass","files":null}
+{"seq":4060,"at":"2026-12-18T00:54:25Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-900","type":"created","from":"","to":"draft","note":"More Ch1 monsters: place spiders and ghouls across the map","files":null}
+{"seq":4061,"at":"2026-12-18T00:54:25Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-901","type":"created","from":"","to":"draft","note":"Stag: hide or fix for demo, flee instead of fight, drop Shade antler on death","files":null}
+{"seq":4062,"at":"2026-12-18T00:54:25Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-902","type":"created","from":"","to":"draft","note":"Bloom gate and clear spring: explain what they are and why they are there","files":null}
+{"seq":4063,"at":"2026-12-18T00:54:25Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-903","type":"created","from":"","to":"draft","note":"Rest at a cairn no longer respawns monsters; they reset only on player death","files":null}
+{"seq":4064,"at":"2026-12-18T00:54:25Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-904","type":"created","from":"","to":"draft","note":"Performance graphs in settings: frame time and memory overlay, toggleable","files":null}
+{"seq":4065,"at":"2026-12-18T00:54:30Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-899","type":"field","from":"","to":"","note":"ov: T-899 assigned to M-041","files":null}
+{"seq":4066,"at":"2026-12-18T00:54:30Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-900","type":"field","from":"","to":"","note":"ov: T-900 assigned to M-041","files":null}
+{"seq":4067,"at":"2026-12-18T00:54:30Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-901","type":"field","from":"","to":"","note":"ov: T-901 assigned to M-041","files":null}
+{"seq":4068,"at":"2026-12-18T00:54:30Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-902","type":"field","from":"","to":"","note":"ov: T-902 assigned to M-041","files":null}
+{"seq":4069,"at":"2026-12-18T00:54:30Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-903","type":"field","from":"","to":"","note":"ov: T-903 assigned to M-041","files":null}
+{"seq":4070,"at":"2026-12-18T00:54:30Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-904","type":"field","from":"","to":"","note":"ov: T-904 assigned to M-041","files":null}
+{"seq":4071,"at":"2026-12-18T00:55:04Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-903","type":"status","from":"draft","to":"deleted","note":"ov: T-903 deleted","files":null}
+{"seq":4072,"at":"2026-12-18T01:02:23Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-899","type":"field","from":"","to":"","note":"ov: T-899 edited","files":null}
+{"seq":4073,"at":"2026-12-18T01:02:23Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-904","type":"field","from":"","to":"","note":"ov: T-904 edited","files":null}
+{"seq":4074,"at":"2026-12-18T01:04:15Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-901","type":"field","from":"","to":"","note":"ov: T-901 edited","files":null}
+{"seq":4075,"at":"2026-12-18T01:04:15Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-900","type":"field","from":"","to":"","note":"ov: T-900 edited","files":null}
+{"seq":4076,"at":"2026-12-18T01:04:15Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-902","type":"field","from":"","to":"","note":"ov: T-902 edited","files":null}
