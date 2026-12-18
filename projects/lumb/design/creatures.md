@@ -15,7 +15,7 @@ Monsters are warped animals, plus Shade ghouls (warped, corrupted humanoids, dar
 - **Circling and tokens (T-813).** Enemies in range hold and orbit the player until `EnemyAttackSlot` grants a token (2 by default, group caps respected), then commit. Swings start at least `TokenSpacing` 1.2 s apart, and the token holder is exposed for the 1.0 s recovery after each swing; the token is then released. Tokens are also released on death, stagger, kneel and Downed. Ghouls barely orbit (0.4 m/s), boars orbit fast. Orbit headings are probed for walls, water, zone edges and missing ground, so enemies are not walked off the surface. Tuning: `EnemyOrbit.For`, `EnemyTuning`.
 - **Co-op scaling.** A second player adds health and one extra enemy at most in groups of 3-5; lone and elite enemies do not gain adds.
 - **Reuse.** One rig per archetype. Dark and light are material, blend-shape and attack-set variants, not new rigs. Mid-fight mutation is limited to the dark elites.
-- **Wild game is ambient.** Deer, hares and ibex are clues and never hostile in balanced state. Warped versions (dark stag, light frozen hare) are enemies. Hunting balanced game gives no reward and is a small recorded deed.
+- **Wild game is ambient.** Deer, hares and ibex are clues and never hostile in balanced state. Warped versions (light frozen hare) are enemies; the Ch1 dark stag is cut. Hunting balanced game gives no reward and is a small recorded deed.
 - **No companions, no mounts, no crafting from animals, no skinning loot.**
 - **No hostile dogs.** Dogs are never hostile (D-107).
 - **Eyes.** Every hostile creature has glowing eyes, readable in fog and dark (colour per archetype, at most about 12 glowing eyes in view, no real lights). Scruff's eyes glow warm amber in the dark, so friend or foe reads from behaviour and never from a growl.
@@ -58,11 +58,10 @@ Absence is a tell: no birds means stasis or die-off nearby.
 | 13 | Tithe mastiff | 6 | guard dog on a looped patrol | feral and unpredictable | rigid patrol |
 | 14 | Terrace dove | 6 | ambient | rot | held in a loop |
 | 15 | Warden hound pair | 7 | n/a | n/a | paired, attacks in sequence, final rhythm test |
-| 16 | Dark stag | 1-3 | deer, ambient | warped elite, lone, mutates once | frozen standing stag (light elite) |
 | 17 | Shade ghoul | 1+ | n/a | a lone, tall, gaunt humanoid the dark has finished; lurks in shade and is drawn out by light and heat; telegraphed claw rake that leaves a wound darker than it should be | n/a (no balanced version; its light counterpart is a stilled figure) |
 | 18 | Spider | 1, 4 | n/a | ambusher that stalks to the player's back and pounces; rarely attacks head on | n/a |
 
-Ch1's mandatory enemies are Shade ghouls, wild boars, spiders and the Z06 dark stag elite (ch1-plan.md). Every row needs one telegraph sentence (tell animation, sound cue) before build.
+Ch1's mandatory enemies are Shade ghouls, wild boars, and spiders (ch1-plan.md; the Z06 dark stag was cut in T-901). Every row needs one telegraph sentence (tell animation, sound cue) before build.
 
 ### The spider
 

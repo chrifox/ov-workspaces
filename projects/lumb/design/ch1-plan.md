@@ -27,9 +27,9 @@ Rules, boss, Tana's voice, stones, keepsakes, co-op and the Z00 opening for Chap
 - Solo player STARTS with a torch only (D-164); the sword and shield come from Tana's dropped gear in the Z01 fight. No cairn sword, no sword pull, no shield-gift line.
 - The BOW lies flat on the ground beside the lean-to in Scruff's hollow, next to the torch and letter, at its real size (about 1.1 m), lying on the ground parallel to the lean-to mat beyond the torch with its string side facing the torch (`Ch1Lay`), with a bundle of arrows beside it that is one pickup with the bow and adds 10 arrows (`Ch1ArrowBundle`, `Ch1StarterGift.BowArrows`) with the standard loot glow; each player takes their own with Interact, no auto-pickup (T-847; Tana line in `coop-story-plan-final.md` section 5 row 22). She cannot draw because of the arm injury from the Z01 ghoul, not age; do not treat it as an aging seed (D-120). Swap key exists (mouse wheel / d-pad right). Swap prompt shows once per player, never mid-dialogue or in a menu.
 - RULE: every lootable or collectible thing shows the loot glow (`CorpseGlow` smoke and light) while it can be taken: pickups (bow, arrow bundle, torch, letter, knife), chests, bodies, herbs, notes, sandbox table items and arrows lodged in the ground that can be retrieved. `LootGlowRuleTests` enforces it for interactables.
-- Arrows are finite: the player carries 12 (`ArrowQuiver`, cap 30), each full draw spends one, and an arrow that hits the world or an enemy lies on the ground and is picked up by walking over it (no key press). Any damage from the player, melee or arrow, provokes the target and its pack (`HealthComponent.LastSource`). Friction: about 35% of a sword hit, about 0.8 s draw with movement slowed, small stamina cost per full draw, shielded enemies reject arrows, one gap-closer enemy forces a swap. Light affinity stays inert.
+- Arrows are finite: the player carries 12 (`ArrowQuiver`, cap 30), each full draw spends one, and every arrow, whether it hits the world, hits an enemy (it falls to the ground at the hit point, the enemy is untouched and is never looted for arrows) or misses, lies on the ground with the loot glow and is picked up by walking over it (no key press). Each player has their own quiver, saved by player id (`ArrowQuiverSection`, old saves load with 12). Resting at a cairn raises each quiver to at least 12, never lowers it. Four bundles of 6 (`Ch1ArrowBundles`: `arrows-z02` to `arrows-z05`, 3 to 6 m off the road in Z02 to Z05) are a per-player deed pickup. Any damage from the player, melee or arrow, provokes the target and its pack (`HealthComponent.LastSource`). Friction: about 35% of a sword hit, about 0.8 s draw with movement slowed, small stamina cost per full draw, shielded enemies reject arrows, one gap-closer enemy forces a swap. Light affinity stays inert.
 - NO HOSTILE DOGS. Scruff is only ever friendly ("aw, a dog"). Hostile animal = WILD BOAR (one charge after a tell of at least 1.5 s: snort, ground scrape, head-low freeze).
-- No random mobs: every enemy has a purpose, a place, a tell and a verb (`Docs/ch1-encounters.md`). 8 mandatory enemies (limit 10). At most one 3 to 5 group. Fixed spawns, reset by shrine rest. No keeping deed, no flasks, no loot treadmill, essence in Ch1 comes only from Draws, first kills of mandatory enemies and a starter grant (D-159). Deed choices are never labelled in the UI; the Draw prompts are the exception (`coop-story-plan-final.md` section 0 decision 2).
+- No random mobs: every enemy has a purpose, a place, a tell and a verb (per-group lines in `ch1-zones.md`). 23 enemy bodies in 17 fixed groups (11 scene markers and 6 table groups in `Ch1ExtraEncounters`, 8 bodies of spiders and ghouls); only the Z03 well is a group of 3. The Z06 stag and the deer are cut (T-901). Fixed spawns, reset by shrine rest. No keeping deed, no flasks, no loot treadmill, essence in Ch1 comes only from Draws, first kills of mandatory enemies and a starter grant (D-159). Deed choices never carry a moral or attunement label in the UI: no good or bad, light or shade, no colour or tone that marks one option as stronger. Where a deed needs a choice, a prompt row names the plain action with a device glyph (pilgrim: Sit with him, Take the token, Walk on; ring remains: Take it, Lay it back, Leave), all in one colour (T-895). The Draw prompts are the other exception (`coop-story-plan-final.md` section 0 decision 2).
 - Tana: dry, plain, never thanks, begs or explains. Her lines shorten and sharpen by zone; her corruption advances with main-path progress only, never detour time. No timers. On a detour she says "Go on. I'll catch up." and never scolds. Full voice rules: `coop-story-plan-final.md` section 4.
 - Landmark: a black SCAR down the cliff face to the boss arena, visible from Z03, thicker at each waymark. No Tana silhouette; she always walks beside you.
 - Fair-play seeds that must not be spoiled: clean spring (Z02, no inspect text, no stone line), unaged hand (Z04, never inspected or touched), nothing eats the dead. "Fair-play seed" = an early clue that makes a later twist feel fair.
@@ -82,9 +82,18 @@ Co-op for Z00 (principle: nothing in Z00 is gated on a second player and nothing
 - Player fragility (T-806): 60 HP, no regeneration (cairn rest only), hits of 25 to 40 including Tana's, no health bar, wounds shown by screen-edge darkening and a slowed run.
 - Code values stay: 360 HP (x PartyScaling), phases at 66% and 33%, 4 s transform, 1.6 s stagger per phase, `MinHealth` 1 so she cannot die in the fight. Windups 0.9 to 1.4 s (longer than the 0.8 s standard; kept, it is fairer).
 - Attacks: Sweep and Overhead (parry; Overhead is the slow tell), Lunge (dodge, gap-closer), Tendrils (ground line, dodge), Pulse (ground ring, leave it). Pool: P1 Sweep/Overhead; P2 adds Lunge and Tendrils; P3 adds Pulse and trims to 4 attacks.
-- Weapons: sword and shield carry the damage and parry Sweep and Overhead. Bow punishes the Tendrils and Pulse recovery; it cannot finish her.
-- Kneel at 1 HP, hitbox off. Outcomes are Restore (Y), Absorb (X) or Leave (walk 14 m away), on separate dedicated inputs, prompt only in proximity to the decision source (D-118, D-139); rules and co-op resolution in `coop-story-plan-final.md` section 6, outcome scenes in section 4. Boss code (`GuideBoss`, `Ch1Outcomes`, the 11 `GuideBossTests`) stays untouched.
-- Co-op: her attacks hit every living player, she targets the nearest, wipe resets only when all are down. Retry from S5 (about 30 m); after 2 wipes windups lengthen 0.2 s silently.
+- Per-attack table (T-899; clip = `PlayerAnimator.AttackClipNames`, strike fractions are estimates until scrubbed; cue and tell in `BossTells`, `BossTellShapes`, `BossTuningData`):
+
+| Attack | Clip | Parry | Ground tell (lives windup + active, along the aim latched at windup start) | Windup cue |
+|---|---|---|---|---|
+| Sweep | Axe_Combo_1 | yes | half-disc, radius = reach x scale x margin | BossSweep |
+| Overhead | Club_Combo_1 | yes | forward strip, same length, half-width half the reach | BossOverhead |
+| Lunge | Stab_2 | no | lane: reach plus lunge speed x active, unparryable tint | BossLunge |
+| Tendrils | Stab_3 | no | existing line, 14 m | BossTendrils |
+| Pulse | Sword_Block | no | existing ring, 5.5 m | BossPulse |
+
+- Clip time follows `EnemyAttackTiming.ClipTime` so the strike frame lands at windup end (incl. phase and wipe bonus). Aim latches at windup start and survives retarget; a phase change mid-windup cancels the strike and tells. Weapons: sword and shield carry the damage and parry Sweep and Overhead. Bow punishes the Tendrils and Pulse recovery; it cannot finish her.
+- Kneel at 1 HP, hitbox off. Outcomes are Restore (Y), Absorb (X) or Leave (walk 14 m away), on separate dedicated inputs, prompt only in proximity to the decision source (D-118, D-139); rules and co-op resolution in `coop-story-plan-final.md` section 6, outcome scenes in section 4.- Co-op: her attacks hit every living player, she targets the nearest, wipe resets only when all are down. Retry from S5 (about 30 m); after 2 wipes windups lengthen 0.2 s silently.
 - Words: phase barks, kneel line and outcome lines are in `coop-story-plan-final.md` section 5 row 28 and section 4 (Boss). Tana's staff: on restore and leave she keeps it; on absorb it stays on the ground by her body, no keepsake (D-125, D-109). TruthLine cut from Ch1.
 - Ch2 ability by outcome (D-063): restore = sense truth, absorb = sense life, leave = none. The Ch2 switchback shows a kneeling figure on leave.
 
@@ -95,6 +104,15 @@ Carved name, arrows and metres, plain "Keep to the road.", then a scratched line
 ## Keepsake lines (final, D-124, D-126)
 
 Bone tally "Bone tally. Not yours." / Z04 trio "A bootlace, a whistle, a wooden horse."
+
+## Audio rules (T-887)
+
+- Re-requesting a cue that is still fading out resumes it on its own source from its current position and volume; it never restarts.
+- A gap dips music and the tension layer to 0.35 (`AudioLevels.GapMusicFloor`); the ambience bed keeps its 0.05 floor. Only player death, the boss entry and the ending take music to 0.
+- A kill gap (2 s) comes only from an enemy death or a ghoul going down, never from a despawn, streaming unload, flee or rest reset. Sustained gaps exist only at the dying pilgrim, the remains ring and the kneeling choice.
+- Music, tension and bed AudioSources use priority 0 so they are never culled.
+- Z04 keeps its music; the near-silence comes from the remains-ring dip and the bed. The bed is `amb_silence_bed` when present, otherwise AmbTone at 30% until the author supplies one room-tone clip.
+- The heartbeat and the low-health thinning fade out over 0.3 s while pause, character menu, loot window, dialogue card, journal or death overlay is open, and settle to 35% after 4 s out of combat.
 
 ## Co-op rules
 

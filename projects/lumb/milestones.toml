@@ -313,15 +313,15 @@ criteria = ["Each ticket landed or deferred with a reason", "Author replays Ch1 
 [M-040]
 title    = "Playtest feedback 2026-12-18"
 goal     = "Fix the 12 playtest items: music, arrows, Mend HUD, spade model, heartbeat, passive tree text, dying pilgrim, prayer cord, weapons in chests, ring of the dead, dialogue pass, collection tracker"
-status   = "active"
-version  = ""
-shipped  = ""
+status   = "shipped"
+version  = "v0.13.2"
+shipped  = "2026-12-18"
 criteria = []
 
 [M-041]
 title    = "Bigger jobs and nice to haves 2026-12-18"
-goal     = "Boss polish, more spiders and ghouls, stag fix or removal, bloom gate and clear spring clarity, mobs reset only on death, performance graphs"
-status   = "planned"
+goal     = "Boss polish, more spiders and ghouls, remove stag and deer from the demo, bloom gate and clean spring clarity, performance graphs"
+status   = "active"
 version  = ""
 shipped  = ""
 criteria = []

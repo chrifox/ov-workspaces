@@ -45,3 +45,13 @@ Baseline (CombatTuning today): parry window 0.20s, shield drain 1 stamina per da
 - Shield and weapon meshes come from the Quaternius pack "Lowpoly Medieval Weapons" (CC0): heater shield, dagger, 1h axe, 1h hammer, spear, extra swords (simple-looking ones only, author confirms if unsure), and a second wooden bow (a findable bow).
 - Spiked shield is the buckler with the quarter pattern plus spikes added to the front.
 - Equipping the spiked shield replaces parry with shield bash. Only `SwordShield_Kick` is a bash-like clip today; the author will source a proper shield bash if needed.
+
+## Built shield profiles (T-895)
+
+| Gear id | Model | Parry window | Stamina per blocked damage |
+|---|---|---|---|
+| gear_shield, starter_shield | Shield | 0.20 s | 1.0 |
+| gear_small_shield (Small Shield) | Shield at 0.8 scale | 0.28 s | 1.5 |
+| gear_shield_heater (Heater Shield) | Shield_Heater | 0.12 s | 0.6 |
+
+Shield_Round has no item. No bash is exposed (the spiked shield is not built).

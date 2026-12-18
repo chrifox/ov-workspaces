@@ -19,7 +19,7 @@ Code (`Assets/Game/Combat`):
 
 Meshes (`Assets/Game/Player/Resources/Weapons`, Quaternius CC0): `Sword.fbx`, `Shield.fbx`, `Hammer_Double.fbx`, `Bow_Wooden.fbx`, `Arrow.fbx`.
 
-Arrows: the quiver is finite (12 to start, cap 30). Fired and lodged arrows use `Arrow.fbx`, fall under gravity, lodge tip-first along their flight and can be walked over to retrieve. The count shows above the weapon tile in the bottom-right HUD while the bow is the held weapon.
+Arrows: the quiver is finite (12 to start, cap 30). Fired and lodged arrows use `Arrow.fbx`, fall under gravity, lodge tip-first along their flight and can be walked over to retrieve. An arrow that hits an enemy drops flat to the ground at the hit point as the same walk-over pickup; corpses hold no arrows. Each player has their own quiver, refilled to at least 12 at a cairn and topped up by four 6-arrow bundles in Z02 to Z05. The count shows above the weapon tile in the bottom-right HUD of that player while the bow is the held weapon.
 
 Clips (`Assets/Art/Player/Mixamo`):
 - Sword and shield: 49 `SwordShield_*` clips (attack 1-4, slash 1-5, block, crouch block, kick, run, strafe, walk, idle, impact, death, turn, jump, sheath, casting, power up).
@@ -128,3 +128,7 @@ Estimates are rough and assume Mixamo-style sourced clips. Hand-authored Blender
 2. Merge short bow into longbow with a draw-time option?
 3. Keep or cut katana (tone fit)?
 4. Should hammer guard or is it pure commit?
+
+## Ch1 chest weapons (T-895)
+
+Built as player items: falchion (sword family, sword combo), shortsword and dagger (Stab chain), axe (axe chain), mace (mace chain). The Filleting knife reuses the dagger definition. Each lies in a hidden Ch1 chest (see `ch1-finds.md`). Light attack numbers are first guesses in `CombatTuning`. No golden sword, spear or hammer item.
