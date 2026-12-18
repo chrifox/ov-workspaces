@@ -3545,30 +3545,18 @@
       ]
     },
     {
-      "id": "main-menu-bg",
-      "title": "Main menu: start screen background",
-      "purpose": "The live home screen background for a new game, before the player has started. Plain, neutral and mostly empty with only a little movement. Once a save exists, the chapter backgrounds below replace it.",
+      "id": "main-menu-cover",
+      "title": "Main menu: cover image",
+      "purpose": "The cover image for the store page and key art: Elias at the Ch1 waymark in a night graveyard, the LUMB logo upper left. Sets the look the menu follows.",
       "round": "Round 3",
       "chapter": "main-menu",
       "shots": [
         {
-          "label": "Start screen",
+          "label": "Cover image",
           "status": "approved",
-          "brief": "NO CHARACTER: do not paint any character, pilgrim, figure, silhouette or creature anywhere in the image, overriding any profile instruction to include one. The character is a 3D model placed in the engine; leave only the empty floor space for it.\nForeground: a clear, flat floor surface of bare neutral ground in the right third, wide enough for the 3D character model to stand on and be rotated, with a visible horizon line and perspective so the feet sit on it. Nothing on the standing area. The floor runs softly out toward the left.\nMidground: a dark, low-contrast, low-detail left third, darker than near-black slate, kept calm and clear for the menu items.\nBackground: empty, plain and neutral. No landmark, no structure, no warm point.\nLight: a single soft pale cool glow low behind the character stage so the model is rim-lit.\nMotion: a little drifting mist only; nothing moves in the left or right thirds that would distract from the menu or the model. Native 3840x2160 with 10% bleed for 21:9; layered PSD groups Foreground, Midground, Background, Atmosphere.",
-          "image": "main_menu_main_menu_bg_002.png",
+          "brief": "Purpose: the cover image (store thumbnail and key art). A 2D key image of the game, not the 3D menu stage; the menu takes its mood, palette and cairn from it. 16:9, keep logo, pilgrim and cairn inside the central safe area.\nSubject: Elias, blond and bearded, 180 cm, standing alone in a night graveyard at the Ch1 waymark, hands at his sides, wide stance, looking at the viewer: tired and wary, not heroic. Mud-stained sleeveless cloth tunic #4A4638, baggy knee shorts, leg wraps, sandals, forearm wraps. No weapon, no armour, no glow on the body.\nComposition: logo upper left over a dead gnarled tree; pilgrim at x about 0.56, head about 38% down; shrine cairn on the right at x about 0.72 to 0.80, a step behind his shoulder with no overlap; full moon upper centre-right at x about 0.66, y about 0.14. Logo, pilgrim and cairn glow never overlap the moon.\nLogo: a compass-rose emblem above the word LUMB in aged bronze-gold serif capitals with a thin ornamental rule beneath. The only warm metal in the image; no warm light falls on the scene.\nCairn: dark moss-covered stacked stones with pale-teal crack veins (#3FD6C4) only, rising teal motes and thin smoke wisps, a crow perched on top as shrine witness, a moss-skinned standing boulder beside it. No stone emission, no embers.\nSetting: low dry-stone wall, leaning tombstones, two Celtic-style cross markers, bare dead trees, dark pines at the edges, ground fog in three layers, dark reeds and half-buried rocks at the lower edge, a muddy path under the pilgrim.\nLight and palette: moon-bone key #B4C6D6 from above and in front, cold blue-slate ambient, teal only from the cairn, fog #16222B. Semi-realistic stylised, not photoreal. No orange-and-teal grade, lens flares or heavy shafts.\nCover-only exceptions to the menu rules: the pilgrim faces the camera, the moon disc is visible and bright, and there is no Kvarstad dot.\nDelivery: any redraw 3840 x 2160 or larger, layered, with logo, pilgrim, cairn and background on separate layers so a logo-free version can serve as the menu reference.",
+          "image": "main_menu_main_menu_cover_001.jpg",
           "profile": "scene"
-        },
-        {
-          "label": "Start screen 002",
-          "status": "rejected",
-          "brief": "",
-          "image": "main_menu_main_menu_bg_001.png"
-        },
-        {
-          "label": "Start screen 003",
-          "status": "approved",
-          "brief": "",
-          "image": "main_menu_main_menu_bg_003.png"
         }
       ]
     },
@@ -3613,6 +3601,34 @@
           "status": "rejected",
           "brief": "",
           "image": "outro_outro_card_001.png"
+        }
+      ]
+    },
+    {
+      "id": "main-menu-bg",
+      "title": "Main menu: start screen background",
+      "purpose": "The live home screen background for a new game, before the player has started. Plain, neutral and mostly empty with only a little movement. Once a save exists, the chapter backgrounds below replace it.",
+      "round": "Round 3",
+      "chapter": "main-menu",
+      "shots": [
+        {
+          "label": "Start screen",
+          "status": "approved",
+          "brief": "NO CHARACTER: do not paint any character, pilgrim, figure, silhouette or creature anywhere in the image, overriding any profile instruction to include one. The character is a 3D model placed in the engine; leave only the empty floor space for it.\nForeground: a clear, flat floor surface of bare neutral ground in the right third, wide enough for the 3D character model to stand on and be rotated, with a visible horizon line and perspective so the feet sit on it. Nothing on the standing area. The floor runs softly out toward the left.\nMidground: a dark, low-contrast, low-detail left third, darker than near-black slate, kept calm and clear for the menu items.\nBackground: empty, plain and neutral. No landmark, no structure, no warm point.\nLight: a single soft pale cool glow low behind the character stage so the model is rim-lit.\nMotion: a little drifting mist only; nothing moves in the left or right thirds that would distract from the menu or the model. Native 3840x2160 with 10% bleed for 21:9; layered PSD groups Foreground, Midground, Background, Atmosphere.",
+          "image": "main_menu_main_menu_bg_002.png",
+          "profile": "scene"
+        },
+        {
+          "label": "Start screen 002",
+          "status": "rejected",
+          "brief": "",
+          "image": "main_menu_main_menu_bg_001.png"
+        },
+        {
+          "label": "Start screen 003",
+          "status": "approved",
+          "brief": "",
+          "image": "main_menu_main_menu_bg_003.png"
         }
       ]
     },

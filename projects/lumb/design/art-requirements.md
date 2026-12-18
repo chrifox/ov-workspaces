@@ -161,6 +161,19 @@ Cairn light colours by area (D-139): dark areas use the menu colour `7FD6C8` (Sh
 - Mood: quiet dread, lonely and sacred, not gore. Reference feel: Bloodborne and Elden Ring night vistas, Blasphemous skies; avoid orange-and-teal, lens flares, a bright moon disc, strong rays.
 - Code regrades the plate (desaturation, multiply), so paint it in final values and say if it should skip the regrade. Reference: attach existing vertical slice environment concepts and the exact camera angle and FOV of the character preview.
 
+### 6.7 Cover image (store thumbnail and key art)
+
+Delivered: `Lumb_thumbnail.jpg`, 16:9. This brief records what it must keep so later crops, a higher-resolution redraw and the menu stay one look. It is a 2D key image, not the 3D menu stage; the menu keeps 6.2 to 6.6 and takes its mood, palette and cairn from this image, not its layout.
+
+- **Subject:** Elias (blond, bearded, 180 cm) standing alone in a night graveyard at the Ch1 waymark, hands at his sides, wide stance, looking at the viewer: tired, wary, not heroic. Mud-stained sleeveless cloth tunic `#4A4638`, baggy knee shorts, leg wraps, sandals, forearm wraps. No weapon, no armour, no glow on the body.
+- **Composition (thirds):** logo in the upper left over a dead gnarled tree; pilgrim at x about 0.56, head at about 38% down; shrine cairn on the right at x about 0.72 to 0.80, a step behind his shoulder, overlap none; full moon upper centre-right at x about 0.66, y about 0.14. The pilgrim and the cairn glow stay clear of the logo and of the moon.
+- **Logo:** compass-rose emblem above the word LUMB in aged bronze-gold serif capitals, with a thin ornamental rule beneath. This is the only warm metal in the image and applies to the logo only; no warm light falls on the scene.
+- **Cairn:** dark moss-covered stacked stones, pale-teal crack veins (`#3FD6C4`) only, rising teal motes and thin smoke wisps, a crow perched on top as shrine witness. A moss-skinned standing boulder beside it. Same rules as 6.4: no stone emission, no ember particles.
+- **Setting:** low dry-stone wall, leaning tombstones and two Celtic-style cross markers, bare dead trees, dark pines at the edges, ground fog in three layers, dark reeds and half-buried rocks at the lower edge, muddy path under the pilgrim.
+- **Light and palette:** moon-bone key `#B4C6D6` from above and in front, cold blue-slate ambient, teal only from the cairn, fog `#16222B`. Value ladder and shared constants from 6.3 apply. Semi-realistic stylised, not photoreal; no orange-and-teal grade, lens flares or heavy shafts.
+- **Exceptions to the menu rules, for this image only:** the pilgrim faces the camera (6.4 says never), the moon disc is visible and bright (6.6 avoids it), and there is no Kvarstad dot.
+- **Delivery:** keep the logo, pilgrim and cairn inside the central 16:9 safe area. Any redraw is 3840 x 2160 or larger, layered, with logo, pilgrim, cairn and background on separate layers so the logo-free version can serve as the menu reference.
+
 ## 7. Preproduction briefs still open
 
 - **Brief A: The road to Kvarstad (priority 2, hero image).** The key image that says what the game is. Pilgrims on a long road at dusk, small against a wrecked landscape, Kvarstad's warm glow on the horizon as the only warm thing. Low horizon, road leading the eye, strong depth; a clear, quiet foreground space for UI and a character silhouette. Oppressive, weathered, lonely, with a thread of hope that should make the viewer slightly uneasy. Palette: desaturated earth, cold slate, bruised violet, ash, with one warm accent (the glow). Must show more than one pilgrim, that the road is long, that the land is hurt.
