@@ -12,6 +12,6 @@ mode        = "auto"
 
 ## Knowledge
 
-- Design: design/passive-tree-proposal.md sections 1, 2 and 5, and design/passive-tree.md (D-158, D-159). Concept briefs: concept_art/board.json, shots Passive tree, Shrine rest, Character screen, Obelisk refund, Tooltips.
+- Design: design/passive-tree.md sections 1, 2 and 5 (D-158, D-159). Concept briefs: concept_art/board.json, shots Passive tree, Shrine rest, Character screen, Obelisk refund, Tooltips.
 - Repo is B:/Users/confo/repos/lumb (Unity). Menus are in Assets/Game/Menus, tree navigation in Assets/Game/SkillTreeUI.
 - Decided: radial tree, 65% tree and 35% detail panel, readable at 50% width; stick snaps along links with a 60 degree cone fallback; nodes are circles; A or a click adds or removes a pending point, Apply (Y / F or the button) locks in and spends, leaving discards (passive-tree.md decided 8); X refunds a leaf-most node; no level or XP bar; essence top right with a 'next node' line.

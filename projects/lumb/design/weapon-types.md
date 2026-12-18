@@ -10,19 +10,21 @@ Each weapon type feels unique through its own animation set, not only stat diffe
 ## What exists today
 
 Code (`Assets/Game/Combat`):
-- `WeaponCatalog`: `sword`, `bow`, `staff`. Code-built placeholders. `AttackProfile(windup, active, recovery, damage, staminaCost, reach)`.
+- `WeaponCatalog`: `sword`, `bow`. The staff is not a player weapon; only the guide boss uses its clip. Code-built placeholders. `AttackProfile(windup, active, recovery, damage, staminaCost, reach)`.
 - `WeaponLoadout`: `fists`, `torch`. Torch overrides the equipped weapon when lit or held.
 - Shared tuning in `CombatTuning`: light attack windup 0.12 / active 0.10 / recovery 0.25, damage 12, stamina 8, dodge cost 12, max stamina 100, regen 35/s after 1s, parry window 0.20s.
-- `EquipmentLayout.WeaponTypes`: UI types `sword_shield`, `bow`, `torch`, `staff`. Matching is by `item.Weapon.Id`.
-- `WeaponModels` (`Assets/Game/Player`): grip specs for sword, hammer (`BoneHammer`), bow, staff.
+- `EquipmentLayout.WeaponTypes`: UI types `sword_shield`, `bow`, `torch`. Matching is by `item.Weapon.Id`.
+- `WeaponModels` (`Assets/Game/Player`): grip specs for sword, hammer (`BoneHammer`), bow.
 - No heavy attack profile or weapon-type enum exists. Types are identified by string id only.
 
-Meshes (`Assets/Game/Player/Resources/Weapons`, Quaternius CC0): `Sword.fbx`, `Shield.fbx`, `Hammer_Double.fbx`, `Bow_Wooden.fbx`, `Arrow.fbx`, `Staff.fbx`.
+Meshes (`Assets/Game/Player/Resources/Weapons`, Quaternius CC0): `Sword.fbx`, `Shield.fbx`, `Hammer_Double.fbx`, `Bow_Wooden.fbx`, `Arrow.fbx`.
+
+Arrows: the quiver is finite (12 to start, cap 30). Fired and lodged arrows use `Arrow.fbx`, fall under gravity, lodge tip-first along their flight and can be walked over to retrieve. The count shows above the weapon tile in the bottom-right HUD while the bow is the held weapon.
 
 Clips (`Assets/Art/Player/Mixamo`):
 - Sword and shield: 49 `SwordShield_*` clips (attack 1-4, slash 1-5, block, crouch block, kick, run, strafe, walk, idle, impact, death, turn, jump, sheath, casting, power up).
 - Longbow: `Longbow_Idle01`, `AimWalk{Forward,Back,Left,Right}`, `AimOverdraw`, `AimRecoil`, `DrawArrow`.
-- Other: `StaffStrike`, `StandingBlock`, `RunAndSwing`, `RunningSlide`, `RunningJump`, `Mesh2MotionAnimations`.
+- Other: `StaffStrike` (guide boss attack only), `RunAndSwing`, `RunningSlide`, `RunningJump`, `Mesh2MotionAnimations`.
 - No clips of any kind for axe, rapier, katana, hammer, short bow or crossbow.
 
 ## Per-type table
@@ -82,7 +84,7 @@ Clip names are proposed. Core set per melee type: idle, walk, run, strafe (x4 or
 
 ## Constraints
 
-- Co-op, Ch1 and the torch/staff flow rely on the current loadout. Ch1 solo opens with torch only, then sword and shield from Tana's gear (D-164). Do not change Ch1 loadouts.
+- Co-op, Ch1 and the torch flow rely on the current loadout. Ch1 solo opens with torch only, then sword and shield from Tana's gear (D-164). Do not change Ch1 loadouts.
 - Playtest bot (`design/playtest.md` coupling table): any change to weapon ids, classes or tuning constants touches checks. Update `Assets/Game/Playtest` and that doc in the same change.
 - QA scenarios: player animation rows are added only when a clip is added. Player shots only front and left side.
 - Items: no loot treadmill, so each type is a few hand-placed finds, not random drops.
@@ -101,7 +103,7 @@ Clip names are proposed. Core set per melee type: idle, walk, run, strafe (x4 or
 
 ## Ch1 versus later
 
-- Ch1 (M-034 and near): sword and shield, torch, staff, longbow. No new weapon types. Only the foundation work if it is cheap.
+- Ch1 (M-034 and near): sword and shield, torch, longbow. No new weapon types. Only the foundation work if it is cheap.
 - Next milestone: hammer, axe.
 - Later: crossbow, rapier.
 - Maybe never: short bow, katana.

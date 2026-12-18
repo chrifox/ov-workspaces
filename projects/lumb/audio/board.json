@@ -14,711 +14,723 @@
     {
       "id": "music_menu",
       "group": "Music",
+      "area": "Menu and UI",
+      "source": "suno",
       "title": "Menu loop",
       "kind": "music",
       "brief": "felt-muted upright piano, low register, brooding, long silence between notes, one descending four-note phrase per line, low cello drone beneath, 55 bpm, beatless, not lullaby",
       "acquired": true,
       "weirdness": 40,
-      "influence": 70,
-      "area": "Menu and UI",
-      "source": "suno"
+      "influence": 70
     },
     {
       "id": "music_ch1_ambient",
       "group": "Music",
+      "area": "Chapter 1",
+      "source": "suno",
       "title": "Ch1 road theme",
       "kind": "music",
       "brief": "solo cello, low strings, hollow open fifths, plain descending four-note phrase, long-long-short-long, repeated with small variations, steady, flat dynamics, 55 bpm, beatless",
       "acquired": true,
       "weirdness": 40,
-      "influence": 70,
-      "area": "Chapter 1",
-      "source": "suno"
+      "influence": 70
     },
     {
       "id": "music_ch1_tension",
       "group": "Music",
+      "area": "Chapter 1",
+      "source": "suno",
       "title": "Ch1 tension",
       "kind": "music",
       "brief": "low sustained string pulse, cold detuned bowed metal, microtonal dissonance, cello phrase slightly flat and wavering, unresolved, flat dynamics, beatless, unmetered",
       "acquired": true,
       "weirdness": 50,
-      "influence": 75,
+      "influence": 75
+    },
+    {
+      "id": "music_ch1_combat",
+      "group": "Music",
       "area": "Chapter 1",
-      "source": "suno"
+      "source": "suno",
+      "title": "Ch1 combat loop",
+      "kind": "music",
+      "brief": "low cello ostinato, repeating one-bar pattern, tight short bowing, dry steady pulse, cold detuned bowed metal above, fragments of a descending cello phrase, unresolved, flat dynamics, 92 bpm",
+      "acquired": true,
+      "weirdness": 45,
+      "influence": 75
     },
     {
       "id": "guide_corruption_1",
       "group": "Music",
+      "area": "Guide",
+      "source": "suno",
       "title": "Guide corruption, layer 1",
       "kind": "music",
       "brief": "dark ambient drone, sub bass, slow tremolo, static, minimal, evolving slowly, beatless, atmospheric (add to Exclude: melody, chords, rhythm)",
       "acquired": true,
       "bare": true,
       "weirdness": 30,
-      "influence": 80,
-      "area": "Guide",
-      "source": "suno"
+      "influence": 80
     },
     {
       "id": "guide_corruption_2",
       "group": "Music",
+      "area": "Guide",
+      "source": "suno",
       "title": "Guide corruption, layer 2",
       "kind": "music",
       "brief": "dark ambient drone, bowed glass harmonics, shimmering, static, minimal, evolving slowly, beatless, atmospheric (add to Exclude: melody, chords, rhythm)",
       "acquired": true,
       "bare": true,
       "weirdness": 30,
-      "influence": 80,
-      "area": "Guide",
-      "source": "suno"
+      "influence": 80
     },
     {
       "id": "music_boss",
       "group": "Music",
+      "area": "Boss",
+      "source": "suno",
       "title": "Boss loop",
       "kind": "music",
       "brief": "low cello and double bass ostinato, repeating two-bar pattern, relentless, marcato bowing, dry steady pulse, 78 bpm, broken fragments of a descending cello phrase, flat dynamics",
       "acquired": true,
       "weirdness": 45,
-      "influence": 70,
-      "area": "Boss",
-      "source": "suno"
+      "influence": 70
     },
     {
       "id": "sting_ch1_end",
       "group": "Stingers",
+      "area": "Chapter 1",
+      "source": "suno",
       "title": "Ch1 end card sting",
       "kind": "music",
       "brief": "single dark chord, low strings and bowed metal, long decay, unresolved, dry, close-miked. Trim to 8-15 s.",
       "acquired": true,
       "weirdness": 35,
-      "influence": 70,
-      "area": "Chapter 1",
-      "source": "suno"
+      "influence": 70
     },
     {
       "id": "sting_death",
       "group": "Stingers",
+      "area": "Gameplay",
+      "source": "suno",
       "title": "Death stinger",
       "kind": "music",
       "brief": "OPTIONAL, skip for the demo. A single short dark chord played once, quick decay, no melody, no drums. Trim to 3-8 s.",
       "acquired": false,
-      "bare": true,
-      "area": "Gameplay",
-      "source": "suno"
+      "bare": true
     },
     {
       "id": "sting_success",
       "group": "Stingers",
+      "area": "Gameplay",
+      "source": "suno",
       "title": "Success stinger",
       "kind": "music",
       "brief": "OPTIONAL, skip for the demo. A single short dark chord played once, quick decay, no melody, no drums. Trim to 3-8 s.",
       "acquired": false,
-      "bare": true,
-      "area": "Gameplay",
-      "source": "suno"
+      "bare": true
     },
     {
       "id": "sting_failure",
       "group": "Stingers",
+      "area": "Gameplay",
+      "source": "suno",
       "title": "Failure stinger",
       "kind": "music",
       "brief": "OPTIONAL, skip for the demo. A single short dark chord played once, quick decay, no melody, no drums. Trim to 3-8 s.",
       "acquired": false,
-      "bare": true,
-      "area": "Gameplay",
-      "source": "suno"
+      "bare": true
     },
     {
       "id": "have_ambience_loop",
       "group": "Ambient beds",
+      "area": "Chapter 1",
       "title": "Ambience loop",
       "kind": "sfx",
       "brief": "ambience_loop.wav",
-      "acquired": true,
-      "area": "Chapter 1"
+      "acquired": true
     },
     {
       "id": "amb_tone",
       "group": "Ambient beds",
+      "area": "Chapter 1",
       "title": "Dead-ring / dark bed (amb_tone)",
       "kind": "music",
       "brief": "dark ambient drone, single sustained low note, static, minimal, very still, beatless, atmospheric (add to Exclude: melody, chords, rhythm)",
       "acquired": true,
       "bare": true,
       "weirdness": 30,
-      "influence": 80,
-      "area": "Chapter 1"
+      "influence": 80
     },
     {
       "id": "amb_river",
       "group": "Ambient beds",
+      "area": "Chapter 1",
       "title": "River bed (amb_river)",
       "kind": "sfx",
       "brief": "amb_river.wav, renamed from amb_wind. Looping river heard from the Z02 spring: fades in as the player nears and faces the water. SFX tool or Freesound with proof row.",
-      "acquired": true,
-      "area": "Chapter 1"
+      "acquired": true
     },
     {
       "id": "amb_birds",
       "group": "Ambient beds",
+      "area": "Chapter 1",
       "title": "Birds bed (amb_birds)",
       "kind": "sfx",
       "brief": "Thin birdsong for the road. Loop. Not Suno. None in the dead ring.",
-      "acquired": true,
-      "area": "Chapter 1"
+      "acquired": true
     },
     {
       "id": "amb_murmur",
       "group": "Ambient beds",
+      "area": "Chapter 1",
       "title": "Murmur bed (amb_murmur)",
       "kind": "sfx",
       "brief": "Waystation creak, drip, murmur. Loop. Not Suno.",
-      "acquired": true,
-      "area": "Chapter 1"
+      "acquired": true
     },
     {
       "id": "amb_crows",
       "group": "Ambient beds",
+      "area": "Chapter 1",
       "title": "Crows bed (amb_crows)",
       "kind": "sfx",
       "brief": "Distant crows. Loop. Not Suno.",
-      "acquired": true,
-      "area": "Chapter 1"
+      "acquired": true
     },
     {
       "id": "amb_silence_bed",
       "group": "Ambient beds",
+      "area": "Z04 cliffs",
       "title": "Z04 near-silence bed",
       "kind": "sfx",
       "brief": "Almost nothing: a faint room tone and one distant sound, 20 s loop, very quiet. The ring must feel hushed. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "Z04 cliffs"
+      "bare": true
     },
     {
       "id": "have_menu_click",
       "group": "Sound effects",
+      "area": "Menu and UI",
       "title": "Menu click",
       "kind": "sfx",
       "brief": "menu_click.mp3",
-      "acquired": true,
-      "area": "Menu and UI"
+      "acquired": true
     },
     {
       "id": "have_menu_back",
       "group": "Sound effects",
+      "area": "Menu and UI",
       "title": "Menu back",
       "kind": "sfx",
       "brief": "menu_back.mp3",
-      "acquired": true,
-      "area": "Menu and UI"
+      "acquired": true
     },
     {
       "id": "have_menu_confirm",
       "group": "Sound effects",
+      "area": "Menu and UI",
       "title": "Menu confirm",
       "kind": "sfx",
       "brief": "menu_confirm.mp3",
-      "acquired": true,
-      "area": "Menu and UI"
+      "acquired": true
     },
     {
       "id": "have_arrow_release",
       "group": "Sound effects",
+      "area": "Player",
       "title": "Arrow release",
       "kind": "sfx",
       "brief": "arrow_release.wav",
-      "acquired": true,
-      "area": "Player"
+      "acquired": true
     },
     {
       "id": "have_arrow_impact",
       "group": "Sound effects",
+      "area": "Player",
       "title": "Arrow impact",
       "kind": "sfx",
       "brief": "arrow_impact.wav",
-      "acquired": false,
-      "area": "Player"
+      "acquired": false
     },
     {
       "id": "have_footsteps_dirt",
       "group": "Sound effects",
+      "area": "Player",
       "title": "Dirt footsteps",
       "kind": "sfx",
       "brief": "footstep_dirt_1..5.wav",
-      "acquired": true,
-      "area": "Player"
+      "acquired": true
     },
     {
       "id": "have_footsteps_stone",
       "group": "Sound effects",
+      "area": "Player",
       "title": "Stone footsteps",
       "kind": "sfx",
       "brief": "footstep_stone_1..6.wav",
-      "acquired": true,
-      "area": "Player"
+      "acquired": true
     },
     {
       "id": "have_jump_start",
       "group": "Sound effects",
+      "area": "Player",
       "title": "Jump start",
       "kind": "sfx",
       "brief": "jump_start.wav",
-      "acquired": true,
-      "area": "Player"
+      "acquired": true
     },
     {
       "id": "have_jump_land",
       "group": "Sound effects",
+      "area": "Player",
       "title": "Jump land",
       "kind": "sfx",
       "brief": "jump_land.wav",
-      "acquired": true,
-      "area": "Player"
+      "acquired": true
     },
     {
       "id": "have_parry",
       "group": "Sound effects",
+      "area": "Player",
       "title": "Parry",
       "kind": "sfx",
       "brief": "parry.mp3",
-      "acquired": true,
-      "area": "Player"
+      "acquired": true
     },
     {
       "id": "have_sword_swing",
       "group": "Sound effects",
+      "area": "Player",
       "title": "Sword swing",
       "kind": "sfx",
       "brief": "sword_swing.mp3",
-      "acquired": true,
-      "area": "Player"
+      "acquired": true
     },
     {
       "id": "sfx_impact",
       "group": "Sound effects",
+      "area": "Player",
       "title": "Impact",
       "kind": "sfx",
       "brief": "Heavy cloth-and-flesh thump, 60-80 Hz body, short wet crack, 0.3 s. 8 hits cut from stabs.wav by nicktermer (CC0): impact, impact_2 to impact_8.",
-      "acquired": true,
-      "area": "Player"
+      "acquired": true
     },
     {
       "id": "sfx_dodge",
       "group": "Sound effects",
+      "area": "Player",
       "title": "Dodge",
       "kind": "sfx",
       "brief": "Cloth whoosh, leather creak. 3 variants.",
-      "acquired": true,
-      "area": "Player"
+      "acquired": true
     },
     {
       "id": "sfx_death",
       "group": "Sound effects",
+      "area": "Player",
       "title": "Death",
       "kind": "sfx",
       "brief": "Player death hit. 3 variants.",
-      "acquired": true,
-      "area": "Player"
+      "acquired": true
     },
     {
       "id": "sfx_water_footsteps",
       "group": "Sound effects",
+      "area": "Player",
       "title": "Water footsteps",
       "kind": "sfx",
       "brief": "Boot in shallow river, gritty, 0.4 s. 3 variants.",
-      "acquired": true,
-      "area": "Player"
+      "acquired": true
     },
     {
       "id": "sfx_block",
       "group": "Sound effects",
+      "area": "Player",
       "title": "Block",
       "kind": "sfx",
       "brief": "Weapon or shield block. 3 variants.",
-      "acquired": true,
-      "area": "Player"
+      "acquired": true
     },
     {
       "id": "sfx_player_hit",
       "group": "Sound effects",
+      "area": "Player",
       "title": "Player hit",
       "kind": "sfx",
       "brief": "Player takes damage. 3 variants.",
-      "acquired": true,
-      "area": "Player"
+      "acquired": true
     },
     {
       "id": "sfx_bow_draw",
       "group": "Sound effects",
+      "area": "Player",
       "title": "Bow draw",
       "kind": "sfx",
       "brief": "Wood creak and string stretch, 0.8 s, matches the draw time. Ch1 expansion (T-659).",
-      "acquired": true,
-      "area": "Player"
+      "acquired": true
     },
     {
       "id": "sfx_weapon_swap",
       "group": "Sound effects",
+      "area": "Player",
       "title": "Weapon swap",
       "kind": "sfx",
       "brief": "Cloth and leather shift, a short sheathe or unsling, 0.4 s. Plays on the swap key. Ch1 expansion (T-659).",
-      "acquired": true,
-      "area": "Player"
+      "acquired": true
     },
     {
       "id": "have_bell_toll",
       "group": "Sound effects",
+      "area": "World and items",
       "title": "Bell toll",
       "kind": "sfx",
       "brief": "bell_toll.wav",
-      "acquired": true,
-      "area": "World and items"
+      "acquired": true
     },
     {
       "id": "have_heartbeat",
       "group": "Sound effects",
+      "area": "World and items",
       "title": "Heartbeat",
       "kind": "sfx",
       "brief": "heartbeat.mp3",
-      "acquired": true,
-      "area": "World and items"
+      "acquired": true
     },
     {
       "id": "have_take_item",
       "group": "Sound effects",
+      "area": "World and items",
       "title": "Take item",
       "kind": "sfx",
       "brief": "take_item.wav",
-      "acquired": true,
-      "area": "World and items"
+      "acquired": true
     },
     {
       "id": "have_water_splash",
       "group": "Sound effects",
+      "area": "World and items",
       "title": "Water splash",
       "kind": "sfx",
       "brief": "water_splash.wav",
-      "acquired": true,
-      "area": "World and items"
+      "acquired": true
     },
     {
       "id": "sfx_tree_fall",
       "group": "Sound effects",
+      "area": "World and items",
       "title": "Tree crack and fall",
       "kind": "sfx",
       "brief": "tree_crack_fall.flac by kyles (CC0). Ch1 forest run tree fall, beat 2d. Not yet wired.",
-      "acquired": true,
-      "area": "World and items"
+      "acquired": true
     },
     {
       "id": "sfx_wood_logs",
       "group": "Sound effects",
+      "area": "World and items",
       "title": "Wood logs impacts and scrapes",
       "kind": "sfx",
       "brief": "wood_logs_woodshed.wav by Vrymaa (CC0). Ch1 forest run log hit and scrape. Not yet wired.",
-      "acquired": true,
-      "area": "World and items"
+      "acquired": true
     },
     {
       "id": "sfx_cairn_light",
       "group": "Sound effects",
+      "area": "World and items",
       "title": "Cairn lighting whoosh",
       "kind": "sfx",
       "brief": "Subtle soft whoosh as a cairn catches light: low airy rush with a faint warm ember crackle tail, 1.0 to 1.5 s, no impact, no pitch rise, sits under the ambience. Currently a generated placeholder (ProceduralWhoosh).",
-      "acquired": true,
-      "area": "World and items"
+      "acquired": true
     },
     {
       "id": "sfx_bloom_hit",
       "group": "Sound effects",
+      "area": "World and items",
       "title": "Bloom shot",
       "kind": "sfx",
       "brief": "Wet soft pop with a faint chime when the glowing bloom is shot, 0.6 s. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "World and items"
+      "bare": true
     },
     {
       "id": "sfx_bloom_open",
       "group": "Sound effects",
+      "area": "World and items",
       "title": "Growth gate opens",
       "kind": "sfx",
       "brief": "Black growth shrivelling and cracking apart, 2 s, ends in quiet. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "World and items"
+      "bare": true
     },
     {
       "id": "sfx_torch_snuff",
       "group": "Sound effects",
+      "area": "World and items",
       "title": "Torch snuffed by arrow",
       "kind": "sfx",
       "brief": "Arrow thunk then a hiss of flame going out, 1 s. Plays when a lure torch is shot. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "World and items"
+      "bare": true
     },
     {
       "id": "sfx_pickup_keepsake",
       "group": "Sound effects",
+      "area": "World and items",
       "title": "Keepsake pickup",
       "kind": "sfx",
       "brief": "Small soft cloth and metal handling sound, 0.6 s, no chime, no reward sound. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "World and items"
+      "bare": true
     },
     {
       "id": "sfx_letter",
       "group": "Sound effects",
+      "area": "World and items",
       "title": "Letter read",
       "kind": "sfx",
       "brief": "Paper unfolding, 0.8 s. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "World and items"
+      "bare": true
     },
     {
       "id": "sfx_stone_scratch",
       "group": "Sound effects",
+      "area": "World and items",
       "title": "Waymark stone read",
       "kind": "sfx",
       "brief": "Faint stone scrape as the scratched line is read, 0.5 s. Optional. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "World and items"
+      "bare": true
     },
     {
       "id": "sfx_scar_drone",
       "group": "Sound effects",
+      "area": "World and items",
       "title": "Cliff scar drone",
       "kind": "sfx",
       "brief": "Low unsettling drone, 8 s loop, faint, grows louder with proximity to Z05. Optional. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "World and items"
+      "bare": true
     },
     {
       "id": "sfx_kill_hush",
       "group": "Sound effects",
+      "area": "World and items",
       "title": "Kill hush",
       "kind": "sfx",
       "brief": "One short dull thud, then total silence for 2 s. Not a sting. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "World and items"
+      "bare": true
     },
     {
       "id": "have_scruff_bark",
       "group": "Sound effects",
+      "area": "Scruff and Tana",
       "title": "Scruff bark",
       "kind": "sfx",
       "brief": "scruff_bark.wav, _2, _3",
-      "acquired": true,
-      "area": "Scruff and Tana"
+      "acquired": true
     },
     {
       "id": "have_scruff_growl",
       "group": "Sound effects",
+      "area": "Scruff and Tana",
       "title": "Scruff growl",
       "kind": "sfx",
       "brief": "scruff_growl.wav",
-      "acquired": true,
-      "area": "Scruff and Tana"
+      "acquired": true
     },
     {
       "id": "have_tana_pain_breathing",
       "group": "Sound effects",
+      "area": "Scruff and Tana",
       "title": "Tana pain breathing",
       "kind": "sfx",
       "brief": "tana_pain_breathing.mp3",
-      "acquired": true,
-      "area": "Scruff and Tana"
+      "acquired": true
     },
     {
       "id": "sfx_scruff_whine",
       "group": "Sound effects",
+      "area": "Scruff and Tana",
       "title": "Scruff whine",
       "kind": "sfx",
       "brief": "Dog whine, gentle, 1.5 s. Plays at the hollow invitation. Replaces a deleted clip. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "Scruff and Tana"
+      "bare": true
     },
     {
       "id": "sfx_scruff_bark",
       "group": "Sound effects",
+      "area": "Scruff and Tana",
       "title": "Scruff bark",
       "kind": "sfx",
       "brief": "Single dog bark, medium, 0.5 s. Plays once at the hollow. Replaces a deleted clip. Ch1 expansion (T-659).",
-      "acquired": true,
-      "area": "Scruff and Tana"
+      "acquired": true
     },
     {
       "id": "sfx_boar_snort",
       "group": "Sound effects",
+      "area": "Boar",
       "title": "Boar snort",
       "kind": "sfx",
       "brief": "Short wet nasal snort, 0.4 s, close-mic animal. Used as the first tell before a boar charge. CC0 preferred. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "Boar"
+      "bare": true
     },
     {
       "id": "sfx_boar_scrape",
       "group": "Sound effects",
+      "area": "Boar",
       "title": "Boar hoof scrape",
       "kind": "sfx",
       "brief": "Hoof dragging dirt twice, 1 s. The tell before the charge (plays about 1.5 s before it). Ch1 expansion (T-659).",
-      "acquired": true,
-      "area": "Boar"
+      "acquired": true
     },
     {
       "id": "sfx_boar_charge",
       "group": "Sound effects",
+      "area": "Boar",
       "title": "Boar charge",
       "kind": "sfx",
       "brief": "Heavy fast hoofbeats on dirt plus a grunt, 1.5 s, building. One-shot at charge start. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "Boar"
+      "bare": true
     },
     {
       "id": "sfx_boar_squeal",
       "group": "Sound effects",
+      "area": "Boar",
       "title": "Boar squeal hit",
       "kind": "sfx",
       "brief": "Short angry squeal on hit, 0.5 s. Not cute, not cartoonish. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "Boar"
+      "bare": true
     },
     {
       "id": "sfx_boar_death",
       "group": "Sound effects",
+      "area": "Boar",
       "title": "Boar death",
       "kind": "sfx",
       "brief": "Low wheeze and collapse, 1.5 s. Ch1 expansion (T-659).",
-      "acquired": true,
-      "area": "Boar"
+      "acquired": true
     },
     {
       "id": "sfx_boar_sleep",
       "group": "Sound effects",
+      "area": "Boar",
       "title": "Sleeping boar loop",
       "kind": "sfx",
       "brief": "Slow heavy snoring breath, 4 s loop, quiet. Gives the sneak tell in Z02. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "Boar"
+      "bare": true
     },
     {
       "id": "sfx_ghoul_rasp",
       "group": "Sound effects",
+      "area": "Ghoul",
       "title": "Ghoul wet rasp loop",
       "kind": "sfx",
       "brief": "Wet rasping breath loop, 3 s, hunched. The ghoul tell. Never a roar. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "Ghoul"
+      "bare": true
     },
     {
       "id": "sfx_ghoul_crack",
       "group": "Sound effects",
+      "area": "Ghoul",
       "title": "Ghoul crouch and crack",
       "kind": "sfx",
       "brief": "Bones cracking as it crouches, 0.8 s, matches its telegraph. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "Ghoul"
+      "bare": true
     },
     {
       "id": "have_spider_chitter",
       "group": "Sound effects",
+      "area": "Spider",
       "title": "Spider chitter",
       "kind": "sfx",
       "brief": "spider_chitter.ogg",
-      "acquired": true,
-      "area": "Spider"
+      "acquired": true
     },
     {
       "id": "have_spider_hurt",
       "group": "Sound effects",
+      "area": "Spider",
       "title": "Spider hurt",
       "kind": "sfx",
       "brief": "spider_hurt.mp3",
-      "acquired": true,
-      "area": "Spider"
+      "acquired": true
     },
     {
       "id": "have_spider_death",
       "group": "Sound effects",
+      "area": "Spider",
       "title": "Spider death",
       "kind": "sfx",
       "brief": "spider_death.mp3",
-      "acquired": true,
-      "area": "Spider"
+      "acquired": true
     },
     {
       "id": "have_boss_enter",
       "group": "Sound effects",
+      "area": "Boss",
       "title": "Boss enter",
       "kind": "sfx",
       "brief": "boss_enter.wav",
-      "acquired": true,
-      "area": "Boss"
+      "acquired": true
     },
     {
       "id": "have_restore",
       "group": "Sound effects",
+      "area": "Boss",
       "title": "Restore",
       "kind": "sfx",
       "brief": "restore.wav",
-      "acquired": true,
-      "area": "Boss"
+      "acquired": true
     },
     {
       "id": "sfx_boss_transform",
       "group": "Sound effects",
+      "area": "Boss",
       "title": "Boss phase transform",
       "kind": "sfx",
       "brief": "Low wet tearing swell, 4 s, for the phase beat. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "Boss"
+      "bare": true
     },
     {
       "id": "sfx_boss_pulse",
       "group": "Sound effects",
+      "area": "Boss",
       "title": "Boss pulse ring",
       "kind": "sfx",
       "brief": "Pressure thump with a rising whine, 1.4 s, matches the Pulse telegraph. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "Boss"
+      "bare": true
     },
     {
       "id": "sfx_boss_tendrils",
       "group": "Sound effects",
+      "area": "Boss",
       "title": "Boss tendrils",
       "kind": "sfx",
       "brief": "Wet whips along the ground, 1.3 s, matches the telegraph. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "Boss"
+      "bare": true
     },
     {
       "id": "sfx_restore_drain",
       "group": "Sound effects",
+      "area": "Boss",
       "title": "Restore: black drains",
       "kind": "sfx",
       "brief": "Dark sound draining down into the ground, 4 s, then quiet. Plays under the 3 s hold. Ch1 expansion (T-659).",
       "acquired": false,
-      "bare": true,
-      "area": "Boss"
+      "bare": true
     }
   ]
 }

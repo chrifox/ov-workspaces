@@ -11,6 +11,6 @@ mode        = "auto"
 
 ## Knowledge
 
-- Design: design/passive-tree-proposal.md section 6 and design/passive-tree.md, D-159. Tickets T-750 to T-757 in milestone M-029.
+- Design: design/passive-tree.md section 6, D-159. Tickets T-750 to T-757 in milestone M-029.
 - Repo is B:/Users/confo/repos/lumb. Relevant: Assets/Game/Attributes, Skills, SkillTreeUI, Progression, Menus, Sandbox/PlayerGrowth.cs, PlayerStatBinder.cs, PlayerTwoSpawner.cs, Save/SaveData.cs, Gear, Creatures/RestorationEssence.cs, CreatureReward.cs, Spawning/CaveMobSpawner.cs.
 - Known: restoration exists twice (SkillCatalogData and RestorationTree with the static RestorationTree.Current); essence has two unconnected instances; player two gets no essence; essence is saved as world state; about 49 files reference the types to delete.

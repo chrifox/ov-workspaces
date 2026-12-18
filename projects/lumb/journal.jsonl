@@ -3944,3 +3944,62 @@
 {"seq":3944,"at":"2026-12-16T20:12:44Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-885","type":"created","from":"","to":"draft","note":"Measure Ch1 performance, memory and player build size per zone and keep the report","files":null}
 {"seq":3945,"at":"2026-12-16T20:12:48Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-886","type":"created","from":"","to":"draft","note":"Add an audio mixer and a settings menu with graphics options and rebinding","files":null}
 {"seq":3946,"at":"2026-12-16T20:15:05Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-886","type":"field","from":"","to":"","note":"ov: T-886 edited","files":null}
+{"seq":3947,"at":"2026-12-17T22:58:28Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-750","type":"observed","from":"closed","to":"closed","note":"edited outside ov","files":null}
+{"seq":3948,"at":"2026-12-17T22:58:28Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-752","type":"observed","from":"closed","to":"closed","note":"edited outside ov","files":null}
+{"seq":3949,"at":"2026-12-17T22:58:28Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-753","type":"observed","from":"closed","to":"closed","note":"edited outside ov","files":null}
+{"seq":3950,"at":"2026-12-17T22:58:28Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-754","type":"observed","from":"closed","to":"closed","note":"edited outside ov","files":null}
+{"seq":3951,"at":"2026-12-17T22:58:28Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-755","type":"observed","from":"closed","to":"closed","note":"edited outside ov","files":null}
+{"seq":3952,"at":"2026-12-17T22:58:28Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-756","type":"observed","from":"closed","to":"closed","note":"edited outside ov","files":null}
+{"seq":3953,"at":"2026-12-17T22:58:28Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-757","type":"observed","from":"closed","to":"closed","note":"edited outside ov","files":null}
+{"seq":3954,"at":"2026-12-17T22:58:28Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-758","type":"observed","from":"closed","to":"closed","note":"edited outside ov","files":null}
+{"seq":3955,"at":"2026-12-17T22:58:28Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-759","type":"observed","from":"done","to":"done","note":"edited outside ov","files":null}
+{"seq":3956,"at":"2026-12-18T00:02:30Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-887","type":"created","from":"","to":"draft","note":"Music cuts out mid-play","files":null}
+{"seq":3957,"at":"2026-12-18T00:02:30Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-888","type":"created","from":"","to":"draft","note":"Arrow supply: running out must never soft-lock the player","files":null}
+{"seq":3958,"at":"2026-12-18T00:02:30Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-889","type":"created","from":"","to":"draft","note":"Mend HUD: visible cooldown and uses remaining","files":null}
+{"seq":3959,"at":"2026-12-18T00:02:31Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-890","type":"created","from":"","to":"draft","note":"Gravedigger's spade uses the real model","files":null}
+{"seq":3960,"at":"2026-12-18T00:02:31Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-891","type":"created","from":"","to":"draft","note":"Wounded heartbeat must not play in menus","files":null}
+{"seq":3961,"at":"2026-12-18T00:02:31Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-892","type":"created","from":"","to":"draft","note":"Passive tree: remove the Select to add text","files":null}
+{"seq":3962,"at":"2026-12-18T00:02:31Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-893","type":"created","from":"","to":"draft","note":"Dying pilgrim: his own lines, not the guide's","files":null}
+{"seq":3963,"at":"2026-12-18T00:02:31Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-894","type":"created","from":"","to":"draft","note":"Prayer cord (neck): give it an effect or attribute values","files":null}
+{"seq":3964,"at":"2026-12-18T00:02:31Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-895","type":"created","from":"","to":"draft","note":"Hide the other weapons in hidden chests around Ch1","files":null}
+{"seq":3965,"at":"2026-12-18T00:02:31Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-896","type":"created","from":"","to":"draft","note":"Ring of the dead: make the player understand what to do","files":null}
+{"seq":3966,"at":"2026-12-18T00:02:31Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-897","type":"created","from":"","to":"draft","note":"Player-sense pass on dialogue, lore notes and lootables","files":null}
+{"seq":3967,"at":"2026-12-18T00:02:31Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-898","type":"created","from":"","to":"draft","note":"Collection tracker in the journal with silhouettes","files":null}
+{"seq":3968,"at":"2026-12-18T00:22:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-887","type":"field","from":"","to":"","note":"ov: T-887 edited","files":null}
+{"seq":3969,"at":"2026-12-18T00:22:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-888","type":"field","from":"","to":"","note":"ov: T-888 edited","files":null}
+{"seq":3970,"at":"2026-12-18T00:22:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-889","type":"field","from":"","to":"","note":"ov: T-889 edited","files":null}
+{"seq":3971,"at":"2026-12-18T00:22:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-890","type":"field","from":"","to":"","note":"ov: T-890 edited","files":null}
+{"seq":3972,"at":"2026-12-18T00:22:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-891","type":"field","from":"","to":"","note":"ov: T-891 edited","files":null}
+{"seq":3973,"at":"2026-12-18T00:22:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-892","type":"field","from":"","to":"","note":"ov: T-892 edited","files":null}
+{"seq":3974,"at":"2026-12-18T00:22:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-893","type":"field","from":"","to":"","note":"ov: T-893 edited","files":null}
+{"seq":3975,"at":"2026-12-18T00:22:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-894","type":"field","from":"","to":"","note":"ov: T-894 edited","files":null}
+{"seq":3976,"at":"2026-12-18T00:22:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-895","type":"field","from":"","to":"","note":"ov: T-895 edited","files":null}
+{"seq":3977,"at":"2026-12-18T00:22:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-896","type":"field","from":"","to":"","note":"ov: T-896 edited","files":null}
+{"seq":3978,"at":"2026-12-18T00:22:34Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-897","type":"field","from":"","to":"","note":"ov: T-897 edited","files":null}
+{"seq":3979,"at":"2026-12-18T00:22:34Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-898","type":"field","from":"","to":"","note":"ov: T-898 edited","files":null}
+{"seq":3980,"at":"2026-12-18T00:25:43Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-895","type":"field","from":"","to":"","note":"ov: T-895 edited","files":null}
+{"seq":3981,"at":"2026-12-18T00:28:37Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-895","type":"field","from":"","to":"","note":"ov: T-895 edited","files":null}
+{"seq":3982,"at":"2026-12-18T00:29:23Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-895","type":"field","from":"","to":"","note":"ov: T-895 edited","files":null}
+{"seq":3983,"at":"2026-12-18T00:30:05Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-895","type":"field","from":"","to":"","note":"ov: T-895 edited","files":null}
+{"seq":3984,"at":"2026-12-18T00:30:05Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-888","type":"field","from":"","to":"","note":"ov: T-888 edited","files":null}
+{"seq":3985,"at":"2026-12-18T00:30:05Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-890","type":"field","from":"","to":"","note":"ov: T-890 edited","files":null}
+{"seq":3986,"at":"2026-12-18T00:30:05Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-894","type":"field","from":"","to":"","note":"ov: T-894 edited","files":null}
+{"seq":3987,"at":"2026-12-18T00:30:05Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-896","type":"field","from":"","to":"","note":"ov: T-896 edited","files":null}
+{"seq":3988,"at":"2026-12-18T00:40:21Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-887","type":"field","from":"","to":"","note":"ov: T-887 edited","files":null}
+{"seq":3989,"at":"2026-12-18T00:40:21Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-888","type":"field","from":"","to":"","note":"ov: T-888 edited","files":null}
+{"seq":3990,"at":"2026-12-18T00:40:21Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-889","type":"field","from":"","to":"","note":"ov: T-889 edited","files":null}
+{"seq":3991,"at":"2026-12-18T00:40:22Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-890","type":"field","from":"","to":"","note":"ov: T-890 edited","files":null}
+{"seq":3992,"at":"2026-12-18T00:40:22Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-891","type":"field","from":"","to":"","note":"ov: T-891 edited","files":null}
+{"seq":3993,"at":"2026-12-18T00:40:22Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-892","type":"field","from":"","to":"","note":"ov: T-892 edited","files":null}
+{"seq":3994,"at":"2026-12-18T00:40:22Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-893","type":"field","from":"","to":"","note":"ov: T-893 edited","files":null}
+{"seq":3995,"at":"2026-12-18T00:40:22Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-894","type":"field","from":"","to":"","note":"ov: T-894 edited","files":null}
+{"seq":3996,"at":"2026-12-18T00:40:22Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-895","type":"field","from":"","to":"","note":"ov: T-895 edited","files":null}
+{"seq":3997,"at":"2026-12-18T00:40:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-896","type":"field","from":"","to":"","note":"ov: T-896 edited","files":null}
+{"seq":3998,"at":"2026-12-18T00:40:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-897","type":"field","from":"","to":"","note":"ov: T-897 edited","files":null}
+{"seq":3999,"at":"2026-12-18T00:40:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-898","type":"field","from":"","to":"","note":"ov: T-898 edited","files":null}
+{"seq":4000,"at":"2026-12-18T00:43:13Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-887","type":"field","from":"","to":"","note":"ov: T-887 edited","files":null}
+{"seq":4001,"at":"2026-12-18T00:43:14Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-896","type":"field","from":"","to":"","note":"ov: T-896 edited","files":null}
+{"seq":4002,"at":"2026-12-18T00:43:20Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-898","type":"field","from":"","to":"","note":"ov: T-898 edited","files":null}
+{"seq":4003,"at":"2026-12-18T00:45:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-885","type":"field","from":"","to":"","note":"ov: T-885 plan drafting","files":null}
+{"seq":4004,"at":"2026-12-18T00:45:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-886","type":"field","from":"","to":"","note":"ov: T-886 plan drafting","files":null}
+{"seq":4005,"at":"2026-12-18T00:45:33Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-887","type":"field","from":"","to":"","note":"ov: T-887 plan drafting","files":null}

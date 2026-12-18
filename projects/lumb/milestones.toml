@@ -224,7 +224,7 @@ criteria = []
 
 [M-029]
 title    = "Passive skill tree"
-goal     = "One passive skill tree replaces the five attributes, XP and levels, and the restoration tree for the Chapter 1 demo, as planned in design/passive-tree-proposal.md (D-159)."
+goal     = "One passive skill tree replaces the five attributes, XP and levels, and the restoration tree for the Chapter 1 demo, as planned in design/passive-tree.md (D-159)."
 status   = "shipped"
 version  = "v0.8.0"
 shipped  = "2026-12-11"

@@ -195,7 +195,7 @@ Unity compiles clean, scene rebuilt, ghoul fight mechanics, starting kit and co-
 - T-773 Opening fight in co-op: stop depending on player 1, handle downed players and retry
 
 ## v0.8.0: Passive skill tree (2026-12-11)
-One passive skill tree replaces the five attributes, XP and levels, and the restoration tree for the Chapter 1 demo, as planned in design/passive-tree-proposal.md (D-159).
+One passive skill tree replaces the five attributes, XP and levels, and the restoration tree for the Chapter 1 demo, as planned in design/passive-tree.md (D-159).
 
 - T-751 Passive tree: one tree replaces attributes, XP, levels and the restoration tree
 

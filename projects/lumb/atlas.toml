@@ -431,7 +431,7 @@ proof = false
 code = ["Assets/Game/Audio"]
 assets = ["Assets/Game/Audio/World"]
 
-[node.ui-audio]
+[node.ui]
 name = "UI and menus"
 code = ["Assets/Game/Menus", "Assets/Game/Hud"]
 assets = ["Assets/Game/Menus/Resources", "Assets/Resources/UI", "Assets/Resources/Branding", "Assets/Resources/Intro", "Assets/Resources/Loading", "Assets/Resources/MenuStage"]
