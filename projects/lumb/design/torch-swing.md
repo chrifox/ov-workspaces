@@ -1,6 +1,6 @@
 # Torch swing (T-766)
 
-- Attack: sword clips 0 then 1 only (AttackPlan.TorchSteps = 2). A third press restarts at step 0. Windup, active, recovery and stamina are unchanged.
+- Attack: Torch_Attack02 (trimmed 0.10-0.48) then Torch_Combo05_1 (AttackPlan.TorchSteps = 2). A third press restarts at step 0. Windup, active, recovery and stamina are unchanged.
 - Damage: base 2.5 (WeaponLoadout.TorchDamage), step 1 is 2.875 (1.15 follow-up). Fist jab is 5.
 - Hit effect (TorchHitFx, only on a landed Hit or Kill, torch lit; none on miss, block, parry or a snuffed torch):
   - Embers: 12 (step 0) / 16 (step 1), life 0.55 s, speed 1.5-3.5 / 2-4.5, size 0.03-0.06, gravity 0.6, orange to red.

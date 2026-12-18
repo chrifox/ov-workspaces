@@ -9,3 +9,6 @@ ok
 ## FB-003 2026-12-07 0c194c701eca381f33253b1c6de1a6fe199b43ee
 ok
 
+## FB-004 2026-12-17 c451caee7e9275b161e9afb7ed651caccab0012c
+ok
+

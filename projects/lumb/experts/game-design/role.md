@@ -11,7 +11,7 @@ mode        = "auto"
 
 ## Knowledge
 
-- Design: design/passive-tree-proposal.md (sections 1 to 4) and design/passive-tree.md, decisions D-158 and D-159, design/attunement-rules.md, D-139 (the Draw).
+- Design: design/passive-tree.md (sections 1 to 4), decisions D-158 and D-159, design/attunement-rules.md, D-139 (the Draw).
 - Fixed: essence only, no levels; Restore 20, Absorb 12, mandatory kill 3 first kill only, 10 starter grant, per-rest cap; node costs 10, 20 and 30 (sealed keystone); free respec in the demo; co-op boss window uses the higher Patient Mender.
 - Per-point attribute values: Vitality +10 health, Endurance +8 stamina, Focus +6 focus pool, Agility +1% dodge, Luck +1% crit (Assets/Game/Attributes/DefaultAttributeTable.json).
 - Chapter 1 has 8 mandatory enemies and two to three Draws; a demo run is 20 to 30 minutes.
