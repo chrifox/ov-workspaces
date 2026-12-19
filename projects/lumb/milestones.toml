@@ -329,8 +329,72 @@ criteria = []
 [M-042]
 title    = "Demo polish: first minute, scars and enemy wounds"
 goal     = "Make the first 60 seconds of the demo AAA-polished and finish the wound and scar systems after the demo code freeze."
+status   = "active"
+version  = ""
+shipped  = ""
+criteria = ["Main menu, wake sequence and first prompts are polished, with tests for every part that can be tested", "Scars and enemy wounds are designed and built", "Hands, rights and credits, and item icons are brought up to the same standard"]
+
+[M-043]
+title    = "Full game 1: Foundations"
+goal     = "Make data, saves, input, localisation, UI and settings safe and data-driven so the rest of the full game can be built on them."
 status   = "planned"
 version  = ""
 shipped  = ""
-criteria = ["Main menu, wake sequence and first prompts are polished and verified by the author", "Scars and enemy wounds are designed and built"]
+criteria = ["Every ticket in the milestone landed or deferred with a reason"]
+
+[M-044]
+title    = "Full game 2: Combat and death"
+goal     = "Retune combat feel, balance weapons, build the death cost and make wounds readable."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Every ticket in the milestone landed or deferred with a reason"]
+
+[M-045]
+title    = "Full game 3: Chapter 1 rework"
+goal     = "Rework Chapter 1 to the settled decisions: new NPCs, grave ghoul, start kit, wayfinding and a reactive world."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Every ticket in the milestone landed or deferred with a reason"]
+
+[M-046]
+title    = "Full game 4: Co-op"
+goal     = "Bring co-op back as a core pillar with the shared Draw window and readable split screen."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Every ticket in the milestone landed or deferred with a reason"]
+
+[M-047]
+title    = "Full game 5: Art and animation"
+goal     = "Finish the hero look, clothing, weapons, IK, animation events and enemy animation."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Every ticket in the milestone landed or deferred with a reason"]
+
+[M-048]
+title    = "Full game 6: Environment"
+goal     = "Colour script, terrain, per-zone looks, landmarks and budgets."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Every ticket in the milestone landed or deferred with a reason"]
+
+[M-049]
+title    = "Full game 7: Audio"
+goal     = "Fill gaps, adaptive music, designed SFX, voice plan and the rights register."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Every ticket in the milestone landed or deferred with a reason"]
+
+[M-050]
+title    = "Full game 8: Polish and docs"
+goal     = "Leftover Medium and Low review items, once the earlier milestones land."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Every ticket in the milestone landed or deferred with a reason"]
 

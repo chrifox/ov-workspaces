@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="80" result="Failed(Child)" total="80" passed="79" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:57Z" duration="2.9303362">
+  <test-suite type="TestSuite" id="1000" name="Lumb" fullname="Lumb" runstate="Runnable" testcasecount="2687" result="Failed" site="Child" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:57Z" duration="2.930336" total="80" passed="79" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="2876" name="Lumb.Player.Tests.dll" fullname="B:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-937/Library/ScriptAssemblies/Lumb.Player.Tests.dll" runstate="Runnable" testcasecount="338" result="Failed" site="Child" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:57Z" duration="2.881390" total="80" passed="79" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="1784" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="2877" name="Lumb" fullname="Lumb" runstate="Runnable" testcasecount="338" result="Failed" site="Child" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:57Z" duration="2.880591" total="80" passed="79" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="2878" name="Player" fullname="Lumb.Player" runstate="Runnable" testcasecount="338" result="Failed" site="Child" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:57Z" duration="2.880032" total="80" passed="79" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="2879" name="Tests" fullname="Lumb.Player.Tests" runstate="Runnable" testcasecount="338" result="Failed" site="Child" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:57Z" duration="2.879473" total="80" passed="79" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="2563" name="HeldModelTableTests" fullname="Lumb.Player.Tests.HeldModelTableTests" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" testcasecount="20" result="Failed" site="Child" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.088342" total="20" passed="19" failed="1" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-suite type="ParameterizedMethod" id="2573" name="EveryMainhandItemHasAHeldModel" fullname="Lumb.Player.Tests.HeldModelTableTests.EveryMainhandItemHasAHeldModel" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.065750" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="2564" name="EveryMainhandItemHasAHeldModel(&quot;gear_sword&quot;)" fullname="Lumb.Player.Tests.HeldModelTableTests.EveryMainhandItemHasAHeldModel(&quot;gear_sword&quot;)" methodname="EveryMainhandItemHasAHeldModel" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="574024345" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.046780" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2565" name="EveryMainhandItemHasAHeldModel(&quot;starter_sword&quot;)" fullname="Lumb.Player.Tests.HeldModelTableTests.EveryMainhandItemHasAHeldModel(&quot;starter_sword&quot;)" methodname="EveryMainhandItemHasAHeldModel" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="68952887" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.000473" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2566" name="EveryMainhandItemHasAHeldModel(&quot;gear_falchion&quot;)" fullname="Lumb.Player.Tests.HeldModelTableTests.EveryMainhandItemHasAHeldModel(&quot;gear_falchion&quot;)" methodname="EveryMainhandItemHasAHeldModel" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="1446483194" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.004434" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2567" name="EveryMainhandItemHasAHeldModel(&quot;gear_shortsword&quot;)" fullname="Lumb.Player.Tests.HeldModelTableTests.EveryMainhandItemHasAHeldModel(&quot;gear_shortsword&quot;)" methodname="EveryMainhandItemHasAHeldModel" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="1079687067" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.001110" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2568" name="EveryMainhandItemHasAHeldModel(&quot;gear_dagger&quot;)" fullname="Lumb.Player.Tests.HeldModelTableTests.EveryMainhandItemHasAHeldModel(&quot;gear_dagger&quot;)" methodname="EveryMainhandItemHasAHeldModel" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="1624459712" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.000709" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2569" name="EveryMainhandItemHasAHeldModel(&quot;filleting_knife&quot;)" fullname="Lumb.Player.Tests.HeldModelTableTests.EveryMainhandItemHasAHeldModel(&quot;filleting_knife&quot;)" methodname="EveryMainhandItemHasAHeldModel" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="1468251335" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.000209" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2570" name="EveryMainhandItemHasAHeldModel(&quot;gear_axe&quot;)" fullname="Lumb.Player.Tests.HeldModelTableTests.EveryMainhandItemHasAHeldModel(&quot;gear_axe&quot;)" methodname="EveryMainhandItemHasAHeldModel" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="760281937" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.000631" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2571" name="EveryMainhandItemHasAHeldModel(&quot;gear_mace&quot;)" fullname="Lumb.Player.Tests.HeldModelTableTests.EveryMainhandItemHasAHeldModel(&quot;gear_mace&quot;)" methodname="EveryMainhandItemHasAHeldModel" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="1551125988" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.000659" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2572" name="EveryMainhandItemHasAHeldModel(&quot;gravedigger_spade&quot;)" fullname="Lumb.Player.Tests.HeldModelTableTests.EveryMainhandItemHasAHeldModel(&quot;gravedigger_spade&quot;)" methodname="EveryMainhandItemHasAHeldModel" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="1523174539" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.006052" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="2578" name="EveryShieldHasAHeldModel" fullname="Lumb.Player.Tests.HeldModelTableTests.EveryShieldHasAHeldModel" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.004000" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="2574" name="EveryShieldHasAHeldModel(&quot;gear_shield&quot;)" fullname="Lumb.Player.Tests.HeldModelTableTests.EveryShieldHasAHeldModel(&quot;gear_shield&quot;)" methodname="EveryShieldHasAHeldModel" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="2015273904" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.001005" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2575" name="EveryShieldHasAHeldModel(&quot;starter_shield&quot;)" fullname="Lumb.Player.Tests.HeldModelTableTests.EveryShieldHasAHeldModel(&quot;starter_shield&quot;)" methodname="EveryShieldHasAHeldModel" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="2093099163" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.000220" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2576" name="EveryShieldHasAHeldModel(&quot;gear_small_shield&quot;)" fullname="Lumb.Player.Tests.HeldModelTableTests.EveryShieldHasAHeldModel(&quot;gear_small_shield&quot;)" methodname="EveryShieldHasAHeldModel" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="1406214567" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.000159" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2577" name="EveryShieldHasAHeldModel(&quot;gear_shield_heater&quot;)" fullname="Lumb.Player.Tests.HeldModelTableTests.EveryShieldHasAHeldModel(&quot;gear_shield_heater&quot;)" methodname="EveryShieldHasAHeldModel" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="69321650" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.000956" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="2582" name="EveryWeaponModelsResourceLoadsAPrefab" fullname="Lumb.Player.Tests.HeldModelTableTests.EveryWeaponModelsResourceLoadsAPrefab" methodname="EveryWeaponModelsResourceLoadsAPrefab" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="1812609747" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.005082" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2584" name="SpadeHasItsOwnBoneGripRowAtTheSwordGripPoint" fullname="Lumb.Player.Tests.HeldModelTableTests.SpadeHasItsOwnBoneGripRowAtTheSwordGripPoint" methodname="SpadeHasItsOwnBoneGripRowAtTheSwordGripPoint" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="61431349" result="Failed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.005721" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[  Expected: (0.03, 0.03, 0.06)
+  But was:  (0.07, -0.04, 0.08)
+]]></message>
+                  <stack-trace><![CDATA[at Lumb.Player.Tests.HeldModelTableTests.SpadeHasItsOwnBoneGripRowAtTheSwordGripPoint () [0x00017] in B:\Users\confo\ov-workspace\.cache\worktrees\lumb\T-937\Assets\Game\Player\Tests\HeldModelTableTests.cs:96
+]]></stack-trace>
+                </failure>
+              </test-case>
+              <test-case id="2580" name="SwappingTheItemReplacesTheModel" fullname="Lumb.Player.Tests.HeldModelTableTests.SwappingTheItemReplacesTheModel" methodname="SwappingTheItemReplacesTheModel" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="1145104078" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.000828" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2585" name="TableKeysAreUnique" fullname="Lumb.Player.Tests.HeldModelTableTests.TableKeysAreUnique" methodname="TableKeysAreUnique" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="531767746" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.000160" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2583" name="TextureKeysOnAnItemSpecLoad" fullname="Lumb.Player.Tests.HeldModelTableTests.TextureKeysOnAnItemSpecLoad" methodname="TextureKeysOnAnItemSpecLoad" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="24228017" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.000110" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2579" name="TryGetFindsTableRowsOnly" fullname="Lumb.Player.Tests.HeldModelTableTests.TryGetFindsTableRowsOnly" methodname="TryGetFindsTableRowsOnly" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="505202944" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.000170" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="2581" name="UnknownItemsShowNothing" fullname="Lumb.Player.Tests.HeldModelTableTests.UnknownItemsShowNothing" methodname="UnknownItemsShowNothing" classname="Lumb.Player.Tests.HeldModelTableTests" runstate="Runnable" seed="320587088" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.000295" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="2598" name="MeleeReachTests" fullname="Lumb.Player.Tests.MeleeReachTests" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" testcasecount="60" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:57Z" duration="2.786586" total="60" passed="60" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="ParameterizedMethod" id="2659" name="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" fullname="Lumb.Player.Tests.MeleeReachTests.BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" testcasecount="60" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:57Z" duration="2.785508" total="60" passed="60" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="2599" name="sword_clip0_boar" fullname="Lumb.Player.Tests.MeleeReachTests.sword_clip0_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1573540851" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:54Z" duration="0.135430" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2600" name="sword_clip0_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.sword_clip0_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1166033612" result="Passed" start-time="2026-12-19 14:58:54Z" end-time="2026-12-19 14:58:55Z" duration="0.142898" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2601" name="sword_clip0_spider" fullname="Lumb.Player.Tests.MeleeReachTests.sword_clip0_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="626640276" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.022898" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2602" name="sword_clip1_boar" fullname="Lumb.Player.Tests.MeleeReachTests.sword_clip1_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="853584291" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.018211" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2603" name="sword_clip1_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.sword_clip1_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1881326687" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.076474" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2604" name="sword_clip1_spider" fullname="Lumb.Player.Tests.MeleeReachTests.sword_clip1_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1979482359" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.011328" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2605" name="sword_clip2_boar" fullname="Lumb.Player.Tests.MeleeReachTests.sword_clip2_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="225619656" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.024693" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2606" name="sword_clip2_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.sword_clip2_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="581386416" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.097495" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2607" name="sword_clip2_spider" fullname="Lumb.Player.Tests.MeleeReachTests.sword_clip2_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="358367587" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.015995" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2608" name="falchion_clip0_boar" fullname="Lumb.Player.Tests.MeleeReachTests.falchion_clip0_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1703958793" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.030450" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2609" name="falchion_clip0_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.falchion_clip0_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="992171181" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.132002" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2610" name="falchion_clip0_spider" fullname="Lumb.Player.Tests.MeleeReachTests.falchion_clip0_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1976094534" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.018870" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2611" name="falchion_clip1_boar" fullname="Lumb.Player.Tests.MeleeReachTests.falchion_clip1_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1618802856" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.022559" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2612" name="falchion_clip1_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.falchion_clip1_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="2015411421" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.096577" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2613" name="falchion_clip1_spider" fullname="Lumb.Player.Tests.MeleeReachTests.falchion_clip1_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="760985070" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.014009" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2614" name="falchion_clip2_boar" fullname="Lumb.Player.Tests.MeleeReachTests.falchion_clip2_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1577375549" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.028864" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2615" name="falchion_clip2_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.falchion_clip2_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="277434373" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.118733" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2616" name="falchion_clip2_spider" fullname="Lumb.Player.Tests.MeleeReachTests.falchion_clip2_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="2004175754" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.018798" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2617" name="shortsword_clip12_boar" fullname="Lumb.Player.Tests.MeleeReachTests.shortsword_clip12_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1519524665" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.021214" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2618" name="shortsword_clip12_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.shortsword_clip12_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="698418873" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.085872" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2619" name="shortsword_clip12_spider" fullname="Lumb.Player.Tests.MeleeReachTests.shortsword_clip12_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1474978379" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.012452" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2620" name="shortsword_clip13_boar" fullname="Lumb.Player.Tests.MeleeReachTests.shortsword_clip13_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1111762262" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:55Z" duration="0.017608" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2621" name="shortsword_clip13_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.shortsword_clip13_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="481868295" result="Passed" start-time="2026-12-19 14:58:55Z" end-time="2026-12-19 14:58:56Z" duration="0.071772" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2622" name="shortsword_clip13_spider" fullname="Lumb.Player.Tests.MeleeReachTests.shortsword_clip13_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1229059026" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.010649" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2623" name="shortsword_clip14_boar" fullname="Lumb.Player.Tests.MeleeReachTests.shortsword_clip14_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="786332014" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.028998" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2624" name="shortsword_clip14_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.shortsword_clip14_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="899156371" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.119173" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2625" name="shortsword_clip14_spider" fullname="Lumb.Player.Tests.MeleeReachTests.shortsword_clip14_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="269919345" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.016106" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2626" name="dagger_clip12_boar" fullname="Lumb.Player.Tests.MeleeReachTests.dagger_clip12_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1806313107" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.019777" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2627" name="dagger_clip12_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.dagger_clip12_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1408194638" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.073787" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2628" name="dagger_clip12_spider" fullname="Lumb.Player.Tests.MeleeReachTests.dagger_clip12_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1516671271" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.010374" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2629" name="dagger_clip13_boar" fullname="Lumb.Player.Tests.MeleeReachTests.dagger_clip13_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="153575891" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.014772" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2630" name="dagger_clip13_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.dagger_clip13_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1527025808" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.060057" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2631" name="dagger_clip13_spider" fullname="Lumb.Player.Tests.MeleeReachTests.dagger_clip13_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1678761618" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.009235" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2632" name="dagger_clip14_boar" fullname="Lumb.Player.Tests.MeleeReachTests.dagger_clip14_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="430889487" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.023106" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2633" name="dagger_clip14_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.dagger_clip14_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1130894564" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.090286" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2634" name="dagger_clip14_spider" fullname="Lumb.Player.Tests.MeleeReachTests.dagger_clip14_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1757843082" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.012591" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2635" name="axe_clip19_boar" fullname="Lumb.Player.Tests.MeleeReachTests.axe_clip19_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="224821011" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.024231" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2636" name="axe_clip19_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.axe_clip19_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="539683975" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.100558" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2637" name="axe_clip19_spider" fullname="Lumb.Player.Tests.MeleeReachTests.axe_clip19_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="390587973" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.015555" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2638" name="axe_clip20_boar" fullname="Lumb.Player.Tests.MeleeReachTests.axe_clip20_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1916595877" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.026889" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2639" name="axe_clip20_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.axe_clip20_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1329207024" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.097940" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2640" name="axe_clip20_spider" fullname="Lumb.Player.Tests.MeleeReachTests.axe_clip20_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="27896897" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.015440" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2641" name="axe_clip21_boar" fullname="Lumb.Player.Tests.MeleeReachTests.axe_clip21_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1105693940" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.028154" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2642" name="axe_clip21_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.axe_clip21_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1210865313" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.114193" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2643" name="axe_clip21_spider" fullname="Lumb.Player.Tests.MeleeReachTests.axe_clip21_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="31404934" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.018359" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2644" name="mace_clip16_boar" fullname="Lumb.Player.Tests.MeleeReachTests.mace_clip16_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1568562991" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:56Z" duration="0.021997" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2645" name="mace_clip16_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.mace_clip16_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="489464745" result="Passed" start-time="2026-12-19 14:58:56Z" end-time="2026-12-19 14:58:57Z" duration="0.085636" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2646" name="mace_clip16_spider" fullname="Lumb.Player.Tests.MeleeReachTests.mace_clip16_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="2006465305" result="Passed" start-time="2026-12-19 14:58:57Z" end-time="2026-12-19 14:58:57Z" duration="0.017032" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2647" name="mace_clip17_boar" fullname="Lumb.Player.Tests.MeleeReachTests.mace_clip17_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="694802805" result="Passed" start-time="2026-12-19 14:58:57Z" end-time="2026-12-19 14:58:57Z" duration="0.021866" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2648" name="mace_clip17_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.mace_clip17_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1228251216" result="Passed" start-time="2026-12-19 14:58:57Z" end-time="2026-12-19 14:58:57Z" duration="0.077777" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2649" name="mace_clip17_spider" fullname="Lumb.Player.Tests.MeleeReachTests.mace_clip17_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1160453764" result="Passed" start-time="2026-12-19 14:58:57Z" end-time="2026-12-19 14:58:57Z" duration="0.016899" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2650" name="mace_clip18_boar" fullname="Lumb.Player.Tests.MeleeReachTests.mace_clip18_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1442442505" result="Passed" start-time="2026-12-19 14:58:57Z" end-time="2026-12-19 14:58:57Z" duration="0.025542" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2651" name="mace_clip18_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.mace_clip18_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="866501345" result="Passed" start-time="2026-12-19 14:58:57Z" end-time="2026-12-19 14:58:57Z" duration="0.097369" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2652" name="mace_clip18_spider" fullname="Lumb.Player.Tests.MeleeReachTests.mace_clip18_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="353038125" result="Passed" start-time="2026-12-19 14:58:57Z" end-time="2026-12-19 14:58:57Z" duration="0.019762" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2653" name="torch_clip22_boar" fullname="Lumb.Player.Tests.MeleeReachTests.torch_clip22_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="66355533" result="Passed" start-time="2026-12-19 14:58:57Z" end-time="2026-12-19 14:58:57Z" duration="0.025981" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2654" name="torch_clip22_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.torch_clip22_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="461778589" result="Passed" start-time="2026-12-19 14:58:57Z" end-time="2026-12-19 14:58:57Z" duration="0.082132" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2655" name="torch_clip22_spider" fullname="Lumb.Player.Tests.MeleeReachTests.torch_clip22_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="684165317" result="Passed" start-time="2026-12-19 14:58:57Z" end-time="2026-12-19 14:58:57Z" duration="0.011789" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2656" name="torch_clip23_boar" fullname="Lumb.Player.Tests.MeleeReachTests.torch_clip23_boar" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="1545064897" result="Passed" start-time="2026-12-19 14:58:57Z" end-time="2026-12-19 14:58:57Z" duration="0.018789" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2657" name="torch_clip23_ghoul" fullname="Lumb.Player.Tests.MeleeReachTests.torch_clip23_ghoul" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="67252277" result="Passed" start-time="2026-12-19 14:58:57Z" end-time="2026-12-19 14:58:57Z" duration="0.077348" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="2658" name="torch_clip23_spider" fullname="Lumb.Player.Tests.MeleeReachTests.torch_clip23_spider" methodname="BladeHitsTheEnemyAtTheRangeItsSampledClipShows" classname="Lumb.Player.Tests.MeleeReachTests" runstate="Runnable" seed="982170316" result="Passed" start-time="2026-12-19 14:58:57Z" end-time="2026-12-19 14:58:57Z" duration="0.013308" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[Saving results to: B:/Users/confo/AppData/LocalLow/ScratchRune/Lumb\TestResults.xml
+]]></output>
+                </test-case>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

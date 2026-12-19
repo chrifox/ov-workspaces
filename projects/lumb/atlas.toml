@@ -6,7 +6,7 @@ hide = ["refs/audio/", "refs/opening_audio/", "Assets/Game/Regions"]
 name = "World"
 level = "world"
 concept = ["concept_art/world_map_v2.svg"]
-design = ["design/story.md", "design/world.json"]
+design = ["STORY.md", "design/world.json"]
 
 [node.area-ch1]
 name = "Area 1: The Low Road"

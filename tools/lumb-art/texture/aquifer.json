@@ -1,0 +1,58 @@
+{
+ "root": "B:/Users/confo/repos/lumb/Assets/Content/Ch4/Aquifer/Textures",
+ "out": "out/aquifer",
+ "sets": [
+  {
+   "name": "Aquifer_Floor",
+   "profile": "tileable",
+   "albedo": "Aquifer_Floor_Albedo.png",
+   "metres": 4,
+   "normal": "Aquifer_Floor_Normal.png",
+   "mask": "Aquifer_Floor_Mask.png"
+  },
+  {
+   "name": "Aquifer_Moss",
+   "profile": "tileable",
+   "albedo": "Aquifer_Moss_Albedo.png",
+   "metres": 4,
+   "normal": "Aquifer_Moss_Normal.png",
+   "mask": "Aquifer_Moss_Mask.png"
+  },
+  {
+   "name": "Aquifer_Rock",
+   "profile": "tileable",
+   "albedo": "Aquifer_Rock_Albedo.png",
+   "metres": 4,
+   "normal": "Aquifer_Rock_Normal.png",
+   "mask": "Aquifer_Rock_Mask.png"
+  },
+  {
+   "name": "Aquifer_Water",
+   "profile": "tileable",
+   "albedo": "Aquifer_Water_Albedo.png",
+   "metres": 4,
+   "normal": "Aquifer_Water_Normal.png",
+   "mask": "Aquifer_Water_Mask.png",
+   "limits": {
+    "min_luminance_std": 0,
+    "min_normal_std": 0,
+    "max_seam_ratio": 99
+   }
+  },
+  {
+   "name": "Aquifer_Web",
+   "profile": "tileable",
+   "albedo": "Aquifer_Web_Albedo.png",
+   "metres": 4
+  },
+  {
+   "name": "Stream_Bed",
+   "profile": "tileable",
+   "albedo": "Stream_Bed_Albedo.png",
+   "metres": 4,
+   "normal": "Stream_Bed_Normal.png",
+   "mask": "Stream_Bed_Mask.png"
+  }
+ ],
+ "audit": "audit.json"
+}

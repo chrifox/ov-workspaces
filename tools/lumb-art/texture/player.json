@@ -1,0 +1,39 @@
+{
+ "root": "B:/Users/confo/repos/lumb/Assets/Art/Player",
+ "out": "out/player",
+ "audit": "audit.json",
+ "sets": [
+  {
+   "name": "MaleBody",
+   "profile": "character",
+   "albedo": "Male/male_albedo.png",
+   "normal": "Male/male_normal.png",
+   "mask": "Male/male_mask.png",
+   "metres": 1.8
+  },
+  {
+   "name": "MaleHead",
+   "profile": "character",
+   "albedo": "Male/male_head_albedo.png",
+   "normal": "Male/male_head_normal.png",
+   "mask": "Male/male_head_mask.png",
+   "metres": 0.25
+  },
+  {
+   "name": "FemaleBody",
+   "profile": "character",
+   "albedo": "Female/female_albedo.png",
+   "normal": "Female/female_normal.png",
+   "mask": "Female/female_mask.png",
+   "metres": 1.8
+  },
+  {
+   "name": "FemaleHead",
+   "profile": "character",
+   "albedo": "Female/female_head_albedo.png",
+   "normal": "Female/female_head_normal.png",
+   "mask": "Female/female_head_mask.png",
+   "metres": 0.25
+  }
+ ]
+}

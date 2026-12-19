@@ -1,0 +1,8 @@
+{"root": "B:/Users/confo/repos/lumb/Assets",
+ "rules": [
+  {"glob": "*_Albedo.png", "kind": "texture", "srgb": true, "texture_type": "default"},
+  {"glob": "*_albedo.*", "kind": "texture", "srgb": true, "texture_type": "default"},
+  {"glob": "*_Normal.png", "kind": "texture", "srgb": false, "texture_type": "normal"},
+  {"glob": "*_normal.*", "kind": "texture", "srgb": false, "texture_type": "normal"},
+  {"glob": "*_Mask.png", "kind": "texture", "srgb": false, "texture_type": "default"}
+ ]}

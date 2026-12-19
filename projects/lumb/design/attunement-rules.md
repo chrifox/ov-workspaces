@@ -35,7 +35,7 @@ The three attunements (the Still, the Clear, the Shade) are equal builds. They a
 
 ## 2. How attunement is earned
 
-- Only deeds move it. No points, no toggle, no meter, no respec of attunement (attributes can be moved at an obelisk, section 6). Deeds are never tagged in the UI.
+- Only deeds move it. No points, no toggle, no numbers, no respec of attunement; the Character tab shows a Still to Shade lean bar with no numbers (D-210) (attributes can be moved at an obelisk, section 6). Deeds are never tagged in the UI.
 - Three kinds of deed leave a mark: keeping (the Still), changing (the Shade), returning (the Clear). Leaving is always valid and moves nothing. At a kneeling corrupted person, Absorb leans the Shade (change) and a completed Restore leans the Clear (return); Keep is a world deed (section 7).
 - Weight [guess]: small deed 1, quest deed 3, boss or big deed 8. The Ch1 Draw ledger uses the same scale (`coop-story-plan-final.md` section 6; Ch1 stops at stage 1).
 - Attunement [guess]: the kind holding at least 60% of the total weight. Below that, it stays where it was.
@@ -82,7 +82,7 @@ A zone is Still, Clear or Shade. An attunement resonates with the zone of the sa
 
 ## 6. Defaults until playtest
 
-- Restore and Absorb cost the same effort in essence terms (hold lengths are in D-139). Absorb pays power now (a pip for the next hit on a corrupted enemy, x2 damage and fills the stagger meter; a vein; its cost is a scar). Restore pays more essence per act (about 1.5x [guess]), its own boss ability, and a visible payoff in the world, such as a safe route or an NPC who stays. Spawns reset at rests for both (D-066 #2 stands).
+- Restore and Absorb cost the same effort in essence terms (hold lengths are in D-139). Absorb pays power now (a pip for the next hit on a corrupted enemy, x2 damage and fills the stagger meter; a vein; its cost is a scar). Restore pays more essence per act (20 vs 12, D-159, D-178), its own boss ability, and a visible payoff in the world, such as a safe route or an NPC who stays. Spawns reset at rests for both (D-066 #2 stands).
 - Essence: one kind, earned from any deed. It buys nodes of the single passive tree (design/passive-tree.md, D-159), which raise the five attributes and hold the restoration nodes, all from the same pool. The tree has a node budget rather than a per-attribute cap, so the character carries into future games. Demo payouts: Restore 20, Absorb 12, a mandatory kill 3 (first kill of each enemy only), 10 at the first shrine. Essence per rest is capped so resting cannot farm it. There are no dark or light essences, because two pools would read as an alignment meter.
 - Obelisk: each chapter's obelisk (D-082) is also where a player refunds passive nodes. Attunement never moves. In the demo respec is free per node at any shrine; in the full game it is obelisk-only, free before the first boss, then a flat essence fee per node [guess]. It is per player, so a partner can never spend or drain your essence. Spare essence is kept for obelisk fees. Later idea, not decided: a story price on top, where the cost lands somewhere traceable.
 - The Clear's payoff before Ch7 is the Mending arm of the passive tree plus its solo perk (section 3).

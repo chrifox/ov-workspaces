@@ -976,6 +976,21 @@ def thumb_refit():
 if cfg.get("thumb_refit", True): thumb_refit()
 FINGER_REACH = 0.03
 if cfg.get("finger_skin", True): finger_skin()
+def hand_fit():
+    sys.path.insert(0, cfg["hand_fit"].get("unity_tools", "B:/Users/confo/repos/unity-tools"))
+    from unity_tools.blender_lib import finger_fit
+    from unity_tools.hand import config as hand_config
+    fit = dict(hand_config.FIT_DEFAULTS, **cfg["hand_fit"].get("fit", {}))
+    names = ("Thumb", "Index", "Middle", "Ring", "Pinky")
+    for side, sign in (("Left", 1), ("Right", -1)):
+        P = "mixamorig:" + side + "Hand"
+        hand = hand_config.parse_hand(side, {"armature": arm.name, "mesh": body.name, "palm_bone": P, "palm_sign": sign,
+                                             "fingers": {n.lower(): [P + n + str(i) for i in (1, 2, 3)] for n in names},
+                                             "tips": {n.lower(): P + n + "4" for n in names}, "order": [n.lower() for n in names]})
+        finger_fit.fit_hand(hand, fit)
+    bpy.context.view_layer.objects.active = body
+    log("hand fit: rest hand spaced and finger chains refitted for both hands")
+if cfg.get("hand_fit"): hand_fit()
 nfix = 0                                              # the body cut interpolates weights between two source verts (up to 8 groups): clamp every vertex to 4 influences, renormalised
 for v in me.vertices:
     gl = [(g.group, g.weight) for g in v.groups if g.weight > 1e-5]

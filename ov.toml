@@ -13,7 +13,7 @@ auto_resume_usage_limit = true
 
 [agent]
 cmd = "claude"
-args = ["-p", "--permission-mode", "acceptEdits", "--allowedTools", "Bash(ov:*) Bash(git:*) Bash(go:*) Bash(gofmt:*) Bash(npm:*) Bash(npx:*) Bash(node:*) Bash(dotnet:*) Bash(*Unity.exe*) Bash(*-batchmode*) Bash(unity-tools:*)", "--disallowedTools", "Bash(go install:*)", "--tools", "Bash,Edit,Read,Write,Grep,Glob", "--exclude-dynamic-system-prompt-sections", "--disable-slash-commands", "--strict-mcp-config"]
+args = ["-p", "--permission-mode", "acceptEdits", "--allowedTools", "Bash(ov:*) Bash(git:*) Bash(go:*) Bash(gofmt:*) Bash(npm:*) Bash(npx:*) Bash(node:*) Bash(dotnet:*) Bash(*Unity.exe*) Bash(*-batchmode*) Bash(unity-tools:*) Bash(*blender*) Read(B:/Users/confo/repos/unity-tools/**)", "--add-dir", "B:/Users/confo/repos/unity-tools", "--disallowedTools", "Bash(go install:*)", "--tools", "Bash,Edit,Read,Write,Grep,Glob", "--exclude-dynamic-system-prompt-sections", "--disable-slash-commands", "--strict-mcp-config"]
 prompt  = "stdin"
 timeout = "30m"
 max_turns = 80
