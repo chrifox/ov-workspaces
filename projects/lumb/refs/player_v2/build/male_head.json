@@ -55,6 +55,9 @@
   "iterations": 3,
   "strength": 0.85
  },
+ "hand_fit": {
+  "fit": {"regroup": ["index", "middle", "ring", "pinky"], "proportions": [0.42, 0.32, 0.26], "spread": 0.006, "spread_curve": 0.3, "slim": 0.85, "relabel": 2, "parallel": 1.0, "max_radius": 0.0075, "root_blend": 0.4}
+ },
  "scapula_weights": {
   "x0": 0.06,
   "x1": 0.19,

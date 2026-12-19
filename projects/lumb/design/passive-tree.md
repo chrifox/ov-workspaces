@@ -40,7 +40,7 @@ Per-point attribute effects (`Stats/DefaultStatTable.json`): Vitality +0.5 wound
 
 ## 4. Essence economy
 
-- Draw Restore 20, Draw Absorb 12 (keeps the roughly 1.5x in attunement-rules).
+- Draw Restore 20, Draw Absorb 12 (Restore pays more essence, Absorb pays in power now, D-178).
 - Mandatory kill 3, first kill of each enemy only (spawns reset at rests, so repeats are farmable).
 - Starter grant: 10 at the first shrine, so the first node is bought early and felt in the next fight.
 - Totals: all-Restore about 118, all-Absorb about 94, all-Leave about 58 (T-901 adds 8 first-kill bodies, 24 essence, and the stag gave none). That is 6 to 9 nodes, one spend every 4 to 5 minutes.

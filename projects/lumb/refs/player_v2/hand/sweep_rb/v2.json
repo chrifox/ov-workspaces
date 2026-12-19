@@ -1,0 +1,142 @@
+{
+ "model": "B:/Users/confo/ov-workspace/projects/lumb/refs/player_v2/hand/canonical/PlayerFemale.fbx",
+ "output": "B:/Users/confo/ov-workspace/projects/lumb/refs/player_v2/hand/sweep_rb/v2",
+ "name": "PlayerFemale",
+ "fit": {
+  "regroup": [
+   "index",
+   "middle",
+   "ring",
+   "pinky"
+  ],
+  "proportions": [
+   0.54,
+   0.27,
+   0.19
+  ],
+  "spread": 0.006,
+  "spread_curve": 0.3,
+  "slim": 0.85,
+  "slim_fingers": [
+   "thumb",
+   "index",
+   "middle",
+   "ring",
+   "pinky"
+  ],
+  "relabel": 2,
+  "parallel": 1.0,
+  "max_radius": {
+   "index": 0.0075,
+   "middle": 0.0075,
+   "ring": 0.0075,
+   "pinky": 0.0075,
+   "thumb": 0.011
+  },
+  "release": [
+   "thumb",
+   "index",
+   "middle",
+   "ring",
+   "pinky"
+  ],
+  "root_blend": 0.3,
+  "knuckle_shift": 0.003
+ },
+ "hands": {
+  "left": {
+   "armature": "Armature",
+   "mesh": "PlayerFemale_Mesh",
+   "fingers": {
+    "thumb": [
+     "mixamorig:LeftHandThumb1",
+     "mixamorig:LeftHandThumb2",
+     "mixamorig:LeftHandThumb3"
+    ],
+    "index": [
+     "mixamorig:LeftHandIndex1",
+     "mixamorig:LeftHandIndex2",
+     "mixamorig:LeftHandIndex3"
+    ],
+    "middle": [
+     "mixamorig:LeftHandMiddle1",
+     "mixamorig:LeftHandMiddle2",
+     "mixamorig:LeftHandMiddle3"
+    ],
+    "ring": [
+     "mixamorig:LeftHandRing1",
+     "mixamorig:LeftHandRing2",
+     "mixamorig:LeftHandRing3"
+    ],
+    "pinky": [
+     "mixamorig:LeftHandPinky1",
+     "mixamorig:LeftHandPinky2",
+     "mixamorig:LeftHandPinky3"
+    ]
+   },
+   "tips": {
+    "thumb": "mixamorig:LeftHandThumb4",
+    "index": "mixamorig:LeftHandIndex4",
+    "middle": "mixamorig:LeftHandMiddle4",
+    "ring": "mixamorig:LeftHandRing4",
+    "pinky": "mixamorig:LeftHandPinky4"
+   },
+   "order": [
+    "thumb",
+    "index",
+    "middle",
+    "ring",
+    "pinky"
+   ],
+   "palm_bone": "mixamorig:LeftHand",
+   "palm_sign": 1
+  },
+  "right": {
+   "armature": "Armature",
+   "mesh": "PlayerFemale_Mesh",
+   "fingers": {
+    "thumb": [
+     "mixamorig:RightHandThumb1",
+     "mixamorig:RightHandThumb2",
+     "mixamorig:RightHandThumb3"
+    ],
+    "index": [
+     "mixamorig:RightHandIndex1",
+     "mixamorig:RightHandIndex2",
+     "mixamorig:RightHandIndex3"
+    ],
+    "middle": [
+     "mixamorig:RightHandMiddle1",
+     "mixamorig:RightHandMiddle2",
+     "mixamorig:RightHandMiddle3"
+    ],
+    "ring": [
+     "mixamorig:RightHandRing1",
+     "mixamorig:RightHandRing2",
+     "mixamorig:RightHandRing3"
+    ],
+    "pinky": [
+     "mixamorig:RightHandPinky1",
+     "mixamorig:RightHandPinky2",
+     "mixamorig:RightHandPinky3"
+    ]
+   },
+   "tips": {
+    "thumb": "mixamorig:RightHandThumb4",
+    "index": "mixamorig:RightHandIndex4",
+    "middle": "mixamorig:RightHandMiddle4",
+    "ring": "mixamorig:RightHandRing4",
+    "pinky": "mixamorig:RightHandPinky4"
+   },
+   "order": [
+    "thumb",
+    "index",
+    "middle",
+    "ring",
+    "pinky"
+   ],
+   "palm_bone": "mixamorig:RightHand",
+   "palm_sign": -1
+  }
+ }
+}

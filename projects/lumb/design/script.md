@@ -1,10 +1,12 @@
 # Script: in-game copy outside the Ch1 co-op script
 
+Role (D-190): spoken lines and copy outside Ch1. Canon story bible: STORY.md (D-192).
+
 Status: current as of 2026-12-09
 
 Tone: terse, plain, heavy. People speak like they are tired. Nobody explains the world. Dialogue options are not labelled (the Draw prompts are the exception); the player picks acts at NPCs, never spoken protagonist lines, and sees consequences. The protagonists, Elias and Alma, never speak.
 
-Tana and Scruff lines, the Ch1 beat sheet (the boss lines and the look-back), Orrin Pell's lines and every co-op variant live in `coop-story-plan-final.md` sections 4 and 5 (max 6 words per line). Waymark stone lines and keepsake lines: `ch1-plan.md`. Lore beats and where they are delivered: `story.md` section 7a. Do not duplicate them here.
+Tana and Scruff lines, the Ch1 beat sheet (the boss lines and the look-back), Orrin Pell's lines and every co-op variant live in `coop-story-plan-final.md` sections 4 and 5 (max 6 words per line). Waymark stone lines and keepsake lines: `ch1-plan.md`. Lore beats and where they are delivered: `STORY.md` section 7a. Do not duplicate them here.
 
 ## 1. Waystation scratch-marks (Ch1 Z03, items)
 

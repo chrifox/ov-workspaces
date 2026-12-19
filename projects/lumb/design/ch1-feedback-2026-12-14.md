@@ -36,7 +36,7 @@
 - Spiders: always try to get behind the player before attacking; they rarely attack head on and always try to jump the player or catch them unawares. Existing ambush behaviour stays as the base; no new placement work for the video.
 - Ghouls: a normal kill works, then the ghoul rises again after a delay unless finished with the special weapon. Replaces the T-741 unkillable and non-lethal plan.
 
-## Ghoul rule shortlist (round 1 merged 2026-12-14)
+## Ghoul rule shortlist (round 1 merged 2026-12-14). SUPERSEDED by D-165 and D-183: the spade rule is final; the options below are rejected and kept for history only.
 1. Interment rite: kill, then kneel and lay a stone or hold Restore to end it (Remembrance deed); variant one rite per group.
 2. Unwitnessed dark: a downed ghoul rises only while a living body is near and in sight; walk away and it ends.
 3. Marked ground: a ghoul killed within about 6 to 8 m of a cairn or hand-placed stone disc stays down; elsewhere it rises.

@@ -1,0 +1,89 @@
+{
+ "root": "B:/Users/confo/repos/lumb/Assets/Content/Ch4/Village/Textures",
+ "out": "out/village",
+ "sets": [
+  {
+   "name": "Bark",
+   "profile": "tileable",
+   "albedo": "Bark_Albedo.png",
+   "metres": 4,
+   "normal": "Bark_Normal.png",
+   "mask": "Bark_Mask.png"
+  },
+  {
+   "name": "Dirt_Path",
+   "profile": "tileable",
+   "albedo": "Dirt_Path_Albedo.png",
+   "metres": 4,
+   "normal": "Dirt_Path_Normal.png",
+   "mask": "Dirt_Path_Mask.png",
+   "fix": {
+    "detail": {
+     "strength": 0.12
+    }
+   }
+  },
+  {
+   "name": "Fence_Wood",
+   "profile": "tileable",
+   "albedo": "Fence_Wood_Albedo.png",
+   "metres": 2,
+   "normal": "Fence_Wood_Normal.png",
+   "mask": "Fence_Wood_Mask.png"
+  },
+  {
+   "name": "Grass_Meadow",
+   "profile": "tileable",
+   "albedo": "Grass_Meadow_Albedo.png",
+   "metres": 4,
+   "normal": "Grass_Meadow_Normal.png",
+   "mask": "Grass_Meadow_Mask.png"
+  },
+  {
+   "name": "Mountain_Rock",
+   "profile": "tileable",
+   "albedo": "Mountain_Rock_Albedo.png",
+   "metres": 4,
+   "normal": "Mountain_Rock_Normal.png",
+   "mask": "Mountain_Rock_Mask.png"
+  },
+  {
+   "name": "Slate_Roof",
+   "profile": "tileable",
+   "albedo": "Slate_Roof_Albedo.png",
+   "metres": 4,
+   "normal": "Slate_Roof_Normal.png",
+   "mask": "Slate_Roof_Mask.png"
+  },
+  {
+   "name": "Stone_Masonry",
+   "profile": "tileable",
+   "albedo": "Stone_Masonry_Albedo.png",
+   "metres": 4,
+   "normal": "Stone_Masonry_Normal.png",
+   "mask": "Stone_Masonry_Mask.png"
+  },
+  {
+   "name": "Thatch_Roof",
+   "profile": "tileable",
+   "albedo": "Thatch_Roof_Albedo.png",
+   "metres": 4,
+   "normal": "Thatch_Roof_Normal.png",
+   "mask": "Thatch_Roof_Mask.png",
+   "fix": {
+    "detail": {
+     "strength": 0.12
+    }
+   }
+  },
+  {
+   "name": "Timber_Plank",
+   "profile": "tileable",
+   "albedo": "Timber_Plank_Albedo.png",
+   "metres": 2,
+   "normal": "Timber_Plank_Normal.png",
+   "mask": "Timber_Plank_Mask.png"
+  }
+ ],
+ "audit": "audit.json"
+}

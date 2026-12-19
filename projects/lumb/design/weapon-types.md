@@ -2,6 +2,7 @@
 
 Status: plan only. Nothing is built. No Blender run happens without asking the author first.
 Date: 2026-12-14.
+Rules that override this plan (D-179, D-180): no heavy attacks and no spins; weapons have equal time to kill and differ in feel; each weapon's depth comes from its two abilities. The day estimates in the cost table are obsolete.
 
 ## Goal
 
@@ -30,13 +31,13 @@ Clips (`Assets/Art/Player/Mixamo`):
 ## Per-type table
 
 Legend: Have = exists in repo. Missing = must be made or sourced.
-Clip names are proposed. Core set per melee type: idle, walk, run, strafe (x4 or 2D blend), light x3 combo, heavy, dodge reuse (shared), block/guard (if it guards), impact, death (shared), equip/sheath. Shared clips (dodge, death, impact, jump, turn) can stay on sword and shield and be reused across types to save cost.
+Clip names are proposed. Core set per melee type: idle, walk, run, strafe (x4 or 2D blend), light x3 combo, dodge reuse (shared), block/guard (if it guards), impact, death (shared), equip/sheath. Shared clips (dodge, death, impact, jump, turn) can stay on sword and shield and be reused across types to save cost.
 
 ### Sword and shield (baseline, ships)
-- Clips: have 49. Gap: no dedicated heavy attack, no shield bash clip beyond `Kick`.
+- Clips: have 49. Gap: no shield bash clip beyond `Kick`.
 - Mesh: have `Sword.fbx`, `Shield.fbx`.
 - Stats and feel: balanced. Reach 1.2, light 28 dmg, 8 stamina, guards and parries only with a shield in the offhand. The reference every other type is tuned against.
-- Missing: nothing blocking. Heavy attack optional.
+- Missing: nothing blocking.
 
 ### Longbow
 - Clips: have idle, 4 aim walks, overdraw, recoil, draw arrow. Gap: unaimed locomotion (walk, run, strafe) with bow stowed or held low, dodge-with-bow, melee shove, equip.
@@ -46,25 +47,25 @@ Clip names are proposed. Core set per melee type: idle, walk, run, strafe (x4 or
 - Cost: low for animation (mostly present), medium for code.
 
 ### Hammer (two-handed)
-- Clips: missing all. Needed: idle, walk, run, strafe, light x2 (overhead, sweep), heavy slam, impact, equip, guard-less dodge reuse.
+- Clips: missing all. Needed: idle, walk, run, strafe, light x2 (overhead, sweep), overhead ability, impact, equip, guard-less dodge reuse.
 - Mesh: have `Hammer_Double.fbx` (already has `BoneHammer` grip spec).
-- Stats and feel: slow and heavy. Windup about 0.35, recovery about 0.5, damage about 2x sword, stamina about 16, high stagger, no shield. Poise break against armoured enemies. Commits the player.
+- Stats and feel: slow and heavy. Windup about 0.35, recovery about 0.5, same time to kill as the sword (D-179), stamina about 16, high stagger, no shield. Poise break against armoured enemies. Commits the player.
 - Cost: medium. Whole new two-handed set.
 
 ### Axe (one-handed)
-- Clips: missing all. Can pair with shield, so it could reuse the sword and shield locomotion, block and impact sets and only add attack clips (light x3, heavy chop).
+- Clips: missing all. Can pair with shield, so it could reuse the sword and shield locomotion, block and impact sets and only add attack clips (light x3, chop ability).
 - Mesh: missing. Source: Quaternius or other CC0 pack first. Blender build only after author approval.
 - Stats and feel: between sword and hammer. Slightly slower, higher damage, short reach 1.0, bonus against shields or guard. Chop, not slash.
 - Cost: low to medium if locomotion reuses sword and shield. Cheapest new melee type.
 
 ### Rapier
-- Clips: missing all. Needed: idle (en garde), walk, run, strafe, thrust x2, lunge (heavy), parry-riposte, impact, equip.
+- Clips: missing all. Needed: idle (en garde), walk, run, strafe, thrust x2, lunge (ability), parry-riposte, impact, equip.
 - Mesh: missing.
 - Stats and feel: fast, long reach 1.6, low damage, low stamina 5, narrow arc, parry-riposte focus. Rewards timing. No shield (off-hand free).
 - Cost: medium-high. Full new set with a distinct stance.
 
 ### Katana
-- Clips: missing all. Needed: idle, walk, run, strafe, draw-cut (from sheath), light x3, heavy, guard/parry, impact, sheath.
+- Clips: missing all. Needed: idle, walk, run, strafe, draw-cut (from sheath), light x3, guard/parry, impact, sheath.
 - Mesh: missing.
 - Stats and feel: fast, fluid, stance-driven, medium reach 1.4, bleed-style damage, two-handed. Closest to sword so risk of "reskinned sword" is high.
 - Cost: high. Two weapons in one (draw state).
@@ -92,7 +93,7 @@ Clip names are proposed. Core set per melee type: idle, walk, run, strafe (x4 or
 
 ## Proposed build order
 
-1. Foundation (no art): a `WeaponClass` enum or data field, per-type heavy attack profile, per-type animator layer selection. Without this, every later type is a hack on string ids.
+1. Foundation (no art): a `WeaponClass` enum or data field, per-type ability profile (two abilities per weapon), per-type animator layer selection. Without this, every later type is a hack on string ids.
 2. Longbow polish (ships Ch1): add stowed locomotion and equip clips, projectile and charge. Most clips already exist.
 3. Hammer (Ch1 stretch or Ch2): mesh exists, one new clip set. Gives the first strongly different melee feel.
 4. Axe: cheapest new melee type, shares sword and shield locomotion. Needs a mesh.
@@ -113,7 +114,7 @@ Clip names are proposed. Core set per melee type: idle, walk, run, strafe (x4 or
 | Type | Clips to make | Mesh | Code | Estimate |
 |---|---|---|---|---|
 | Longbow polish | about 6 | have | projectile, charge | 2 to 3 days |
-| Hammer | about 14 | have | heavy, stagger | 3 to 4 days |
+| Hammer | about 14 | have | abilities, stagger | 3 to 4 days |
 | Axe | about 6 (reuse locomotion) | needed | low | 2 days |
 | Crossbow | about 10 | needed | reload | 3 days |
 | Rapier | about 14 | needed | riposte | 4 days |

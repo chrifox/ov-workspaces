@@ -2,7 +2,7 @@
 
 Status: current as of 2026-12-09
 
-Holds the world, player and co-op principles that do not fit the short pitch. The pitch, pillars and non-goals are in VISION.md; the spine, chapters and ledger in `story.md`; attunement rules in `attunement-rules.md`; the Draw and Ch1 co-op rules in `coop-story-plan-final.md`.
+Holds the world, player and co-op principles that do not fit the short pitch. The pitch, pillars and non-goals are in VISION.md; the spine, chapters and ledger in `STORY.md`; attunement rules in `attunement-rules.md`; the Draw and Ch1 co-op rules in `coop-story-plan-final.md`.
 
 ## 1. The world
 
@@ -72,7 +72,7 @@ Deeds come from every part of play:
 - **Places and states:** which way you leave a region.
 
 Rules:
-- Choices carry no moral or attunement tags and no meters. Prompts name the action (Restore, Absorb, Leave) and the player sees consequences and reactions (D-166, co-op story plan).
+- Choices carry no moral or attunement tags and no numbered meters (the Character tab lean bar has no numbers, D-210). Prompts name the action (Restore, Absorb, Leave) and the player sees consequences and reactions (D-166, co-op story plan).
 - Attunement has visible stages with distinct body, gear and NPC reactions (face, posture, skin, eyes, hair, clothing wear) on a few thresholds, not a smooth meter.
 - Some deeds leave permanent marks that stay regardless of later attunement.
 - The three attunements are equal builds: equal on average and different in shape (D-086). Both extremes are traps the player can read on their own body.

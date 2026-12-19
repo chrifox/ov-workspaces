@@ -2,7 +2,7 @@
 
 Status: current as of 2026-12-09
 
-Goal: check the feel and layout of the world and the look of every character, NPC, creature and screen. Nothing else. Nobody runs QA to verify a change; the author looks in the editor. Ch1 checks follow the D-139 opening (the Snett, "follow the light", the Draw, fixed pilgrims Elias and Alma). This file also holds the Labs plan and the author's playtest log.
+Goal: check the feel and layout of the world and the look of every character, NPC, creature and screen. Nothing else. Nobody runs QA to verify a change; the author looks in the editor. Ch1 checks follow the D-165 opening (wake on the river bank, Scruff leads, fixed pilgrims Elias and Alma). This file also holds the Labs plan and the author's playtest log.
 
 ## 0. Binding rules (2026-12-08 revision; wins over older rules below)
 
@@ -15,14 +15,14 @@ Four suites, one scenario class each, all reading `QaManifest.cs` (Assets/Game/Q
 | Name | Suite | Content | Est. time |
 |---|---|---|---|
 | `world`, `character`, `cast`, `ui` | self | everything in the suite | under 5 min |
-| `ch1-vistas` | world | Ch1 area wide + Z00..Z06 authored vistas | 1.5 min |
+| `ch1-vistas` | world | Ch1 area wide + Z01..Z06 authored vistas | 1.5 min |
 | `ch1-beats` | world | beat shots B01..B19 (section 3) | 1.5 min |
 | `player-rest` | character | Elias and Alma rigs, balanced, dark, light, front + left | 40 s |
 | `player-anims` | character | all clips, balanced, spread 0; walk/run both rigs | 1.5 min |
 | `player-weapon-anims` | character | review set: every imported `SwordShield_*` and `Longbow_*` clip on Elias with sword, shield or bow in hand (57 rows, front + left, GIF when animated); remove once the clips are wired into the controller | 5 min |
 | `player-views` | character | Elias and Alma rigs at rest: front, left side, back, three-quarter (turned to the right of the shot), plus face, right hand, left hand and feet each from 2 angles (24 shots; D-167) | 1 min |
 | `proof-worn` | proof | Elias and Alma dressed in the starting clothes: Threadbare Shirt and Trousers front + left, Wrist Wraps (hands) and Strap Sandals (feet) close-ups; runs only in proof mode (D-168) | 1 min |
-| `player-scars` | character | Elias and Alma with scar marks: one scar at each site (arm, leg, torso), arm plus torso, and two at the same site for each; front, right side and left side (42 shots); checks the mark count on the body | 1 min |
+| `player-scars` | character | Elias and Alma with scar marks: one scar at each site (arm, leg, torso), arm plus torso, and two at the same site for each; front, right side, left side, three quarter, gameplay camera and wound HUD (84 shots); checks the stroke count on the body overlay | 1 min |
 | `player-corruption` | character | one shot per stage, male rig (Elias), front + left | 1 min |
 | `player-corruption-ramp` | character | the 7 s ramp clip (not in the default) | |
 | `ch1-creatures` | cast | every Ch1 archetype in the build, plus Scruff the dog | 3 min |
@@ -34,7 +34,7 @@ Times are estimates.
 
 | Suite | Shots | Content |
 |---|---|---|
-| `world` | 7 area + 43 zone (+ Ch1 Z00) | 1 cinematic wide per chapter, 1 authored vista per zone, all in the balanced state; beats are separate rows tagged `beat` |
+| `world` | 7 area + 43 zone | 1 cinematic wide per chapter, 1 authored vista per zone, all in the balanced state; beats are separate rows tagged `beat` |
 | `character` | 6 rest + animations + corruption stages | Player rest poses, animations, corruption stages, front and left side |
 | `cast` | creatures, guide, NPCs | Same recipe as the player |
 | `ui` | about 12 | One shot per screen |
@@ -47,7 +47,7 @@ Zone ids come from `concept_art/board.json` so they match the concept art. Balan
 
 | Chapter | Zones |
 |---|---|
-| Ch1 The Low Road | Z00 The Snett, Z01 Road Start, Z02 Riverbend, Z03 Waystation Yard, Z04 Hollow, Z05 Cliff Foot, Z06 Arch Knoll |
+| Ch1 The Low Road | Z01 Road Start, Z02 Riverbend, Z03 Waystation Yard, Z04 Hollow, Z05 Cliff Foot, Z06 Arch Knoll |
 | Ch2 The Climb | Z01 Cliff Foot Ledge, Z02 Lower Switchbacks, Z03 Ledge Settlement, Z04 Chimney Stair, Z05 Resting Shrine, Z06 Nest |
 | Ch3 The Arches | Z01 Rim Road, Z02 Barred Bridge, Z03 Safe Ground Loop, Z04 Still Valley, Z05 Apprentice, Z06 Failing Arch |
 | Ch4 The Aquifer | Z01 Landing Pool, Z02A High Gallery, Z02B Middle Gallery, Z02C Low Sump, Z03 Ferryman's Crossing, Z04 Drowned Cathedral, Z05 Sump Gate, Z06 Upwelling |
@@ -79,7 +79,6 @@ Y values are metres above `Ch1Ground.Snap` at that XZ (eye / look), except the a
 
 | Zone | Camera (x, z) / eye above ground | Look-at (x, z) / above ground | FOV | Concept art |
 |---|---|---|---|---|
-| Z00 The Snett | (18, 134) / 1.5 m, doorway reveal | (33, 130.5) / 1.0 m hearth, east door | 60 | none |
 | Z01 Road Start | (118.5, 141.5) / 1.8 m, crest apex on the road | (172, 142) / 0.2 m, down the road to W1, tall cairn at the left third | 62 | low_road_road_start_001 |
 | Z02 Riverbend | (305, 108) / 3 m, river bank on the ford spur | (372, 102) / 0 m, along the river to the cut bank | 62 | low_road_riverbend_001/002 |
 | Z03 Waystation Yard | (616, 175) / 2 m, on the road | (640, 214) / 3 m, yard cresset, lip wall, ruin roofline | 65 | low_road_waystation_001 |
@@ -96,11 +95,6 @@ Beat rows are separate rows tagged `beat`, for scene direction against concept a
 
 | ID | Beat | Zone | Stage | Framing |
 |---|---|---|---|---|
-| B01 | The Snett: the hand on the plank | Z00 | scripted | low shoulder, wide |
-| B02 | Decoy: Tana lights the torch, smothers the hearth, "Stay." | Z00 | scripted | over-shoulder, rack |
-| B03 | The scream, her light gone | Z00-Z01 | scripted | wide, low |
-| B04 | Cairn tableau, Tana pinned, ghoul astride | Z01 | scripted | wide from crest |
-| B05 | Settle at the lit cairn (after the first Draw) | Z01 | cheap | two-shot |
 | B06 | Bow chest in Scruff's hollow | Z01 | cheap | two-shot, stone behind, chest glowing in the foreground |
 | B07 | Boar tell | Z01 | needs boar model | low, side-on |
 | B08 | Clean spring | Z02 | cheap | wide, no text |
@@ -119,7 +113,7 @@ Beat rows are separate rows tagged `beat`, for scene direction against concept a
 B01 to B16 stage values are from the 2026-12-08 plan; the Stage of B17 to B19 is a proposal. Beats built so far: B05, B06, B08, B09, B10 (cheap ones with no new hooks); B13 to B15 only when a deed-flag hook exists.
 
 Checks and traps:
-- No hostile dogs (Scruff friendly), no inspect text at the spring, no highlight on the unaged hand, shoot Z00 beats solo (co-op shares the camera). Z06 knoll beat optional.
+- No hostile dogs (Scruff friendly), no inspect text at the spring, no highlight on the unaged hand, Z06 knoll beat optional.
 - B07 and B11 depend on art and code (T-658 boar, phase force); add their rows only when they exist (rule: no rows for things not in the build).
 - Opening checks (D-139): no player torch and no torch choice; Tana is the only light owner; no "Light out." or "Stay dark." text (the opening is "follow the light"); solo shows exactly one ghoul; the Shift prompt never shows while sprint is locked; prompts at Tana read "Restore her" (Y, hold) and "Absorb" with the "(she ends)" hint; no character creator or gender choice anywhere (fixed pilgrims Elias and Alma); the cairn is dark until the first Draw, then teal `7FD6C8`, and a pale cool light above the dark cairn makes it readable from the approach until the film clears; ghouls flee teal light and are drawn to Tana's torch; no pilgrim line is spoken.
 
@@ -165,7 +159,7 @@ One shot per screen: main menu (live 3D stage, default starter state, one shot o
 D-132 plan, D-138 built. A main menu button "Labs" opens a screen of tiles. Each tile drops the player into the game at a chosen point with a prepared story state, for fast iteration without playing from the start.
 
 Screen:
-- Tiles ordered top to bottom, left to right, grouped by chapter/area, then zone (Ch1: Z00..Z06).
+- Tiles ordered top to bottom, left to right, grouped by chapter/area, then zone (Ch1: Z01..Z06).
 - Tile = vista image + name label (e.g. "Ch1 Z03"). Images are the `ch1-vistas` shots (section 1, T-691). A tile without an image shows the label only.
 - Keyboard and controller navigable like the other menus (MenuKit).
 - Only in dev builds (`Debug.isDebugBuild`) and the editor; the button does not exist in release builds.
@@ -174,14 +168,13 @@ Screen:
 State: each tile has a preset state a player would plausibly have on arrival (weapon gift taken, guide stage, deeds, keepsakes). Labs apply cumulative story state before each zone (`LabsProgress.cs`, D-138): opening flags (Z01+), S1/W1 and bow gift (Z02+), S2/W2 and dying-pilgrim leave (Z03+), S3/W3 and Z03 ghoul restore (Z04+), W4 and Z04 bodies return (Z05+); Z06 mirrors Z02. Flags are set via `Ch1Launch.BeforeLoad`, deeds and bow after spawn. Reuses the forcing code in `Debug/Ch1DevState.cs` and `Ch1ValleyForce`. Presets are data rows, one per tile, listed beside the QA vista rows so the zone list stays in one place.
 
 Variant picker, only where the decision tree has already branched before that zone:
-- Z00: no variant (the opening has no player torch choice, D-139).
 - Z05 outcome Restore / Absorb / Leave (for the exit look-back and anything after Z05).
 
 Gaps to revisit (D-138, adjusted to D-139):
 - Deed options are guesses; no per-variant deeds.
 - The Z01 ghoul always ends in a Draw (D-139), so there is no spare-or-kill deed; Labs has no Z01 Draw state yet (Restore or Absorb: the restored ghoul and button, pip, scar, vein, cairn lit). Whether Z02+ tiles get a Z01 Draw variant picker, since the tree has branched there, is for the author to confirm.
 - The built Z03 ghoul restore deed disagrees with D-139: the Z03 ghoul is kill-only (Draws exist only at the Z01 cairn ghoul and the Tana boss in the demo).
-- No keepsakes (Bone Button, bone tally, Z04 trio; the Snett tally stick is the origin object); no XP or level; per-player DrawState is new and not saved, so Labs must force it.
+- No keepsakes (Bone Button, bone tally, Z04 trio; the tally stick is the origin object); no XP or level; per-player DrawState is new and not saved, so Labs must force it.
 - Guide stage and Tana state not forced; hollow, dog and Together flags unset; W5, S4, S5 and cache or herb pickups unset; Z06 branch ordering assumed; second player gets deeds but not flags.
 
 Open:

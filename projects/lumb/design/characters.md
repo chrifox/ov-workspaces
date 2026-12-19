@@ -39,7 +39,7 @@ Status: current as of 2026-12-10. Source: D-139, D-144 and `coop-story-plan-fina
 
 ## Tally sticks
 
-Alder rod, branded BLEKLUND (the river village, D-145; the plan text still says SALLOW from before the rename). Inspect view (2 s): one deep crossed notch (year 100, "due") and about 50 shallower notches in another hand. Item text: "Half a tally. The city keeps the other." One pilgrim: a single stick with a blank mark beside the notch ("room for a second", not a death). Two pilgrims: two sticks cut from one rod, grain matching, each with its own glyph. Each stick lies by its bedroll at the Snett. It is the origin object (D-139) and the Ch7 halves-meet payoff.
+Alder rod, branded BLEKLUND (the river village, D-145). Inspect view (2 s): one deep crossed notch (year 100, "due") and about 50 shallower notches in another hand. Item text: "Half a tally. The city keeps the other." One pilgrim: a single stick with a blank mark beside the notch ("room for a second", not a death). Two pilgrims: two sticks cut from one rod, grain matching, each with its own glyph. Each stick lies by its bedroll at the Snett. It is the origin object (D-139) and the Ch7 halves-meet payoff.
 
 ## Concept art needed (for an artist or Tripo)
 
@@ -49,7 +49,7 @@ Rules for all: grimdark but readable, semi-realistic stylised and painterly, clo
 2. Alma base model: 175 cm, slim and weathered, plain worn briefs and strapless bandeau (nothing over the shoulders), T-pose; same six views (blond braids). Board group Base models.
 3. Both: 40 m silhouette strip, from behind, against a pale dusk road, accent only readable as one colour band each.
 4. Accent placement sheet: rust-orange (sash, wraps, strap) and blue-teal 2F6F8F (mantle trim, wraps, strap) next to a swatch of cairn teal 7FD6C8 to prove they differ.
-5. Props: bedroll (tied, untied, laid at the Snett), short hooded mantle, kit (sword, shield), belt hook and neck cord with the stick.
+5. Props: bedroll (tied, untied), short hooded mantle, kit (sword, shield), belt hook and neck cord with the stick.
 6. Tally stick: inspect close-up, deep crossed notch plus about 50 shallow notches in another hand, BLEKLUND brand, grain match for the pair.
 7. Draw poses: Restore (low, hand open), Absorb (hand closes, rock back), witness (turned, head lowered), each for both pilgrims.
 8. Marks: scar and vein on the drawing arm at 0, 1, 2 segments.

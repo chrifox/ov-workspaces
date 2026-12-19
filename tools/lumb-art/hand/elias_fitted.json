@@ -1,0 +1,35 @@
+{
+  "model": "B:/Users/confo/ov-workspace/projects/lumb/refs/player_v2/hand/male/PlayerMale.fbx",
+  "output": "B:/Users/confo/ov-workspace/projects/lumb/refs/player_v2/hand/male_check",
+  "name": "PlayerMale_check",
+  "hands": {
+    "left": {
+      "armature": "Armature",
+      "mesh": "PlayerMale_Mesh",
+      "fingers": {
+        "thumb": ["mixamorig:LeftHandThumb1", "mixamorig:LeftHandThumb2", "mixamorig:LeftHandThumb3"],
+        "index": ["mixamorig:LeftHandIndex1", "mixamorig:LeftHandIndex2", "mixamorig:LeftHandIndex3"],
+        "middle": ["mixamorig:LeftHandMiddle1", "mixamorig:LeftHandMiddle2", "mixamorig:LeftHandMiddle3"],
+        "ring": ["mixamorig:LeftHandRing1", "mixamorig:LeftHandRing2", "mixamorig:LeftHandRing3"],
+        "pinky": ["mixamorig:LeftHandPinky1", "mixamorig:LeftHandPinky2", "mixamorig:LeftHandPinky3"]
+      },
+      "order": ["thumb", "index", "middle", "ring", "pinky"],
+      "palm_bone": "mixamorig:LeftHand",
+      "palm_sign": 1
+    },
+    "right": {
+      "armature": "Armature",
+      "mesh": "PlayerMale_Mesh",
+      "fingers": {
+        "thumb": ["mixamorig:RightHandThumb1", "mixamorig:RightHandThumb2", "mixamorig:RightHandThumb3"],
+        "index": ["mixamorig:RightHandIndex1", "mixamorig:RightHandIndex2", "mixamorig:RightHandIndex3"],
+        "middle": ["mixamorig:RightHandMiddle1", "mixamorig:RightHandMiddle2", "mixamorig:RightHandMiddle3"],
+        "ring": ["mixamorig:RightHandRing1", "mixamorig:RightHandRing2", "mixamorig:RightHandRing3"],
+        "pinky": ["mixamorig:RightHandPinky1", "mixamorig:RightHandPinky2", "mixamorig:RightHandPinky3"]
+      },
+      "order": ["thumb", "index", "middle", "ring", "pinky"],
+      "palm_bone": "mixamorig:RightHand",
+      "palm_sign": -1
+    }
+  }
+}

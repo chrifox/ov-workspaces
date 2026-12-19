@@ -17,7 +17,10 @@ Code: `Ch1Finds` (positions, `Assets/Game/Regions/LowRoad`), `FindLore` (text, `
 | find-knoll-deer (id kept for saves, the deer is cut) | Z06 | lm-z06-tor-2 | Arch Knoll |
 | find-fall-cave | off road, south of Z04 | none: placed by `Ch1FallCave` on the room floor of the cave behind `fall-river-head` | whoever fished the pool |
 
-## Spade grave slab (built, T-915)
+## Spade grave slab (built, T-915; teaching ghoul added by D-183)
+
+D-183: when a player takes both the note and the spade from the grave, a ghoul rises from that grave so the player has an immediate chance to use the spade. The note (`find-spade-grave`) teaches the rule, and notes found later are narrated aloud on pickup so the lesson is heard, not only read.
+
 
 The grave where the spade is found has a stone slab the player slides open. The player plays a push animation, the slab drags aside with the `stone_scrape` cue (`Cue.StoneScrape`, caption "[Stone scrapes]", 1.7 s), and the lore note about the spade and the ghouls is inside the grave, not a prop beside the stone. The spade itself stays upright in its own mound beside the grave (T-915).
 

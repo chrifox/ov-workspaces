@@ -1,10 +1,12 @@
+Role (D-190): Ch1 beat sheet and Draw rules, below STORY.md in authority. The Snett, Z00 and Tana-escort text was removed on 2026-12-19. Sections 0 to 10 still hold some lines from earlier plans (a Draw at cairn 1, the button chain); where they conflict with the D-165 amendment below, the amendment wins.
+
 # Lumb co-op story plan
 
 Status: current as of 2026-12-09
 
-> **DEMO 2026-12-18.** Co-op is switched off for the demo (author 2026-12-18): single player only, no join prompt, no Add player 2, no second pad join. The switch is `CoopTuning.EnabledByDefault` in `Assets/Game/Player/CoopTuning.cs`; set it to `true` to bring co-op back. The co-op code and its tests stay in the repo. Every co-op line below is parked until then.
+> **CO-OP (D-176).** Co-op is a core pillar of the full game. It is switched off by default for now: `CoopTuning.EnabledByDefault` in `Assets/Game/Player/CoopTuning.cs` is `false`; set it to `true` to bring co-op back. The co-op code and its tests stay in the repo.
 
-> **AMENDMENT 2026-12-15 (D-165). Wins over every line below that conflicts.** The Snett, Z00, the Tana opening fight, the Z01 guaranteed Draw ghoul, the button chain and every Tana escort bark are dropped. Players wake injured and gearless by the river, Scruff leads to cairn 1 and is the Ch1 guide, Tana is found late and is the boss. Zone detail: `ch1-zones.md`; full text: `ch1-feedback-2026-12-14.md`. Sections 6 to 13 were written for the dropped opening and are not yet reconciled.
+> **AMENDMENT 2026-12-15 (D-165). Wins over every line below that conflicts.** The Snett, Z00, the Tana opening fight, the Z01 guaranteed Draw ghoul, the button chain and every Tana escort bark are dropped. Players wake injured and gearless by the river, Scruff leads to cairn 1 and is the Ch1 guide, Tana is found late and is the boss. Zone detail: `ch1-zones.md`; full text: `ch1-feedback-2026-12-14.md`. 
 
 Fixed by the author (2026-12-09): the Draw, Elias and Alma, Bleklund and the tally stick, cairn light rules, the restored and absorbed ghoul, the power economy, solo pick and co-op must-differ. This plan never reopens them. Numbers are [guess]. Anything new is marked PROPOSAL. Freeze 12-14, submit 12-17.
 
@@ -44,7 +46,7 @@ Defaulted, not asking: Road Lore entry 12 (add if a worker has an hour; whether 
 
 ## 1. Story spine and origin
 
-**Origin is one object.** Bleklund, a dozen-house river village, sends one pilgrim "in a good year, two in a bad". Nobody says so. The tally stick (alder rod, SALLOW branded): inspect view (2 s) shows one DEEP crossed notch (year 100, "due") and about 50 shallower notches in another hand. Item text: "Half a tally. The city keeps the other." concept.md:100 becomes "no secret past: origin is shown by an object, never narrated". No reason-for-walking line, ever.
+**Origin is one object.** Bleklund, a dozen-house river village, sends one pilgrim "in a good year, two in a bad". Nobody says so. The tally stick (alder rod, BLEKLUND branded): inspect view (2 s) shows one DEEP crossed notch (year 100, "due") and about 50 shallower notches in another hand. Item text: "Half a tally. The city keeps the other." concept.md:100 becomes "no secret past: origin is shown by an object, never narrated". No reason-for-walking line, ever.
 
 | | 1P | 2P |
 |---|---|---|
@@ -109,7 +111,7 @@ Tana, mid-late 30s: tired, exact, never noble. Her skill is walking pilgrims to 
 
 ## 5. Chapter 1 beat sheet and script (S1 to boss and look-back)
 
-Protagonists never speak. Every line max 6 words. **Spoken-line cap: 30 for all of Ch1 including the boss and Orrin; the count is in `GuideLines.Spoken()`.** Bark rules: never in combat, never twice, never a direction.
+Protagonists never speak. Every line max 6 words. **Every line is six words or fewer; there is no fixed line cap (D-205).** Bark rules: never in combat, never twice, never a direction.
 
 | # | Time | Beat | Action and exact lines | 1P | 2P |
 |---|---|---|---|---|---|
@@ -143,13 +145,13 @@ All numbers [guess]. A kneeling corrupted person only: ghoul after stance break,
 
 **The kneel:** 2.0 s settle so both players get equal reaction time; no timer. At Z01 there is no skip (the ghoul is HP floor 1, so every run ends in a Draw; the kneeling ghoul does not re-rise). The boss keeps Leave as built (walk 14 m, GuideBoss untouched); both players must be 14 m out. After 20 s idle at Z01, Scruff whines and Tana's gaze shifts; no line.
 
-**Resolution (no race, no lock).**
-1. Absorb resolves the target. Once any absorb starts, a restore cannot complete the target.
-2. Merge window 1.0 s: absorbs starting within 1.0 s of the first resolve together.
+**Resolution (shared decision window, D-187; replaces the first-commit rules).**
+1. After the 2.0 s settle a shared window of about 4 s [guess] opens for every present player. Each commits a verb (Restore ring, Absorb or Leave) and sees the others' commit state. It resolves when all have committed or the window ends, so no player wins by reflex. The world follows Absorb if any player absorbed; every player's own ledger records their own verb.
+2. The old 1.0 s merge window is dropped: all absorbs inside the shared window resolve together.
 3. Restore-only: ring completes at 3.0 s. Two holders: PROPOSAL 2.0 s, cut first; default 3.0 s keeps zero new code.
 4. Mixed: the restorer keeps holding over the empty coat, completes, gets recovery and records "restore". Let go early: no recovery, hesitation recorded.
 5. A hit cancels only the one hit. Absorb in the last 0.5 s of a restore ring is locked out.
-6. Late partner acts normally if no resolve yet; after a resolve they are witnesses and record nothing.
+6. A player who commits after the window has closed is a witness and records nothing.
 
 | Case | Pips | Scar | Recovery | Target | Cairn ring |
 |---|---|---|---|---|---|
@@ -206,7 +208,7 @@ Build: new per-player `DrawState` (pips, scars, vein segments), not saved. Guide
 
 ## 8. Staging and audio-visual language
 
-**Grammar.** Control is never taken (only the look-back). Story beats claim one viewport (optional; cut under pressure). Anchor is the brightest thing in frame: Tana's torch in Z00, the cairn from S1. Pilgrims readable from behind by accent colour plus moon-blue rim. Posture only, no faces.
+**Grammar.** Control is never taken (only the look-back). Story beats claim one viewport (optional; cut under pressure). Anchor is the brightest thing in frame: the cairn from S1. Pilgrims readable from behind by accent colour plus moon-blue rim. Posture only, no faces.
 
 | Source | Colour and behaviour | Ghouls | Means |
 |---|---|---|---|
@@ -230,24 +232,21 @@ Both Draws use the same Mesh2Motion gesture, Spell_Simple Enter, Idle, Exit (sta
 
 **Cairn reveal:** ambient dips 1.5 s, a teal pin on the top stone runs down the stack (0 to 6 in 0.4 s), one struck tone sinking into a hum. Captions: "[Cairn hums]", "[Dark let go]", "[Dark drawn in]".
 
-**Scope.** Must: first-Draw cairn trigger, restore mist and absorb stream on existing particles, aftermath props, Z00 blue grade, moon rim, look-back claim, five sounds. If time: S1 shared claim, split mist reversal, two-radius ring decal. Cut first: camera tweaks, ripple, flinch/freeze, light-area variant, boss claim. Never: faces, MetaHuman, Timeline.
+**Scope.** Must: first-Draw cairn trigger, restore mist and absorb stream on existing particles, aftermath props, moon rim, look-back claim, five sounds. If time: S1 shared claim, split mist reversal, two-radius ring decal. Cut first: camera tweaks, ripple, flinch/freeze, light-area variant, boss claim. Never: faces, MetaHuman, Timeline.
 
 ## 9. Kit, teaching order, ghoul tuning
 
-**Kit (see the 2026-12-10 amendment).** Solo and co-op P1 start with a torch and no weapon or shield, co-op P2 with sword and shield and no torch; Tana's sword and shield come to the player in the Z01 fight. The staff leaves the starter bag (Tana's prop, later a branch). The bow joins at W1. No mana, no ranged.
+**Kit (D-182 wins).** Every player starts gearless; the Road Sword and Plank Shield lean against cairn 1 and each player takes their own. The bow is in Scruff's hollow chest (D-175). The staff is not a player weapon. No mana.
 
 | # | Verb | Where | 2P |
 |---|---|---|---|
-| 1 | Move, look | The Snett | same |
-| 2 | Hold Interact (take kit) | bedroll | own bedroll |
-| 3 | Sprint | light-drop | same |
-| 4 | Block | Slash windup | per player |
-| 5 | Dodge | first slam | same |
-| 6 | The Draw | the kneel: two icons, no words | both open |
-| 7 | Swap | W1 | own bow |
-| 8 | Lock-on, aimed shot | Z01 boar (cut first) | same |
+| 1 | Block | Slash windup | per player |
+| 2 | Dodge | first slam | same |
+| 3 | The Draw | the kneel: two icons, no words | both open |
+| 4 | Swap | W1 | own bow |
+| 5 | Lock-on, aimed shot | Z01 boar (cut first) | same |
 
-**Ghoul tuning (PROPOSAL).** Jump-slam only as a 6-10 m gap closer, 1 in 5 and only after a long run (see the 2026-12-10 amendment), never from melee or as the first attack; 0.8 s crouch tell, rasp, ground marker where the target WAS; miss recovery 1.2 s. Close pool Slash, Punch, Headbutt. Cairn fight bag forced [run-in, slam, run-in]. Build note: choose the clip before Windup; one shared attack table (delete `Ch1Z03.GhoulAttacks`).
+**Ghoul tuning (PROPOSAL).** Jump-slam only as a 6-10 m gap closer, 1 in 5 and only after a long run, never from melee or as the first attack; 0.8 s crouch tell, rasp, ground marker where the target WAS; miss recovery 1.2 s. Close pool Slash, Punch, Headbutt. Cairn fight bag forced [run-in, slam, run-in]. Build note: choose the clip before Windup; one shared attack table (delete `Ch1Z03.GhoulAttacks`).
 
 **Counts.** Solo: one ghoul, base HP. Co-op: still one ghoul, HP x1.6 (`PartyScaling`). Z03 and Z04 ghouls are kill-only. Kneel state is new (a Stagger variant): arms and head drop, hitbox off. HP floor 1 at the Z01 ghoul. Down: revive within 10 s; both down restarts the fight at the settle point.
 
@@ -280,70 +279,3 @@ Tint, decal, prop, material state or particle on existing models. No new bodies,
 | 14 | AUTHOR: fixed Elias and Alma character models, concept art, unity-tools updates (asset ticket T-703; character docs T-702) | large | never |
 
 The never-set is about 5.0 d against 5 working days: start 12-09. Deferred: MetaHuman, new bodies, garment tuning, facial animation, ice-white cairn, frost, Ch2 silhouette, stage-2/3 attunement art.
-
-## 11. Plan to 2026-12-17
-
-Bottleneck is author attention. Conflicts are with shipped T-684/685/686; perception stays and repel must slot into its states.
-
-**Code superseded by D-139.** `Z00Torch.cs` (player torch choice) removed; the player hold-smother in `Z00Interactions.cs` (the director calls `Z00Machine.Smother()`); `Ch1Shrine` proximity lighting (gated); `StarterLoadout` (staff out, bow at W1); `Ch1Z03.GhoulAttacks` duplicate. `Z00Director.cs` is edited, not rewritten.
-
-**Rank.** A doc-only (12-09/10); B small code; C medium code; D large (can slip).
-
-| Day | Work | Gate |
-|---|---|---|
-| Wed 12-09 | Chunk 1 (docs). Start chunks 2, 3, 4, 6 | no contradiction text left in design/ |
-| Thu 12-10 | Chunks 5, 8, 9 start | disjoint files |
-| Fri 12-11 | Chunks 7, 12 land; first Draw playable solo | **checkpoint**: chunk 4 not green tonight means cut-1 warning |
-| Sat 12-12 | Decision 3 deadline (evening): Draw works or plain-death fallback. Chunks 10, 11. Solo playtest, ad hoc | solo Z00 to cliff foot, no hard stop |
-| Sun 12-13 | Fixes; split rules verified by unit tests | DrawState tests green |
-| Mon 12-14 | Two-pad co-op playtest. STORY CODE FREEZE end of day | freeze |
-| 12-15..17 | Human tickets, clean-PC build, submit | no story code |
-
-**Cut order (top first).** 1 Draws at Z02/Z03/Z04 (Tier B); 2 Z06 knoll; 3 repel cosmetic, freeze to flat stagger; 4 ice-white and frost (already post-demo); 5 shared claim; 6 vein shader to a tint; 7 crumbling coat, seated animation (held pose, button pickup stays); 8 split VFX to data-only; 9 slam gap-closer; 10 boss Draw; 11 Z01 kneel Draw (plain death, trigger lights cairn). Never cut: anchor doc, fixed pilgrims, solo one ghoul, sprint unlock, tally stick text, concept.md:100 edit.
-
-**Ticket-shaped chunks (12; one worker per wide chunk, no splitting).**
-
-| # | Title | Acceptance | Depends |
-|---|---|---|---|
-| 1 | Doc amendments | concept.md:100, VISION, story, attunement-rules, ch1-plan (Bone Button), ch1-zones, creatures cite one anchor; no stale terms | none |
-| 2 | Z00 follow-the-light | no player torch, Tana lights decoy and smothers, sprint at light-drop, spawn to crest <= 75 s, Z00Tests updated | 1 |
-| 3 | Pilgrim pick | no creator; solo picks; co-op cannot pick the same; fallback by slot; old saves load | none |
-| 4 | DrawState and kneel | per-player pips, scars, vein, not saved; kneel state; restore 3 s, absorb ~1 s; GuideBoss, Ch1Outcomes, GuideBossTests untouched; tests for solo and each co-op case | none |
-| 5 | Cairn light and repel | dark until first Draw; teal 7FD6C8; rings 6 and 12 m; ghouls flee; works with T-686 states; later cairns light on approach | 4 |
-| 6 | Ghoul tuning and counts | solo one ghoul, co-op +60%; slam 6-10 m; one attack table | none |
-| 7 | First Draw beat | restored: wake, sit, button; absorbed: residue, coat; cairn; dry line | 4, 5 |
-| 8 | Tana script as data | 28 lines, 3 name beats, cooldowns, variants | 3 |
-| 9 | Tally stick | text, inspect, brand, solo and co-op variants, the Snett rename, Ansel stone | 1 |
-| 10 | Staging and look | grade, moon rim, accents, look-back valley, optional S1 claim | 2, 3 |
-| 11 | Boss Draw | restore and absorb at the kneel through DrawState, co-op split | 4, 7 |
-| 12 | Power glue | pip strike x2 plus stagger, half-pip x1.5, scar debit, rest clears scar except S1, vein persists | 4 |
-
-Chunks are created as tickets T-694 to T-701 (from their titles): T-694 chunk 1; T-695 chunks 4 and 12; T-696 chunk 3; T-697 chunks 2 and 6; T-698 chunks 5 and 7; T-699 chunks 8 and 9 plus exploration pacing; T-700 chunk 11; T-701 chunk 10.
-
-**Unverified.** Code facts (`Ch1Shrine` proximity lighting, `Ch1Rest.Rest`, HP floor on the ghoul, T-686 perception states, join flow) are taken from the section writers, not rechecked. That the S1 to S5 rests exist as listed is unverified. All numbers are [guess] (ring sizes, ~1.0 s absorb, 35% heal, colours).
-
-**Riskiest assumptions.**
-1. The kneel state, DrawState and cairn gating land by the 12-12 checkpoint. Everything on the thesis beat hangs on chunk 4.
-2. A rig-aware co-op picker is cheap. If not, co-op falls back to slot order.
-3. A scar of -10% HP for a two-minute stretch is enough to feel absorb. It probably is not; the felt difference rests on the pip, the vein and the ring.
-4. Repel and teal cairn visuals read without ice-white, and ghoul flee code does not fight the shipped perception states.
-5. Art effort fits: the never-cut set is about 5.0 days against 5 working days, with no slack for the Blender run or the vein shader.
-
-## 13. Co-op playtest checklist (two pads, 12-14, ad hoc, no QA run)
-
-1. P2 spawns from frame one at Z00; both names heard; sticks match grain.
-2. Each takes their own kit; one leaving does not hang the other.
-3. Cairn fight: both get a run-in and a slam; the target switches.
-4. Kneel: both prompts show; neither reads "I was locked out".
-5. Both absorb: half a pip each, two veins, full scars.
-6. One absorbs, one restores: target ends; restorer's hand plays out and they say "I still healed".
-7. Both restore: ring 3 s, cairn 12 m.
-8. Late partner (past 8 m): acts normally or sees the lit cairn.
-9. Partner down at resolve: no pip, no recovery; revive still works.
-10. Cairn lights once; ghouls flee; torch draws them.
-11. S1 rest: scar stays until S2.
-12. W1: each takes their own bow.
-13. Z02: independent choices; Orrin line matches.
-14. S5: Tana stops at the ring edge; both rest on own prompts.
-15. Boss: both names; every outcome mix; look-back single viewport.
-16. Solo pass: nothing waits for an absent partner.
