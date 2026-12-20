@@ -2,7 +2,7 @@
  "version": 1,
  "name": "ch1-low-road",
  "map": {
-  "height": 360,
+  "height": 440,
   "z_origin": 360,
   "units": "metres",
   "origin_in_world_map_v1": [
@@ -403,6 +403,110 @@
    "params": {
     "hills_in_zone": 1.5
    }
+  },
+  {
+   "id": "Z07",
+   "name": "Far bank",
+   "major": false,
+   "elevation": 0.5,
+   "ceiling": 0,
+   "tags": [
+    "optional",
+    "far-bank"
+   ],
+   "outline": [
+    [
+     140,
+     330
+    ],
+    [
+     200,
+     312
+    ],
+    [
+     250,
+     290
+    ],
+    [
+     290,
+     280
+    ],
+    [
+     330,
+     272
+    ],
+    [
+     360,
+     274
+    ],
+    [
+     392,
+     266
+    ],
+    [
+     428,
+     252
+    ],
+    [
+     452,
+     240
+    ],
+    [
+     478,
+     242
+    ],
+    [
+     496,
+     260
+    ],
+    [
+     530,
+     282
+    ],
+    [
+     590,
+     298
+    ],
+    [
+     650,
+     306
+    ],
+    [
+     710,
+     298
+    ],
+    [
+     760,
+     418
+    ],
+    [
+     650,
+     432
+    ],
+    [
+     530,
+     426
+    ],
+    [
+     410,
+     434
+    ],
+    [
+     290,
+     430
+    ],
+    [
+     190,
+     422
+    ],
+    [
+     132,
+     404
+    ]
+   ],
+   "params": {
+    "hills_in_zone": 0.8
+   }
   }
  ],
  "links": [
@@ -484,6 +588,34 @@
     104.05
    ],
    "width": 4,
+   "kind": "optional"
+  },
+  {
+   "from": "Z02",
+   "to": "Z07",
+   "a": [
+    315.94,
+    255.59
+   ],
+   "b": [
+    315.58,
+    274.88
+   ],
+   "width": 4,
+   "kind": "optional"
+  },
+  {
+   "from": "Z03",
+   "to": "Z07",
+   "a": [
+    696.84,
+    231.82
+   ],
+   "b": [
+    701.75,
+    299.1
+   ],
+   "width": 3,
    "kind": "optional"
   }
  ],
@@ -4435,6 +4567,2653 @@
    "centre": [
     482,
     86
+   ]
+  },
+  {
+   "type": "bowl",
+   "centre": [
+    610,
+    362
+   ],
+   "radius": 58,
+   "depth": 0.8,
+   "lip": 0.3,
+   "floor_radius": 38,
+   "lip_run": 4,
+   "wall_power": 1.6
+  },
+  {
+   "type": "bowl",
+   "centre": [
+    604,
+    366
+   ],
+   "radius": 20,
+   "depth": 0.5,
+   "lip": 0.3,
+   "floor_radius": 8,
+   "lip_run": 4,
+   "wall_power": 1.6
+  },
+  {
+   "type": "ridge",
+   "path": [
+    [
+     528,
+     318
+    ],
+    [
+     570,
+     320
+    ],
+    [
+     620,
+     322
+    ],
+    [
+     668,
+     320
+    ],
+    [
+     700,
+     314
+    ]
+   ],
+   "crest_width": 8,
+   "height": 2,
+   "left": 9,
+   "right": 9
+  },
+  {
+   "type": "ridge",
+   "path": [
+    [
+     536,
+     412
+    ],
+    [
+     590,
+     414
+    ],
+    [
+     650,
+     410
+    ],
+    [
+     690,
+     402
+    ]
+   ],
+   "crest_width": 8,
+   "height": 1.6,
+   "left": 9,
+   "right": 9
+  },
+  {
+   "type": "stream",
+   "path": [
+    [
+     545,
+     352
+    ],
+    [
+     570,
+     364
+    ],
+    [
+     596,
+     386
+    ],
+    [
+     626,
+     391
+    ],
+    [
+     662,
+     386
+    ]
+   ],
+   "width": 3,
+   "bank": 0.8
+  },
+  {
+   "type": "stream",
+   "path": [
+    [
+     582,
+     336
+    ],
+    [
+     590,
+     356
+    ],
+    [
+     596,
+     386
+    ]
+   ],
+   "width": 2,
+   "bank": 0.8
+  },
+  {
+   "type": "stream",
+   "path": [
+    [
+     664,
+     346
+    ],
+    [
+     652,
+     366
+    ],
+    [
+     640,
+     392
+    ]
+   ],
+   "width": 2.2,
+   "bank": 0.8
+  },
+  {
+   "type": "cutbank",
+   "path": [
+    [
+     570,
+     364
+    ],
+    [
+     596,
+     386
+    ]
+   ],
+   "right": {
+    "height": 1.3,
+    "slope": 1,
+    "start": 2
+   },
+   "left": {
+    "height": 0.2,
+    "slope": 0.15
+   },
+   "reach": 8
+  },
+  {
+   "type": "cutbank",
+   "path": [
+    [
+     626,
+     391
+    ],
+    [
+     662,
+     386
+    ]
+   ],
+   "right": {
+    "height": 1.1,
+    "slope": 1,
+    "start": 2
+   },
+   "left": {
+    "height": 0.2,
+    "slope": 0.15
+   },
+   "reach": 8
+  },
+  {
+   "type": "water",
+   "centre": [
+    556,
+    372
+   ],
+   "radii": [
+    7,
+    4
+   ],
+   "depth": 0.4
+  },
+  {
+   "type": "water",
+   "centre": [
+    574,
+    356
+   ],
+   "radii": [
+    4,
+    3
+   ],
+   "depth": 0.4
+  },
+  {
+   "type": "water",
+   "centre": [
+    588,
+    394
+   ],
+   "radii": [
+    9,
+    5
+   ],
+   "depth": 0.4
+  },
+  {
+   "type": "water",
+   "centre": [
+    634,
+    398
+   ],
+   "radii": [
+    14,
+    7
+   ],
+   "depth": 0.6
+  },
+  {
+   "type": "water",
+   "centre": [
+    656,
+    368
+   ],
+   "radii": [
+    5,
+    3.5
+   ],
+   "depth": 0.4
+  },
+  {
+   "type": "water",
+   "centre": [
+    566,
+    346
+   ],
+   "radii": [
+    5,
+    3
+   ],
+   "depth": 0.4
+  },
+  {
+   "type": "water",
+   "centre": [
+    648,
+    342
+   ],
+   "radii": [
+    6,
+    3.5
+   ],
+   "depth": 0.4
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     549.5,
+     358
+    ],
+    [
+     554.5,
+     359
+    ]
+   ],
+   "width": 3,
+   "height": 0.7
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     559.5,
+     390
+    ],
+    [
+     564.5,
+     391
+    ]
+   ],
+   "width": 3,
+   "height": 0.7
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     577.5,
+     372
+    ],
+    [
+     582.5,
+     373
+    ]
+   ],
+   "width": 3,
+   "height": 0.7
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     591.5,
+     352
+    ],
+    [
+     596.5,
+     353
+    ]
+   ],
+   "width": 3,
+   "height": 0.7
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     609.5,
+     396
+    ],
+    [
+     614.5,
+     397
+    ]
+   ],
+   "width": 3,
+   "height": 0.7
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     619.5,
+     358
+    ],
+    [
+     624.5,
+     359
+    ]
+   ],
+   "width": 3,
+   "height": 0.7
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     639.5,
+     372
+    ],
+    [
+     644.5,
+     373
+    ]
+   ],
+   "width": 3,
+   "height": 0.7
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     655.5,
+     356
+    ],
+    [
+     660.5,
+     357
+    ]
+   ],
+   "width": 3,
+   "height": 0.7
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     665.5,
+     376
+    ],
+    [
+     670.5,
+     377
+    ]
+   ],
+   "width": 3,
+   "height": 0.7
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     673.5,
+     392
+    ],
+    [
+     678.5,
+     393
+    ]
+   ],
+   "width": 3,
+   "height": 0.7
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     545.5,
+     336
+    ],
+    [
+     550.5,
+     337
+    ]
+   ],
+   "width": 3,
+   "height": 0.7
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     597.5,
+     340
+    ],
+    [
+     602.5,
+     341
+    ]
+   ],
+   "width": 3,
+   "height": 0.7
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     630,
+     356
+    ],
+    [
+     652,
+     352
+    ]
+   ],
+   "width": 8,
+   "height": 1.2
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     600,
+     372
+    ],
+    [
+     628,
+     372
+    ]
+   ],
+   "width": 7,
+   "height": 1
+  },
+  {
+   "type": "ridge",
+   "path": [
+    [
+     576,
+     354
+    ],
+    [
+     600,
+     368
+    ],
+    [
+     622,
+     372
+    ]
+   ],
+   "crest_width": 2.5,
+   "height": 0.6,
+   "left": 4,
+   "right": 4
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     536,
+     334
+    ],
+    [
+     560,
+     346
+    ],
+    [
+     585,
+     358
+    ],
+    [
+     598,
+     368
+    ]
+   ],
+   "width": 1.6,
+   "height": -0.15
+  },
+  {
+   "type": "path",
+   "role": "alt",
+   "path": [
+    [
+     520,
+     320
+    ],
+    [
+     540,
+     332
+    ],
+    [
+     560,
+     344
+    ],
+    [
+     580,
+     357
+    ],
+    [
+     598,
+     367
+    ]
+   ],
+   "width": 1.8
+  },
+  {
+   "type": "path",
+   "role": "alt",
+   "path": [
+    [
+     598,
+     367
+    ],
+    [
+     622,
+     372
+    ],
+    [
+     640,
+     366
+    ],
+    [
+     652,
+     354
+    ],
+    [
+     668,
+     338
+    ],
+    [
+     684,
+     326
+    ],
+    [
+     702,
+     301
+    ]
+   ],
+   "width": 1.8
+  },
+  {
+   "type": "path",
+   "role": "alt",
+   "path": [
+    [
+     600,
+     372
+    ],
+    [
+     586,
+     378
+    ]
+   ],
+   "width": 1.4
+  },
+  {
+   "type": "marker",
+   "id": "island-cache",
+   "kind": "cache",
+   "zone": "Z07",
+   "at": [
+    642,
+    354
+   ],
+   "note": "island cache on the largest islet",
+   "centre": [
+    642,
+    354
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "marsh-lure-cache",
+   "kind": "cache",
+   "zone": "Z07",
+   "at": [
+    562,
+    390
+   ],
+   "note": "lure cache on a side islet, past a plank spur",
+   "centre": [
+    562,
+    390
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "marsh-sunk-cart",
+   "kind": "glimpse",
+   "zone": "Z07",
+   "at": [
+    598,
+    371
+   ],
+   "prop": "sunk-cart",
+   "centre": [
+    598,
+    371
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "marsh-plank-gap",
+   "kind": "glimpse",
+   "zone": "Z07",
+   "at": [
+    611,
+    370
+   ],
+   "prop": "broken-plank-gap",
+   "centre": [
+    611,
+    370
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "marsh-peat-dead-1",
+   "kind": "glimpse",
+   "zone": "Z07",
+   "at": [
+    585,
+    354
+   ],
+   "prop": "peat-dead",
+   "centre": [
+    585,
+    354
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "marsh-peat-dead-2",
+   "kind": "glimpse",
+   "zone": "Z07",
+   "at": [
+    610,
+    362
+   ],
+   "prop": "peat-dead",
+   "centre": [
+    610,
+    362
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "marsh-peat-dead-3",
+   "kind": "glimpse",
+   "zone": "Z07",
+   "at": [
+    626,
+    356
+   ],
+   "prop": "peat-dead",
+   "centre": [
+    626,
+    356
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "marsh-peat-dead-4",
+   "kind": "glimpse",
+   "zone": "Z07",
+   "at": [
+    598,
+    380
+   ],
+   "prop": "peat-dead",
+   "centre": [
+    598,
+    380
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "marsh-still-leak",
+   "kind": "glimpse",
+   "zone": "Z07",
+   "at": [
+    604,
+    366
+   ],
+   "prop": "still-leak",
+   "centre": [
+    604,
+    366
+   ]
+  },
+  {
+   "type": "shrine",
+   "id": "S2e",
+   "n": 13,
+   "zone": "Z07",
+   "at": [
+    682,
+    330
+   ],
+   "centre": [
+    682,
+    330
+   ]
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     316,
+     277
+    ],
+    [
+     322,
+     290
+    ]
+   ],
+   "width": 3,
+   "height": -0.6
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     334,
+     296
+    ],
+    [
+     330,
+     284
+    ]
+   ],
+   "width": 2,
+   "height": -0.3
+  },
+  {
+   "type": "water",
+   "centre": [
+    326,
+    273
+   ],
+   "radii": [
+    5,
+    3
+   ],
+   "depth": 0.4
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     334,
+     308
+    ],
+    [
+     347,
+     304
+    ]
+   ],
+   "width": 8,
+   "height": 0.4
+  },
+  {
+   "type": "cutbank",
+   "path": [
+    [
+     296,
+     288
+    ],
+    [
+     340,
+     292
+    ],
+    [
+     384,
+     298
+    ]
+   ],
+   "right": {
+    "height": 0.8,
+    "slope": 1,
+    "start": 2
+   },
+   "left": {
+    "height": 0.2,
+    "slope": 0.15
+   },
+   "reach": 8
+  },
+  {
+   "type": "ridge",
+   "path": [
+    [
+     352,
+     316
+    ],
+    [
+     372,
+     322
+    ]
+   ],
+   "crest_width": 1,
+   "height": 0.8,
+   "left": 1.5,
+   "right": 1.5
+  },
+  {
+   "type": "marker",
+   "id": "hut-coin-jar",
+   "kind": "glimpse",
+   "zone": "Z07",
+   "at": [
+    338,
+    308
+   ],
+   "prop": "coin-jar",
+   "centre": [
+    338,
+    308
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "hut-skiff",
+   "kind": "glimpse",
+   "zone": "Z07",
+   "at": [
+    322,
+    292
+   ],
+   "prop": "hauled-out-skiff",
+   "centre": [
+    322,
+    292
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "hut-net-rack",
+   "kind": "glimpse",
+   "zone": "Z07",
+   "at": [
+    352,
+    300
+   ],
+   "prop": "net-rack",
+   "centre": [
+    352,
+    300
+   ]
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     172,
+     338
+    ],
+    [
+     220,
+     342
+    ]
+   ],
+   "width": 16,
+   "height": 0.5
+  },
+  {
+   "type": "ridge",
+   "path": [
+    [
+     168,
+     322
+    ],
+    [
+     172,
+     352
+    ],
+    [
+     196,
+     372
+    ],
+    [
+     226,
+     366
+    ],
+    [
+     238,
+     342
+    ]
+   ],
+   "crest_width": 3,
+   "height": 1.2,
+   "left": 3,
+   "right": 3
+  },
+  {
+   "type": "bowl",
+   "centre": [
+    178,
+    334
+   ],
+   "radius": 2.5,
+   "depth": 0.3,
+   "lip": 0.1,
+   "floor_radius": 1.2,
+   "lip_run": 4,
+   "wall_power": 1.6
+  },
+  {
+   "type": "bowl",
+   "centre": [
+    184,
+    352
+   ],
+   "radius": 2.5,
+   "depth": 0.3,
+   "lip": 0.1,
+   "floor_radius": 1.2,
+   "lip_run": 4,
+   "wall_power": 1.6
+  },
+  {
+   "type": "bowl",
+   "centre": [
+    210,
+    336
+   ],
+   "radius": 2.5,
+   "depth": 0.3,
+   "lip": 0.1,
+   "floor_radius": 1.2,
+   "lip_run": 4,
+   "wall_power": 1.6
+  },
+  {
+   "type": "bowl",
+   "centre": [
+    224,
+    352
+   ],
+   "radius": 2.5,
+   "depth": 0.3,
+   "lip": 0.1,
+   "floor_radius": 1.2,
+   "lip_run": 4,
+   "wall_power": 1.6
+  },
+  {
+   "type": "bowl",
+   "centre": [
+    204,
+    364
+   ],
+   "radius": 2.5,
+   "depth": 0.3,
+   "lip": 0.1,
+   "floor_radius": 1.2,
+   "lip_run": 4,
+   "wall_power": 1.6
+  },
+  {
+   "type": "bowl",
+   "centre": [
+    234,
+    360
+   ],
+   "radius": 5,
+   "depth": 1.2,
+   "lip": 0.4,
+   "floor_radius": 3,
+   "lip_run": 4,
+   "wall_power": 1.6
+  },
+  {
+   "type": "ridge",
+   "path": [
+    [
+     242,
+     352
+    ],
+    [
+     248,
+     364
+    ]
+   ],
+   "crest_width": 2,
+   "height": 1,
+   "left": 2,
+   "right": 2
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     170,
+     366
+    ],
+    [
+     180,
+     370
+    ]
+   ],
+   "width": 2,
+   "height": -0.8
+  },
+  {
+   "type": "path",
+   "role": "alt",
+   "path": [
+    [
+     316,
+     346
+    ],
+    [
+     270,
+     340
+    ],
+    [
+     236,
+     338
+    ],
+    [
+     212,
+     340
+    ]
+   ],
+   "width": 2
+  },
+  {
+   "type": "marker",
+   "id": "camp-name-stone",
+   "kind": "glimpse",
+   "zone": "Z07",
+   "at": [
+    214,
+    330
+   ],
+   "prop": "chiselled-name-stone",
+   "centre": [
+    214,
+    330
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "camp-tally-cart",
+   "kind": "glimpse",
+   "zone": "Z07",
+   "at": [
+    188,
+    334
+   ],
+   "prop": "tally-cart",
+   "centre": [
+    188,
+    334
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "camp-flagpoles",
+   "kind": "glimpse",
+   "zone": "Z07",
+   "at": [
+    172,
+    326
+   ],
+   "prop": "empty-flagpoles",
+   "centre": [
+    172,
+    326
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "camp-latrine",
+   "kind": "glimpse",
+   "zone": "Z07",
+   "at": [
+    174,
+    368
+   ],
+   "prop": "latrine-trench",
+   "centre": [
+    174,
+    368
+   ]
+  },
+  {
+   "type": "bowl",
+   "centre": [
+    838,
+    108
+   ],
+   "radius": 6,
+   "depth": 2.5,
+   "lip": 0.8,
+   "floor_radius": 3,
+   "lip_run": 4,
+   "wall_power": 1.6
+  },
+  {
+   "type": "ridge",
+   "path": [
+    [
+     828,
+     116
+    ],
+    [
+     844,
+     122
+    ]
+   ],
+   "crest_width": 2,
+   "height": 1.5,
+   "left": 3,
+   "right": 3
+  },
+  {
+   "type": "bowl",
+   "centre": [
+    836,
+    100
+   ],
+   "radius": 24,
+   "depth": 0.5,
+   "lip": 0.3,
+   "floor_radius": 14,
+   "lip_run": 4,
+   "wall_power": 1.6
+  },
+  {
+   "type": "water",
+   "centre": [
+    840,
+    92
+   ],
+   "radii": [
+    5,
+    3.5
+   ],
+   "depth": 0.4
+  },
+  {
+   "type": "water",
+   "centre": [
+    852,
+    104
+   ],
+   "radii": [
+    4,
+    3
+   ],
+   "depth": 0.4
+  },
+  {
+   "type": "stream",
+   "path": [
+    [
+     826,
+     106
+    ],
+    [
+     814,
+     118
+    ],
+    [
+     800,
+     126
+    ]
+   ],
+   "width": 1.8,
+   "bank": 0.8
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     827.5,
+     92
+    ],
+    [
+     832.5,
+     93
+    ]
+   ],
+   "width": 3,
+   "height": 0.3
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     843.5,
+     96
+    ],
+    [
+     848.5,
+     97
+    ]
+   ],
+   "width": 3,
+   "height": 0.3
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     817.5,
+     108
+    ],
+    [
+     822.5,
+     109
+    ]
+   ],
+   "width": 3,
+   "height": 0.3
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     849.5,
+     114
+    ],
+    [
+     854.5,
+     115
+    ]
+   ],
+   "width": 3,
+   "height": 0.3
+  },
+  {
+   "type": "path",
+   "role": "alt",
+   "path": [
+    [
+     782,
+     100
+    ],
+    [
+     800,
+     103
+    ],
+    [
+     818,
+     106
+    ],
+    [
+     832,
+     108
+    ]
+   ],
+   "width": 1.6
+  },
+  {
+   "type": "marker",
+   "id": "bone-pit-cache",
+   "kind": "cache",
+   "zone": "Z04",
+   "at": [
+    846,
+    114
+   ],
+   "note": "essence cache on the far side of the pit",
+   "centre": [
+    846,
+    114
+   ]
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     478,
+     62
+    ],
+    [
+     492,
+     62
+    ]
+   ],
+   "width": 8,
+   "height": 3.5
+  },
+  {
+   "type": "cliff",
+   "path": [
+    [
+     474,
+     56
+    ],
+    [
+     482,
+     50
+    ],
+    [
+     494,
+     52
+    ]
+   ],
+   "tiers": [
+    {
+     "rise": 4,
+     "run": 2.4
+    }
+   ],
+   "breakup": 0.3,
+   "foot_noise": 1,
+   "tier_noise": 1
+  },
+  {
+   "type": "bowl",
+   "centre": [
+    480,
+    66
+   ],
+   "radius": 3.5,
+   "depth": 1.5,
+   "lip": 0.2,
+   "floor_radius": 2,
+   "lip_run": 4,
+   "wall_power": 1.6
+  },
+  {
+   "type": "bowl",
+   "centre": [
+    491,
+    64
+   ],
+   "radius": 3.5,
+   "depth": 1.5,
+   "lip": 0.2,
+   "floor_radius": 2,
+   "lip_run": 4,
+   "wall_power": 1.6
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     483,
+     66
+    ],
+    [
+     488,
+     64
+    ]
+   ],
+   "width": 1.5,
+   "height": -1
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     468.5,
+     66
+    ],
+    [
+     471.5,
+     67
+    ]
+   ],
+   "width": 2,
+   "height": 1
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     494.5,
+     58
+    ],
+    [
+     497.5,
+     59
+    ]
+   ],
+   "width": 2,
+   "height": 1
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     472.5,
+     72
+    ],
+    [
+     475.5,
+     73
+    ]
+   ],
+   "width": 2,
+   "height": 1
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     488.5,
+     72
+    ],
+    [
+     491.5,
+     73
+    ]
+   ],
+   "width": 2,
+   "height": 1
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     476,
+     74
+    ],
+    [
+     484,
+     74
+    ]
+   ],
+   "width": 6,
+   "height": 0.4
+  },
+  {
+   "type": "marker",
+   "id": "tor-muster-cairn",
+   "kind": "glimpse",
+   "zone": "Z06",
+   "at": [
+    482,
+    76
+   ],
+   "prop": "muster-cairn",
+   "centre": [
+    482,
+    76
+   ]
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     478,
+     216
+    ],
+    [
+     479,
+     217
+    ]
+   ],
+   "width": 3,
+   "height": -2
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     472,
+     230
+    ],
+    [
+     482,
+     234
+    ]
+   ],
+   "width": 4,
+   "height": 0.6
+  },
+  {
+   "type": "ridge",
+   "path": [
+    [
+     466,
+     244
+    ],
+    [
+     476,
+     246
+    ],
+    [
+     488,
+     244
+    ]
+   ],
+   "crest_width": 4,
+   "height": 2.5,
+   "left": 4,
+   "right": 3
+  },
+  {
+   "type": "path",
+   "role": "alt",
+   "path": [
+    [
+     476,
+     232
+    ],
+    [
+     470,
+     244
+    ],
+    [
+     466,
+     252
+    ]
+   ],
+   "width": 1.6
+  },
+  {
+   "type": "marker",
+   "id": "cutbank-cache",
+   "kind": "cache",
+   "zone": "Z02",
+   "at": [
+    470,
+    238
+   ],
+   "note": "side niche, spiders above it",
+   "centre": [
+    470,
+    238
+   ]
+  },
+  {
+   "type": "bowl",
+   "centre": [
+    158,
+    206
+   ],
+   "radius": 14,
+   "depth": 1.8,
+   "lip": 0.3,
+   "floor_radius": 6,
+   "lip_run": 4,
+   "wall_power": 1.6
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     144,
+     200
+    ],
+    [
+     148,
+     201
+    ]
+   ],
+   "width": 3,
+   "height": 1.2
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     148,
+     194
+    ],
+    [
+     152,
+     195
+    ]
+   ],
+   "width": 3,
+   "height": 1.2
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     166,
+     196
+    ],
+    [
+     170,
+     197
+    ]
+   ],
+   "width": 3,
+   "height": 1.2
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     168,
+     212
+    ],
+    [
+     172,
+     213
+    ]
+   ],
+   "width": 3,
+   "height": 1.2
+  },
+  {
+   "type": "bowl",
+   "centre": [
+    160,
+    206
+   ],
+   "radius": 1.2,
+   "depth": 0.3,
+   "lip": 0.1,
+   "floor_radius": 0.6,
+   "lip_run": 4,
+   "wall_power": 1.6
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     154,
+     208
+    ],
+    [
+     162,
+     208
+    ]
+   ],
+   "width": 4,
+   "height": 0.2
+  },
+  {
+   "type": "stream",
+   "path": [
+    [
+     158,
+     214
+    ],
+    [
+     154,
+     224
+    ],
+    [
+     150,
+     236
+    ]
+   ],
+   "width": 1.5,
+   "bank": 0.8
+  },
+  {
+   "type": "terrace",
+   "path": [
+    [
+     130,
+     196
+    ],
+    [
+     150,
+     190
+    ]
+   ],
+   "step": 3,
+   "count": 1,
+   "run": 3,
+   "tread": 8,
+   "side": "right"
+  },
+  {
+   "type": "ridge",
+   "path": [
+    [
+     132,
+     200
+    ],
+    [
+     158,
+     196
+    ]
+   ],
+   "crest_width": 1.5,
+   "height": 0.8,
+   "left": 2,
+   "right": 2
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     134.5,
+     188
+    ],
+    [
+     137.5,
+     189
+    ]
+   ],
+   "width": 2,
+   "height": 0.9
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     144.5,
+     186
+    ],
+    [
+     147.5,
+     187
+    ]
+   ],
+   "width": 2,
+   "height": 0.9
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     150.5,
+     188
+    ],
+    [
+     153.5,
+     189
+    ]
+   ],
+   "width": 2,
+   "height": 0.9
+  },
+  {
+   "type": "path",
+   "role": "alt",
+   "path": [
+    [
+     150,
+     206
+    ],
+    [
+     146,
+     198
+    ],
+    [
+     143,
+     193
+    ]
+   ],
+   "width": 1.4
+  },
+  {
+   "type": "marker",
+   "id": "ledge-view",
+   "kind": "vista",
+   "zone": "Z01",
+   "at": [
+    143,
+    193
+   ],
+   "yaw": 200,
+   "centre": [
+    143,
+    193
+   ]
+  },
+  {
+   "type": "ridge",
+   "path": [
+    [
+     84,
+     262
+    ],
+    [
+     100,
+     262
+    ],
+    [
+     100,
+     274
+    ],
+    [
+     84,
+     274
+    ],
+    [
+     84,
+     262
+    ]
+   ],
+   "crest_width": 0.8,
+   "height": 0.7,
+   "left": 1,
+   "right": 1
+  },
+  {
+   "type": "ridge",
+   "path": [
+    [
+     102,
+     264
+    ],
+    [
+     110,
+     264
+    ],
+    [
+     110,
+     270
+    ],
+    [
+     102,
+     270
+    ]
+   ],
+   "crest_width": 0.8,
+   "height": 0.7,
+   "left": 1,
+   "right": 1
+  },
+  {
+   "type": "terrace",
+   "path": [
+    [
+     70,
+     280
+    ],
+    [
+     110,
+     284
+    ]
+   ],
+   "step": 0.8,
+   "count": 2,
+   "run": 4,
+   "tread": 6,
+   "side": "right"
+  },
+  {
+   "type": "water",
+   "centre": [
+    72,
+    262
+   ],
+   "radii": [
+    5,
+    3.5
+   ],
+   "depth": 0.5
+  },
+  {
+   "type": "relief",
+   "path": [
+    [
+     78,
+     254
+    ],
+    [
+     82,
+     256
+    ]
+   ],
+   "width": 3,
+   "height": 1.2
+  },
+  {
+   "type": "path",
+   "role": "alt",
+   "path": [
+    [
+     60,
+     250
+    ],
+    [
+     76,
+     260
+    ],
+    [
+     84,
+     268
+    ]
+   ],
+   "width": 1
+  },
+  {
+   "type": "path",
+   "role": "alt",
+   "path": [
+    [
+     112,
+     282
+    ],
+    [
+     100,
+     276
+    ],
+    [
+     92,
+     270
+    ]
+   ],
+   "width": 1
+  },
+  {
+   "type": "terrace",
+   "path": [
+    [
+     610,
+     126
+    ],
+    [
+     650,
+     118
+    ]
+   ],
+   "step": 2.5,
+   "count": 1,
+   "run": 3,
+   "tread": 6,
+   "side": "right"
+  },
+  {
+   "type": "marker",
+   "id": "roof-view",
+   "kind": "vista",
+   "zone": "Z03",
+   "at": [
+    628,
+    120
+   ],
+   "yaw": 180,
+   "centre": [
+    628,
+    120
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "roof-boost",
+   "kind": "glimpse",
+   "zone": "Z03",
+   "at": [
+    622,
+    128
+   ],
+   "prop": "co-op-boost-spot",
+   "centre": [
+    622,
+    128
+   ]
+  },
+  {
+   "type": "path",
+   "role": "alt",
+   "path": [
+    [
+     316,
+     277
+    ],
+    [
+     322,
+     292
+    ],
+    [
+     334,
+     300
+    ]
+   ],
+   "width": 2.5
+  },
+  {
+   "type": "path",
+   "role": "alt",
+   "path": [
+    [
+     334,
+     300
+    ],
+    [
+     300,
+     322
+    ],
+    [
+     250,
+     338
+    ],
+    [
+     196,
+     346
+    ]
+   ],
+   "width": 2.5
+  },
+  {
+   "type": "path",
+   "role": "alt",
+   "path": [
+    [
+     334,
+     300
+    ],
+    [
+     380,
+     322
+    ],
+    [
+     450,
+     340
+    ],
+    [
+     520,
+     320
+    ]
+   ],
+   "width": 2.5
+  },
+  {
+   "type": "building",
+   "kind": "ruin",
+   "centre": [
+    340,
+    306
+   ],
+   "size": [
+    8,
+    6,
+    3.2
+   ],
+   "yaw": 15,
+   "open": [
+    "n"
+   ],
+   "label": "Ferryman's hut"
+  },
+  {
+   "type": "building",
+   "kind": "ruin",
+   "centre": [
+    196,
+    352
+   ],
+   "size": [
+    14,
+    9,
+    0.6
+   ],
+   "yaw": -10,
+   "label": "Field-hospital footing, war camp"
+  },
+  {
+   "type": "marker",
+   "id": "ferry-hut",
+   "kind": "landmark",
+   "zone": "Z07",
+   "at": [
+    340,
+    306
+   ],
+   "model": "ferry-hut",
+   "note": "ferryman's hut: coin jar of city-minted coins only, a window light seen from the road",
+   "centre": [
+    340,
+    306
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "cue-ferry-light",
+   "kind": "detour-cue",
+   "zone": "Z07",
+   "at": [
+    336,
+    302
+   ],
+   "cue": "window-light",
+   "centre": [
+    336,
+    302
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "cue-far-bank-rope",
+   "kind": "detour-cue",
+   "zone": "Z02",
+   "at": [
+    313,
+    262
+   ],
+   "cue": "broken-ferry-rope",
+   "centre": [
+    313,
+    262
+   ]
+  },
+  {
+   "type": "shrine",
+   "id": "S2d",
+   "n": 12,
+   "zone": "Z07",
+   "at": [
+    330,
+    312
+   ],
+   "centre": [
+    330,
+    312
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "war-camp",
+   "kind": "hollow",
+   "zone": "Z07",
+   "at": [
+    196,
+    340
+   ],
+   "radius": 18,
+   "contains": [
+    "tent-footings",
+    "flags-removed",
+    "chiselled-name-stone",
+    "two-hand-tally",
+    "keepsake"
+   ],
+   "note": "war camp: the war is forgotten because it was removed, shown by objects only",
+   "centre": [
+    196,
+    340
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "marsh-corpse-road",
+   "kind": "marsh",
+   "zone": "Z07",
+   "at": [
+    600,
+    352
+   ],
+   "radius": 34,
+   "contains": [
+    "plank-walkway",
+    "cart-ruts-in-not-out",
+    "peat-preserved-dead",
+    "still-leak",
+    "island-cache"
+   ],
+   "note": "who was dumped; one small leak of the Still",
+   "centre": [
+    600,
+    352
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "E-Z07-marsh-walker",
+   "kind": "encounter",
+   "zone": "Z07",
+   "at": [
+    604,
+    366
+   ],
+   "aggro_radius": 24,
+   "count": 1,
+   "species": "marsh-walker",
+   "role": "mini-boss",
+   "kneel": 1,
+   "fog_only": 1,
+   "note": "a corrupted person; moves only in fog; kneeling Draw target",
+   "centre": [
+    604,
+    366
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "bridge-drop",
+   "kind": "bridge",
+   "zone": "Z03",
+   "at": [
+    701,
+    270
+   ],
+   "drop_from": "far",
+   "note": "plank bridge that can only be dropped from the far bank; lands near the Z03 yard",
+   "centre": [
+    701,
+    270
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "E-Z07-camp-ghoul",
+   "kind": "encounter",
+   "zone": "Z07",
+   "at": [
+    190,
+    357
+   ],
+   "aggro_radius": 16,
+   "count": 1,
+   "species": "ghoul",
+   "role": "standard",
+   "note": "among the field-hospital footing, where the dead were left",
+   "centre": [
+    190,
+    357
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "E-Z07-woods-boars",
+   "kind": "encounter",
+   "zone": "Z07",
+   "at": [
+    452,
+    340
+   ],
+   "aggro_radius": 14,
+   "count": 2,
+   "species": "boar",
+   "role": "standard",
+   "note": "boar group in the far-bank woods, off the ferry track",
+   "centre": [
+    452,
+    340
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "ruts-marsh",
+   "kind": "glimpse",
+   "zone": "Z07",
+   "at": [
+    556,
+    342
+   ],
+   "prop": "cart-ruts",
+   "centre": [
+    556,
+    342
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "cellar-entry",
+   "kind": "dungeon-entry",
+   "zone": "Z03",
+   "at": [
+    668,
+    180
+   ],
+   "map": "ch1-cellar",
+   "via": "collapsed-yard-floor",
+   "also": [
+    688,
+    200
+   ],
+   "note": "A1 plague cellar; well shaft ladder is the second way in",
+   "centre": [
+    668,
+    180
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "cellar-exit",
+   "kind": "dungeon-exit",
+   "zone": "Z03",
+   "at": [
+    731,
+    158
+   ],
+   "map": "ch1-cellar",
+   "note": "cracked cellar wall into the hollow-way east of the yard; stays open once used",
+   "centre": [
+    731,
+    158
+   ]
+  },
+  {
+   "type": "cliff",
+   "path": [
+    [
+     852,
+     152
+    ],
+    [
+     866,
+     144
+    ],
+    [
+     884,
+     141
+    ],
+    [
+     900,
+     148
+    ]
+   ],
+   "tiers": [
+    {
+     "rise": 5,
+     "run": 2.4
+    },
+    {
+     "rise": 3,
+     "run": 4,
+     "ledge": 3,
+     "ledge_slope": 0.45
+    }
+   ],
+   "breakup": 0.35,
+   "foot_noise": 2.5,
+   "tier_noise": 3,
+   "scree": {
+    "width": 14,
+    "extent": 9,
+    "angle": 35,
+    "at": 0.5,
+    "tongues": 0.4
+   },
+   "boulders": {
+    "count": 8,
+    "spread": 10,
+    "scale": [
+     1.2,
+     2.2
+    ]
+   }
+  },
+  {
+   "type": "marker",
+   "id": "mine-entry",
+   "kind": "dungeon-entry",
+   "zone": "Z05",
+   "at": [
+    876,
+    143
+   ],
+   "map": "ch1-mine",
+   "note": "A2 drift mine adit in the rock face on the Z04 to Z05 approach, before the arena",
+   "centre": [
+    876,
+    143
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "mine-exit-gate",
+   "kind": "dungeon-exit",
+   "zone": "Z04",
+   "at": [
+    836,
+    120
+   ],
+   "map": "ch1-mine",
+   "note": "the loop: a bar lifted from inside opens a gate onto the Z04 rim path; stays open",
+   "centre": [
+    836,
+    120
+   ]
+  },
+  {
+   "type": "water",
+   "centre": [
+    818,
+    100
+   ],
+   "radii": [
+    8,
+    5
+   ],
+   "depth": 0.4
+  },
+  {
+   "type": "marker",
+   "id": "bone-pit",
+   "kind": "hollow",
+   "zone": "Z04",
+   "at": [
+    838,
+    108
+   ],
+   "radius": 6,
+   "contains": [
+    "pit-bones",
+    "lime-scatter",
+    "lore-find"
+   ],
+   "note": "what actually happened; the unaged hand at (790,86) is never touched or framed",
+   "centre": [
+    838,
+    108
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "pilgrim-camp-tally",
+   "kind": "glimpse",
+   "zone": "Z01",
+   "at": [
+    157,
+    211
+   ],
+   "prop": "tally-marks",
+   "centre": [
+    157,
+    211
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "pilgrim-camp-charms",
+   "kind": "glimpse",
+   "zone": "Z01",
+   "at": [
+    162,
+    209
+   ],
+   "prop": "rag-charms",
+   "centre": [
+    162,
+    209
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "E-Z01-camp-ghoul",
+   "kind": "encounter",
+   "zone": "Z01",
+   "at": [
+    166,
+    204
+   ],
+   "aggro_radius": 16,
+   "count": 1,
+   "species": "ghoul",
+   "role": "standard",
+   "sleeping": 1,
+   "wakes_on_loot": 1,
+   "note": "sleeping ghoul; wakes if the body is looted; tell visible on approach",
+   "centre": [
+    166,
+    204
+   ]
+  },
+  {
+   "type": "building",
+   "kind": "ruin",
+   "centre": [
+    92,
+    268
+   ],
+   "size": [
+    16,
+    12,
+    1.1
+   ],
+   "yaw": 6,
+   "label": "Sheepfold"
+  },
+  {
+   "type": "marker",
+   "id": "sheepfold-tally",
+   "kind": "glimpse",
+   "zone": "Z01",
+   "at": [
+    95,
+    270
+   ],
+   "prop": "sheep-tally",
+   "centre": [
+    95,
+    270
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "E-Z01-sheepfold",
+   "kind": "encounter",
+   "zone": "Z01",
+   "at": [
+    100,
+    272
+   ],
+   "aggro_radius": 16,
+   "count": 1,
+   "species": "boar",
+   "role": "standard",
+   "note": "a boar has rooted into the fold in the south forest; the torn turf and snort are the tell",
+   "centre": [
+    100,
+    272
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "cutbank-cave",
+   "kind": "cave",
+   "zone": "Z02",
+   "at": [
+    476,
+    232
+   ],
+   "depth": 8,
+   "note": "undercut cave in the cut bank; one-way drop from the rim at (478,216), exits to the road",
+   "centre": [
+    476,
+    232
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "cutbank-drop",
+   "kind": "one-way-drop",
+   "zone": "Z02",
+   "at": [
+    478,
+    216
+   ],
+   "to": [
+    476,
+    232
+   ],
+   "centre": [
+    478,
+    216
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "E-Z02-cutbank",
+   "kind": "encounter",
+   "zone": "Z02",
+   "at": [
+    476,
+    236
+   ],
+   "aggro_radius": 16,
+   "count": 2,
+   "species": "spider",
+   "role": "standard",
+   "note": "spider pair",
+   "centre": [
+    476,
+    236
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "tor-war-remnants",
+   "kind": "glimpse",
+   "zone": "Z06",
+   "at": [
+    476,
+    74
+   ],
+   "prop": "pike-heads",
+   "centre": [
+    476,
+    74
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "tor-name-stone",
+   "kind": "glimpse",
+   "zone": "Z06",
+   "at": [
+    490,
+    70
+   ],
+   "prop": "name-stone-cut-away",
+   "centre": [
+    490,
+    70
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "tor-chambers",
+   "kind": "hollow",
+   "zone": "Z06",
+   "at": [
+    485,
+    62
+   ],
+   "contains": [
+    "muster-cairn",
+    "passive-tree-shard"
+   ],
+   "note": "one-room passage in the tor",
+   "centre": [
+    485,
+    62
    ]
   },
   {

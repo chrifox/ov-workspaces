@@ -4,10 +4,10 @@ Status: own = made by us with our tools; licensed = licence text in the repo; un
 
 | Asset | Where | Source | Tool | Licence | Status |
 |---|---|---|---|---|---|
-| Valley terrain, cliffs, roads, ruins, waystation, props | Assets/Resources/Ch1/ch1.fbx, ch1.modules.json | design/maps/ch1-low-road.scene.json | unity-tools terrain_mesh (Blender 5.3), our code | own | own |
-| Ch1 scene data | Assets/Resources/Ch1/ch1.scene.json | our map design | hand-authored | own | own |
-| Ch1 ground, mud, rock, stone, cliff, trunk, conifer, water textures and materials | Assets/Resources/Ch1/Materials, Assets/Resources/Ch1 textures | procedural | tools/lumb-art/texgen_ch1.py (Pillow) | own | own |
-| Guide body, eyes, growth, veins | Assets/Resources/Ch1/Guide (Guide.fbx, Guide.prefab, Guide_*.mat, Textures/*) | modelled for Lumb (T-407) | tools/lumb-art Blender script, texgen | own | own |
+| Valley terrain, cliffs, roads, ruins, waystation, props | Assets/Content/Ch1/ch1.fbx, ch1.modules.json | design/maps/ch1-low-road.scene.json | unity-tools terrain_mesh (Blender 5.3), our code | own | own |
+| Ch1 scene data | Assets/Content/Ch1/ch1.scene.json | our map design | hand-authored | own | own |
+| Ch1 ground, mud, rock, stone, cliff, trunk, conifer, water textures and materials | Assets/Content/Ch1/Materials, Assets/Content/Ch1 textures | procedural | tools/lumb-art/texgen_ch1.py (Pillow) | own | own |
+| Guide body, eyes, growth, veins | Assets/Content/Ch1/Guide (Guide.fbx, Guide.prefab, Guide_*.mat, Textures/*) | modelled for Lumb (T-407) | tools/lumb-art Blender script, texgen | own | own |
 | Guide skeleton and animations | Guide rig | tools/lumb-art/guide.py builds GuideRig and its mesh from scratch in Blender, no imported rig or clips (checked 2026-12-03, T-432) | Blender | own | own |
 | Shaders Ch1Sky, Ch1Silhouette, terrain shader | Assets (Rendering) | our code | hand-written | own | own |
 | Dusk lighting profile | Resources/Ch1/Ch1_Dusk | our settings | Unity | own | own |

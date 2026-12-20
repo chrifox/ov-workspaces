@@ -3176,7 +3176,7 @@
     {
       "id": "maps-ch1",
       "title": "Ch 1: The Low Road",
-      "purpose": "Zone maps of the extended Ch1 scene: the main zones Z01 to Z07, their lettered subsections (Z01a, Z03a, Z07c and so on) and the two underground zones, the plague cellar (Z03a) and the drift mine (Z04b). Zone codes are the ids the generator builds terrain from. The extended scene is not installed in design/maps yet (D-211 to D-215).",
+      "purpose": "Zone maps of the extended Ch1 scene: the main zones Z01 to Z07, their lettered subsections (Z01a, Z03a, Z07c and so on) and the two underground zones, the plague cellar (Z03a) and the drift mine (Z04b). Zone codes are the ids the generator builds terrain from.",
       "round": "Reference",
       "chapter": "world",
       "shots": [

@@ -12,5 +12,5 @@ mode        = "auto"
 
 ## Knowledge
 
-- Repo is B:/Users/confo/repos/lumb; scene data is Assets/Resources/Ch1/ch1.scene.json; generator tools are in B:/Users/confo/repos/unity-tools.
+- Repo is B:/Users/confo/repos/lumb; scene data is Assets/Content/Ch1/ch1.scene.json; generator tools are in B:/Users/confo/repos/unity-tools.
 - The boss arena marker is at [958,76], radius 30, in Z05; waymark W5 is at [920.8,80]; the spring marker seed-clean-spring is at [322,236.9] in Z02.
