@@ -2783,9 +2783,9 @@
         {
           "label": "Character screen",
           "status": "approved",
-          "brief": "STYLE AND LAYOUT REFERENCE ONLY (author 2026-12-19): the image is not exact, some of its text is wrong, and where it disagrees with this brief the brief wins.\nLayout (new concept): three columns under the tab bar. Left: the pilgrim's 3D model on a stone plinth, under it a Wounds line naming the wounded places (for example Torso, Leg) with one box per wound-limit slot, filled when wounded, then the Corruption bar. Middle: the pilgrim's name as the title, then Attributes. Passives has its own tab, so no Passives section appears on this screen. Right: Derived Stats as a scrolling list of stat rows with a scrollbar. The middle panel ends with a short plain line. A read-only view: changing anything happens at a shrine, so no spend controls.\nContains: the five attributes in this order, Vitality, Endurance, Focus, Agility, Luck, each with its icon and its value (raised only by passive nodes, D-159); derived stats; the Corruption bar; a Scars row; the wounds line.\nCorruption bar (D-210): a horizontal bar with the Still at the left end and the Shade at the right end and a marker. The marker moves with the player's Draw record: Restore toward the Still, Absorb toward the Shade, Leave does not move it. No numbers, no percentage, no deed tags and no score. The ends are labelled Still and Shade, not Light and Dark Corruption, and the title is Corruption, not 'Corruption & Alignment'.\nScars row (D-210): every scar listed as its own small mark with its kind and where it is on the body: Draw scars (cap 2) and death scars (D-194, permanent, no stat cost) shown separately. Scars also still show on the body model.\nDerived stats shown are only stats the game has: Wound Limit, Max Stamina, Melee Damage, Move Speed Scale, Dodge Cooldown Scale and the Restore tuning stats the model holds. Remove Crit Chance, Dodge Chance and Armor from the art (no random crit or dodge, and no defence numbers).\nCorrections: the art shows four attributes, there are five, so add Focus. Remove the art's Passives section (Essence, Nodes Owned) and its flavour line: Essence and nodes live on the Passives tab. Replace the flavour line about zeal and ruin with a plain line or drop it. Keep a short written body-stage description and the written deed history list from the earlier brief: the art has no room for them, so the artist places them (for example under Passives or as a scrolling section) and notes where.\nDo not: show a score, level, XP, or colour coding of deeds.\nConcept 2026-12-19: one full-screen tabbed menu shared by four screens. Top tab bar: Inventory, Passives, Character, Journal, with Q and R keycap boxes at the ends on keyboard (LB and RB glyphs on a pad, per the active device). Dark blue-black stone background with a faint vignette and drifting ember motes; carved dark-metal frames with corner brackets; Marcellus SC; the active tab has a teal-lit frame. Footer hint bar shows the active device's inputs.\nCorrections that apply to every screen: all text is real, set from the game's strings (the art has garbled and misspelt placeholder text, do not copy it); no rarity colours, tier stars or green or red better-or-worse arrows (gear differs in feel, never power tier); words are corruption (general), the Shade and the Still only, never 'the dark', 'rot' or 'alignment' (D-188, D-204); no lanterns, no crosses (D-057).",
-          "profile": "ui",
-          "image": "ui_ui_screens_013.jpg"
+          "brief": "STYLE AND LAYOUT REFERENCE ONLY (author 2026-12-19): the image is not exact, some of its text is wrong, and where it disagrees with this brief the brief wins.\nLayout (new concept): three columns under the tab bar. Left: the pilgrim's 3D model on a stone plinth, under it a Wounds line naming the wounded places (for example Torso, Leg) with one box per wound-limit slot, filled when wounded, then the Corruption bar. Middle: the pilgrim's name as the title, then Attributes. Passives has its own tab, so no Passives section appears on this screen. Right: Derived Stats as a scrolling list of stat rows with a scrollbar. The middle panel ends with a short plain line. A read-only view: changing anything happens at a shrine, so no spend controls.\nContains: the five attributes in this order, Vitality, Endurance, Focus, Agility, Luck, each with its icon and its value (raised only by passive nodes, D-159); derived stats; the Corruption bar; a Scars row; the wounds line.\nCorruption bar (D-210): a horizontal bar with the Still at the left end and the Shade at the right end and a marker. The marker moves with the player's Draw record: Restore toward the Still, Absorb toward the Shade, Leave does not move it. No numbers, no percentage, no deed tags and no score. The ends are labelled Still and Shade, not Light and Dark Corruption, and the title is Corruption, not 'Corruption \u0026 Alignment'.\nScars row (D-210): every scar listed as its own small mark with its kind and where it is on the body: Draw scars (cap 2) and death scars (D-194, permanent, no stat cost) shown separately. Scars also still show on the body model.\nDerived stats shown are only stats the game has: Wound Limit, Max Stamina, Melee Damage, Move Speed Scale, Dodge Cooldown Scale and the Restore tuning stats the model holds. Remove Crit Chance, Dodge Chance and Armor from the art (no random crit or dodge, and no defence numbers).\nCorrections: the art shows four attributes, there are five, so add Focus. Remove the art's Passives section (Essence, Nodes Owned) and its flavour line: Essence and nodes live on the Passives tab. Replace the flavour line about zeal and ruin with a plain line or drop it. Keep a short written body-stage description and the written deed history list from the earlier brief: the art has no room for them, so the artist places them (for example under Passives or as a scrolling section) and notes where.\nDo not: show a score, level, XP, or colour coding of deeds.\nConcept 2026-12-19: one full-screen tabbed menu shared by four screens. Top tab bar: Inventory, Passives, Character, Journal, with Q and R keycap boxes at the ends on keyboard (LB and RB glyphs on a pad, per the active device). Dark blue-black stone background with a faint vignette and drifting ember motes; carved dark-metal frames with corner brackets; Marcellus SC; the active tab has a teal-lit frame. Footer hint bar shows the active device's inputs.\nCorrections that apply to every screen: all text is real, set from the game's strings (the art has garbled and misspelt placeholder text, do not copy it); no rarity colours, tier stars or green or red better-or-worse arrows (gear differs in feel, never power tier); words are corruption (general), the Shade and the Still only, never 'the dark', 'rot' or 'alignment' (D-188, D-204); no lanterns, no crosses (D-057).",
+          "image": "ui_ui_screens_013.jpg",
+          "profile": "ui"
         },
         {
           "label": "Character screen (rejected)",
@@ -2804,6 +2804,7 @@
         {
           "label": "Inventory and gear (superseded 011)",
           "status": "rejected",
+          "brief": "",
           "image": "ui_ui_screens_011.png",
           "profile": "ui"
         },
@@ -2824,8 +2825,8 @@
           "label": "Passive tree",
           "status": "approved",
           "brief": "STYLE AND LAYOUT REFERENCE ONLY (author 2026-12-19): the image is not exact, some of its text is wrong, and where it disagrees with this brief the brief wins.\nLayout (new concept): the tree fills the left 65% in a framed panel on a cracked-stone compass floor, with a pale light shaft from the upper right, drifting motes and an ember-red crack in the lower left corner (keep this background, D-210: it is atmosphere, not a score). A fixed node detail panel fills the right 35%. The essence balance sits at the lower right of the tree panel ('Essence 10'). Must also read at 50% width (co-op half-width variant as a second image).\nThe detail panel: node name as the title with its cost at the upper right ('Cost 30'), the node's icon on a plate, a type line (for example Keystone, Vitality), one plain effect line, a Sealed line with a lock when it cannot be taken, and an Apply button at the bottom. Keep the earlier requirement: name, one plain effect line, before and after value, cost; keystones show their trade-off at equal weight. Under the essence balance add one line, 'Next node: 20, 8 short'.\nTree: start node at the centre with a bright core, six arms around it (Vitality, Endurance, Focus, Agility, Luck, Mending), about 24 nodes with about 14 buyable and the rest faint sealed stubs 'further up the road', bridge nodes joining neighbouring arms. Node shapes follow the kit: small ring minor node, diamond notable, medallion keystone, padlock for sealed.\nColour: the tree is NOT split by attunement (D-210). The art colours one side blue and another orange: redraw with state colour only: locked (faint outline), available (full outline, amber link), owned (carved-in filled mark, cairn teal), focused (doubled outline), unaffordable (outline with dimmed cost), refund (marked for refund, leaf-most nodes only).\nCorrections: the art shows four arms with four locks, draw six arms. Footer: Move, Add or Remove, Apply, Previous Tab, Next Tab, Back for the active device.\nDo not: show a level, XP bar, skill points, a respec-all button, a light and dark split or exclusive pairs.\nConcept 2026-12-19: one full-screen tabbed menu shared by four screens. Top tab bar: Inventory, Passives, Character, Journal, with Q and R keycap boxes at the ends on keyboard (LB and RB glyphs on a pad, per the active device). Dark blue-black stone background with a faint vignette and drifting ember motes; carved dark-metal frames with corner brackets; Marcellus SC; the active tab has a teal-lit frame. Footer hint bar shows the active device's inputs.\nCorrections that apply to every screen: all text is real, set from the game's strings (the art has garbled and misspelt placeholder text, do not copy it); no rarity colours, tier stars or green or red better-or-worse arrows (gear differs in feel, never power tier); words are corruption (general), the Shade and the Still only, never 'the dark', 'rot' or 'alignment' (D-188, D-204); no lanterns, no crosses (D-057).",
-          "profile": "ui",
-          "image": "ui_ui_screens_015.jpg"
+          "image": "ui_ui_screens_015.jpg",
+          "profile": "ui"
         },
         {
           "label": "Shrine rest",
@@ -2921,8 +2922,8 @@
           "label": "Lore log",
           "status": "approved",
           "brief": "STYLE AND LAYOUT REFERENCE ONLY (author 2026-12-19): the image is not exact, some of its text is wrong, and where it disagrees with this brief the brief wins.\nLayout (new concept): three columns under the tab bar, shared with the other tabs. Left: Journal categories with a found count each (Lore, Keepsakes, Weapons, Shields, Armour, Trinkets), the selected one highlighted with a book mark. Middle: the selected category as a grid of four columns of cards; found cards show their art and name, unfound cards show a question mark and '???'. Right: the selected entry with a title, a framed picture and its text, over a faint compass mark.\nContains: categories and counts from the collection catalogue (not hard-coded); Lore grouped campaign lore first, then lore found by exploring; each entry shows a picture, its title and its text only once found. Lore comes through items, places and NPC speech.\nCorrections: counts and category names come from the game's catalogue, not the art's examples. Keep the quest log as its own entry (the art does not show it). Entry text is plain, six words or fewer does not apply to lore text.\nDo not: show unfound entries' real names, spoilers or a completion reward.\nConcept 2026-12-19: one full-screen tabbed menu shared by four screens. Top tab bar: Inventory, Passives, Character, Journal, with Q and R keycap boxes at the ends on keyboard (LB and RB glyphs on a pad, per the active device). Dark blue-black stone background with a faint vignette and drifting ember motes; carved dark-metal frames with corner brackets; Marcellus SC; the active tab has a teal-lit frame. Footer hint bar shows the active device's inputs.\nCorrections that apply to every screen: all text is real, set from the game's strings (the art has garbled and misspelt placeholder text, do not copy it); no rarity colours, tier stars or green or red better-or-worse arrows (gear differs in feel, never power tier); words are corruption (general), the Shade and the Still only, never 'the dark', 'rot' or 'alignment' (D-188, D-204); no lanterns, no crosses (D-057).",
-          "profile": "ui",
-          "image": "ui_ui_journal_001.jpg"
+          "image": "ui_ui_journal_001.jpg",
+          "profile": "ui"
         },
         {
           "label": "Quest log",
@@ -3062,9 +3063,9 @@
         {
           "label": "UI component kit",
           "status": "approved",
+          "brief": "STYLE AND LAYOUT REFERENCE ONLY (author 2026-12-19): the image is not exact, some of its text is wrong, and where it disagrees with this brief the brief wins.\nReference sheet for the shared UI kit (concept 2026-12-19), to be built as reusable skin pieces.\nButtons: default (gold-edged dark plate, gold text), hovered or active (teal glow and teal bracket ends), disabled or sealed (dim red plate with a lock). Navigation tab: bracketed plate, active state teal. Keyboard keycaps: Q, R, Esc, Enter with a mouse icon where it applies. Scrollbar: vertical track with an ornament thumb. Inventory tiles: empty item tile, focused tile with teal corner brackets, equipment slot tiles with slot icons and labels (head, chest, legs, neck, hands, feet, finger, mainhand, offhand, ranged). Panels: 9-slice panel frame with corner brackets, ornate divider, stat row plate. Passive nodes: unallocated ring, notable diamond, keystone medallion, sealed lock icon, wound sockets (empty and filled red). Corruption bar: Still at one end, Shade at the other, marker in the middle (D-210).\nCorrections: the art names node states 'Light Corruption' and 'Dark Corruption' and the bar 'Corruption \u0026 Alignment'. Do not use those: node states are locked, available, owned, focused; the bar is Corruption with the Still and the Shade at its ends. Replace garbled placeholder text with the real strings.\n",
           "image": "ui_ui_icons_008.jpeg",
-          "profile": "ui",
-          "brief": "STYLE AND LAYOUT REFERENCE ONLY (author 2026-12-19): the image is not exact, some of its text is wrong, and where it disagrees with this brief the brief wins.\nReference sheet for the shared UI kit (concept 2026-12-19), to be built as reusable skin pieces.\nButtons: default (gold-edged dark plate, gold text), hovered or active (teal glow and teal bracket ends), disabled or sealed (dim red plate with a lock). Navigation tab: bracketed plate, active state teal. Keyboard keycaps: Q, R, Esc, Enter with a mouse icon where it applies. Scrollbar: vertical track with an ornament thumb. Inventory tiles: empty item tile, focused tile with teal corner brackets, equipment slot tiles with slot icons and labels (head, chest, legs, neck, hands, feet, finger, mainhand, offhand, ranged). Panels: 9-slice panel frame with corner brackets, ornate divider, stat row plate. Passive nodes: unallocated ring, notable diamond, keystone medallion, sealed lock icon, wound sockets (empty and filled red). Corruption bar: Still at one end, Shade at the other, marker in the middle (D-210).\nCorrections: the art names node states 'Light Corruption' and 'Dark Corruption' and the bar 'Corruption & Alignment'. Do not use those: node states are locked, available, owned, focused; the bar is Corruption with the Still and the Shade at its ends. Replace garbled placeholder text with the real strings.\n"
+          "profile": "ui"
         }
       ]
     },
@@ -3077,7 +3078,7 @@
       "shots": [
         {
           "label": "World map",
-          "status": "draft",
+          "status": "approved",
           "brief": "Plan view at 1 px = 2 m. Kvarstad is far north and off the map; Ch6 climbs north in seven switchback terraces and Ch7 sits above it; the old road branches near the Ch2 foot, detours round the south and east (about 1.9 km) and reaches the queue foot without passing the arches (D-065 item 10); the Ch3 fall is about 60 m and the elevation strip shows rim +180 m, caves to 0, Ch5 +320 m and Ch6 about +400 m (D-065). Revised after geographer and level designer review: shortcuts at most 70% of the walk, Ch4 under the plateau, old road branching near the Ch2 foot, ridge hiding Kvarstad, boss markers and shrines per plan.",
           "image": "world_map_v3.svg"
         },
@@ -3089,37 +3090,37 @@
         },
         {
           "label": "Ch 2: The Climb",
-          "status": "draft",
+          "status": "approved",
           "brief": "Six zones (settlement optional), main trail about 1.0 km climbing about 170 m on ledges joined by long switchback links. Chimney shortcut S5 to S2, lookouts at the first switchback and the resting shrine, Herd-Mother arena, 11 fixed encounters, settlement deed, first Counter-Pilgrim and the child's name.",
           "image": "world_map_v3_ch2.svg"
         },
         {
           "label": "Ch 3: The Arches",
-          "status": "draft",
+          "status": "approved",
           "brief": "Six zones, main about 1.3 km at the +180 m rim: rim road, barred bridge over the gorge, safe-ground loop, still valley, apprentice, failing arch and the staged fall. Shortcut S5 to S3 (70% of the walk), stillness encounters, deeds for the apprentice and the valley.",
           "image": "world_map_v3_ch3.svg"
         },
         {
           "label": "Ch 4: The Aquifer",
-          "status": "draft",
+          "status": "approved",
           "brief": "Eight zones, main gallery about 0.77 km: landing pool, three galleries (high, wet, low) that rejoin at the ferryman's crossing, drowned cathedral, sump gate and upwelling. Descends from +118 m to valley level. Shortcut S6 to S1, black seep, toy and ferryman deed.",
           "image": "world_map_v3_ch4.svg"
         },
         {
           "label": "Ch 5: The Escape",
-          "status": "draft",
+          "status": "approved",
           "brief": "Seven zones, main about 1.0 km climbing about 320 m: collapse hall, two fault stairs that rejoin, the crack lookout, cistern climb, the Surge and the daylight mouth (shared shrine with Ch6 S1). Flood lines, drift hounds and the trapped-pilgrim deed. Grade limit relaxed to 1.6 for stairs and ladders.",
           "image": "world_map_v3_ch5.svg"
         },
         {
           "label": "Ch 6: The Tithe and the Terraces",
-          "status": "draft",
+          "status": "approved",
           "brief": "Seven zones, main about 1.8 km up seven terraces: queue foot, the sparse stilled line, tithe stalls (pay, fight, speak, sneak), gate, lower terrace hub, forge and high terrace. Old road joins at the queue foot. Smith duel, Counter-Pilgrim and the named family.",
           "image": "world_map_v3_ch6.svg"
         },
         {
           "label": "Ch 7: Kvarstad Gate",
-          "status": "draft",
+          "status": "approved",
           "brief": "Four zones, main about 1.0 km: gate court, keepsake hall, the Keeper's stair (talk-down) and the arch with the complicity view. The city lies beyond the arch, off this map.",
           "image": "world_map_v3_ch7.svg"
         },
