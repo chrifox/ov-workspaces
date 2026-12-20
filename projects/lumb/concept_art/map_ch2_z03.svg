@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1189 523" width="1189" height="523" font-family="sans-serif"><style>
+.bg{fill:#1b2318}.frame{fill:none;stroke:#f1e8d0;stroke-opacity:.5;stroke-width:1.5}.terr{fill:none;stroke:#f1e8d0;stroke-width:1.6;stroke-dasharray:2 7;stroke-opacity:.55}
+.river{fill:none;stroke:#2f6aa0;stroke-linecap:round}.fall{fill:none;stroke:#e8f2fa;stroke-width:3;stroke-linecap:round}.cliff{fill:none;stroke:#d9cdb4;stroke-width:2}
+.main{fill:none;stroke:#f1e8d0;stroke-width:4;stroke-linecap:round}.alt{fill:none;stroke:#f1e8d0;stroke-width:2.5;stroke-dasharray:2 7}
+.short{fill:none;stroke:#4fc3f7;stroke-width:3;stroke-dasharray:10 5}.road{fill:none;stroke:#9a9a9a;stroke-width:3;stroke-dasharray:3 6}
+.bld{fill:#6a5642;stroke:#111;stroke-width:1.5}.shrine{fill:#f2b84b;stroke:#111;stroke-width:1.6}.boss{fill:#d32f2f;stroke:#111;stroke-width:1.5}
+.look{fill:#b39ddb;stroke:#111;stroke-width:1.5}.sn{font-size:9px;font-weight:bold;fill:#111;text-anchor:middle}
+.lb{font-size:12px;fill:#fff;paint-order:stroke;stroke:#111;stroke-width:3.2px}.sm{font-size:12px;fill:#aab}.lg{font-size:13px;fill:#eee}
+.mainu{fill:none;stroke:#a9c4dc;stroke-width:4;stroke-linecap:round}.wear{fill:none;stroke:#6f7a55;stroke-width:15;stroke-linecap:round;opacity:.55}
+.stair{fill:none;stroke:#e8dcc0;stroke-width:6;stroke-dasharray:1.5 3}.cliffh{fill:none;stroke:#d9cdb4;stroke-width:13;stroke-dasharray:1.5 5}
+.npc{fill:#81c784;stroke:#111;stroke-width:1.5}.lm{fill:#9ec9c0;stroke:#111}.seed{fill:#f6e08a;stroke:#111}.wm{fill:#d8d2c0;stroke:#111;stroke-width:1.4}.ob{fill:#f2a65a;stroke:#111;stroke-width:1.6}.grid{stroke:#fff;stroke-opacity:.07}
+</style><rect class="bg" width="1189" height="523"/>
+<clipPath id="frameclip"><rect x="28" y="34" width="691.2" height="379.2"/></clipPath><clipPath id="mapclip"><rect width="789" height="523"/></clipPath>
+<g clip-path="url(#frameclip)">
+<path d="M293.6,35.6 C360.3,35.6 626.9,35.6 693.6,35.6" fill="none" stroke="#8a7656" stroke-opacity="0.45" stroke-width="140.8" stroke-linecap="round"/>
+<path d="M661.6,203.6 C662.9,178.3 662.9,155.6 645.6,139.6 C628.3,123.6 597.6,115.6 557.6,107.6 C517.6,99.6 456.3,91.6 405.6,91.6 C354.9,91.6 298.9,99.6 253.6,107.6 C208.3,115.6 161.6,123.6 133.6,139.6 C105.6,155.6 88.3,179.6 85.6,203.6 C82.9,227.6 93.6,260.9 117.6,283.6 C141.6,306.3 181.6,327.6 229.6,339.6 C277.6,351.6 350.9,354.3 405.6,355.6 C460.3,356.9 518.9,358.3 557.6,347.6 C596.3,336.9 620.3,315.6 637.6,291.6 C654.9,267.6 660.3,228.9 661.6,203.6 Z" fill="#3c4a35" fill-opacity=".92"/>
+<path d="M133.6,139.6 C153.6,134.3 208.3,115.6 253.6,107.6 C298.9,99.6 354.9,91.6 405.6,91.6 C456.3,91.6 517.6,99.6 557.6,107.6 C597.6,115.6 630.9,134.3 645.6,139.6" fill="none" stroke="#000" stroke-opacity=".55" stroke-width="7" stroke-linecap="round"/><path class="cliffh" d="M133.6,139.6 C153.6,134.3 208.3,115.6 253.6,107.6 C298.9,99.6 354.9,91.6 405.6,91.6 C456.3,91.6 517.6,99.6 557.6,107.6 C597.6,115.6 630.9,134.3 645.6,139.6"/><path class="cliff" d="M133.6,139.6 C153.6,134.3 208.3,115.6 253.6,107.6 C298.9,99.6 354.9,91.6 405.6,91.6 C456.3,91.6 517.6,99.6 557.6,107.6 C597.6,115.6 630.9,134.3 645.6,139.6"/>
+<path class="river" d="M293.6,347.6 C297.6,384.9 324.3,490.3 317.6,571.6 C310.9,652.9 270.9,762.3 253.6,835.6 C236.3,908.9 214.9,946.3 213.6,1011.6 C212.3,1076.9 240.3,1191.6 245.6,1227.6" style="stroke-width:12.0"/>
+<path class="terr" d="M661.6,203.6 C662.9,178.3 662.9,155.6 645.6,139.6 C628.3,123.6 597.6,115.6 557.6,107.6 C517.6,99.6 456.3,91.6 405.6,91.6 C354.9,91.6 298.9,99.6 253.6,107.6 C208.3,115.6 161.6,123.6 133.6,139.6 C105.6,155.6 88.3,179.6 85.6,203.6 C82.9,227.6 93.6,260.9 117.6,283.6 C141.6,306.3 181.6,327.6 229.6,339.6 C277.6,351.6 350.9,354.3 405.6,355.6 C460.3,356.9 518.9,358.3 557.6,347.6 C596.3,336.9 620.3,315.6 637.6,291.6 C654.9,267.6 660.3,228.9 661.6,203.6 Z"/>
+<g class="grid">
+<path d="M93.6,34 V413.2"/>
+<path d="M173.6,34 V413.2"/>
+<path d="M253.6,34 V413.2"/>
+<path d="M333.6,34 V413.2"/>
+<path d="M413.6,34 V413.2"/>
+<path d="M493.6,34 V413.2"/>
+<path d="M573.6,34 V413.2"/>
+<path d="M653.6,34 V413.2"/>
+<path d="M28,107.6 H719.2"/>
+<path d="M28,187.6 H719.2"/>
+<path d="M28,267.6 H719.2"/>
+<path d="M28,347.6 H719.2"/>
+</g>
+<rect class="bld" x="361.6" y="111.6" width="104.0" height="72.0"/>
+<rect class="bld" x="221.6" y="123.6" width="64.0" height="48.0"/>
+<rect class="bld" x="525.6" y="131.6" width="64.0" height="48.0"/>
+<rect class="bld" x="333.6" y="275.6" width="80.0" height="48.0"/>
+<path class="alt" d="M981.6,307.6 C964.3,306.3 912.3,303.6 877.6,299.6 C842.9,295.6 809.6,291.6 773.6,283.6 C737.6,275.6 700.3,260.9 661.6,251.6 C622.9,242.3 580.3,232.9 541.6,227.6 C502.9,222.3 470.9,222.3 429.6,219.6 C388.3,216.9 336.3,215.6 293.6,211.6 C250.9,207.6 193.6,198.3 173.6,195.6"/>
+<path class="short" d="M605.6,-124.4 C614.9,-96.4 646.9,-16.4 661.6,43.6 C676.3,103.6 701.6,175.6 693.6,235.6 C685.6,295.6 646.9,346.3 613.6,403.6 C580.3,460.9 513.6,550.3 493.6,579.6"/>
+</g>
+<rect class="frame" x="28" y="34" width="691.2" height="379.2"/>
+<g clip-path="url(#mapclip)">
+<path d="M237.6,203.6 l8,8 l-8,8 l-8,-8 Z" fill="#c78bd8" stroke="#111" stroke-width="1.4"/>
+<circle class="npc" cx="373.6" cy="227.6" r="8"/>
+<circle class="npc" cx="517.6" cy="251.6" r="8"/>
+<rect class="lm" x="165.6" y="187.6" width="10" height="10" transform="translate(-5,-5)"/>
+<circle class="shrine" cx="621.6" cy="243.6" r="7"/><text class="sn" x="621.6" y="246.6">1</text>
+<text class="lb" x="394" y="106">Elder&#x27;s hall</text>
+<text class="lb" x="234" y="118">Huts</text>
+<text class="lb" x="538" y="126">Huts</text>
+<text class="lb" x="354" y="270">Fungus store</text>
+<rect x="297" y="229" width="180" height="24" rx="5" fill="#0d0e10" fill-opacity=".85" stroke="#f1e8d0" stroke-opacity=".5"/><text x="387" y="246" font-size="14" fill="#fff" text-anchor="middle">Z03  Ledge settlement</text>
+</g>
+<g transform="translate(837,30)"><text font-size="22" font-weight="bold" fill="#eee">ch2-climb</text>
+</g>
+<g transform="translate(837,140)"><text class="lg" font-weight="bold">Key</text>
+<path class="alt" d="M0,20 L50,20"/><text class="lg" x="62" y="25">Optional branch</text>
+<path class="short" d="M0,42 L50,42"/><text class="lg" x="62" y="47">Shortcut</text>
+<circle class="shrine" cx="10" cy="64" r="7"/><text class="lg" x="62" y="69">Shrine (number = order)</text>
+<circle class="npc" cx="10" cy="86" r="7"/><text class="lg" x="62" y="91">Person</text>
+<rect class="lm" x="10.0" y="108.0" width="10" height="10" transform="translate(-5,-5)"/><text class="lg" x="62" y="113">Lore find</text>
+</g>
+<g transform="translate(40,481)"><rect width="80.0" height="6" fill="#f1e8d0"/><rect x="80.0" width="80.0" height="6" fill="#17191c" stroke="#f1e8d0"/><text class="lg" y="-6">0</text><text class="lg" x="80.0" y="-6">20 m</text><text class="lg" x="160.0" y="-6">40 m</text><text class="sm" x="176.0" y="6">1 m = 4 px</text></g>
+<text class="sm" x="837" y="314">Z03  Ledge settlement: +96 m</text></svg>

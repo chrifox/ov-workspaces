@@ -220,10 +220,10 @@
     },
     {
       "id": "world",
-      "title": "World",
+      "title": "Maps",
       "group": "world",
-      "summary": "Maps of game 1 and Kvarstad. The overview and the seven chapter maps are generated from design/maps (D-049, D-065).",
-      "cover": "world_map_v2.svg"
+      "summary": "Maps of game 1 and Kvarstad. The World section has the overview and the seven chapter maps; each chapter section has its zone maps. All are generated from design/maps (D-049, D-065).",
+      "cover": "world_map_v3.svg"
     },
     {
       "id": "bastion-city",
@@ -3070,58 +3070,511 @@
     },
     {
       "id": "world-map",
-      "title": "Maps",
+      "title": "World",
       "purpose": "Overview map and one plan view per chapter (Ch 1 to Ch 7), drawn by unity-tools from design/world.json and the chapter scene.json files (world map; scene map --plan). The chapter maps share one key, scale bar and title block.",
       "round": "Reference",
       "chapter": "world",
       "shots": [
         {
           "label": "World map",
+          "status": "draft",
+          "brief": "Plan view at 1 px = 2 m. Kvarstad is far north and off the map; Ch6 climbs north in seven switchback terraces and Ch7 sits above it; the old road branches near the Ch2 foot, detours round the south and east (about 1.9 km) and reaches the queue foot without passing the arches (D-065 item 10); the Ch3 fall is about 60 m and the elevation strip shows rim +180 m, caves to 0, Ch5 +320 m and Ch6 about +400 m (D-065). Revised after geographer and level designer review: shortcuts at most 70% of the walk, Ch4 under the plateau, old road branching near the Ch2 foot, ridge hiding Kvarstad, boss markers and shrines per plan.",
+          "image": "world_map_v3.svg"
+        },
+        {
+          "label": "Ch 1: The Low Road",
           "status": "approved",
+          "brief": "Seven zones Z01 to Z07 and their lettered subsections, main road about 980 m, map extended south for the far bank (Z07). Optional zones: Z01a to Z01c, Z02a, Z03a (plague cellar, underground), Z03b, Z04a, Z04b (drift mine, underground), Z06a and Z07a to Z07c. Three mini-bosses (keeper, mine steward, marsh walker) and the guide boss at Z05.",
+          "image": "world_map_v3_ch1.svg"
+        },
+        {
+          "label": "Ch 2: The Climb",
+          "status": "draft",
+          "brief": "Six zones (settlement optional), main trail about 1.0 km climbing about 170 m on ledges joined by long switchback links. Chimney shortcut S5 to S2, lookouts at the first switchback and the resting shrine, Herd-Mother arena, 11 fixed encounters, settlement deed, first Counter-Pilgrim and the child's name.",
+          "image": "world_map_v3_ch2.svg"
+        },
+        {
+          "label": "Ch 3: The Arches",
+          "status": "draft",
+          "brief": "Six zones, main about 1.3 km at the +180 m rim: rim road, barred bridge over the gorge, safe-ground loop, still valley, apprentice, failing arch and the staged fall. Shortcut S5 to S3 (70% of the walk), stillness encounters, deeds for the apprentice and the valley.",
+          "image": "world_map_v3_ch3.svg"
+        },
+        {
+          "label": "Ch 4: The Aquifer",
+          "status": "draft",
+          "brief": "Eight zones, main gallery about 0.77 km: landing pool, three galleries (high, wet, low) that rejoin at the ferryman's crossing, drowned cathedral, sump gate and upwelling. Descends from +118 m to valley level. Shortcut S6 to S1, black seep, toy and ferryman deed.",
+          "image": "world_map_v3_ch4.svg"
+        },
+        {
+          "label": "Ch 5: The Escape",
+          "status": "draft",
+          "brief": "Seven zones, main about 1.0 km climbing about 320 m: collapse hall, two fault stairs that rejoin, the crack lookout, cistern climb, the Surge and the daylight mouth (shared shrine with Ch6 S1). Flood lines, drift hounds and the trapped-pilgrim deed. Grade limit relaxed to 1.6 for stairs and ladders.",
+          "image": "world_map_v3_ch5.svg"
+        },
+        {
+          "label": "Ch 6: The Tithe and the Terraces",
+          "status": "draft",
+          "brief": "Seven zones, main about 1.8 km up seven terraces: queue foot, the sparse stilled line, tithe stalls (pay, fight, speak, sneak), gate, lower terrace hub, forge and high terrace. Old road joins at the queue foot. Smith duel, Counter-Pilgrim and the named family.",
+          "image": "world_map_v3_ch6.svg"
+        },
+        {
+          "label": "Ch 7: Kvarstad Gate",
+          "status": "draft",
+          "brief": "Four zones, main about 1.0 km: gate court, keepsake hall, the Keeper's stair (talk-down) and the arch with the complicity view. The city lies beyond the arch, off this map.",
+          "image": "world_map_v3_ch7.svg"
+        },
+        {
+          "label": "World map",
+          "status": "rejected",
           "brief": "Plan view at 1 px = 2 m. Kvarstad is far north and off the map; Ch6 climbs north in seven switchback terraces and Ch7 sits above it; the old road branches near the Ch2 foot, detours round the south and east (about 1.9 km) and reaches the queue foot without passing the arches (D-065 item 10); the Ch3 fall is about 60 m and the elevation strip shows rim +180 m, caves to 0, Ch5 +320 m and Ch6 about +400 m (D-065). Revised after geographer and level designer review: shortcuts at most 70% of the walk, Ch4 under the plateau, old road branching near the Ch2 foot, ridge hiding Kvarstad, boss markers and shrines per plan.",
           "image": "world_map_v2.svg"
         },
         {
           "label": "Ch 1: The Low Road",
-          "status": "approved",
+          "status": "rejected",
           "brief": "Six zones from ch1-low-road.scene.json at 1 px = 1 m, main road about 980 m. Fair-play seed markers added in Z02 and Z04. Next: Ch 2 to 7 at the same detail.",
           "image": "world_map_v2_ch1.svg"
         },
         {
           "label": "Ch 2: The Climb",
-          "status": "approved",
+          "status": "rejected",
           "brief": "Six zones (settlement optional) from ch2-climb.scene.json at 1 px = 1 m, main trail about 1.0 km climbing about 170 m on ledges joined by long switchback links. Chimney shortcut S5 to S2, lookouts at the first switchback and the resting shrine, Herd-Mother arena, 11 fixed encounters, settlement deed, first Counter-Pilgrim and the child's name.",
           "image": "world_map_v2_ch2.svg"
         },
         {
           "label": "Ch 3: The Arches",
-          "status": "approved",
+          "status": "rejected",
           "brief": "Six zones from ch3-arches.scene.json, main about 1.3 km at the +180 m rim: rim road, barred bridge over the gorge, safe-ground loop, still valley, apprentice, failing arch and the staged fall. Shortcut S5 to S3 (70% of the walk), stillness encounters, deeds for the apprentice and the valley.",
           "image": "world_map_v2_ch3.svg"
         },
         {
           "label": "Ch 4: The Aquifer",
-          "status": "approved",
+          "status": "rejected",
           "brief": "Eight zones from ch4-aquifer.scene.json, main gallery about 0.77 km: landing pool, three galleries (high, wet, low) that rejoin at the ferryman's crossing, drowned cathedral, sump gate and upwelling. Descends from +118 m to valley level. Shortcut S6 to S1, black seep, toy and ferryman deed.",
           "image": "world_map_v2_ch4.svg"
         },
         {
           "label": "Ch 5: The Escape",
-          "status": "approved",
+          "status": "rejected",
           "brief": "Seven zones from ch5-escape.scene.json, main about 1.0 km climbing about 320 m: collapse hall, two fault stairs that rejoin, the crack lookout, cistern climb, the Surge and the daylight mouth (shared shrine with Ch6 S1). Flood lines, drift hounds and the trapped-pilgrim deed. Grade limit relaxed to 1.6 for stairs and ladders.",
           "image": "world_map_v2_ch5.svg"
         },
         {
           "label": "Ch 6: The Tithe and the Terraces",
-          "status": "approved",
+          "status": "rejected",
           "brief": "Seven zones from ch6-tithe-terraces.scene.json, main about 1.8 km up seven terraces: queue foot, the sparse stilled line, tithe stalls (pay, fight, speak, sneak), gate, lower terrace hub, forge and high terrace. Old road joins at the queue foot. Smith duel, Counter-Pilgrim and the named family.",
           "image": "world_map_v2_ch6.svg"
         },
         {
           "label": "Ch 7: Kvarstad Gate",
-          "status": "approved",
+          "status": "rejected",
           "brief": "Four zones from ch7-bastion-gate.scene.json, main about 1.0 km: gate court, keepsake hall, the Keeper's stair (talk-down) and the arch with the complicity view. The city lies beyond the arch, off this map.",
           "image": "world_map_v2_ch7.svg"
+        }
+      ]
+    },
+    {
+      "id": "maps-ch1",
+      "title": "Ch 1: The Low Road",
+      "purpose": "Zone maps of the extended Ch1 scene: the main zones Z01 to Z07, their lettered subsections (Z01a, Z03a, Z07c and so on) and the two underground zones, the plague cellar (Z03a) and the drift mine (Z04b). Zone codes are the ids the generator builds terrain from. The extended scene is not installed in design/maps yet (D-211 to D-215).",
+      "round": "Reference",
+      "chapter": "world",
+      "shots": [
+        {
+          "label": "Z01: Road Start",
+          "status": "approved",
+          "brief": "Moraine with four drumlin rolls of 2 to 4 m and the road cut 2 m deep through the roll at about x 208 (hollow way). Spawn on the river bank at (34,297), player 2 a little way down the river, a worn path up to the road at (84,226). Cairn S1 at (130,226). A lone boar sleeps by the blood trail (woken by the W1 flag). Fishing props at the water's edge. Exit to Z02 at (198,224). Subsections: Z01a, Z01b, Z01c.",
+          "image": "map_ch1_z01.svg"
+        },
+        {
+          "label": "Z01a: Pilgrim Camp",
+          "status": "approved",
+          "brief": "Windthrow hollow at about (158,206): a 28 m bowl 1.8 m deep with a 12 m floor, four uprooted-tree mounds 1.2 m high along one fall direction, a fire pit, a flat bedroll shelf and a small drainage creek running south. Entry by a short track and fence line from the road, one entry only. Bedrolls in a ring, creels, a pot, charms and tally marks. A ghoul sleeps at (166,204) and wakes if the body is looted.",
+          "image": "map_ch1_pilgrim_camp.svg"
+        },
+        {
+          "label": "Z01b: Hollow-Way Ledge",
+          "status": "approved",
+          "brief": "A 3 m ledge with an 8 m tread on the north side of the cut road at about (143,193), reached by a worn path from the south. A hedge bank behind it, lip boulders on the edge and a view back to the river. A lore find. No enemy.",
+          "image": "map_ch1_hollow_way_ledge.svg"
+        },
+        {
+          "label": "Z01c: Sheepfold",
+          "status": "approved",
+          "brief": "Drystone fold about 16 by 12 m at (92,268) with a second small pen of 8 by 6 m, on two 0.8 m pasture terraces. A tarn of 10 by 7 m to the west, an erratic boulder, and two sheep trods; the turf is torn where a boar rooted. One boar at (100,272) and a small cache.",
+          "image": "map_ch1_sheepfold.svg"
+        },
+        {
+          "label": "Z02: Riverbend",
+          "status": "approved",
+          "brief": "River meander. The road runs 15 to 25 m north of the river and climbs the terrace shoulder towards Z03. River 13 m wide with a 0.4 m shelf and a 0.85 m core, waded everywhere. Outer bend at (478,228) with a 2 to 3 m cut bank, gravel bar on the inner bank. Crouch arch, dying pilgrim, bloom gate, shrine S2 at (345,226), clean spring. Two sleeping boars off the road, two spiders at the bank, a ghoul at the ford. Entry from Z01 at (253,221), exit to Z03 at (513,199), branch to Z06 at (490,100), ford to Z07. Subsection: Z02a.",
+          "image": "map_ch1_z02.svg"
+        },
+        {
+          "label": "Z02a: Cut-Bank Cave",
+          "status": "approved",
+          "brief": "Outer river bend at about (476,232) with a 2.5 to 3.5 m cut bank. A drop hole 2 m deep at (478,216) opens to a slump of debris at the foot; the cave mouth is a 2.5 m rock face behind it. A side niche holds the cache at (470,238), with the spider pair above the niche (not at the landing). A ramp path leads back out to the road at (466,252), so the drop is not a trap.",
+          "image": "map_ch1_cutbank_cave.svg"
+        },
+        {
+          "label": "Z03: Waystation Yard",
+          "status": "approved",
+          "brief": "Rock hillock 6 to 8 m above the yard, a west stoss ramp and a 3 to 3.5 m lee face facing south. The ruined waystation stands on a terrace at the foot of the lee face, the yard floor 1.5 to 2 m below, a drystone wall along the terrace lip. The road reaches the yard through a 1.5 m hollow way at x about 565. Shrine S3 at (596,200). Patrol boar, a sounder of three boars in the yard, the ruin ghoul by a torch at (654,160), the reacting pilgrim at (626,134). Entry from Z02 at (513,199) and from Z06 at (549,104), exit to Z04 at (738,147). Subsections: Z03a, Z03b.",
+          "image": "map_ch1_z03.svg"
+        },
+        {
+          "label": "Z03a: Plague Cellar",
+          "status": "approved",
+          "brief": "Cellar under the Z03 waystation yard, five rooms. C01 shaft landing (ladder up to the yard at the top), C02 sick ward with two nailed doors, a rota board and a ward find, C03 keeper's room (dark, a torch that can be snuffed, the ledger and the keeper, a mini-boss), C04 cold store with a rest stone and the exit through a cracked wall into the hollow-way, C05 cell row behind an illusory wall with lore and a keepsake. Loop: C01, C02, C03, C04.",
+          "image": "map_ch1_cellar.svg"
+        },
+        {
+          "label": "Z03b: Roof Ledge",
+          "status": "approved",
+          "brief": "The waystation roof ledge at about (628,120), a 2.5 m step 6 m deep on the north wall, reached from the yard with a co-op boost at (622,128). Faces south over the scar and the Low Road. A lore find. No enemy.",
+          "image": "map_ch1_roof_ledge.svg"
+        },
+        {
+          "label": "Z04: Hollow",
+          "status": "approved",
+          "brief": "A bowl with a flat floor about 30 m across, 3.5 m below a rim lip that stands 1.5 m above the surround, walls of 20 to 25 degrees. The road climbs 4 m over the last 60 m to the rim and descends into the bowl. Dead ring of seven stones, the three-body Remembrance deed, one lone ghoul at the edge. No shrine. Entry from Z03 at (774,129), exit to Z05 at (905,88). Subsections: Z04a, Z04b.",
+          "image": "map_ch1_z04.svg"
+        },
+        {
+          "label": "Z04a: Rim Fen and Bone Pit",
+          "status": "approved",
+          "brief": "Fen on the Z04 rim: a 24 m shallow bowl with three small pools and a 25 m outlet creek draining west towards the hollow, peaty hummocks and a stepping-stone track from the rim path at (782,100). The bone pit at (838,108) is 12 m across and 2.5 m deep with a raised lip and a 12 m spoil bank on its south side; the ledge round the lip can be circled. Ghouls on the far rim; essence cache beyond the pit at (846,114). None in the fen.",
+          "image": "map_ch1_rim_fen_bone_pit.svg"
+        },
+        {
+          "label": "Z04b: Drift Mine",
+          "status": "approved",
+          "brief": "Drift mine about 110 by 50 m, folded so it lies under the Z04 to Z05 approach only. Six rooms: M01 adit mouth at (876,143), M02 ore gallery with carts and a shipment tally (quiet), M03 burial adit with burial pits and two ghouls (optional side room), M04 web gallery with a webbed doorway and two web spiders, M05 deep end with a ledge climb, a chest holding a unique weapon variant and the mine steward (mini-boss), M06 lift chamber with a rest stone and a bar that opens a gate at (836,120) onto the Z04 rim path.",
+          "image": "map_ch1_mine.svg"
+        },
+        {
+          "label": "Z05: Cliff Foot",
+          "status": "approved",
+          "brief": "Arena at the cliff foot. Tiered bedrock cliff about 20 m (7 m face, ledge, 11.5 m face) round the north and east, broken on the west by a 30 m gully with a 35 degree talus apron and boulders at the foot. One 16 m entry from the west at (905,82-98), an 18 m exit pass on the east at (1018,52-70), 3 m ridges on the north and south rims, a landmark spruce at (986,94). Shrine S5 at (930,96), a lit torch at (930,70), arena marker at (960,76) radius 30. Boss: the guide. Exit to Ch 2 at (1047,56).",
+          "image": "map_ch1_z05.svg"
+        },
+        {
+          "label": "Z06: Arch Knoll",
+          "status": "approved",
+          "brief": "Knoll ridge 6.5 m high and about 40 m long running north to south, a gentler east flank (about 25 degrees) and a steeper west flank (about 35 degrees). The obelisk, a tor of three erratic blocks and the lookout on the crest; a spur with one switchback climbs the east flank to the lookout lip. Shrine S4 at (520,60), lookout at (482,46) with the arches and the Kvarstad glow, fog below. One stag (elite). Entry from Z02 at (490,100), exit to Z03 at (549,104). Subsection: Z06a.",
+          "image": "map_ch1_z06.svg"
+        },
+        {
+          "label": "Z06a: Tor Chambers",
+          "status": "approved",
+          "brief": "A tor of three erratic blocks, a 14 m mass 3.5 m high at (485,62) with a 4 m cliff face on the north. Two chamber hollows 3.5 m wide cut 1.5 m into the flanks, joined by a 1.5 m trench; boulders round the base; a muster-cairn forecourt at (482,76) with pike heads and a name stone. Holds the passive-tree shard.",
+          "image": "map_ch1_tor_chambers.svg"
+        },
+        {
+          "label": "Z07: Far Bank",
+          "status": "approved",
+          "brief": "Ground south of the Z02 river, extended 100 m south of the old map edge. Far-bank woods with a boar group at (452,340), the ferryman's hut (Z07a), the war camp (Z07b) and the corpse-road marsh (Z07c). Two crossings: the Z02 ford and a plank bridge at (701,270) that can only be dropped from the far side, landing near the Z03 hollow-way.",
+          "image": "map_ch1_z07.svg"
+        },
+        {
+          "label": "Z07a: Ferryman's Hut",
+          "status": "approved",
+          "brief": "Hut about 8 by 6 m on a raised pad at (340,306), open to the north, on a river bank with a 0.8 m reed and shingle margin. A ford channel runs down from the Z02 link at (316,277), a jetty spur and an eddy pool at (326,273), a hauled-out skiff at (322,292), a net rack, a drystone dyke 20 m long behind the hut and a rest stone at (330,312). A coin jar on the shelf inside. Lit window visible from the road. No enemy.",
+          "image": "map_ch1_ferryman_hut.svg"
+        },
+        {
+          "label": "Z07b: War Camp",
+          "status": "approved",
+          "brief": "Level camp pad about 48 by 16 m at (196,340) ringed on three sides by a 3 m ditch bank with a gap on the north for the entry. Field-hospital footing 14 by 9 m, kept low; five tent footings; a mass-grave pit 10 m across with a spoil bank at (234,360); a latrine trench at (174,368); a chiselled-name stone at (214,330), a cart with tally marks and empty flagpoles at the west edge. Trampled-mud track from the ferryman's hut. One ghoul at (190,357), 15 m from the entry.",
+          "image": "map_ch1_war_camp.svg"
+        },
+        {
+          "label": "Z07c: Corpse-Road Marsh",
+          "status": "approved",
+          "brief": "Marsh basin about 150 by 90 m at (535-685, 315-405), a low bowl of 0.8 m ringed by dry banks 2 m high to the north and south, with a second 20 m bowl at the centre where the fog pools. A trunk drainage channel 3 m wide and two feeders run through it with peat banks on the outer bends, 8 uneven pools (a 14 by 7 m mere, the rest 3 to 9 m), 12 small hummocks and two larger islets. Route, about 120 m: reed-edge approach from the west at (520,320), then a boardwalk running south-east to a 35 m causeway with one broken plank gap, onto the central dump isle at least 20 m across (sunk cart at (598,371), Still leak at (604,366), peat dead beside the planks), then north-east over the island cache at (642,354) to a dry shelf with a rest stone at (682,330) and the plank bridge at (701,270). Cart ruts enter from the west and stop at the cart; none leave. Mini-boss: the marsh walker at (604,366), moving only in fog. A lure cache sits on a side islet at (562,390).",
+          "image": "map_ch1_marsh.svg"
+        }
+      ]
+    },
+    {
+      "id": "maps-ch2",
+      "title": "Ch 2: The Climb",
+      "purpose": "Zone maps of Ch 2: The Climb, drawn by unity-tools scene map --plan --zone from design/maps/ch2-climb.scene.json.",
+      "round": "Reference",
+      "chapter": "world",
+      "shots": [
+        {
+          "label": "Z01 Cliff foot ledge",
+          "status": "draft",
+          "brief": "Cliff foot ledge. Elevation 12 m; shrine, lookout, deed-payoff.",
+          "image": "map_ch2_z01.svg"
+        },
+        {
+          "label": "Z02 Lower switchbacks",
+          "status": "draft",
+          "brief": "Lower switchbacks. Elevation 55 m; shrine, climb.",
+          "image": "map_ch2_z02.svg"
+        },
+        {
+          "label": "Z03 Ledge settlement",
+          "status": "draft",
+          "brief": "Ledge settlement. Elevation 96 m; optional, shrine, adapted-settlement, elder.",
+          "image": "map_ch2_z03.svg"
+        },
+        {
+          "label": "Z04 Chimney stair",
+          "status": "draft",
+          "brief": "Chimney stair. Elevation 100 m; shrine, vertical, ambush.",
+          "image": "map_ch2_z04.svg"
+        },
+        {
+          "label": "Z05 Resting shrine (lookout)",
+          "status": "draft",
+          "brief": "Resting shrine (lookout). Elevation 152 m; shrine, lookout, fair-play-seed.",
+          "image": "map_ch2_z05.svg"
+        },
+        {
+          "label": "Z06 The nest (Herd-Mother)",
+          "status": "draft",
+          "brief": "The nest (Herd-Mother). Elevation 180 m; boss, creature-guardian.",
+          "image": "map_ch2_z06.svg"
+        }
+      ]
+    },
+    {
+      "id": "maps-ch3",
+      "title": "Ch 3: The Arches",
+      "purpose": "Zone maps of Ch 3: The Arches, drawn by unity-tools scene map --plan --zone from design/maps/ch3-arches.scene.json.",
+      "round": "Reference",
+      "chapter": "world",
+      "shots": [
+        {
+          "label": "Z01 The rim road",
+          "status": "draft",
+          "brief": "The rim road. Elevation 182 m; shrine, first-daylight, sees-arches.",
+          "image": "map_ch3_z01.svg"
+        },
+        {
+          "label": "Z02 The barred bridge",
+          "status": "draft",
+          "brief": "The barred bridge. Elevation 184 m; shrine, gorge, barred-bridge.",
+          "image": "map_ch3_z02.svg"
+        },
+        {
+          "label": "Z03 Safe ground loop",
+          "status": "draft",
+          "brief": "Safe ground loop. Elevation 183 m; shrine, lookout, sees-low-road.",
+          "image": "map_ch3_z03.svg"
+        },
+        {
+          "label": "Z04 The still valley",
+          "status": "draft",
+          "brief": "The still valley. Elevation 181 m; shrine, light, wonder, stillness.",
+          "image": "map_ch3_z04.svg"
+        },
+        {
+          "label": "Z05 The apprentice",
+          "status": "draft",
+          "brief": "The apprentice. Elevation 180 m; shrine, boss, person.",
+          "image": "map_ch3_z05.svg"
+        },
+        {
+          "label": "Z06 The failing arch",
+          "status": "draft",
+          "brief": "The failing arch. Elevation 178 m; staged-fall, dark-erosion, no-shrine.",
+          "image": "map_ch3_z06.svg"
+        }
+      ]
+    },
+    {
+      "id": "maps-ch4",
+      "title": "Ch 4: The Aquifer",
+      "purpose": "Zone maps of Ch 4: The Aquifer, drawn by unity-tools scene map --plan --zone from design/maps/ch4-aquifer.scene.json.",
+      "round": "Reference",
+      "chapter": "world",
+      "shots": [
+        {
+          "label": "Z01 Landing pool",
+          "status": "draft",
+          "brief": "Landing pool. Elevation 118 m; shrine, fall-landing, water.",
+          "image": "map_ch4_z01.svg"
+        },
+        {
+          "label": "Z02 Wet gallery (middle)",
+          "status": "draft",
+          "brief": "Wet gallery (middle). Elevation 96 m; shrine, wading, main.",
+          "image": "map_ch4_z02.svg"
+        },
+        {
+          "label": "Z02A High gallery",
+          "status": "draft",
+          "brief": "High gallery. Elevation 100 m; parallel, dry, ledge.",
+          "image": "map_ch4_z02a.svg"
+        },
+        {
+          "label": "Z02C Low sump gallery",
+          "status": "draft",
+          "brief": "Low sump gallery. Elevation 90 m; parallel, flooded, swim.",
+          "image": "map_ch4_z02c.svg"
+        },
+        {
+          "label": "Z03 Ferryman's crossing",
+          "status": "draft",
+          "brief": "Ferryman's crossing. Elevation 72 m; shrine, still-water, person, light-pocket.",
+          "image": "map_ch4_z03.svg"
+        },
+        {
+          "label": "Z04 Drowned cathedral",
+          "status": "draft",
+          "brief": "Drowned cathedral. Elevation 46 m; shrine, lookout, shaft-light.",
+          "image": "map_ch4_z04.svg"
+        },
+        {
+          "label": "Z05 Sump gate",
+          "status": "draft",
+          "brief": "Sump gate. Elevation 18 m; shrine, sump, rising-signs.",
+          "image": "map_ch4_z05.svg"
+        },
+        {
+          "label": "Z06 The upwelling",
+          "status": "draft",
+          "brief": "The upwelling. Elevation 3 m; no-shrine, exit.",
+          "image": "map_ch4_z06.svg"
+        }
+      ]
+    },
+    {
+      "id": "maps-ch5",
+      "title": "Ch 5: The Escape",
+      "purpose": "Zone maps of Ch 5: The Escape, drawn by unity-tools scene map --plan --zone from design/maps/ch5-escape.scene.json.",
+      "round": "Reference",
+      "chapter": "world",
+      "shots": [
+        {
+          "label": "Z01 Collapse hall",
+          "status": "draft",
+          "brief": "Collapse hall. Elevation 6 m; shrine, chase-start, collapse.",
+          "image": "map_ch5_z01.svg"
+        },
+        {
+          "label": "Z02 Fault stairs (west)",
+          "status": "draft",
+          "brief": "Fault stairs (west). Elevation 88 m; shrine, parallel, stairs.",
+          "image": "map_ch5_z02.svg"
+        },
+        {
+          "label": "Z02B Fault stairs (east)",
+          "status": "draft",
+          "brief": "Fault stairs (east). Elevation 92 m; parallel, stairs.",
+          "image": "map_ch5_z02b.svg"
+        },
+        {
+          "label": "Z03 The crack",
+          "status": "draft",
+          "brief": "The crack. Elevation 160 m; shrine, lookout, sees-queue.",
+          "image": "map_ch5_z03.svg"
+        },
+        {
+          "label": "Z04 Cistern climb",
+          "status": "draft",
+          "brief": "Cistern climb. Elevation 228 m; shrine, vertical, cisterns.",
+          "image": "map_ch5_z04.svg"
+        },
+        {
+          "label": "Z05 The surge",
+          "status": "draft",
+          "brief": "The surge. Elevation 280 m; boss, creature-guardian, chase.",
+          "image": "map_ch5_z05.svg"
+        },
+        {
+          "label": "Z06 Daylight mouth",
+          "status": "draft",
+          "brief": "Daylight mouth. Elevation 318 m; exit, first-daylight, shared-shrine.",
+          "image": "map_ch5_z06.svg"
+        }
+      ]
+    },
+    {
+      "id": "maps-ch6",
+      "title": "Ch 6: The Tithe and the Terraces",
+      "purpose": "Zone maps of Ch 6: The Tithe and the Terraces, drawn by unity-tools scene map --plan --zone from design/maps/ch6-tithe-terraces.scene.json.",
+      "round": "Reference",
+      "chapter": "world",
+      "shots": [
+        {
+          "label": "Z01 Queue foot",
+          "status": "draft",
+          "brief": "Queue foot. Elevation 320 m; shrine, shared-shrine, arrival.",
+          "image": "map_ch6_z01.svg"
+        },
+        {
+          "label": "Z02 The stilled line",
+          "status": "draft",
+          "brief": "The stilled line. Elevation 332 m; shrine, lore, sparse-queue.",
+          "image": "map_ch6_z02.svg"
+        },
+        {
+          "label": "Z03 Tithe stalls",
+          "status": "draft",
+          "brief": "Tithe stalls. Elevation 344 m; shrine, tithe, pay-fight-speak-sneak.",
+          "image": "map_ch6_z03.svg"
+        },
+        {
+          "label": "Z04 Gate of the terraces",
+          "status": "draft",
+          "brief": "Gate of the terraces. Elevation 354 m; shrine, rejoin.",
+          "image": "map_ch6_z04.svg"
+        },
+        {
+          "label": "Z05 Lower terrace (hub)",
+          "status": "draft",
+          "brief": "Lower terrace (hub). Elevation 366 m; shrine, hub, vendors.",
+          "image": "map_ch6_z05.svg"
+        },
+        {
+          "label": "Z06 The forge",
+          "status": "draft",
+          "brief": "The forge. Elevation 378 m; shrine, boss, person, duel.",
+          "image": "map_ch6_z06.svg"
+        },
+        {
+          "label": "Z07 High terrace (lookout)",
+          "status": "draft",
+          "brief": "High terrace (lookout). Elevation 398 m; shrine, lookout, sees-wall-and-glow.",
+          "image": "map_ch6_z07.svg"
+        }
+      ]
+    },
+    {
+      "id": "maps-ch7",
+      "title": "Ch 7: Kvarstad Gate",
+      "purpose": "Zone maps of Ch 7: Kvarstad Gate, drawn by unity-tools scene map --plan --zone from design/maps/ch7-bastion-gate.scene.json.",
+      "round": "Reference",
+      "chapter": "world",
+      "shots": [
+        {
+          "label": "Z01 The gate court",
+          "status": "draft",
+          "brief": "The gate court. Elevation 400 m; shrine, arrival, small-crowd.",
+          "image": "map_ch7_z01.svg"
+        },
+        {
+          "label": "Z02 The keepsake hall",
+          "status": "draft",
+          "brief": "The keepsake hall. Elevation 406 m; shrine, kept-memory.",
+          "image": "map_ch7_z02.svg"
+        },
+        {
+          "label": "Z03 The Keeper's stair",
+          "status": "draft",
+          "brief": "The Keeper's stair. Elevation 412 m; shrine, boss, person, talk-down.",
+          "image": "map_ch7_z03.svg"
+        },
+        {
+          "label": "Z04 The arch",
+          "status": "draft",
+          "brief": "The arch. Elevation 418 m; no-shrine, the-oh, complicity.",
+          "image": "map_ch7_z04.svg"
         }
       ]
     },
