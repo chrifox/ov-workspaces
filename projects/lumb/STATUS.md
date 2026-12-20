@@ -6,21 +6,23 @@ Co-op: local co-op for two players is a core pillar of game 1 (D-176); solo is a
 Agency: premise and stakes are authored, method is the player's. Deeds over meters and cutscenes; choices never labelled; consequences stick; replay value. Minimal hand-holding, never confusing: teach through level design, light, sound and one in-scene prompt at a time; no quest markers or text walls; a failed player can see why.
 Feel: heavy, serious, rare wonder; lighting carries it. Light and shade are both surrender, neither good nor evil; corruption harms the world, not out of malice. Depth over breadth.
 
-## Now: M-042 Demo polish: first minute, scars and enemy wounds
-3 of 7 tickets done.
+## Now: M-043 Full game 1: Foundations
+0 of 8 tickets done.
 
-Goal: Make the first 60 seconds of the demo AAA-polished and finish the wound and scar systems after the demo code freeze.
+Goal: Make data, saves, input, localisation, UI and settings safe and data-driven so the rest of the full game can be built on them.
 
 Exit criteria:
-- Main menu, wake sequence and first prompts are polished, with tests for every part that can be tested
-- Scars and enemy wounds are designed and built
-- Hands, rights and credits, and item icons are brought up to the same standard
+- Every ticket in the milestone landed or deferred with a reason
 
 Open:
-- T-928 [waiting] Main menu hero frame
-- T-932 [ready] Enemy wounds instead of health
-- T-934 [ready] Refresh rights registers and credits
-- T-939 [ready] Wire the unity-tools item icon and silhouette renderer into Lumb
+- T-944 [ready] Save safety: tombstone renames, essence refund, integrity, async saves, golden saves
+- T-945 [ready] Move items, weapons and collectibles to authored data with an item instance model
+- T-946 [ready] Replace global singletons with per-session context; seeded RNG, fixed tick, instance services
+- T-947 [ready] Route all gameplay input through Input System actions with per-player rebinding and glyphs
+- T-948 [ready] Localisation pipeline with keys, glossary and a pseudo-locale, plus the new-terms copy pass
+- T-950 [ready] Balance tooling: TTK, DPS and essence matrix with a power-budget validator
+- T-951 [ready] Purge primitives and PlaceholderLabel from release builds with a CI exclusion check
+- T-968 [ready] Settings: versioned file, revert-on-apply, safe area, UI scale, colour-blind, subtitles, HUD
 
 ## Milestones
 - M-001 Early prototype: shipped v0.1.0 on 2026-11-20 (0/0)
@@ -52,10 +54,10 @@ Open:
 - M-027 Ch1 Demo Gate: proven complete, playable and polished: shipped v0.7.1 on 2026-12-11 (0/0)
 - M-028 Ch1 playtest fixes 2026-12-11: shipped v0.7.2 on 2026-12-11 (0/0)
 - M-029 Passive skill tree: shipped v0.8.0 on 2026-12-11 (0/0)
-- M-030 Ch1 opening fight: compile, scene, kit and co-op: shipped v0.8.1 on 2026-12-13 (3/3)
+- M-030 Ch1 opening fight: compile, scene, kit and co-op: shipped v0.8.1 on 2026-12-13 (1/1)
 - M-031 Ch1 opening: Tana lines, prompts, glimpses and audio gaps: shipped v0.8.2 on 2026-12-13 (2/2)
 - M-032 Ch1 completion: boss arena and chapter audit: shipped v0.8.3 on 2026-12-13 (1/1)
-- M-033 Ch1 automated gate tests and test report: shipped v0.9.0 on 2026-12-13 (117/117)
+- M-033 Ch1 automated gate tests and test report: shipped v0.9.0 on 2026-12-13 (66/66)
 - M-034 Player feedback 2026-12-13: shipped v0.10.0 on 2026-12-14 (7/7)
 - M-035 Ch1 rework 2026-12-14: shipped v0.11.0 on 2026-12-15 (7/7)
 - M-036 Ch1 rework playtest: shipped v0.12.0 on 2026-12-15 (1/1)
@@ -64,22 +66,23 @@ Open:
 - M-039 Playtest feedback 2026-12-16 B: shipped v0.13.1 on 2026-12-16 (10/10)
 - M-040 Playtest feedback 2026-12-18: shipped v0.13.2 on 2026-12-18 (4/4)
 - M-041 Bigger jobs and nice to haves 2026-12-18: shipped v0.14.0 on 2026-12-18 (24/24)
-- M-042 Demo polish: first minute, scars and enemy wounds: active (3/7)
-- M-043 Full game 1: Foundations: planned (0/0)
-- M-044 Full game 2: Combat and death: planned (0/0)
-- M-045 Full game 3: Chapter 1 rework: planned (0/0)
-- M-046 Full game 4: Co-op: planned (0/0)
-- M-047 Full game 5: Art and animation: planned (0/0)
-- M-048 Full game 6: Environment: planned (0/0)
-- M-049 Full game 7: Audio: planned (0/0)
-- M-050 Full game 8: Polish and docs: planned (0/0)
+- M-042 Demo polish: first minute, scars and enemy wounds: shipped v0.15.0 on 2026-12-20 (17/17)
+- M-043 Full game 1: Foundations: active (0/8)
+- M-044 Full game 2: Combat and death: planned (0/5)
+- M-045 Full game 3: Chapter 1 rework: planned (1/8)
+- M-046 Full game 4: Co-op: planned (0/1)
+- M-047 Full game 5: Art and animation: planned (0/6)
+- M-048 Full game 6: Environment: planned (0/5)
+- M-049 Full game 7: Audio: planned (1/3)
+- M-050 Full game 8: Polish and docs: planned (0/2)
+- M-051 Camera in tight spaces: planned (0/2)
 
 ## Waiting for you
-1 tickets, 0 draft specs. Unassigned open tickets: 1.
+0 tickets, 0 draft specs. Unassigned open tickets: 0.
 
 ## Recent decisions
-- D-205 2026-12-19 Author, answers the line-budget part of D-184: every spoken line stays six words or fewer, in the terse tone; the fixed 30-line cap for Chapter 1 is dropped. Each NPC gets a small set of lines (suggested 4 to 8) and the total grows with the cast. Still open: the no-names rule, the dying pilgrim's kill option, NPC locations.
-- D-206 2026-12-19 Author, answers the no-names rule of D-184: every Chapter 1 NPC has a proper name, but the player only learns it if it is introduced (by the NPC, another NPC, or lore such as a note or marker). Until then the NPC shows as nameless or by a generic role name such as 'gravedigger'. The old rule that pilgrims stay nameless is replaced. Needs: a per-NPC 'name known' state, UI that shows the role label until the name is learned, and a way to introduce each name. Still open: the dying pilgrim's kill option, NPC locations.
-- D-207 2026-12-19 Author: the dying pilgrim can still be killed with a weapon or arrow (a permanent, consequential choice; Orrin Pell reads it as a kill). BUG to fix and verify: the author could not hit him in a playtest. Needs a ticket: find why melee and arrows miss him (hitbox, layer, health or 'struck only while still dying' state) and test that both weapon types land.
-- D-208 2026-12-19 Author, answers NPC placement (D-203): provisional, may change. Z01 end: a pilgrim passing the other way. Z02: the gravedigger by the spade grave. Z03: the waystation keeper at the S3 rest. Z04 before the ring: the kneeling pilgrim who teaches the Draw. Z05: nobody. The dying pilgrim stays in Z02 and Orrin Pell in Z03. The author is considering a map rework (more terrain detail, optional areas, caves, ledges, climbable surfaces), so placements are not final and map-rework scope is NOT yet defined or ticketed.
-- D-209 2026-12-19 Doc cleanup, author-approved: removed the dead Snett, Z00 and Tana-escort text. ch1-plan.md: both superseded amendments, the Snett setting, build notes and Z00 co-op bullets; section retitled 'Opening: wake and Scruff lead'. ch1-zones.md: Z01 rows 2, 2b, 2d, 2f, 3, 4 and the run and fight rules paragraph. ch1-world-rework-plan.md, qa-plan.md (beats B01 to B05), art-requirements.md and characters.md: Snett references. coop-story-plan-final.md: sections 11 (plan to 12-17) and 13 (12-14 checklist), the Snett teaching rows, the 30-line cap (now D-205), the demo banner (now D-176) and a SALLOW typo (Bleklund, D-145). NOT fully reconciled: coop-story-plan-final.md sections 0 to 10 still hold some lines from earlier plans (a Draw at cairn 1, the button chain, 'cairns light only after the first Draw'); the D-165 amendment wins. That is a ticket for a worker. Code names such as Z00Director and Z00 tests may still exist in the game repo and are not touched here.
+- D-211 2026-12-20 [T-967] Ch1 world scope 2026-12-20 (author): five anchor areas and five small areas. Anchors: A1 plague cellar under the Z03 waystation (reference level, quarantine policy, keeper mini-boss), A2 drift mine on the Z04 to Z05 approach before the boss arena (a loop that opens a gate onto the Z04 rim path), A3 far-bank group across the Z02 river (ferryman's hut, war camp, corpse-road marsh with a marsh-walker mini-boss, two crossings), A4 Z04 rim fen and bone pit, A5 Z01 pilgrim camp. Small: Z01 hollow-way ledge, Z01 sheepfold, Z02 cut-bank cave, Z03 roof ledge, Z06 tor chambers with the war remnants. Why: Ch1 must hold up as a whole game and set the template for chapters 2 to 7.
+- D-212 2026-12-20 [T-967] Optional areas may hold authored enemies and larger rewards (author, 2026-12-20); the old rule that detours add no enemies is dropped. The critical path stays completable without any detour, the Z02 road stays enemy-free apart from the two sleeping boars, and optional time is about 9 to 11 min. Amends the Ch1 world rework plan decision 4.
+- D-213 2026-12-20 [T-967] Every boss and mini-boss is a kneeling Draw target with Restore or Absorb (author, 2026-12-20), so each must be a corrupted person, not an animal. In Ch1 that covers the cellar keeper, the marsh walker and the Z05 boss.
+- D-214 2026-12-20 [T-967] Ch1 map is extended south for the far bank (author, 2026-12-20), and the mine sits on the Z04 to Z05 approach so it is reachable before the boss. Backstory order confirmed: the war, the plague ends it and the dead outrun the burying, the city quarantines then abandons the sick, the bargain, later pilgrims. Each plague area has its own angle: cellar is city policy, mine is who profited, marsh is who was dumped, bone pit is what happened, the seven stones are the later proper burials. The war is forgotten because it was removed, shown by objects only.
+- D-215 2026-12-20 Enemy placement rule (author, 2026-12-20): enemies go where they make sense. Boars in wooded areas and plateaus, spiders in caves and dark hiding holes, ghouls where bodies would be (graveyards, burial pits, camps and wards where people died). Applied to the new Ch1 areas: ghouls in the mine's burial adit not the ore gallery, a boar in the Z01 sheepfold instead of a spider; the cellar keeper, camp ghoul, marsh walker, cut-bank spiders and the web gallery already fit.

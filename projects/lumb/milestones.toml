@@ -329,15 +329,15 @@ criteria = []
 [M-042]
 title    = "Demo polish: first minute, scars and enemy wounds"
 goal     = "Make the first 60 seconds of the demo AAA-polished and finish the wound and scar systems after the demo code freeze."
-status   = "active"
-version  = ""
-shipped  = ""
+status   = "shipped"
+version  = "v0.15.0"
+shipped  = "2026-12-20"
 criteria = ["Main menu, wake sequence and first prompts are polished, with tests for every part that can be tested", "Scars and enemy wounds are designed and built", "Hands, rights and credits, and item icons are brought up to the same standard"]
 
 [M-043]
 title    = "Full game 1: Foundations"
 goal     = "Make data, saves, input, localisation, UI and settings safe and data-driven so the rest of the full game can be built on them."
-status   = "planned"
+status   = "active"
 version  = ""
 shipped  = ""
 criteria = ["Every ticket in the milestone landed or deferred with a reason"]
@@ -393,6 +393,14 @@ criteria = ["Every ticket in the milestone landed or deferred with a reason"]
 [M-050]
 title    = "Full game 8: Polish and docs"
 goal     = "Leftover Medium and Low review items, once the earlier milestones land."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Every ticket in the milestone landed or deferred with a reason"]
+
+[M-051]
+title    = "Camera in tight spaces"
+goal     = "The third-person camera stays readable and stable in corridors, caves and low ceilings: it collides only with structure and has one owner for distance smoothing."
 status   = "planned"
 version  = ""
 shipped  = ""

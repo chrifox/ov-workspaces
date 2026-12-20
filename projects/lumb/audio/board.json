@@ -561,6 +561,56 @@
       "bare": true
     },
     {
+      "id": "crow_caw",
+      "group": "Sound effects",
+      "area": "Menu and UI",
+      "title": "Menu crow caw (crow_caw)",
+      "kind": "sfx",
+      "brief": "Single crow caw, dry, mid distance, 0.6 s, 2 to 3 variants (crow_caw_1..). 3D at the menu crow, played each time MenuCrow starts a hop; volume 0.5 in SfxVolumes. Silent until imported (T-928).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "player_breath",
+      "group": "Sound effects",
+      "area": "Chapter 1 opening",
+      "title": "Wake breath (player_breath)",
+      "kind": "sfx",
+      "brief": "One ragged inhale and slow exhale of a hurt adult, close, 2 s, no voice. Plays as the wake fade-in starts; Sfx bus, volume 0.5. Silent until imported (T-928).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "get_up_cloth",
+      "group": "Sound effects",
+      "area": "Chapter 1 opening",
+      "title": "Get-up cloth (get_up_cloth)",
+      "kind": "sfx",
+      "brief": "Wet wool and leather rustle as a body pushes up off mud, 1.5 s. Plays as the wake get-up starts; volume 0.6. Silent until imported (T-928).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "player_effort",
+      "group": "Sound effects",
+      "area": "Chapter 1 opening",
+      "title": "Get-up effort (player_effort)",
+      "kind": "sfx",
+      "brief": "Low pained grunt of effort, closed mouth, 0.8 s, not a word. Plays with get_up_cloth; volume 0.6. Silent until imported (T-928).",
+      "acquired": false,
+      "bare": true
+    },
+    {
+      "id": "card_sting",
+      "group": "Sound effects",
+      "area": "Menu and UI",
+      "title": "Chapter card sting (card_sting)",
+      "kind": "sfx",
+      "brief": "Soft low bowed note or struck string with a long dry tail, D minor, 3 s, no riser. Plays as the chapter card opens, under the music without ducking it; volume 0.7. Silent until imported (T-928).",
+      "acquired": false,
+      "bare": true
+    },
+    {
       "id": "sfx_scruff_bark",
       "group": "Sound effects",
       "area": "Scruff and Tana",

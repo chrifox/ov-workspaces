@@ -11,3 +11,4 @@
 {"seq":11,"at":"2026-12-06T13:07:32Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-011","type":"created","from":"","to":"draft","note":"Order chat UI: launcher, panel and /order page on polling","files":null}
 {"seq":12,"at":"2026-12-06T13:07:32Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-012","type":"created","from":"","to":"draft","note":"Shop SSE with polling fallback for order chat (phase 2)","files":null}
 {"seq":13,"at":"2026-12-06T13:07:33Z","actor":{"kind":"system","id":"backfill","run":""},"ticket":"T-013","type":"created","from":"","to":"draft","note":"End-to-end and abuse test of order chat on a test Discord server","files":null}
+{"seq":14,"at":"2026-12-20T14:50:58Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-014","type":"created","from":"","to":"draft","note":"draft plan for new information pages","files":null}

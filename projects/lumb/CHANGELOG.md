@@ -1,5 +1,26 @@
 # Changelog
 
+## v0.15.0: Demo polish: first minute, scars and enemy wounds (2026-12-20)
+Make the first 60 seconds of the demo AAA-polished and finish the wound and scar systems after the demo code freeze.
+
+- T-021 Tabbed menu frame and UI skin: slot sprites with drawn fallback, tab bar, footer, embers
+- T-022 Character tab: three-column layout, five attributes and a scrolling derived stats list
+- T-023 Character tab: Corruption bar with the Still to Shade lean, no numbers
+- T-024 Character tab: wounds line with boxes and a Scars row for Draw scars and death scars
+- T-025 Inventory tab: item grid with five sub-tabs and teal focus brackets
+- T-026 Inventory tab: item detail panel with rotatable preview, weight, remembers and a Replaces line
+- T-027 Inventory tab: Equipped panel with nine worn slots, the build row and the counter
+- T-028 Passives tab: framed tree panel, compass background, essence readout and detail panel with Apply
+- T-029 Passives tab: node visuals by state and shape with no split by attunement
+- T-033 Dying pilgrim takes melee and arrow hits; both weapon types land (D-207)
+- T-928 Main menu hero frame
+- T-931 Scars on the body: shader version
+- T-932 Enemy wounds instead of health
+- T-934 Refresh rights registers and credits
+- T-935 Blood decal colour per species, Z04 grave variants
+- T-937 Fix Elias and Alma hands, fingers and other body artefacts
+- T-939 Wire the unity-tools item icon and silhouette renderer into Lumb
+
 ## v0.14.0: Bigger jobs and nice to haves 2026-12-18 (2026-12-18)
 Boss polish, more spiders and ghouls, remove stag and deer from the demo, bloom gate and clean spring clarity, performance graphs
 
