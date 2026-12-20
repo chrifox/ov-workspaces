@@ -2,7 +2,7 @@ repo = '../repos/lumb'
 branch = 'main'
 
 setup_skipped = ["vision", "goal"]
-autopilot = true
+autopilot = false
 auto_push = true
 plan_approval = false
 parallel = 2
@@ -25,7 +25,7 @@ notes     = "Unity project, run through the editor in batchmode only: never open
 [stack.unity.architecture]
 entry = ["Assets/Game/Sandbox", "Assets/Game/Demo", "Assets/Game/Playtest", "Assets/Game/QaScenarios", "Assets/Game/Capture", "Assets/Game/Build", "Assets/Game/Debug"]
 content = ["Assets/Game/Regions/LowRoad", "Assets/Game/Regions/LowRoad/Core", "Assets/Game/Regions/LowRoad/Dressing", "Assets/Game/Regions/LowRoad/Look", "Assets/Game/Regions/LowRoad/Rest", "Assets/Game/Regions/LowRoad/Encounters", "Assets/Game/Regions/LowRoad/Guide", "Assets/Game/Regions/Aquifer", "Assets/Game/Regions/Cliff", "Assets/Game/Regions/Climb", "Assets/Game/Regions/Gate"]
-shared = ["Assets/Game/Rendering", "Assets/Game/Stats", "Assets/Game/Deeds", "Assets/Game/Balance", "Assets/Game/Audio", "Assets/Game/Combat", "Assets/Game/PassiveTree", "Assets/Game/Senses", "Assets/Game/Hud", "Assets/Game/Gear", "Assets/Game/Enemies", "Assets/Game/Player", "Assets/Game/Creatures", "Assets/Game/Regions", "Assets/Game/Save"]
+shared = ["Assets/Game/Rendering", "Assets/Game/Stats", "Assets/Game/Deeds", "Assets/Game/Balance", "Assets/Game/Audio", "Assets/Game/Combat", "Assets/Game/PassiveTree", "Assets/Game/Senses", "Assets/Game/Hud", "Assets/Game/Gear", "Assets/Game/Enemies", "Assets/Game/Player", "Assets/Game/Creatures", "Assets/Game/Regions", "Assets/Game/Save", "Assets/Game/Localisation"]
 features = ["Assets/Game"]
 companion = "*.asmdef"
 module_files = 80
