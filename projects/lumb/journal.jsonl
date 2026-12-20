@@ -5549,3 +5549,14 @@
 {"seq":5549,"at":"2026-12-20T14:08:48Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-970","type":"field","from":"","to":"","note":"ov: T-970 edited","files":null}
 {"seq":5550,"at":"2026-12-20T14:08:48Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-974","type":"field","from":"","to":"","note":"ov: T-974 edited","files":null}
 {"seq":5551,"at":"2026-12-20T14:08:55Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-969","type":"observed","from":"ready","to":"ready","note":"edited outside ov","files":null}
+{"seq":5552,"at":"2026-12-20T19:31:38Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-966","type":"observed","from":"ready","to":"ready","note":"edited outside ov","files":null}
+{"seq":5553,"at":"2026-12-20T19:31:38Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-985","type":"observed","from":"ready","to":"ready","note":"edited outside ov","files":null}
+{"seq":5554,"at":"2026-12-20T19:31:38Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-988","type":"observed","from":"ready","to":"ready","note":"edited outside ov","files":null}
+{"seq":5555,"at":"2026-12-20T19:31:38Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-990","type":"observed","from":"ready","to":"ready","note":"edited outside ov","files":null}
+{"seq":5556,"at":"2026-12-20T19:31:50Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-034","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":5557,"at":"2026-12-20T19:31:50Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-988","type":"observed","from":"ready","to":"ready","note":"edited outside ov","files":null}
+{"seq":5558,"at":"2026-12-20T19:31:50Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-989","type":"observed","from":"ready","to":"ready","note":"edited outside ov","files":null}
+{"seq":5559,"at":"2026-12-20T19:35:20Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-965","type":"observed","from":"ready","to":"ready","note":"edited outside ov","files":null}
+{"seq":5560,"at":"2026-12-20T19:41:20Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-962","type":"observed","from":"ready","to":"ready","note":"edited outside ov","files":null}
+{"seq":5561,"at":"2026-12-20T19:48:38Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-965","type":"observed","from":"ready","to":"ready","note":"edited outside ov","files":null}
+{"seq":5562,"at":"2026-12-20T19:48:43Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-972","type":"observed","from":"ready","to":"ready","note":"edited outside ov","files":null}

@@ -16,18 +16,18 @@ Ch1 is no longer one map. The surface map is drawn and read as seven zone maps p
 | Z03a Plague Cellar | `ch1-cellar.scene.json` (rooms C01 to C05) | Z03a |
 | Z04b Drift Mine | `ch1-mine.scene.json` (rooms M01 to M06) | Z04b |
 
-Rules for every optional zone: optional, so the critical path never needs it; a cue from the road, a cue at the entrance, then the payoff; no markers or glows (the guide dog reacts); under about 60 s each way; one twist; tells visible on approach; per-player rewards and light; enemy count scales by players present. Enemies sit where they make sense: boars in woods and on plateaus, spiders in caves and dark holes, ghouls where bodies would be. Every boss and mini-boss is a corrupted person and a kneeling Draw target (Restore or Absorb). Chapter 1 has three mini-bosses, one in each large optional area: the keeper (Z03a), the mine steward (Z04b) and the marsh walker (Z07c), plus the guide boss at Z05.
+Rules for every optional zone: optional, so the critical path never needs it; a cue from the road, a cue at the entrance, then the payoff; no markers or glows (the guide dog reacts); under about 60 s each way; one twist; tells visible on approach; per-player rewards and light; enemy count scales by players present. Enemies sit where they make sense: boars in woods and on plateaus, spiders in caves and dark holes, ghouls where bodies would be. Every boss and mini-boss is a corrupted person and a kneeling Draw target (Restore or Absorb). Chapter 1 has three mini-bosses, one in each large optional area: the orderly (Z03a), the mine steward (Z04b) and the marsh walker (Z07c), plus the guide boss at Z05.
 
 ## Z03a Plague Cellar (reference level)
 
 - Story: city policy. The quarantine, then the abandonment of the sick.
 - Place: under the Z03 waystation. Entry by the collapsed yard floor or well-shaft ladder (`ladder-top`). Exit through a cracked cellar wall into the hollow-way, about 100 m downstream. Rest stone at the exit.
-- Rooms: C01 shaft landing, C02 sick ward, C03 keeper's room, C04 cold store (rest, exit), C05 cell row (optional side room behind an illusory wall). The loop runs C01, C02, C03, C04 and out.
-- Beats: nailed doors with dated nails (two); a rota board with names scratched out; a ward find; the keeper's ledger that stops mid-routine and one cut page; the cell row lore and the keepsake behind the illusory wall.
-- Enemy: the keeper, a Shade ghoul, mini-boss in C03, kneel. The room is dark and a torch can be snuffed (`torch-keeper`). No other enemy.
-- Twist: the keeper is still doing the rounds.
+- Rooms: C01 shaft landing, C02 sick ward, C03 orderly's room, C04 cold store (rest, exit), C05 cell row (optional side room behind an illusory wall). The loop runs C01, C02, C03, C04 and out.
+- Beats: nailed doors with dated nails (two); a rota board with names scratched out; a ward find; the orderly's ledger that stops mid-routine and one cut page; the cell row lore and the keepsake behind the illusory wall.
+- Enemy: the orderly, a Shade ghoul, mini-boss in C03, kneel. The room is dark and a torch can be snuffed (`torch-orderly`). No other enemy.
+- Twist: the orderly is still doing the rounds.
 - Reward: ledger lore, cell keepsake (per player), rest.
-- Sound and light: dripping, a far bell; one lamp at the shaft, one at the keeper; the rest is dark.
+- Sound and light: dripping, a far bell; one lamp at the shaft, one at the orderly; the rest is dark.
 - Bar: this level must pass the polish bar before the mine and the others copy it.
 
 ## Z04b Drift Mine

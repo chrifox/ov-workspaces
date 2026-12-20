@@ -110,7 +110,7 @@
   },
   {
    "id": "C03",
-   "name": "Keeper's room",
+   "name": "Orderly's room",
    "major": true,
    "elevation": 0,
    "ceiling": 4.5,
@@ -439,7 +439,7 @@
     128,
     108
    ],
-   "prop": "keepers-ledger",
+   "prop": "orderlys-ledger",
    "note": "last entries stop mid-routine; one page cut out",
    "centre": [
     128,
@@ -448,7 +448,7 @@
   },
   {
    "type": "marker",
-   "id": "E-C03-keeper",
+   "id": "E-C03-orderly",
    "kind": "encounter",
    "zone": "C03",
    "at": [
@@ -460,7 +460,7 @@
    "species": "ghoul",
    "role": "mini-boss",
    "kneel": 1,
-   "note": "the keeper: a corrupted person, kneeling Draw target; dark room, torch can be snuffed",
+   "note": "the orderly: a corrupted person, kneeling Draw target; dark room, torch can be snuffed",
    "centre": [
     118,
     100
@@ -468,7 +468,7 @@
   },
   {
    "type": "marker",
-   "id": "torch-keeper",
+   "id": "torch-orderly",
    "kind": "torch",
    "zone": "C03",
    "at": [

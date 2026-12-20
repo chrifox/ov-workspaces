@@ -3084,7 +3084,7 @@
         {
           "label": "Ch 1: The Low Road",
           "status": "approved",
-          "brief": "Seven zones Z01 to Z07 and their lettered subsections, main road about 980 m, map extended south for the far bank (Z07). Optional zones: Z01a to Z01c, Z02a, Z03a (plague cellar, underground), Z03b, Z04a, Z04b (drift mine, underground), Z06a and Z07a to Z07c. Three mini-bosses (keeper, mine steward, marsh walker) and the guide boss at Z05.",
+          "brief": "Seven zones Z01 to Z07 and their lettered subsections, main road about 980 m, map extended south for the far bank (Z07). Optional zones: Z01a to Z01c, Z02a, Z03a (plague cellar, underground), Z03b, Z04a, Z04b (drift mine, underground), Z06a and Z07a to Z07c. Three mini-bosses (orderly, mine steward, marsh walker) and the guide boss at Z05.",
           "image": "world_map_v3_ch1.svg"
         },
         {
@@ -3225,7 +3225,7 @@
         {
           "label": "Z03a: Plague Cellar",
           "status": "approved",
-          "brief": "Cellar under the Z03 waystation yard, five rooms. C01 shaft landing (ladder up to the yard at the top), C02 sick ward with two nailed doors, a rota board and a ward find, C03 keeper's room (dark, a torch that can be snuffed, the ledger and the keeper, a mini-boss), C04 cold store with a rest stone and the exit through a cracked wall into the hollow-way, C05 cell row behind an illusory wall with lore and a keepsake. Loop: C01, C02, C03, C04.",
+          "brief": "Cellar under the Z03 waystation yard, five rooms. C01 shaft landing (ladder up to the yard at the top), C02 sick ward with two nailed doors, a rota board and a ward find, C03 orderly's room (dark, a torch that can be snuffed, the ledger and the orderly, a mini-boss), C04 cold store with a rest stone and the exit through a cracked wall into the hollow-way, C05 cell row behind an illusory wall with lore and a keepsake. Loop: C01, C02, C03, C04.",
           "image": "map_ch1_cellar.svg"
         },
         {
