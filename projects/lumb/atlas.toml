@@ -52,6 +52,72 @@ used_by = ["area-ch1"]
 level = "zone"
 qa = ["* | Z06 Arch Knoll"]
 
+[node.ch1-z01a]
+name = "Pilgrim Camp"
+used_by = ["ch1-z01"]
+level = "zone"
+qa = ["* | Z01a Pilgrim Camp"]
+
+[node.ch1-z01b]
+name = "Hollow-Way Ledge"
+used_by = ["ch1-z01"]
+level = "zone"
+qa = ["* | Z01b Hollow-Way Ledge"]
+
+[node.ch1-z01c]
+name = "Sheepfold"
+used_by = ["ch1-z01"]
+level = "zone"
+qa = ["* | Z01c Sheepfold"]
+
+[node.ch1-z02a]
+name = "Cut-Bank Cave"
+used_by = ["ch1-z02"]
+level = "zone"
+qa = ["* | Z02a Cut-Bank Cave"]
+
+[node.ch1-z03b]
+name = "Roof Ledge"
+used_by = ["ch1-z03"]
+level = "zone"
+qa = ["* | Z03b Roof Ledge"]
+
+[node.ch1-z04a]
+name = "Rim Fen and Bone Pit"
+used_by = ["ch1-z04"]
+level = "zone"
+qa = ["* | Z04a Rim Fen and Bone Pit"]
+
+[node.ch1-z06a]
+name = "Tor Chambers"
+used_by = ["ch1-z06"]
+level = "zone"
+qa = ["* | Z06a Tor Chambers"]
+
+[node.ch1-z07]
+name = "Far Bank"
+used_by = ["area-ch1"]
+level = "zone"
+qa = ["* | Z07 Far Bank"]
+
+[node.ch1-z07a]
+name = "Ferryman's Hut"
+used_by = ["ch1-z07"]
+level = "zone"
+qa = ["* | Z07a Ferryman's Hut"]
+
+[node.ch1-z07b]
+name = "War Camp"
+used_by = ["ch1-z07"]
+level = "zone"
+qa = ["* | Z07b War Camp"]
+
+[node.ch1-z07c]
+name = "Corpse-Road Marsh"
+used_by = ["ch1-z07"]
+level = "zone"
+qa = ["* | Z07c Corpse-Road Marsh"]
+
 [node.area-ch2]
 name = "Area 2: The Climb"
 used_by = ["lumb"]
