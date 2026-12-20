@@ -85,9 +85,20 @@ Y values are metres above `Ch1Ground.Snap` at that XZ (eye / look), except the a
 | Z04 Hollow | (788, 252) / 1.6 m | (822, 282) / 0.8 m, ring at the left third | 45 | low_road_hollow_002/003 |
 | Z05 Cliff Foot | (930, 268) / 4 m, S5 rise | (924, 322) / 6 m, north to the cliff, arena torch at 22 m | 65 | board "Fight at the cliff foot" |
 | Z06 Arch Knoll | (482, 274) / 2 m, lip | (470, 303) / 4 m, NNW to the arches | 66 | low_road_arch_knoll_001/002 |
+| Z01a Pilgrim Camp | (172, 142) / 2 m | (159, 154) / 1.5 m | 65 | none |
+| Z01b Hollow-Way Ledge | (143, 167) / 2 m, on the ledge | (172, 120) / 1 m, down to the road | 65 | none |
+| Z01c Sheepfold | (112, 105) / 2 m | (98, 89) / 1.5 m | 65 | none |
+| Z02a Cut-Bank Cave | (455, 135) / 2 m | (476, 126) / 1.5 m | 65 | none |
+| Z03b Roof Ledge | (628, 240) / 2 m, on the ledge | (632, 190) / 1 m, over the yard | 65 | none |
+| Z04a Rim Fen and Bone Pit | (826, 235) / 2 m | (842, 250) / 1.5 m, pit; hand at (790, 274) stays out of frame | 60 | none |
+| Z06a Tor Chambers | (500, 280) / 2 m | (484, 298) / 2 m | 65 | none |
+| Z07 Far Bank | (420, 108) / 8 m | (500, 60) / 1 m | 70 | none |
+| Z07a Ferryman's Hut | (325, 70) / 2 m | (340, 54) / 2 m | 65 | none |
+| Z07b War Camp | (230, 42) / 2 m | (190, 18) / 1.5 m | 65 | none |
+| Z07c Corpse-Road Marsh | (560, 22) / 2 m | (602, -2) / 1 m | 65 | none |
 | Ch1 area | (215, 62, 60) absolute, over the river, 30+ m above canopy | (492, 0, 220) absolute, up the valley | 55 | low_road_road_001 |
 
-Notes: Z01 river is south in the map but on the left in the art, do not match that. Z02 ridge at x~297 and Z01 crest at x=120 may block the camera. Z04 hand at world (790, 274) (map y 86): the Z04 shot looks 48 degrees east of it with a 45 degree FOV so it stays out of a 16:9 frame; keep that margin if the camera moves. Z02 spring (322, 123) sits at the left edge of the Z02 frame at 23 m, unlabeled, not a hero element. Z03 well is out of frame. Each vista has a `vista` marker in the scene with `clear` and `corridor`; `refs/ch1/woodland.py` keeps trees out of them, so move the marker with the row. The zone look (fog, tint) follows the camera when no player is in the scene. Z06 arch has no marker, look-at is an estimate. Check each shot once the Stage 2 terrain lands.
+Notes: Z01 river is south in the map but on the left in the art, do not match that. Z02 ridge at x~297 and Z01 crest at x=120 may block the camera. Z04 hand at world (790, 274) (map y 86): the Z04 shot looks 48 degrees east of it with a 45 degree FOV so it stays out of a 16:9 frame; keep that margin if the camera moves. Z02 spring (322, 123) sits at the left edge of the Z02 frame at 23 m, unlabeled, not a hero element. Z03 well is out of frame. Each vista has a `vista` marker in the scene with `clear` and `corridor`; `refs/ch1/woodland.py` keeps trees out of them, so move the marker with the row. The zone look (fog, tint) follows the camera when no player is in the scene. Z06 arch has no marker, look-at is an estimate. Zone rows Z01a to Z07c (2026-12-20) are surface subzones only; the cellar (Z03a) and mine (Z04b) are separate scenes that are not in the build, so they have no row. Subzone rows have no atlas node. Check each shot once the Stage 2 terrain lands.
 
 ## 3. Ch1 beats
 
