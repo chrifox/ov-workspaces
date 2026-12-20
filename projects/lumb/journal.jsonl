@@ -5560,3 +5560,5 @@
 {"seq":5560,"at":"2026-12-20T19:41:20Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-962","type":"observed","from":"ready","to":"ready","note":"edited outside ov","files":null}
 {"seq":5561,"at":"2026-12-20T19:48:38Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-965","type":"observed","from":"ready","to":"ready","note":"edited outside ov","files":null}
 {"seq":5562,"at":"2026-12-20T19:48:43Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-972","type":"observed","from":"ready","to":"ready","note":"edited outside ov","files":null}
+{"seq":5563,"at":"2026-12-20T19:50:44Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-986","type":"observed","from":"hold","to":"hold","note":"edited outside ov","files":null}
+{"seq":5564,"at":"2026-12-20T19:50:48Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-986","type":"status","from":"hold","to":"waiting","note":"ov: T-986 waiting (resumed)","files":null}
