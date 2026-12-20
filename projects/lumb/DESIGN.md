@@ -52,4 +52,6 @@ Visuals: semi-realistic stylised materials, URP with post-processing and faked v
 
 Hidden truth: the player's first read of the world is deliberately wrong and corrected in layers. Fair-play rule: every early assumption is supported by what is shown, and the truth fits every earlier scene. Write each region twice, as perceived and as it really is.
 
+Text and terms: design/terminology-and-style.md (glossary, banned words, verb-only labels, localisation keys).
+
 Open: the final name of the last city; palette; final title.
