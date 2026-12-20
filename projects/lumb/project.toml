@@ -8,6 +8,7 @@ plan_approval = false
 parallel = 2
 get_a_guy_in = true
 version_files = ["ProjectSettings/ProjectSettings.asset"]
+autopilot_milestone = "M-042"
 [stack.unity]
 kind      = "unity"
 dir       = "."

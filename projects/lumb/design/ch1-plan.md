@@ -94,7 +94,8 @@ Bone tally "Bone tally. Not yours." / Z04 trio "A bootlace, a whistle, a wooden 
 - `music_ch1_ambient` enters only once the HUD hold releases (loading, cards and the wake lie-down all hold it), so it waits until the player stands.
 - Wake: `player_breath` at the fade-in; the growl is a 3D cue 14 m behind the player (`Ch1Wake.Growl`, volume 0.55 in `SfxVolumes`), timed to end 2 s before the get-up (`Ch1Wake.GrowlSeconds` = lie 10 s - 2 s quiet - 3 s growl); `get_up_cloth` and `player_effort` play as the get-up starts.
 - Heartbeat: routed through the Sfx bus; while lying it plays at full, once standing out of combat it and the low-health thinning settle to 40% over 3 s (`LowHealthHeartbeat.StandFraction`), so music and ambience recover after the wake, not only after the first rest.
-- Hooks that stay silent until their clip is imported (the sourcing ticket adds them): `crow_caw`, `player_breath`, `get_up_cloth`, `player_effort`, `card_sting`, `menu_focus` (focus move between menu buttons) and `ui_open` (falls back to `menu_confirm` until it exists).
+- Hooks that stay silent until their clip is imported (briefs in `audio/board.json`): `crow_caw`, `player_breath`, `get_up_cloth`, `player_effort` and `card_sting`. `menu_focus` (focus move between menu buttons) and `ui_open` are imported; `ui_open` still falls back to `menu_confirm` if its clip goes missing.
+- Menu hero frame: Scruff lies 2.6 m behind and right of the pilgrim (`MenuScruff`, the `sleep` clip ping-ponged over its last 40%, an ear twitch every 4 to 7 s, frozen under Reduce Motion). No growl, bark or torch in the menu.
 
 ## Co-op rules
 

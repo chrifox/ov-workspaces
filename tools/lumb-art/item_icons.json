@@ -1,0 +1,19 @@
+{
+  "output": "B:/Users/confo/ov-workspace/.cache/item_icons_stage",
+  "size": 256,
+  "grey": 0.5,
+  "items": [
+    {"name": "item_gear_sword", "model": "B:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-939/Assets/Game/Player/Resources/Weapons/Sword.fbx"},
+    {"name": "item_gear_falchion", "model": "B:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-939/Assets/Game/Player/Resources/Weapons/Sword_2.fbx"},
+    {"name": "item_gear_shortsword", "model": "B:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-939/Assets/Game/Player/Resources/Weapons/Shortsword.fbx"},
+    {"name": "item_gear_dagger", "model": "B:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-939/Assets/Game/Player/Resources/Weapons/Dagger_2.fbx"},
+    {"name": "item_filleting_knife", "model": "B:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-939/Assets/Game/Player/Resources/Weapons/Dagger_2.fbx"},
+    {"name": "item_gear_axe", "model": "B:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-939/Assets/Game/Player/Resources/Weapons/Axe_Small.fbx"},
+    {"name": "item_gear_mace", "model": "B:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-939/Assets/Game/Player/Resources/Weapons/Hammer_Small.fbx"},
+    {"name": "item_gear_bow", "model": "B:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-939/Assets/Game/Player/Resources/Weapons/Bow_Wooden.fbx"},
+    {"name": "item_gear_shield", "model": "B:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-939/Assets/Game/Player/Resources/Weapons/Shield.fbx"},
+    {"name": "item_gear_small_shield", "model": "B:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-939/Assets/Game/Player/Resources/Weapons/Shield_Round.fbx"},
+    {"name": "item_gear_shield_heater", "model": "B:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-939/Assets/Game/Player/Resources/Weapons/Shield_Heater.fbx"},
+    {"name": "item_gravedigger_spade", "model": "B:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-939/Assets/Game/Player/Resources/Weapons/Ch1_Spade.fbx"}
+  ]
+}

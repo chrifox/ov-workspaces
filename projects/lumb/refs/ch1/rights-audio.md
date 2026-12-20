@@ -1,41 +1,27 @@
 # Ch1 audio rights
 
-Status values: `credited` (licence terms known and credit file present), `unknown` (origin and licence not recorded; replace before release, D-054). Unknown stays unknown until someone records the source.
+Source of truth per clip: `refs/audio/proof-log.csv` (source, licence, date, proof) and `Assets/Game/Menus/Resources/Audio/AUDIO_CREDITS.txt` (credit lines shown on the credits screen). Machine-checked list of every shipped asset: `Assets/Game/Provenance/provenance.txt` (T-934).
 
-Source of truth for credits: `Assets/Resources/Audio/Botkin_Credit.txt`.
+Status values: `credited` (licence known, credit line present where required), `suno` (Suno Pro, proof in `refs/audio/proof/`), `unknown` (must be replaced before release, D-054).
 
-| Clip | Used in Ch1 for | Licence status |
+| Clip | Used for | Licence status |
 |---|---|---|
-| main_menu.mp3 | Main menu music, "Defending the Village" by Benjamin Botkin (uppbeat.io/contributors/benjamin-botkin) | credited; Uppbeat licence terms not verified here |
-| ambience_loop.wav | Dusk ambience loop (Ch1Audio) | unknown |
-| submerged.wav | Boss music (Cue.Music, crossfaded by Ch1Audio) | unknown |
-| boss_enter.wav | Boss enter sting | unknown |
-| heartbeat.mp3 | Guide corruption cue fallback | unknown |
-| restore.wav | Restore ending | unknown |
-| parry.mp3 | Parry feedback | unknown |
-| sword_swing.mp3 | Weapon swing | unknown |
-| arrow_release.wav | Arrow fired | unknown |
-| arrow_impact.wav | Arrow hit | unknown |
-| bell_toll.wav | Death toll | unknown |
-| take_item.wav | Item pickup | unknown |
-| water_splash.wav | Water splash ("Splash.ogg" by egomassive, Freesound 536740) | credited; CC0 |
-| footstep_dirt_1.wav to footstep_dirt_5.wav | Footsteps on road and ground | unknown |
-| footstep_stone_1.wav to footstep_stone_6.wav | Footsteps on stone (Z03 yard) | unknown |
-| jump_start.wav | Jump | unknown |
-| jump_land.wav | Landing | unknown |
-| spider_hurt.mp3 | Creature hurt | unknown |
-| spider_death.mp3 | Creature death | unknown |
-| spider_chitter.ogg | Creature chitter | unknown |
-| spider_screech.wav | Spider alert ("Beetle Squark5.wav" by warrenXG, Freesound 502211) | credited; CC0 |
-| death.wav | Guide boss Kill ending fall ("deep bass rumble 3.wav" by ERH, Freesound 34187) | credited; CC BY 4.0, credit in `Assets/Game/Menus/Resources/Audio/AUDIO_CREDITS.txt` |
-| kill_hush.wav | Kill ending hush ("exhale spacy spooky.wav" by flint10, Freesound 197547) | credited; CC0 |
-| restore_drain.wav | Restore ending drain ("Magic disappearing/appearing" by Tetoszka, Freesound 538013) | credited; CC0 |
-| bloom_open.wav | Growth gate opens ("Ripping and Tearing Roots" by Sabacky, Freesound 774142) | credited; CC BY 4.0, credit in AUDIO_CREDITS.txt |
-| stone_scrape.wav | Grave slab slide, not wired yet ("stone_tile_dragging_friction_scrape_m10.wav" by johanwestling, Freesound 460180) | credited; CC BY 4.0, credit in AUDIO_CREDITS.txt |
-| menu_click.mp3 | Menu click | unknown |
-| menu_back.mp3 | Menu back | unknown |
-| menu_confirm.mp3 | Menu confirm | unknown |
-| scruff_bark_1.wav to scruff_bark_3.wav | Scruff's barks in the opening (split from a 3-bark file, source not recorded) | unknown |
-| scruff_growl.wav | Scruff's growl in the opening ("Dog Growling" by DaniloSFX, Freesound 672736) | credited; CC0, credit file `Assets/Game/Cast/Resources/Audio/Tana_Scream_Credit.txt` |
+| music_menu.wav | Main menu music | suno, Suno Pro, Lumb workspace, imported 2026-12-06. Replaces main_menu.mp3 (Uppbeat), which is no longer in the build |
+| music_ch1_ambient, music_ch1_tension, music_boss, amb_tone, guide_corruption, guide_corruption_2 | Ch1 music beds, boss, drone, Guide corruption | suno, Suno Pro, Lumb workspace, imported 2026-12-06 |
+| music_ch1_combat.wav | Combat music | suno, Suno Pro, https://suno.com/s/dz8tydLlefRJ8MZ9, generated 2026-12-17 |
+| sting_ch1_end.wav | Ch1 end sting | suno, Suno Pro, 2026-12-06 |
+| scruff_bark, _2, _3 | Scruff's barks | credited; "dog tripple bark" by crazymonke9, Freesound 418108, CC BY 4.0, credit on the credits screen |
+| scruff_whine_3 | Scruff whine | credited; "dog whining sound" by Piink_Aces, Freesound 257824, CC BY 3.0, credit on the credits screen |
+| scruff_growl.wav | Scruff's growl in the opening | credited; "Dog Growling" by DaniloSFX, Freesound 672736, CC0, `Assets/Game/Cast/Resources/Audio/Tana_Scream_Credit.txt` |
+| scruff_whine, _2 | Scruff whimper | credited; Freesound 495656, CC0 |
+| menu_click, menu_back, menu_confirm, menu_tab | Menu clips | credited; Freesound 478197, 699323, 353974, 726518, CC0, 2026-12-08 |
+| menu_focus.wav, ui_open.wav | Menu focus, UI open | credited; Freesound 528561 and 82383, CC0, 2026-12-19 |
+| amb_wind, amb_wind_2, dodge_cloth | Wind beds, dodge cloth | credited; Freesound 210220, 638434, 163164, CC0, 2026-12-19 |
+| boar_death, boar_charge_2, boar_charge_3, boar_scrape | Boar | credited; Freesound 492654 and 492655 by TheVeoMammoth11, CC BY 3.0, credit on the credits screen |
+| amb_river, shrine_rest, bloom_open, stone_scrape, death | Z02 river, shrine, growth gate, slab, Kill ending | credited; CC BY 4.0, credit on the credits screen |
+| arrow_release, arrow_impact | Arrow fire and hit | credited; Freesound 179996, CC0, 2026-12-16 (replaced the unproven clips) |
+| All other Freesound cues (footsteps, swings, parry, impacts, bell_toll, heartbeat, boar, ghoul, boss, spider, chest, take_item, water_splash, kill_hush, restore_drain, spider_screech and the rest) | Ch1 | credited; CC0 per proof-log.csv |
 
-Not present in Resources/Audio though mapped in Sfx.cs (silent until added): dodge, impact, guide_corruption. Source of truth for credits is now `Assets/Game/Menus/Resources/Audio/AUDIO_CREDITS.txt` and `refs/audio/proof-log.csv`.
+Deleted 2026-12-06 for no provable source and since replaced: ambience_loop, submerged, main_menu.mp3 and the old unproven menu, parry, sword_swing, heartbeat, spider and footstep clips. Nothing in the build is `unknown` for audio.
+
+CC BY clips and models, including the plaggy tombstone, are listed on the credits screen with a note that clips were cut or converted. The Suno AI-generated content disclosure is on the credits screen (`CreditsText.AiDisclosure`) and must be repeated in storefront AI disclosures (Steam).
