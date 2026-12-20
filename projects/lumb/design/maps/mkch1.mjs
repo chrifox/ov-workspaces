@@ -1,6 +1,7 @@
 import { writeFileSync } from "node:fs";
 import { z01Relief, z02Relief, z03Relief, z04Relief, z05Cliffs, z05Relief, z06Relief } from "./mkch1-relief.mjs";
 import { landmarks } from "./mkch1-landmarks.mjs";
+import { detourFeatures, detourLinks, farBankZone } from "./mkch1-detours.mjs";
 
 const STEP = 0.25;
 const EXIT_RUN = 28;
@@ -133,13 +134,14 @@ const SHRINE_SIDE = 6;
 const waymarkSpots = [[170, 226], mainLinks[0].b, mainLinks[1].b, mainLinks[2].b, [920, 82]];
 const fordSpur = [onRoad([300, 231]), [303, 245], [307, 259], [311, 268], [315, 281]];
 const lipSpur = [[524, 68], [506, 72], [498, 46], [500, 33], [483, 46]];
+const allZones = [...zones, farBankZone(river)];
 const scene = {
   version: 1,
   name: "ch1-low-road",
-  map: { height: 360, z_origin: 360, units: "metres", origin_in_world_map_v1: [80, 580], world_map_m_per_px: 2 },
+  map: { height: 440, z_origin: 360, units: "metres", origin_in_world_map_v1: [80, 580], world_map_m_per_px: 2 },
   defaults: { door_width: 5.0, corridor_height: 5.0, max_ramp_grade: 0.4, max_ramp_length: 120.0 },
-  zones,
-  links,
+  zones: allZones,
+  links: [...links, ...detourLinks(allZones)],
   exits: [{ ...exit, width: 8, elevation: 11, label: "Ch 2 The Climb" }],
   features: [
     ...z02Relief(river, main),
@@ -223,6 +225,7 @@ const scene = {
     { type: "marker", id: "knoll-chest", kind: "chest", zone: "Z06", at: [498, 36] },
     ...waymarkSpots.map((p, i) => ({ type: "marker", id: `W${i + 1}`, kind: "waymark", zone: `Z0${i + 1}`, at: beside(p, WAYMARK_SIDE) })),
     ...landmarks({ runAt, onRoad, beside }),
+    ...detourFeatures(),
     { type: "marker", id: "bastion-glow", kind: "sky-glow", at: [450, -800] },
   ],
 };

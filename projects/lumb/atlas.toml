@@ -504,7 +504,7 @@ assets = ["Assets/Resources/Ch4"]
 [node.ch1-assets]
 name = "Ch1 scene assets"
 proof = false
-assets = ["Assets/Resources/Ch1"]
+assets = ["Assets/Content/Ch1"]
 
 [node.systems]
 name = "Game systems"

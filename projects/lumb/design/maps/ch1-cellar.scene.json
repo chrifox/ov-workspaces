@@ -1,0 +1,560 @@
+{
+ "version": 1,
+ "name": "ch1-cellar",
+ "map": {
+  "height": 130,
+  "z_origin": 130,
+  "units": "metres"
+ },
+ "defaults": {
+  "door_width": 4,
+  "corridor_height": 3.5,
+  "max_ramp_grade": 0.4,
+  "max_ramp_length": 40
+ },
+ "zones": [
+  {
+   "id": "C01",
+   "name": "Shaft landing",
+   "major": false,
+   "elevation": 0,
+   "ceiling": 5,
+   "tags": [
+    "entry",
+    "ladder"
+   ],
+   "outline": [
+    [
+     12,
+     94
+    ],
+    [
+     18,
+     88
+    ],
+    [
+     26,
+     90
+    ],
+    [
+     30,
+     98
+    ],
+    [
+     26,
+     106
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     12,
+     102
+    ]
+   ]
+  },
+  {
+   "id": "C02",
+   "name": "Sick ward",
+   "major": false,
+   "elevation": 0,
+   "ceiling": 3.8,
+   "tags": [
+    "shrine-none",
+    "lore",
+    "nailed-doors"
+   ],
+   "outline": [
+    [
+     40,
+     88
+    ],
+    [
+     56,
+     84
+    ],
+    [
+     70,
+     84
+    ],
+    [
+     84,
+     88
+    ],
+    [
+     88,
+     98
+    ],
+    [
+     84,
+     110
+    ],
+    [
+     70,
+     114
+    ],
+    [
+     54,
+     114
+    ],
+    [
+     42,
+     110
+    ],
+    [
+     38,
+     98
+    ]
+   ]
+  },
+  {
+   "id": "C03",
+   "name": "Keeper's room",
+   "major": true,
+   "elevation": 0,
+   "ceiling": 4.5,
+   "tags": [
+    "boss",
+    "kneel",
+    "dark"
+   ],
+   "outline": [
+    [
+     104,
+     88
+    ],
+    [
+     116,
+     82
+    ],
+    [
+     130,
+     84
+    ],
+    [
+     140,
+     94
+    ],
+    [
+     140,
+     106
+    ],
+    [
+     130,
+     116
+    ],
+    [
+     116,
+     118
+    ],
+    [
+     104,
+     110
+    ],
+    [
+     100,
+     98
+    ]
+   ]
+  },
+  {
+   "id": "C04",
+   "name": "Cold store",
+   "major": false,
+   "elevation": 0,
+   "ceiling": 3.2,
+   "tags": [
+    "rest",
+    "exit"
+   ],
+   "outline": [
+    [
+     104,
+     40
+    ],
+    [
+     116,
+     34
+    ],
+    [
+     130,
+     38
+    ],
+    [
+     136,
+     48
+    ],
+    [
+     130,
+     58
+    ],
+    [
+     116,
+     62
+    ],
+    [
+     104,
+     56
+    ],
+    [
+     100,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "C05",
+   "name": "Cell row",
+   "major": false,
+   "elevation": 0,
+   "ceiling": 3,
+   "tags": [
+    "optional",
+    "lore",
+    "illusory-wall"
+   ],
+   "outline": [
+    [
+     44,
+     56
+    ],
+    [
+     60,
+     52
+    ],
+    [
+     76,
+     56
+    ],
+    [
+     82,
+     66
+    ],
+    [
+     74,
+     72
+    ],
+    [
+     58,
+     72
+    ],
+    [
+     46,
+     68
+    ]
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "C01",
+   "to": "C02",
+   "a": [
+    30,
+    98
+   ],
+   "b": [
+    38,
+    98
+   ],
+   "width": 4
+  },
+  {
+   "from": "C02",
+   "to": "C03",
+   "a": [
+    88,
+    98
+   ],
+   "b": [
+    100,
+    98
+   ],
+   "width": 4
+  },
+  {
+   "from": "C03",
+   "to": "C04",
+   "a": [
+    116,
+    82
+   ],
+   "b": [
+    116,
+    62
+   ],
+   "width": 4,
+   "kind": "crawl"
+  },
+  {
+   "from": "C02",
+   "to": "C05",
+   "a": [
+    58,
+    84
+   ],
+   "b": [
+    58,
+    72
+   ],
+   "width": 2.5,
+   "kind": "squeeze"
+  }
+ ],
+ "exits": [
+  {
+   "from": "C04",
+   "a": [
+    100,
+    48
+   ],
+   "b": [
+    76,
+    48
+   ],
+   "width": 4,
+   "elevation": 0,
+   "label": "To Z03 hollow-way"
+  }
+ ],
+ "features": [
+  {
+   "type": "path",
+   "role": "main",
+   "path": [
+    [
+     20.29,
+     98
+    ],
+    [
+     62.6,
+     98.8
+    ],
+    [
+     120,
+     99.56
+    ],
+    [
+     117,
+     48
+    ]
+   ],
+   "width": 3
+  },
+  {
+   "type": "climb",
+   "from": [
+    18,
+    90
+   ],
+   "to": [
+    18,
+    100
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "ladder-top",
+   "kind": "ladder",
+   "zone": "C01",
+   "at": [
+    18,
+    90
+   ],
+   "note": "from the collapsed yard floor or the well shaft",
+   "centre": [
+    18,
+    90
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "nailed-door-1",
+   "kind": "glimpse",
+   "zone": "C02",
+   "at": [
+    44,
+    92
+   ],
+   "prop": "nailed-door",
+   "note": "nails dated, driven from outside",
+   "centre": [
+    44,
+    92
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "nailed-door-2",
+   "kind": "glimpse",
+   "zone": "C02",
+   "at": [
+    66,
+    86
+   ],
+   "prop": "nailed-door",
+   "centre": [
+    66,
+    86
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "rota-board",
+   "kind": "glimpse",
+   "zone": "C02",
+   "at": [
+    82,
+    104
+   ],
+   "prop": "rota-board",
+   "note": "names scratched out year by year",
+   "centre": [
+    82,
+    104
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "ward-find",
+   "kind": "cache",
+   "zone": "C02",
+   "at": [
+    50,
+    110
+   ],
+   "note": "per-player cache",
+   "centre": [
+    50,
+    110
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "ledger",
+   "kind": "lore",
+   "zone": "C03",
+   "at": [
+    128,
+    108
+   ],
+   "prop": "keepers-ledger",
+   "note": "last entries stop mid-routine; one page cut out",
+   "centre": [
+    128,
+    108
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "E-C03-keeper",
+   "kind": "encounter",
+   "zone": "C03",
+   "at": [
+    118,
+    100
+   ],
+   "aggro_radius": 12,
+   "count": 1,
+   "species": "ghoul",
+   "role": "mini-boss",
+   "kneel": 1,
+   "note": "the keeper: a corrupted person, kneeling Draw target; dark room, torch can be snuffed",
+   "centre": [
+    118,
+    100
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "torch-keeper",
+   "kind": "torch",
+   "zone": "C03",
+   "at": [
+    124,
+    94
+   ],
+   "shootable": 1,
+   "lit": 1,
+   "centre": [
+    124,
+    94
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "cell-lore",
+   "kind": "lore",
+   "zone": "C05",
+   "at": [
+    60,
+    64
+   ],
+   "prop": "two-hand-tally",
+   "note": "tally by one hand that stops, a second hand that continues",
+   "centre": [
+    60,
+    64
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "illusory-wall-1",
+   "kind": "illusory-wall",
+   "zone": "C05",
+   "at": [
+    60,
+    53
+   ],
+   "opens": "shortcut or lore room only; hinted by a cracked wall",
+   "centre": [
+    60,
+    53
+   ]
+  },
+  {
+   "type": "shrine",
+   "id": "SC1",
+   "n": 1,
+   "zone": "C04",
+   "at": [
+    116,
+    48
+   ],
+   "centre": [
+    116,
+    48
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "keepsake-cellar",
+   "kind": "keepsake",
+   "zone": "C04",
+   "at": [
+    128,
+    46
+   ],
+   "centre": [
+    128,
+    46
+   ]
+  },
+  {
+   "type": "marker",
+   "id": "cellar-cover",
+   "kind": "glimpse",
+   "zone": "C03",
+   "at": [
+    110,
+    94
+   ],
+   "prop": "crate-cover",
+   "centre": [
+    110,
+    94
+   ]
+  }
+ ]
+}
