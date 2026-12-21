@@ -1,0 +1,16 @@
+[M-001]
+title    = "Information Pages"
+goal     = ""
+status   = "shipped"
+version  = "v0.1.0"
+shipped  = "2026-12-21"
+criteria = []
+
+[M-002]
+title    = "Shop Order Chat"
+goal     = ""
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = []
+

@@ -1,9 +1,17 @@
 repo = '../repos/CommunityAPI'
-branch = 'dev'
+branch = "caelo/information-pages"
 setup_skipped = ["vision", "goal"]
 
 group = "Hive"
 
+keep_tickets = 333
+debate = false
+get_a_guy_in = false
+versioning = false
+pr_review = false
+auto_push = true
+autopilot = false
+autopilot_milestone = "M-001"
 [stack.main]
 kind      = "dotnet"
 dir       = "."
@@ -18,3 +26,18 @@ seed      = ["obj", "bin"]
 
 [ignore]
 paths = ["*/Migrations"]
+
+[guards]
+max_unreviewed = 0
+max_file_lines = 400
+max_attempts = 3
+health_floor = 9.0
+health_target = 9.5
+
+[guards.default_budget]
+files = 12
+lines = 400
+
+[budgets]
+context = 24000
+brief = 500

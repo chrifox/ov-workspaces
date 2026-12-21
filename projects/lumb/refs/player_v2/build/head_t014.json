@@ -1,0 +1,19 @@
+{
+  "build": "head",
+  "name": "LumbHead",
+  "phases": ["wrap", "bakes", "eyes", "hair", "final"],
+  "hair": {"length": [0.025, 0.06], "card_width": 0.008},
+  "texture_size": 1024,
+  "seed": 14,
+  "tripo": {
+    "fbx": "B:/Users/confo/Downloads/Elias/tripo_raw/tripo_convert_3465c62e-18e2-40c7-ba0e-e0b2ad011eb3.fbx",
+    "rig_blend": "male/male_rigged.blend",
+    "landmarks": {"eye_z": 0.8537, "eye_x": 0.0202, "mouth_z": 0.8133, "width": 0.101, "crown_z": 0.908}
+  },
+  "base_head": {
+    "path": "../../base_head/human_base_meshes_bundle.blend",
+    "provenance": "../../base_head/SOURCE.md",
+    "licence": "CC0"
+  },
+  "output": {"dir": "head_t014", "proof_dir": "B:/Users/confo/Downloads/lumb-wake-rework"}
+}

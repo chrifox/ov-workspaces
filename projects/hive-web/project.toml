@@ -1,14 +1,22 @@
 repo = '../repos/HiveWeb'
-branch = 'dev'
+branch = "caelo/information-pages"
 
 setup_skipped = ["goal"]
 plan_approval = true
 group = "Hive"
 
+keep_tickets = 333
+debate = true
+get_a_guy_in = true
+versioning = false
+pr_review = false
+auto_push = true
+autopilot = false
+autopilot_milestone = "M-001"
 [stack.web]
 kind      = "ts"
 dir       = "."
-lint      = "npx tsc -b"
+lint      = "npm run build:tsc"
 test      = "npm test --if-present"
 build     = "npm run build --if-present"
 tests     = ["*.test.ts", "*.test.tsx"]
@@ -31,3 +39,18 @@ enabled = true
 [qa.web]
 url = "http://localhost:8925/"
 storage_state = ".cache/auth/hiveweb.json"
+
+[guards]
+max_unreviewed = 0
+max_file_lines = 400
+max_attempts = 3
+health_floor = 9.0
+health_target = 9.5
+
+[guards.default_budget]
+files = 12
+lines = 400
+
+[budgets]
+context = 24000
+brief = 500

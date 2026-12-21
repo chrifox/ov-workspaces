@@ -406,3 +406,19 @@ version  = ""
 shipped  = ""
 criteria = ["Every ticket in the milestone landed or deferred with a reason"]
 
+[M-052]
+title    = "Chapter 1 wake rework"
+goal     = "AAA wake opening: face close-up with eyelid flutter, establishing shot, slow stand, look around, handoff to control, then Scruff."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Every ticket in the milestone landed or deferred with a reason"]
+
+[M-053]
+title    = "Video trailer"
+goal     = "Video trailer"
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Have a 30-60 second trailer of the game"]
+
