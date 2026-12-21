@@ -1,0 +1,4 @@
+repo = '../repos/HiveClaude'
+branch = 'main'
+group = "Hive"
+setup_skipped = ["vision", "goal"]

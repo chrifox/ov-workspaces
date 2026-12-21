@@ -1,0 +1,20 @@
+{
+  "build": "head",
+  "name": "Alma",
+  "source": {
+    "fbx": "B:/Users/confo/ov-workspace/.cache/qa-checkout/lumb/Assets/Art/Player/PlayerFemale.fbx",
+    "mesh": "PlayerFemale_Mesh",
+    "armature": "Armature",
+    "head_material": "PlayerFemale_Head"
+  },
+  "eyes": {
+    "radius": 0.0065,
+    "paint_warmth": 0.18,
+    "l": {"centre": [0.0188, 0.8907], "opening": [0.0092, 0.0042, 0.0045]},
+    "r": {"centre": [-0.0178, 0.8907], "opening": [0.0092, 0.0042, 0.0045]}
+  },
+  "jaw": {"mouth_z": 0.8587, "chin_z": 0.8353, "degrees": 2.5},
+  "phases": ["openings"],
+  "proof": {"head_z": [0.825, 0.9534], "samples": 16, "shots": {"source": [], "openings": ["neutral_eyes"]}},
+  "output": {"dir": "out_w18", "proof_dir": "out_w18/latest"}
+}

@@ -1,0 +1,20 @@
+{
+  "build": "head",
+  "name": "Elias",
+  "source": {
+    "fbx": "B:/Users/confo/ov-workspace/.cache/qa-checkout/lumb/Assets/Art/Player/PlayerMale.fbx",
+    "mesh": "PlayerMale_Mesh",
+    "armature": "Armature",
+    "head_material": "PlayerMale_Head"
+  },
+  "eyes": {
+    "radius": 0.0065,
+    "l": {"centre": [0.0138, 0.8710], "opening": [0.0095, 0.0045, 0.005]},
+    "r": {"centre": [-0.0229, 0.8713], "opening": [0.0095, 0.0045, 0.005]}
+  },
+  "lids": {"close_overlap": 8.0},
+  "jaw":{"mouth_z": 0.8402, "chin_z": 0.8068, "degrees": 2.5},
+  "phases": ["openings", "eyeballs", "shapes"],
+  "proof": {"shots": {"source": [], "openings": [], "eyeballs": [], "shapes": ["neutral", "eyes_closed"]}},
+  "output": {"dir": "probe_r2", "proof_dir": "probe_r2/proof"}
+}

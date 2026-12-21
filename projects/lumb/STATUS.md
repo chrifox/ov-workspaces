@@ -7,7 +7,7 @@ Agency: premise and stakes are authored, method is the player's. Deeds over mete
 Feel: heavy, serious, rare wonder; lighting carries it. Light and shade are both surrender, neither good nor evil; corruption harms the world, not out of malice. Depth over breadth.
 
 ## Now: M-043 Full game 1: Foundations
-0 of 8 tickets done.
+9 of 10 tickets done.
 
 Goal: Make data, saves, input, localisation, UI and settings safe and data-driven so the rest of the full game can be built on them.
 
@@ -15,14 +15,7 @@ Exit criteria:
 - Every ticket in the milestone landed or deferred with a reason
 
 Open:
-- T-944 [ready] Save safety: tombstone renames, essence refund, integrity, async saves, golden saves
-- T-945 [ready] Move items, weapons and collectibles to authored data with an item instance model
-- T-946 [ready] Replace global singletons with per-session context; seeded RNG, fixed tick, instance services
-- T-947 [ready] Route all gameplay input through Input System actions with per-player rebinding and glyphs
-- T-948 [ready] Localisation pipeline with keys, glossary and a pseudo-locale, plus the new-terms copy pass
-- T-950 [ready] Balance tooling: TTK, DPS and essence matrix with a power-budget validator
-- T-951 [ready] Purge primitives and PlaceholderLabel from release builds with a CI exclusion check
-- T-968 [ready] Settings: versioned file, revert-on-apply, safe area, UI scale, colour-blind, subtitles, HUD
+- T-048 [active] Wire the locked Elias and Alma heads into the player models
 
 ## Milestones
 - M-001 Early prototype: shipped v0.1.0 on 2026-11-20 (0/0)
@@ -57,7 +50,7 @@ Open:
 - M-030 Ch1 opening fight: compile, scene, kit and co-op: shipped v0.8.1 on 2026-12-13 (1/1)
 - M-031 Ch1 opening: Tana lines, prompts, glimpses and audio gaps: shipped v0.8.2 on 2026-12-13 (2/2)
 - M-032 Ch1 completion: boss arena and chapter audit: shipped v0.8.3 on 2026-12-13 (1/1)
-- M-033 Ch1 automated gate tests and test report: shipped v0.9.0 on 2026-12-13 (66/66)
+- M-033 Ch1 automated gate tests and test report: shipped v0.9.0 on 2026-12-13 (54/54)
 - M-034 Player feedback 2026-12-13: shipped v0.10.0 on 2026-12-14 (7/7)
 - M-035 Ch1 rework 2026-12-14: shipped v0.11.0 on 2026-12-15 (7/7)
 - M-036 Ch1 rework playtest: shipped v0.12.0 on 2026-12-15 (1/1)
@@ -67,22 +60,24 @@ Open:
 - M-040 Playtest feedback 2026-12-18: shipped v0.13.2 on 2026-12-18 (4/4)
 - M-041 Bigger jobs and nice to haves 2026-12-18: shipped v0.14.0 on 2026-12-18 (24/24)
 - M-042 Demo polish: first minute, scars and enemy wounds: shipped v0.15.0 on 2026-12-20 (17/17)
-- M-043 Full game 1: Foundations: active (0/8)
-- M-044 Full game 2: Combat and death: planned (0/5)
-- M-045 Full game 3: Chapter 1 rework: planned (1/8)
-- M-046 Full game 4: Co-op: planned (0/1)
-- M-047 Full game 5: Art and animation: planned (0/6)
-- M-048 Full game 6: Environment: planned (0/5)
-- M-049 Full game 7: Audio: planned (1/3)
+- M-043 Full game 1: Foundations: active (9/10)
+- M-044 Full game 2: Combat and death: planned (0/2)
+- M-045 Full game 3: Chapter 1 rework: planned (1/4)
+- M-046 Full game 4: Co-op: planned (0/0)
+- M-047 Full game 5: Art and animation: planned (0/3)
+- M-048 Full game 6: Environment: planned (0/3)
+- M-049 Full game 7: Audio: planned (1/2)
 - M-050 Full game 8: Polish and docs: planned (0/2)
-- M-051 Camera in tight spaces: planned (0/2)
+- M-051 Camera in tight spaces: planned (0/0)
+- M-052 Chapter 1 wake rework: planned (0/1)
+- M-053 Video trailer: planned (0/0)
 
 ## Waiting for you
 0 tickets, 0 draft specs. Unassigned open tickets: 0.
 
 ## Recent decisions
-- D-212 2026-12-20 [T-967] Optional areas may hold authored enemies and larger rewards (author, 2026-12-20); the old rule that detours add no enemies is dropped. The critical path stays completable without any detour, the Z02 road stays enemy-free apart from the two sleeping boars, and optional time is about 9 to 11 min. Amends the Ch1 world rework plan decision 4.
-- D-213 2026-12-20 [T-967] Every boss and mini-boss is a kneeling Draw target with Restore or Absorb (author, 2026-12-20), so each must be a corrupted person, not an animal. In Ch1 that covers the cellar keeper, the marsh walker and the Z05 boss.
-- D-214 2026-12-20 [T-967] Ch1 map is extended south for the far bank (author, 2026-12-20), and the mine sits on the Z04 to Z05 approach so it is reachable before the boss. Backstory order confirmed: the war, the plague ends it and the dead outrun the burying, the city quarantines then abandons the sick, the bargain, later pilgrims. Each plague area has its own angle: cellar is city policy, mine is who profited, marsh is who was dumped, bone pit is what happened, the seven stones are the later proper burials. The war is forgotten because it was removed, shown by objects only.
 - D-215 2026-12-20 Enemy placement rule (author, 2026-12-20): enemies go where they make sense. Boars in wooded areas and plateaus, spiders in caves and dark hiding holes, ghouls where bodies would be (graveyards, burial pits, camps and wards where people died). Applied to the new Ch1 areas: ghouls in the mine's burial adit not the ore gallery, a boar in the Z01 sheepfold instead of a spider; the cellar keeper, camp ghoul, marsh walker, cut-bank spiders and the web gallery already fit.
 - D-216 2026-12-20 [T-967] Ch1 naming 2026-12-20 (author): the waystation keeper NPC (D-203, Z03 S3 rest) keeps the name keeper; the cellar mini-boss (D-211, Z03a) is renamed the orderly, a Shade ghoul still doing the ward rounds. Ids E-C03-keeper, torch-keeper and keepers-ledger became E-C03-orderly, torch-orderly and orderlys-ledger; the NPC torch torch-z03-keeper is unchanged. The world must be right before the rest of the work.
+- D-217 2026-12-21 [T-946] Keep the T-946 dependency on T-034. T-036 (Ch1 level data fix) lands first, then T-034 finishes, then T-946 runs. No merge-risk shortcut.
+- D-218 2026-12-21 [T-034] T-036 owns the Ch1 level data fix and the Ch1.unity rebuild. T-034 re-runs after T-036 lands, then does BuildPlayerContent, Create Ch1 Scene and commits Ch1.unity.
+- D-219 2026-12-21 [T-036] Fix Ch1 level data at its source (ch1-low-road.scene.json and mkch1*.mjs generators), never loosen Verify. (1) Move the mine-entry marker to ground that matches the final collision terrain (48.5), not the rock face. (2) Clip or shorten OuterBank and CliffFoot barriers to the stream's real edge so they stop at the extended walkable zones; adjust the bank margin only if clipping alone is not enough. Then rebuild and commit Ch1.unity.

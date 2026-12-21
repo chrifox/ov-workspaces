@@ -558,3 +558,4 @@
 {"seq":558,"at":"2026-12-19T11:20:30Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-169","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
 {"seq":559,"at":"2026-12-19T11:30:36Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-169","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
 {"seq":560,"at":"2026-12-19T15:31:24Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-169","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
+{"seq":561,"at":"2026-12-21T10:43:57Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-200","type":"created","from":"","to":"draft","note":"ov qa has no memory ceiling or crash reaper; a crashed Unity editor stays alive","files":null}

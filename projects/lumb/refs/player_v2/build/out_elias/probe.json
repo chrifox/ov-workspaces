@@ -1,0 +1,21 @@
+{
+  "build": "head",
+  "name": "Probe",
+  "source": {
+    "fbx": "B:/Users/confo/ov-workspace/.cache/qa-checkout/lumb/Assets/Art/Player/PlayerMale.fbx",
+    "mesh": "PlayerMale_Mesh",
+    "armature": "Armature",
+    "head_material": "PlayerMale_Head"
+  },
+  "eyes": {
+    "radius": 0.0065,
+    "l": {"centre": [0.0138, 0.8710], "opening": [0.0095, 0.0045, 0.005]},
+    "r": {"centre": [-0.0229, 0.8713], "opening": [0.0095, 0.0045, 0.005]}
+  },
+  "lids": {"aperture_degrees": [50.0, 22.0, 29.0], "fold_blend": 0.42, "resample_inset": 0.55},
+  "shapes": {"blink_upper": 45.0, "blink_lower": 10.5},
+  "jaw": {"mouth_z": 0.8402, "chin_z": 0.8068, "degrees": 2.5},
+  "phases": ["openings", "eyeballs", "lids"],
+  "proof": {"size": 768, "samples": 24},
+  "output": {"dir": "probe", "proof_dir": "probe/proof"}
+}

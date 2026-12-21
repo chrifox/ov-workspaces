@@ -1,0 +1,192 @@
+{
+  "moved_vertices": 9,
+  "moved_outside_notch": 0,
+  "notch_shift": 0.0005320195836112327,
+  "deleted_vertices": 313,
+  "deleted_outside": 0,
+  "deleted_faces": 644,
+  "added_vertices": 0,
+  "added_faces": 0,
+  "uv_mismatch": 0,
+  "material_mismatch": 0,
+  "seam_weight_delta": 0.0,
+  "shape_keys": [
+    "Blink_Lower_L",
+    "Blink_Lower_R",
+    "Squint",
+    "Wide",
+    "Brow_Furrow",
+    "Jaw_Drop",
+    "Blink_Upper_L",
+    "Blink_Upper_R"
+  ],
+  "asymmetry": {
+    "Blink_Lower": 0.11473215655092306
+  },
+  "keys_moving_non_lid": 0,
+  "lid_vertices": 177,
+  "lid_clearance_min": 0.000810025516464973,
+  "mirror_error": 5.7582224254477706e-08,
+  "shell_quads": 160,
+  "shell_gap_min": 0.0011999784492730606,
+  "shell_clearance_min": 0.0004718345439365607,
+  "shell_rotation": 53.30733744905881,
+  "canthus_motion": 0.0,
+  "shell_visible_rest": 0,
+  "shell_skin_ratio": 0.542905867099762,
+  "shell_rim_attribute": true,
+  "shell_rim_wiggles": [
+    0,
+    0,
+    0
+  ],
+  "shell_top_height": 0.003238462520971015,
+  "shell_rim_offset": [
+    -0.0002430176686443854,
+    0.0002999999999999999
+  ],
+  "shell_span": 1.2799233064418631,
+  "shell_tone_error": 0.0,
+  "shell_head_overlap": [
+    0,
+    21,
+    11,
+    56,
+    103
+  ],
+  "shell_outside_skin": [
+    0,
+    0,
+    0
+  ],
+  "shell_shader_nodes": [
+    "Near",
+    "Rim",
+    "Root",
+    "Tone"
+  ],
+  "shell_flat_inputs": 0.0,
+  "shell_roughness_delta": 0.0,
+  "shell_roughness_linked": false,
+  "upper_border_asymmetry": 0.001003070095079159,
+  "lower_border_bump": 0.00044035673648451496,
+  "tinted_vertices": 193,
+  "skin_vertices": 85,
+  "lash_objects": 2,
+  "lash_attach": 4.081923432294409e-08,
+  "lash_clearance_min": 0.0005779995103744381,
+  "lash_closed_angle": [
+    22.085473900462794,
+    27.958684263795583
+  ],
+  "lash_closed_surface_angle": [
+    41.494907602959785,
+    87.90856994491017
+  ],
+  "lash_closed_length": [
+    0.00313113178475527,
+    0.003955971740814977
+  ],
+  "lash_closed_width": [
+    0.0002799735210045706,
+    0.00028002961428037824
+  ],
+  "lash_closed_count": [
+    38,
+    38
+  ],
+  "lash_tip_clearance_min": -0.0023391563445329666,
+  "lash_buried_points": 91,
+  "lash_closed_backward": 0,
+  "lash_upper_count": [
+    38,
+    38
+  ],
+  "lash_upper_length": [
+    0.0014251990269932746,
+    0.0018720027692208329
+  ],
+  "lash_lower_count": [
+    18,
+    18
+  ],
+  "lash_lower_length": [
+    0.0007655173634594637,
+    0.0009028828879672993
+  ],
+  "jaw_ratio": 0.11932708735755668,
+  "sclera_visible_at_blink": 0,
+  "sclera_visible_open": 3264,
+  "opening_gaps_at_blink": 48,
+  "opening_gaps_open": 1543,
+  "bones": [
+    "mixamorig:Hips",
+    "mixamorig:LeftUpLeg",
+    "mixamorig:LeftLeg",
+    "mixamorig:LeftFoot",
+    "mixamorig:LeftToeBase",
+    "mixamorig:LeftToe_End",
+    "mixamorig:RightUpLeg",
+    "mixamorig:RightLeg",
+    "mixamorig:RightFoot",
+    "mixamorig:RightToeBase",
+    "mixamorig:RightToe_End",
+    "mixamorig:Spine",
+    "mixamorig:Spine1",
+    "mixamorig:Spine2",
+    "mixamorig:LeftShoulder",
+    "mixamorig:LeftArm",
+    "mixamorig:LeftForeArm",
+    "mixamorig:LeftHand",
+    "mixamorig:LeftHandIndex1",
+    "mixamorig:LeftHandIndex2",
+    "mixamorig:LeftHandIndex3",
+    "mixamorig:LeftHandIndex4",
+    "mixamorig:LeftHandMiddle1",
+    "mixamorig:LeftHandMiddle2",
+    "mixamorig:LeftHandMiddle3",
+    "mixamorig:LeftHandMiddle4",
+    "mixamorig:LeftHandPinky1",
+    "mixamorig:LeftHandPinky2",
+    "mixamorig:LeftHandPinky3",
+    "mixamorig:LeftHandPinky4",
+    "mixamorig:LeftHandRing1",
+    "mixamorig:LeftHandRing2",
+    "mixamorig:LeftHandRing3",
+    "mixamorig:LeftHandRing4",
+    "mixamorig:LeftHandThumb1",
+    "mixamorig:LeftHandThumb2",
+    "mixamorig:LeftHandThumb3",
+    "mixamorig:LeftHandThumb4",
+    "mixamorig:Neck",
+    "mixamorig:Head",
+    "mixamorig:HeadTop_End",
+    "mixamorig:LeftEye",
+    "mixamorig:RightEye",
+    "mixamorig:RightShoulder",
+    "mixamorig:RightArm",
+    "mixamorig:RightForeArm",
+    "mixamorig:RightHand",
+    "mixamorig:RightHandIndex1",
+    "mixamorig:RightHandIndex2",
+    "mixamorig:RightHandIndex3",
+    "mixamorig:RightHandIndex4",
+    "mixamorig:RightHandMiddle1",
+    "mixamorig:RightHandMiddle2",
+    "mixamorig:RightHandMiddle3",
+    "mixamorig:RightHandMiddle4",
+    "mixamorig:RightHandPinky1",
+    "mixamorig:RightHandPinky2",
+    "mixamorig:RightHandPinky3",
+    "mixamorig:RightHandPinky4",
+    "mixamorig:RightHandRing1",
+    "mixamorig:RightHandRing2",
+    "mixamorig:RightHandRing3",
+    "mixamorig:RightHandRing4",
+    "mixamorig:RightHandThumb1",
+    "mixamorig:RightHandThumb2",
+    "mixamorig:RightHandThumb3",
+    "mixamorig:RightHandThumb4"
+  ],
+  "triangles": 30897
+}

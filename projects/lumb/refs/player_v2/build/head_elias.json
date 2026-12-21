@@ -1,0 +1,23 @@
+{
+  "build": "head",
+  "name": "Elias",
+  "source": {
+    "fbx": "B:/Users/confo/ov-workspace/.cache/qa-checkout/lumb/Assets/Art/Player/PlayerMale.fbx",
+    "mesh": "PlayerMale_Mesh",
+    "armature": "Armature",
+    "head_material": "PlayerMale_Head"
+  },
+  "eyes": {
+    "radius": 0.0065,
+    "l": {"centre": [0.0138, 0.8710], "opening": [0.0095, 0.0045, 0.005]},
+    "r": {"centre": [-0.0229, 0.8713], "opening": [0.0095, 0.0045, 0.005]}
+  },
+  "lids": {"groups": {"upper_l": "Lid_Upper_L", "upper_r": "Lid_Upper_R", "lower_l": "Lid_Lower_L", "lower_r": "Lid_Lower_R"}},
+  "shapes": {"blink_upper": 50.0, "blink_lower": 10.0},
+  "jaw": {"mouth_z": 0.8402, "chin_z": 0.8068, "degrees": 2.5},
+  "phases": ["openings", "eyeballs", "shapes"],
+  "tolerances": {"border_symmetry": 0.0011},
+  "audit_exceptions": {"lash_buried_points": 91, "lash_tip_clearance_min": -0.00234, "shell_rim_offset_min": -0.0002431, "shell_head_overlap": [0, 21, 11, 56, 103], "opening_gaps_at_blink": 48, "shell_skin_ratio": 0.5429},
+  "proof": {"shots": {"source": [], "openings": [], "eyeballs": [], "shapes": ["mid_flutter_eyes", "eyes_closed_eyes"]}},
+  "output": {"dir": "out_elias", "proof_dir": "B:/Users/confo/Downloads/lumb-wake-rework/latest"}
+}

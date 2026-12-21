@@ -2769,15 +2769,10 @@
           "profile": "ui"
         },
         {
-          "label": "Loading screen (coin)",
-          "status": "needed",
-          "brief": "NO BACKGROUND, NO COIN ART: do not paint any landscape, scenery, sky, floor, figure or creature, and do not paint the coin. The coin is a live 3D object lit in the engine, and the background is drawn live (the dimmed menu stage). Show the UI on a flat, plain neutral mid-grey screen only, with the coin's space marked as one plain empty circle outline labelled 'coin' for this mockup only.\nLayout: 16:9 screen. A near-black scrim gradient in the left 28%, solid at the left edge and fading to nothing by about 33% of the width, as its own layerable element. The coin space is a clear empty area centred in the right 60%, about 25% of the frame height across, with a wide empty floor-shadow area beneath it for the live cast shadow.\nContains, in the left column and bottom edge only: the chapter name in chiselled inscription lettering (placeholder: 'Chapter 1: The Low Road'), a thin scratched divider, one short hint line in smaller bone-white lettering (placeholder: 'Stones left at a waymark are never taken.'), a slim hand-scratched progress line along the bottom of the left column that fills in amber ink (#D9A441) as loading advances, and a small 'Loading' word beneath it. Under the coin space, one quiet hint with controller and key glyphs: 'Flip'.\nStates to show as separate strips: progress empty, half, full; a long hint wrapping to two lines; the flip hint hidden at 100%.\nDo not: use a spinner, percentage number, tip title or any ornament. The progress line is scratched and uneven, not a tech bar. Hints never reveal plot, never rank choices as good or evil. No score, streak, tally or reward for flipping: the coin means nothing.",
-          "profile": "ui"
-        },
-        {
           "label": "Coin: light and dark faces",
-          "status": "needed",
+          "status": "approved",
           "brief": "Subject: one hand-struck pilgrim's coin, thick, slightly irregular and worn, the same coin as the game's logo. Two faces, nothing else on it.\nLight face: bright pearl-gold metal, a chiselled sun-disc of scratched rays, one raised rim. Dark face: near-black charred iron, the same disc pitted and cracked with a thin cold-teal edge catch. Both faces carry the same disc, so the coin reads as one thing seen two ways; neither is the good side.\nViews: front (light face), back (dark face) and edge on one image at the same scale, aligned on a common baseline, plus two small close-ups of the rim and the pitting. Edge shows the thickness and a rough reeded rim.\nSurface: scratches, dents, worn high points, no polish, no gloss, no glow, no text, no letters, no cross, no halo, no lantern. Supplies the face textures for the 3D coin; the engine adds the harsh light and shadow.",
+          "image": "ui_ui_screens_001.jpg",
           "profile": "model-ref"
         },
         {
@@ -2836,8 +2831,9 @@
         },
         {
           "label": "Death and load",
-          "status": "needed",
+          "status": "approved",
           "brief": "Layout: full-screen plain panel with a short plain line (you fell, nothing more) and two entries: Try again, Quit to menu.\nPlus a small save indicator that appears briefly in a corner.\nDo not: use a red flash, skull or 'YOU DIED' style banner.",
+          "image": "ui_ui_screens_002.jpg",
           "profile": "ui"
         },
         {
@@ -2865,44 +2861,12 @@
           "status": "rejected",
           "brief": "",
           "image": "ui_ui_screens_003.png"
-        }
-      ]
-    },
-    {
-      "id": "ui-items",
-      "title": "UI: items, tooltips and containers",
-      "purpose": "Item detail, tooltips, containers and loot, and the pickup notice. Gear differs in feel, never in power tier, so nothing here ranks items.",
-      "chapter": "ui",
-      "shots": [
-        {
-          "label": "Item detail",
-          "status": "needed",
-          "brief": "Layout: a detail panel in the left 45% over a scrim; Keep the right 55% of the frame empty where the 3D character or live view shows, unless the brief says the panel is centred.\nContains: item name, type, a plain line drawing of the item, its moveset and the two abilities (with the light and dark variant of the one the lean picks), effects and trade-offs written as plain lines, weight, and a short line for what the item remembers if it has a history of deeds. One lore line in italic.\nStates: weapon, tool or armour piece, keepsake (no stats, only its history).\nDo not: use rarity colours, tier stars, level numbers, green and red better/worse arrows or a stat score.",
-          "profile": "ui"
         },
         {
-          "label": "Tooltips",
-          "status": "needed",
-          "brief": "Layout: a sheet of small tooltips on the plain grey screen, each beside a marker for what it points at.\nContains: an item tooltip (name, type, one effect line, one trade-off line), an ability tooltip (name, what it does, the lean variant), a passive node tooltip (small, notable and sealed keystone: name, effect line, cost) and an attribute tooltip (Vitality, Endurance, Focus, Agility, Luck: what it drives), and a keyword tooltip for a game term.\nStates: keyboard hover and controller focus, short and long.\nDo not: use a pointer-tail glow, icons that look like loot rarity, or numbers beyond the real values.",
-          "profile": "ui"
-        },
-        {
-          "label": "Container modal (chest)",
-          "status": "needed",
-          "brief": "Layout: a centred modal over a dimmed scrim, about 40% of the width; the live scene stays visible dimmed around it.\nContains: the container name (chest, shelf, satchel) and a plain list or grid of its contents with the selected item highlighted, a small detail line for the selected item, a Take, Take all and Close prompt. In co-op, a second marker for the partner's selection.\nStates: full, some taken, empty, keyboard and controller focus.\nDo not: show gold or coins (there is no currency drop), rarity colours or a roll animation.",
-          "profile": "ui"
-        },
-        {
-          "label": "Loot window (boss and creature drops)",
-          "status": "needed",
-          "brief": "Layout: a centred modal as the container but with a heading naming what dropped it (boss name or creature) and plain contents list. Keep it quiet.\nContains: the contents, a Take and Take all prompt, a short plain line of what it carried. Loot makes sense for the creature, so list only things it would have.\nStates: one item, several items, nothing (a quiet note).\nDo not: show a loot beam, rarity colours or a celebration effect.",
-          "profile": "ui"
-        },
-        {
-          "label": "Item gained notice",
-          "status": "needed",
-          "brief": "Layout: a small notice on the left side, above the resource bars that fades in and out, the rest of the frame empty.\nContains: the item's line drawing, its name and a short plain line, no sound text.\nStates: item, keepsake, lore note, stacked notices (up to three).\nDo not: use a glow, pop-up banner or sparkle.",
-          "profile": "ui"
+          "label": "Coin: light and dark faces 002",
+          "status": "approved",
+          "brief": "",
+          "image": "ui_ui_screens_003.jpg"
         }
       ]
     },
@@ -2926,77 +2890,9 @@
           "profile": "ui"
         },
         {
-          "label": "Quest log",
-          "status": "needed",
-          "brief": "Layout: a list on the left 35%, a detail pane beside it; Keep the right 55% of the frame empty where the 3D character or live view shows, unless the brief says the panel is centred.\nContains: active quests as plain titles, the selected quest's plain description in a few lines, and for resolved quests how it was resolved written in plain words.\nStates: active, resolved, a quest with a choice still open.\nDo not: show objective markers, distance, XP, a reward preview, or any label that says a resolution is good or evil. No tracker on the HUD.",
-          "profile": "ui"
-        },
-        {
           "label": "Journal updated notice",
           "status": "needed",
           "brief": "Layout: a small notice at the upper left that fades in and out.\nContains: a short line, 'Journal updated', with a plain mark for lore or quest.\nStates: lore, quest started, quest resolved.\nDo not: use a glow or banner.",
-          "profile": "ui"
-        }
-      ]
-    },
-    {
-      "id": "ui-world",
-      "title": "UI: co-op, shrines, tithe and save",
-      "purpose": "Co-op, shrines, the tithe, travel, saving and the end of the game.",
-      "chapter": "ui",
-      "shots": [
-        {
-          "label": "Co-op: join and lobby",
-          "status": "needed",
-          "brief": "Layout: a centred panel over the main menu scrim, about 40% of the width.\nContains: the two player slots with each pilgrim's name and a small portrait of their body (plain), a Join or Invite entry, a Ready marker per player, and a Start entry. Each player picks their own character.\nStates: one player, two players, one ready, connection lost.\nDo not: show a shared score, a party level or a voice chat icon.",
-          "profile": "ui"
-        },
-        {
-          "label": "Downed and revive",
-          "status": "needed",
-          "brief": "Layout: edge-pinned over the HUD.\nContains: a downed player's marker for the partner, a revive prompt with a hold ring, a short line for a solo player downed (return to the last shrine), and the both-down state (both return to the last shrine).\nStates: partner downed, reviving, both downed.\nDo not: use red flashes, skulls or a countdown that pressures.",
-          "profile": "ui"
-        },
-        {
-          "label": "Shrine: leave a keepsake",
-          "status": "needed",
-          "brief": "Layout: a small centred panel opened beside a waymark shrine.\nContains: the player's keepsakes as small line drawings in a row, the selected one highlighted, a Leave here and a Keep prompt. A plain line: pilgrims leave stones and keepsakes here for free.\nStates: one keepsake, several, none.\nDo not: show a reward, a counter or a glow.",
-          "profile": "ui"
-        },
-        {
-          "label": "Tithe: choose a keepsake",
-          "status": "needed",
-          "brief": "Layout: a centred panel at the clerk's table, about 40% of the width.\nContains: the player's keepsakes as small line drawings, the selected one highlighted, the memory tied to it as a short written line, and a Give and a Refuse prompt. A plain line: the city takes one keepsake and keeps the memory tied to it.\nStates: one keepsake, several, none.\nDo not: show a price, currency or a good or evil label.",
-          "profile": "ui"
-        },
-        {
-          "label": "Return to the road",
-          "status": "needed",
-          "brief": "Layout: a centred list of the seven chapters, each a plain title with a small line sketch.\nContains: the chapters unlocked, the one you are in marked, a Go and a Back prompt, and the state of each chapter written plainly (balanced, dark, light) without colour coding.\nStates: only Ch1 and Ch2 unlocked, all seven unlocked, one selected.\nDo not: show a map, fast-travel icons or distance.",
-          "profile": "ui"
-        },
-        {
-          "label": "Save and load",
-          "status": "needed",
-          "brief": "Layout: a centred slot list over the main menu scrim, about 45% of the width.\nContains: up to three slots, each with the chapter name, the last shrine, play time and a small line sketch of the chapter background; a Load, Delete and Back prompt with a confirm for delete.\nStates: filled, empty, selected, delete confirm.\nDo not: use screenshots as thumbnails or a cloud icon.",
-          "profile": "ui"
-        },
-        {
-          "label": "Loading screen",
-          "status": "needed",
-          "brief": "Layout: a full-screen plain panel, text centred in the middle.\nContains: the chapter title in large letters, one plain line of lore or a teaching hint below, and a thin progress line at the bottom.\nStates: chapter load, a short load, with a hint, without.\nDo not: use a spinner glow, a percentage or artwork behind the text (the live background is added separately).",
-          "profile": "ui"
-        },
-        {
-          "label": "Zone name card",
-          "status": "needed",
-          "brief": "Layout: a title that fades in and out at the lower left or centre, the live scene visible around it.\nContains: the zone name in large letters and the chapter name smaller beneath.\nStates: zone entry, chapter start.\nDo not: use a glow, a banner frame or a sound effect text.",
-          "profile": "ui"
-        },
-        {
-          "label": "End of game: your record",
-          "status": "needed",
-          "brief": "Layout: a full-screen plain panel, content centred, drawn to sit over the outro background (the credits text column is separate).\nContains: a plain summary of the carry-over character: the body stage drawn small, the deed history as a short list of plain lines, the gear carried, and a Continue prompt. Short and quiet.\nStates: a balanced, a dark and a light character record.\nDo not: show a score, an achievement list, a percentage or a good or evil rating.",
           "profile": "ui"
         }
       ]
@@ -3029,8 +2925,9 @@
         },
         {
           "label": "Logo rework: the coin",
-          "status": "needed",
+          "status": "approved",
           "brief": "NO TEXT: paint no words or letters. The wordmark is added separately.\nSubject: the game's emblem, rebuilt as the same hand-struck coin seen face-on and slightly tilted, half in harsh light and half in deep shadow, split by a hard vertical line through its centre: the left half pearl-gold metal catching a single hard raking light, the right half near-black iron swallowed in shadow with only a thin cold-teal rim catch. Pitted, scratched, worn, chiselled sun-disc on the face. It must match the loading-screen coin exactly.\nReplaces: the current moon-and-star mark, which is too glossy and glowing, has a four-point star that reads as a compass or cross, and does not look hand-made.\nBackground: plain near-black, no vignette. A hard cast shadow from the coin falls to one side.\nLight: one harsh light from the left, deep contrast, no bloom or lens glow. The mark must stay readable at 64 px and as a single-colour version (bone-white on black).\nOutput: one 4096 px square with transparent or flat black background, plus a flat one-colour version on a second image.",
+          "image": "ui_ui_icons_001.jpg",
           "profile": "scene"
         },
         {
@@ -3066,6 +2963,12 @@
           "brief": "STYLE AND LAYOUT REFERENCE ONLY (author 2026-12-19): the image is not exact, some of its text is wrong, and where it disagrees with this brief the brief wins.\nReference sheet for the shared UI kit (concept 2026-12-19), to be built as reusable skin pieces.\nButtons: default (gold-edged dark plate, gold text), hovered or active (teal glow and teal bracket ends), disabled or sealed (dim red plate with a lock). Navigation tab: bracketed plate, active state teal. Keyboard keycaps: Q, R, Esc, Enter with a mouse icon where it applies. Scrollbar: vertical track with an ornament thumb. Inventory tiles: empty item tile, focused tile with teal corner brackets, equipment slot tiles with slot icons and labels (head, chest, legs, neck, hands, feet, finger, mainhand, offhand, ranged). Panels: 9-slice panel frame with corner brackets, ornate divider, stat row plate. Passive nodes: unallocated ring, notable diamond, keystone medallion, sealed lock icon, wound sockets (empty and filled red). Corruption bar: Still at one end, Shade at the other, marker in the middle (D-210).\nCorrections: the art names node states 'Light Corruption' and 'Dark Corruption' and the bar 'Corruption \u0026 Alignment'. Do not use those: node states are locked, available, owned, focused; the bar is Corruption with the Still and the Shade at its ends. Replace garbled placeholder text with the real strings.\n",
           "image": "ui_ui_icons_008.jpeg",
           "profile": "ui"
+        },
+        {
+          "label": "Logo rework: the coin 002",
+          "status": "approved",
+          "brief": "",
+          "image": "ui_ui_icons_002.jpg"
         }
       ]
     },
