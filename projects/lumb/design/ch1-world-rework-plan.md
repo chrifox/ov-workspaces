@@ -10,7 +10,7 @@ Status: PROPOSAL 2026-12-10. Nothing started, no tickets created. Sources: five 
 4. Optional time may grow: main path stays about 18.5 min, optional rises from about 8 to about 12 to 14 min. Detours rejoin the road, add no enemies, reward views, lore and keepsakes only.
 5. Z04 waymark stones are replaced (waymark model is for roadside signposting only): the seven slabs use the tombstone model (`Ch1Tombstone`, 2026-12-18); mounds and stakes are still primitives.
 
-Defaults I applied (shout if wrong): Z02 ford is shallow and under 20 m so Tana walks it; nothing is added at the Z04 unaged hand and it is never framed; Z03 keeps one scar landmark only; Z06 stays optional.
+Defaults I applied (shout if wrong): Z02 ford is shallow and under 20 m so it can be waded; nothing is added at the Z04 unaged hand and it is never framed; Z03 keeps one scar landmark only; Z06 stays optional.
 
 ## What is wrong (verified)
 
