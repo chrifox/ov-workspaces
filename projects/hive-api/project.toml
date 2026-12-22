@@ -4,7 +4,7 @@ setup_skipped = ["vision", "goal"]
 
 group = "Hive"
 
-keep_tickets = 333
+keep_tickets = 0
 debate = false
 get_a_guy_in = false
 versioning = false

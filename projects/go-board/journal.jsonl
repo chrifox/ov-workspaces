@@ -563,3 +563,5 @@
 {"seq":563,"at":"2026-12-22T07:47:15Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-169","type":"status","from":"draft","to":"ready","note":"ov: T-169 ready","files":null}
 {"seq":564,"at":"2026-12-22T08:31:27Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-201","type":"created","from":"","to":"draft","note":"Sign in button on the hosted board when the session is missing or expired","files":null}
 {"seq":565,"at":"2026-12-22T08:33:10Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-169","type":"observed","from":"ready","to":"ready","note":"edited outside ov","files":null}
+{"seq":566,"at":"2026-12-22T09:30:09Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-200","type":"status","from":"draft","to":"closed","note":"ov: T-200 closed","files":null}
+{"seq":567,"at":"2026-12-22T09:30:44Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-201","type":"status","from":"draft","to":"closed","note":"ov: T-201 closed","files":null}

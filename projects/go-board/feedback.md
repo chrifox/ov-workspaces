@@ -57,3 +57,6 @@ ok
 ## FB-019 2026-12-12 d8aace83c942c23a532c5ff5b9b5b86be0c445b8
 ok
 
+## FB-020 2026-12-22 a4e844ff34c111c828be6644f9eb2cf19b4ed2bd
+ok
+

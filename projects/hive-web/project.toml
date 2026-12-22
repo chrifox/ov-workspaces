@@ -5,7 +5,7 @@ setup_skipped = ["goal"]
 plan_approval = true
 group = "Hive"
 
-keep_tickets = 333
+keep_tickets = 0
 debate = true
 get_a_guy_in = true
 versioning = false
