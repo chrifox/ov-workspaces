@@ -2,7 +2,7 @@
 
 Status: current as of 2026-12-09
 
-Diagram: design/attunement-diagram.html. Numbers marked [guess] are starting values to playtest, not decisions (D-086 to D-091, D-139). The Draw (the pilgrim's one otherworldly power) is specified in `coop-story-plan-final.md` sections 6 and 6b; this file holds how deeds move attunement and the rules for light-afflicted people from Ch3.
+Diagram: design/attunement-diagram.html. Numbers marked [guess](tuning-sheet.md) are starting values to playtest, not decisions (D-086 to D-091, D-139). The Draw (the pilgrim's one otherworldly power) is specified in `coop-story-plan-final.md` sections 6 and 6b; this file holds how deeds move attunement and the rules for light-afflicted people from Ch3.
 
 ## 0. Common language
 
@@ -37,9 +37,9 @@ The three attunements (the Still, the Clear, the Shade) are equal builds. They a
 
 - Only deeds move it. No points, no toggle, no numbers, no respec of attunement; the Character tab shows a Still to Shade lean bar with no numbers (D-210) (attributes can be moved at an obelisk, section 6). Deeds are never tagged in the UI.
 - Three kinds of deed leave a mark: keeping (the Still), changing (the Shade), returning (the Clear). Leaving is always valid and moves nothing. At a kneeling corrupted person, Absorb leans the Shade (change) and a completed Restore leans the Clear (return); Keep is a world deed (section 7).
-- Weight [guess]: small deed 1, quest deed 3, boss or big deed 8. The Ch1 Draw ledger uses the same scale (`coop-story-plan-final.md` section 6; Ch1 stops at stage 1).
-- Attunement [guess]: the kind holding at least 60% of the total weight. Below that, it stays where it was.
-- Stages [guess]: the body changes at 10, 25 and 50 points. No stage 3 before Ch4.
+- Weight [guess](tuning-sheet.md): small deed 1, quest deed 3, boss or big deed 8. The Ch1 Draw ledger uses the same scale (`coop-story-plan-final.md` section 6; Ch1 stops at stage 1).
+- Attunement [guess](tuning-sheet.md): the kind holding at least 60% of the total weight. Below that, it stays where it was.
+- Stages [guess](tuning-sheet.md): the body changes at 10, 25 and 50 points. No stage 3 before Ch4.
 - Only a rare, costly atonement reverses a mark.
 
 ## 3. What each attunement gives
@@ -67,7 +67,7 @@ A zone is Still, Clear or Shade. An attunement resonates with the zone of the sa
 | The Shade | +15% speed and regeneration | 0 | -15%: perk lost, cost sharper |
 | The Clear | 0 | 0 | 0 |
 
-- The bonus and penalty scale with the stage: +-5% at stage 1, +-10% at stage 2, +-15% at stage 3 [guess]. The table above shows the stage 3 maximum.
+- The bonus and penalty scale with the stage: +-5% at stage 1, +-10% at stage 2, +-15% at stage 3 [guess](tuning-sheet.md). The table above shows the stage 3 maximum.
 - The zone is readable without numbers. The zone's own look and sound already say which state it is. On top of that, the pilgrim's signature shows it: matching, it glows or trails brighter; opposite, it dulls. The cue gets stronger with the stage. Its exact look is a default to playtest, because it cannot be judged on paper.
 - The penalty lands on the attunement's own signature, so the Still does not also lose healing it never had.
 - Over a run the extremes average out to the Clear only if zones vary. Each chapter needs a mix of states.
@@ -84,11 +84,11 @@ A zone is Still, Clear or Shade. An attunement resonates with the zone of the sa
 
 - Restore and Absorb cost the same effort in essence terms (hold lengths are in D-139). Absorb pays power now (a pip for the next hit on a corrupted enemy, x2 damage and fills the stagger meter; a vein; its cost is a scar). Restore pays more essence per act (20 vs 12, D-159, D-178), its own boss ability, and a visible payoff in the world, such as a safe route or an NPC who stays. Spawns reset at rests for both (D-066 #2 stands).
 - Essence: one kind, earned from any deed. It buys nodes of the single passive tree (design/passive-tree.md, D-159), which raise the five attributes and hold the restoration nodes, all from the same pool. The tree has a node budget rather than a per-attribute cap, so the character carries into future games. Demo payouts: Restore 20, Absorb 12, a mandatory kill 3 (first kill of each enemy only), 10 at the first shrine. Essence per rest is capped so resting cannot farm it. There are no dark or light essences, because two pools would read as an alignment meter.
-- Obelisk: each chapter's obelisk (D-082) is also where a player refunds passive nodes. Attunement never moves. In the demo respec is free per node at any shrine; in the full game it is obelisk-only, free before the first boss, then a flat essence fee per node [guess]. It is per player, so a partner can never spend or drain your essence. Spare essence is kept for obelisk fees. Later idea, not decided: a story price on top, where the cost lands somewhere traceable.
+- Obelisk: each chapter's obelisk (D-082) is also where a player refunds passive nodes. Attunement never moves. In the demo respec is free per node at any shrine; in the full game it is obelisk-only, free before the first boss, then a flat essence fee per node [guess](tuning-sheet.md). It is per player, so a partner can never spend or drain your essence. Spare essence is kept for obelisk fees. Later idea, not decided: a story price on top, where the cost lands somewhere traceable.
 - The Clear's payoff before Ch7 is the Mending arm of the passive tree plus its solo perk (section 3).
-- Mend onto a partner is opt-in (amends D-066 "no consent"). The partner sees a hand held out and takes it (presses Mend within 4 s [guess]) or lets it pass. If they let it pass, the wound settles as a scar on the one who Mended. Limits: one whole wound per Mend, never a wound that would down the partner, a 20 s cooldown [guess], 25 stamina [guess] (`combat.md` section 6).
+- Mend onto a partner is opt-in (amends D-066 "no consent"). The partner sees a hand held out and takes it (presses Mend within 4 s [guess](tuning-sheet.md)) or lets it pass. If they let it pass, the wound settles as a scar on the one who Mended. Limits: one whole wound per Mend, never a wound that would down the partner, a 20 s cooldown [guess](tuning-sheet.md), 25 stamina [guess](tuning-sheet.md) (`combat.md` section 6).
 - Co-op Draw: no race and no first-commit lock; the split rules are in `coop-story-plan-final.md` section 6. A deed records what you did, not what the world did, so each player's own act records on their own character at full weight.
-- Numbers (+-15%, 60%, deed weights, stages, Mend caps, windows, essence rates) are submitted as "tuned in playtest" and are not frozen. Ch1 should offer several small deeds, not just two big ones, so no single boss choice can flip attunement. First pass, small deeds worth 1 [guess] on beats that already exist: the Z01 ghoul Draw, the Z02 dying pilgrim (sit, take, leave, or kill, which leans the Shade like taking the token), keepsakes at the Z04 dead ring, and the reacting pilgrim (Orrin Pell) at the Z03 ruin, who reads the Z02 deed. A fuller Ch1 deed pass is separate work.
+- Numbers (+-15%, 60%, deed weights, stages, Mend caps, windows, essence rates) are submitted as "tuned in playtest" and are not frozen. Ch1 should offer several small deeds, not just two big ones, so no single boss choice can flip attunement. First pass, small deeds worth 1 [guess](tuning-sheet.md) on beats that already exist: the Z01 ghoul Draw, the Z02 dying pilgrim (sit, take, leave, or kill, which leans the Shade like taking the token), keepsakes at the Z04 dead ring, and the reacting pilgrim (Orrin Pell) at the Z03 ruin, who reads the Z02 deed. A fuller Ch1 deed pass is separate work.
 - Lock-in is eased in the world's own voice, never a warning screen or label. Pilgrims and the world say that what you carry shifts only by what you keep doing, and that a mark can be answered for. They never give the 60% rule or any number. Shrine piles hint that atonement exists.
 - Each chapter exit has a short "what the world remembers" beat: NPCs and the world say in their own words what your deeds did, per player in co-op, never as tags. Ch1 builds it first at the exit look-back; Ch2 to Ch7 follow.
 - Characters read deeds back in their own words, never as tags. Orrin Pell reads the Z02 deed.
