@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.15.1: Full game 1: Foundations (2026-12-22)
+Make data, saves, input, localisation, UI and settings safe and data-driven so the rest of the full game can be built on them.
+
+- T-034 Camera collides only with structure: CameraBlocker layer
+- T-037 Every collectable and gear item shows its own rendered icon, with real files checked by tests
+- T-047 Menu UI rework to the concept art
+- T-048 Wire the locked Elias and Alma heads into the player models
+- T-944 Save safety: tombstone renames, essence refund, integrity, async saves, golden saves
+- T-946 Replace global singletons with per-session context; seeded RNG, fixed tick, instance services
+- T-948 Localisation pipeline with keys, glossary and a pseudo-locale, plus the new-terms copy pass
+- T-951 Purge primitives and PlaceholderLabel from release builds with a CI exclusion check
+- T-962 Rebalance Chapter 1 encounters to a ramp, thin cairns, remove the Z04 cairn, move S3b
+- T-968 Input rebinding, versioned settings file, revert-on-apply, safe area, UI scale, colour-blind, subtitles, HUD opts
+
 ## v0.15.0: Demo polish: first minute, scars and enemy wounds (2026-12-20)
 Make the first 60 seconds of the demo AAA-polished and finish the wound and scar systems after the demo code freeze.
 
