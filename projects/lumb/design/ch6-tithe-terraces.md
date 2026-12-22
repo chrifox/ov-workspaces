@@ -40,7 +40,7 @@ Co-op: each player pays or keeps their own keepsake and memory and each is read 
 | Speak | return | Tell the clerk the truth about the road. | Ch7 talk-down phase gets a line. |
 | Sneak | skip | Nothing paid, nothing kept. | Ch7 has no memory to meet. |
 
-Co-op story (D-139, `coop-story-plan-final.md` section 1): the gate takes one keepsake; the restored Z01 ghoul's Bone Button is the likeliest.
+Co-op story (D-139, `coop-story-plan-final.md` section 1): the gate takes one keepsake. Which keepsake is the likeliest is OPEN for the author.
 
 ## Smith
 

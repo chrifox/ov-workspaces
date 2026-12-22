@@ -48,7 +48,7 @@ Source: `Assets/Game/Enemies`, `Assets/Game/Creatures`. Design: `creatures.md`.
 
 | Type | Health | Behaviour |
 |---|---|---|
-| Shade ghoul | 110 | Orbits at 3.5 m and 0.4 m per second. Windup 0.8 s, active 0.15 s, recovery 1.2 s. Attacks: slash, punch, headbutt. Drawn out by light and heat. A kill puts it Downed; it rises after 12 s at half health (3 s eye flicker first) unless a player holding the gravedigger's spade hits it. The Z01 cairn ghoul ends in a Draw at the kneel. |
+| Shade ghoul | 110 | Orbits at 3.5 m and 0.4 m per second. Windup 0.8 s, active 0.15 s, recovery 1.2 s. Attacks: slash, punch, headbutt. Drawn out by light and heat. A kill puts it Downed; it rises after 12 s at half health (3 s eye flicker first) unless a player holding the gravedigger's spade hits it. Ordinary ghouls never kneel. |
 | Wild boar | 95 | Family by spawn index: male, female, young. Adults take tokens and orbit fast (4.2 m per second at 7 m). Tell: snort, hoof scrape, head-low freeze of at least 1.5 s. One straight charge at speed 10; it turns at 60 degrees per second and stops turning 0.5 s before launch. Chases faster than the player's sprint. Young keep behind the adults and attack rarely (15%). Roots or sleeps at a fixed spot. |
 | Spider | 90 | Lone stalker. Orbits at 5 m with a bias toward the player's back and claims a token only when 60 degrees or more behind, or after 8 s. Backs off if the player faces it within 10 m. Pounce windup 0.8 s in Chapter 1 (0.45 s in the Aquifer), lunge speed 9. |
 

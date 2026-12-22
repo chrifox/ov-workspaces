@@ -88,7 +88,7 @@ Co-op is a core consideration, not an add-on. The structure suits shared play be
 
 - **Two players.**
 - **Shared world, individual character.** Each player has their own body, attunement, deed history and gear. The world state is shared.
-- **Every player decides independently.** Each player makes their own choices in dialogue, quests and combat, even when only one of them speaks or answers aloud (there is no voice acting, so either works). Each player's choices are recorded on their own character and carry over to future episodes, so it matters what each player chooses.
+- **Every player decides independently.** Each player makes their own choices in dialogue, quests and combat, even when only one of them speaks or answers aloud (protagonists are never voiced, so either works; `voice-plan.md`). Each player's choices are recorded on their own character and carry over to future episodes, so it matters what each player chooses.
 - **No blocking or overriding.** Players cannot veto each other, and there is no race and no first-commit lock (D-139). Each acts for themselves and the game keeps what each did. It can get messy, and that is part of the fun.
 - **Split decisions.** NPCs react to each player separately, according to what each did. Where the shared world must resolve one way (a boss restored or absorbed), the world state follows the player who lands the decisive act: an absorb resolves the target, and a restorer's gesture still plays and records on their own ledger. Per-case rules: `coop-story-plan-final.md` section 6.
 - **Reasons to talk.** Choices are unlabelled and costly, so players debate what they think will happen. Players can end up looking different from each other, which becomes part of the story.

@@ -62,7 +62,7 @@ A chapter's rows are added only when its scene is in the build. Until then they 
 - Caption: `<concept image stem> | <what>`; `NO-ART` when no concept shot exists. `QaView` appends (Front)/(Side).
 - Actors: keep current QaStage/QaView settings (FOV 60, grey background, flat light). Balanced state everywhere except corruption and rest dark/light.
 - World: balanced state, mist as built. Single resolution for all suites. Screen-space UI is hidden for world shots (D-135). Moon cloud cover is held at its minimum for every world shot (`Ch1MoonClouds.Hold`), so two runs of the same row match.
-- Cairns are dark until the first Draw (D-139), so vistas show the dark cairn; the lit teal cairn appears in the beats below. Cairn 1 has no place Draw and no black film (T-846): it lights on approach like every other cairn.
+- Cairns light on approach, so vistas taken from afar show the dark cairn and the lit teal cairn appears in the beats below. Cairn 1 has no place Draw and no black film (T-846).
 
 ### Vista rules
 
@@ -110,23 +110,20 @@ Beat rows are separate rows tagged `beat`, for scene direction against concept a
 | B07 | Boar tell | Z01 | needs boar model | low, side-on |
 | B08 | Clean spring | Z02 | cheap | wide, no text |
 | B09 | Waystation yard | Z03 | cheap | wide establishing |
-| B10 | Dead ring, Tana halts | Z04 | cheap | two-shot, wide |
+| B10 | Dead ring, Scruff halts | Z04 | cheap | two-shot, wide |
 | B11 | Boss arena, Tana transformed | Z05 | needs phase force hook | wide from behind player |
-| B12 | The kneel ("Elias. Now.") | Z05 | scripted | over-shoulder, low, no UI |
+| B12 | The kneel ("Now.") | Z05 | scripted | over-shoulder, low, no UI |
 | B13 | Restore aftermath | Z05 | cheap (deed flag) | two-shot |
 | B14 | Absorb aftermath (Tana ends, coat and staff stay, Scruff lies on her) | Z05 | cheap (deed flag) | wide, low |
 | B15 | Leave, Tana left kneeling | Z05 | cheap (deed flag) | over-shoulder back |
 | B16 | Exit look-back, 4 deed variants (Restore, Absorb, mixed, Leave) | Z05 exit | scripted | wide back |
-| B17 | Z01 ghoul kneel (both knees, two prompts, no words) | Z01 | scripted | over-shoulder, low, no UI |
-| B18 | Z01 Restore end: ghoul seated with the button, cairn teal ring about 12 m | Z01 | cheap (Draw state forced) | two-shot |
-| B19 | Z01 Absorb end: residue and empty coat, vein on the arm, cairn teal ring about 6 m | Z01 | cheap (Draw state forced) | wide, low |
 
-B01 to B16 stage values are from the 2026-12-08 plan; the Stage of B17 to B19 is a proposal. Beats built so far: B05, B06, B08, B09, B10 (cheap ones with no new hooks); B13 to B15 only when a deed-flag hook exists.
+B01 to B16 stage values are from the 2026-12-08 plan. Mini-boss kneel and end-state beats get rows when built. Beats built so far: B05, B06, B08, B09, B10 (cheap ones with no new hooks); B13 to B15 only when a deed-flag hook exists.
 
 Checks and traps:
 - No hostile dogs (Scruff friendly), no inspect text at the spring, no highlight on the unaged hand, Z06 knoll beat optional.
 - B07 and B11 depend on art and code (T-658 boar, phase force); add their rows only when they exist (rule: no rows for things not in the build).
-- Opening checks (D-139): no player torch and no torch choice; Tana is the only light owner; no "Light out." or "Stay dark." text (the opening is "follow the light"); solo shows exactly one ghoul; the Shift prompt never shows while sprint is locked; prompts at Tana read "Restore her" (Y, hold) and "Absorb" with the "(she ends)" hint; no character creator or gender choice anywhere (fixed pilgrims Elias and Alma); the cairn is dark until the first Draw, then teal `7FD6C8`, and a pale cool light above the dark cairn makes it readable from the approach until the film clears; ghouls flee teal light and are drawn to Tana's torch; no pilgrim line is spoken.
+- Opening checks (D-165, D-182): no player torch and no torch choice; prompts at Tana read "Restore her" (Y, hold) and "Absorb" with no consequence hint (D-185); no character creator or gender choice anywhere (fixed pilgrims Elias and Alma); cairns light teal `7FD6C8` on approach; ghouls flee teal light and are drawn to a torch; no protagonist line is spoken.
 
 ## 4. character (the player)
 
@@ -144,7 +141,7 @@ Checks and traps:
 - Creatures: every archetype in the build, in each state its roster row defines (balanced, dark, light; skip "n/a"), front and left side. Ch1: crow, lamprey, boar when built, the ghoul, and Scruff the dog.
 - Creature animations: idle, move, telegraphed attack, hit, death, front and left side, balanced. Dark and light get an extra attack clip only where `creatures.md` gives them a different attack set. Ghoul kneel (Kneeling_Tired) and the restored ghoul seated (Sit_Ground_Idle) when built.
 - The guide Tana: stage 1, stage 2, stage 3, restored, absorbed, left kneeling. Front and left side.
-- Ghoul end states (restored seated figure with the button; residue and crumbling empty coat) get rows when built.
+- Mini-boss end states (restored seated figure; residue and crumbling empty coat) get rows when built.
 - Other NPCs (Z02 kneeling pilgrim, and later Orrin Pell, the smith, apprentice, Counter-Pilgrim, tithe keeper, ruler's agent): one rest pose each plus idle, added only when the model exists. NPCs on the player rig reuse its animations and need only the rest pose.
 
 ## 6. ui
@@ -183,9 +180,9 @@ Variant picker, only where the decision tree has already branched before that zo
 
 Gaps to revisit (D-138, adjusted to D-139):
 - Deed options are guesses; no per-variant deeds.
-- The Z01 ghoul always ends in a Draw (D-139), so there is no spare-or-kill deed; Labs has no Z01 Draw state yet (Restore or Absorb: the restored ghoul and button, pip, scar, vein, cairn lit). Whether Z02+ tiles get a Z01 Draw variant picker, since the tree has branched there, is for the author to confirm.
-- The built Z03 ghoul restore deed disagrees with D-139: the Z03 ghoul is kill-only (Draws exist only at the Z01 cairn ghoul and the Tana boss in the demo).
-- No keepsakes (Bone Button, bone tally, Z04 trio; the tally stick is the origin object); no XP or level; per-player DrawState is new and not saved, so Labs must force it.
+- Labs has no mini-boss Draw state yet (pip, scar, vein, end state). The mini-bosses are optional and unordered, so no tile can assume a first Draw.
+- The built Z03 ghoul restore deed disagrees with D-213: ordinary ghouls are kill-only.
+- No keepsakes (bone tally, Z04 trio; the tally stick is the origin object); no XP or level; per-player DrawState is new and not saved, so Labs must force it.
 - Guide stage and Tana state not forced; hollow, dog and Together flags unset; W5, S4, S5 and cache or herb pickups unset; Z06 branch ordering assumed; second player gets deeds but not flags.
 
 Open:

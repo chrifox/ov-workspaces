@@ -74,12 +74,12 @@ Kvarstad is the largest risk. Game 1 shows one district and a vista, not a full 
 
 ### Chapter 1 and backstory notes (D-062, D-063, D-139)
 
-- **Opening (D-165).** Elias and Alma wake injured and gearless by the river; Scruff leads them to cairn 1 and is the Ch1 guide; Tana is found late and is the boss. Zones: `ch1-zones.md`; plan and stones: `ch1-plan.md`; boss and first Draw: `coop-story-plan-final.md` sections 4 and 6.
+- **Opening (D-165).** Elias and Alma wake injured and gearless by the river; Scruff leads them to cairn 1 and is the Ch1 guide; Tana is found late and is the boss. Zones: `ch1-zones.md`; plan and stones: `ch1-plan.md`; boss and Draw rules: `coop-story-plan-final.md` sections 4 and 6.
 - **Attunement in Ch1 (D-063, D-139).** Restore = return (balance), absorb = change (shade), leave = skip. Ch1 has no keep (light) deed by design, so no light attunement is reachable until Ch3 and the light valley lands as a real temptation (Keep is a Ch3+ world deed at an object, never a button). The dying pilgrim's keepsake is stat-less; a real temptation buff for change deeds is a later design. There is no opposite-pull (restoring dark does not lean light).
 - **Geography.** The valley closes at a sheer cliff face. The guide boss is fought at the cliff foot (Z05) and the trail up the cliff is Ch2. The Ch1 map has no cliff edge.
 - **Why the guide corrupts and the player does not.** The guide has walked this road many times leading pilgrims, and each trip left a mark hidden under her wraps. The dark rouses those old marks, so the corruption rises with the road. The player is on a first walk and carries none.
 - **The boss.** Tana, a woman in her mid-to-late 30s, tall and weary, in a charcoal coat with a wooden staff and wraps over her left arm, face paint and wraps on the existing head (no new head; D-140). Boss: face half lost to black growth, eyes still searching for someone to lead; three phases, one body at three stages. Early dev uses a pilgrim rig (Alma's female rig, an engineering stand-in only; she is not Alma) as her model and the same rigs, male or female, for every NPC until separate assets replace them.
-- **The Shade ghoul.** The creature in the opening is a Shade ghoul, a person the dark has finished. Tana becomes one if her corruption keeps running, so the first fight shows where she is headed. See `creatures.md`.
+- **The Shade ghoul.** A Shade ghoul is a person the dark has finished. Tana becomes one if her corruption keeps running, so the ghouls on the road show where she is headed. See `creatures.md`.
 - **Restoring the guide.** The black sinks into the ground and, drawn upslope by the drift (D-065), surfaces as a dark seep in Ch4. Ch4 and Ch5 show where it went (the aquifer swells with dark drift).
 - **Leaving the guide.** The player leaves the boss kneeling at the cliff foot and climbs without choosing. Later pilgrims say someone kneels at the cliff foot and says they are waiting for you. It is its own callback state beside restored and absorbed.
 - **Fair-play seeds in Ch1 and Ch2.** Z02: a spring beside the dark river that never clouds (a leak of the Still: liquid but glass-still with a thin pale ice rim, no trickle or birds, black growth stops a pace from the basin; no inspect text, no stone line, cause never stated; D-121). Z04: one of the dead whose hand shows no age, lying peacefully among the others (the second leak). Ch2 lookout shrine: a pilgrim sitting very still who answers only "rest here". All read as blessed on the first walk.
@@ -108,7 +108,7 @@ Zone matching: an attunement is strongest in a matching zone and costs more in a
 
 - Pilgrims made them themselves. Each pilgrim leaves something as a mark of their journey to Kvarstad: a pile of stones, or small objects added to the pile. They are not lanterns and not built by the city.
 - Resting at a shrine saves, restores the player and resets nearby enemies.
-- The pile changes with the zone state so it can be read at a glance. Candidates, to be decided with art: balanced is dry and worn, light is fused and icy, dark is overgrown with black film. Cairn light rules (dark until the first Draw, repels ghouls): `coop-story-plan-final.md` sections 8 and 9.
+- The pile changes with the zone state so it can be read at a glance. Candidates, to be decided with art: balanced is dry and worn, light is fused and icy, dark is overgrown with black film. Cairn light rules (lights on approach, repels ghouls): `coop-story-plan-final.md` sections 8 and 9.
 - Optional, prototype only: each rest nudges the balance, so frequent resting speeds up the drift (confirm after play, D-050).
 - Count: 4-6 per chapter, about 30-40 in total. Rules: one at each chapter start, one close before every boss, one at each major branch or shortcut. Shortcuts unlock from the far side of a shrine and connect back to earlier shrines.
 - Death: gear is never lost. There is no currency drop. In co-op a partner can revive; if both die, both return to the last shrine.
@@ -122,7 +122,7 @@ Every deed the player can make is recorded. Each row has three parts: the option
 
 Rules:
 - Options are keep, change, return or leave (skip). Leave is always valid, because speedrunners will walk past people.
-- Restore, Absorb and Leave are the Draw's verbs (D-139) for corrupted people at the kneel (the Ch1 ghoul and Tana) and, from Ch3, light-afflicted people. The chapter files (`ch2-climb.md` to `ch7-bastion-gate.md`) use the same three verbs for their guardians and bosses; how a creature guardian, the Keeper or the smith duel ends under the Draw is open (see those files). Creatures and bosses can still be killed; the Draw is the corrupted-person case.
+- Restore, Absorb and Leave are the Draw's verbs (D-139) for corrupted people at the kneel (Tana and the three Ch1 mini-bosses) and, from Ch3, light-afflicted people. The chapter files (`ch2-climb.md` to `ch7-bastion-gate.md`) use the same three verbs for their guardians and bosses; how a creature guardian, the Keeper or the smith duel ends under the Draw is open (see those files). Creatures and bosses can still be killed; the Draw is the corrupted-person case.
 - Every chapter has at least one deed, ideally several, including small actions, so the player drives the story. Ch4, Ch5 and the Ch2 settlement need fuller rows; they are drafted separately (D-050).
 - Co-op: each player's vote is recorded separately. NPCs can refer to both. No first-commit lock (D-139).
 - Each NPC reacts to at most 3 deeds through modular lines (D-064).
@@ -130,8 +130,8 @@ Rules:
 
 | Chapter | Choice | Options | Immediate | Callback |
 |---|---|---|---|---|
-| 1 | The kneeling ghoul at the first cairn (Z01) | Restore, Absorb (always ends in a Draw; no leave) | The cairn lights; the restored ghoul wakes and sits with the Bone Button, the absorbed one leaves residue and a crumbling coat | Tana's gaze and the cairn line; ledger |
-| 1 | The dying pilgrim (Z02) | Sit with him (return), Take the token (change), Walk on (leave), or kill him (change); a prompt row with device glyphs, he speaks up to 4 short lines per player (`PilgrimLines`) | No power or cost; Tana is silent | Orrin Pell (Z03) reads it; pilgrims remember it |
+| 1 | The three mini-bosses: orderly (Z03a), mine steward (Z04b), marsh walker (Z07c) | Restore, Absorb, Leave | PROPOSAL (`coop-story-plan-final.md` section 6): a restored one sits still where they worked; an absorbed one leaves residue and an empty coat | Ledger; NPC reactions open |
+| 1 | The dying pilgrim (Z02) | Sit with him (return), Take the token (change), Walk on (leave), or kill him (change); a prompt row with device glyphs, he speaks up to 4 short lines per player (`PilgrimLines`) | No power or cost | Orrin Pell (Z03) reads it; pilgrims remember it |
 | 1 | The ring remains (Z04) | Per body (Bootlace, Whistle, Wooden horse): Take it (change), Lay it back (return, the keepsake is set on the chest), Leave; one prompt row per body, deeds `ch1-z04-body-1..3` | No power or cost; Scruff sits by the nearest undecided body after the halt | The keepsake log; the Collection tab |
 | 1 | The guide, corrupted in real time | Restore, Absorb, Leave (leave her kneeling) | Draw marks (absorb: vein segment and scar; restore: clears a scar); attunement look (D-063): restore a pale scarred arm and clear eyes, absorb a dark vein, dim eyes and slight shadow, leave none; a themed ability (see Boss abilities); the valley seen in its new state from a look-back at the exit | Pilgrims further up speak of it; the Ch2 first-switchback lookout shows it |
 | 2 | The adapted settlement (772,522) | restore, leave, skip | Zone state around it | To be drafted |

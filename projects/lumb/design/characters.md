@@ -39,11 +39,11 @@ Status: current as of 2026-12-10. Source: D-139, D-144 and `coop-story-plan-fina
 
 ## Tally sticks
 
-Alder rod, branded BLEKLUND (the river village, D-145). Inspect view (2 s): one deep crossed notch (year 100, "due") and about 50 shallower notches in another hand. Item text: "Half a tally. The city keeps the other." One pilgrim: a single stick with a blank mark beside the notch ("room for a second", not a death). Two pilgrims: two sticks cut from one rod, grain matching, each with its own glyph. Each stick lies by its bedroll at the Snett. It is the origin object (D-139) and the Ch7 halves-meet payoff.
+Alder rod, branded BLEKLUND (the river village, D-145). Inspect view (2 s): one deep crossed notch (year 100, "due") and about 50 shallower notches in another hand. Item text: "Half a tally. The city keeps the other." One pilgrim: a single stick with a blank mark beside the notch ("room for a second", not a death). Two pilgrims: two sticks cut from one rod, grain matching, each with its own glyph. It is the origin object (D-139) and the Ch7 halves-meet payoff.
 
 ## Concept art needed (for an artist or Tripo)
 
-Rules for all: grimdark but readable, semi-realistic stylised and painterly, clothed concepts show no faces in close-up (hooded or turned), no lanterns, no heroic gold light, moon-blue rim. Briefs 13 to 16 in `art-requirements.md` section 5 hold the detail.
+Rules for all: grimdark but readable, semi-realistic stylised and painterly, clothed concepts show no faces in close-up (hooded or turned), no lanterns, no heroic gold light, moon-blue rim. Briefs 13 to 15 in `art-requirements.md` section 5 hold the detail.
 
 1. Elias base model: 180 cm, slim and weathered, plain worn briefs only, T-pose; full body front, side and back plus head close-ups front, side and back (blond braids, full beard). Board group Base models.
 2. Alma base model: 175 cm, slim and weathered, plain worn briefs and strapless bandeau (nothing over the shoulders), T-pose; same six views (blond braids). Board group Base models.
@@ -53,5 +53,4 @@ Rules for all: grimdark but readable, semi-realistic stylised and painterly, clo
 6. Tally stick: inspect close-up, deep crossed notch plus about 50 shallow notches in another hand, BLEKLUND brand, grain match for the pair.
 7. Draw poses: Restore (low, hand open), Absorb (hand closes, rock back), witness (turned, head lowered), each for both pilgrims.
 8. Marks: scar and vein on the drawing arm at 0, 1, 2 segments.
-9. Bone Button: inspect close-up, off-coat, sewn on twice.
-10. Ghoul coat: three variants (gap and closed fist; restored, button in an open palm; absorbed, crumbling empty coat).
+9. Mini-boss coat: two end states (restored, seated and still; absorbed, crumbling empty coat).
