@@ -13,7 +13,7 @@ Each weapon type feels unique through its own animation set, not only stat diffe
 Code (`Assets/Game/Combat`):
 - `WeaponCatalog`: `sword`, `bow`. The staff is not a player weapon; only the guide boss uses its clip. Code-built placeholders. `AttackProfile(windup, active, recovery, damage, staminaCost, reach)`.
 - `WeaponLoadout`: `fists`, `torch`. Torch overrides the equipped weapon when lit or held.
-- Shared tuning in `CombatTuning`: light attack windup 0.12 / active 0.10 / recovery 0.25, damage 28, stamina 8, dodge cost 12, max stamina 100, regen 35/s after 1s, parry window 0.20s.
+- Shared tuning in `CombatTuning`: light attack windup 0.12 / active 0.10 / recovery 0.72, damage 28, stamina 10, dodge cost 12, max stamina 100, regen 35/s after 1s, parry window 0.20s.
 - `EquipmentLayout.WeaponTypes`: UI types `sword_shield`, `bow`, `torch`. Matching is by `item.Weapon.Id`.
 - `WeaponModels` (`Assets/Game/Player`): grip specs for sword, hammer (`BoneHammer`), bow.
 - No heavy attack profile or weapon-type enum exists. Types are identified by string id only.
