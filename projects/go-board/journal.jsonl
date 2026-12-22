@@ -559,3 +559,7 @@
 {"seq":559,"at":"2026-12-19T11:30:36Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-169","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
 {"seq":560,"at":"2026-12-19T15:31:24Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-169","type":"observed","from":"draft","to":"draft","note":"edited outside ov","files":null}
 {"seq":561,"at":"2026-12-21T10:43:57Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-200","type":"created","from":"","to":"draft","note":"ov qa has no memory ceiling or crash reaper; a crashed Unity editor stays alive","files":null}
+{"seq":562,"at":"2026-12-22T07:46:38Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-169","type":"field","from":"","to":"","note":"ov: T-169 edited","files":null}
+{"seq":563,"at":"2026-12-22T07:47:15Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-169","type":"status","from":"draft","to":"ready","note":"ov: T-169 ready","files":null}
+{"seq":564,"at":"2026-12-22T08:31:27Z","actor":{"kind":"human","id":"","run":""},"ticket":"T-201","type":"created","from":"","to":"draft","note":"Sign in button on the hosted board when the session is missing or expired","files":null}
+{"seq":565,"at":"2026-12-22T08:33:10Z","actor":{"kind":"system","id":"ov","run":""},"ticket":"T-169","type":"observed","from":"ready","to":"ready","note":"edited outside ov","files":null}

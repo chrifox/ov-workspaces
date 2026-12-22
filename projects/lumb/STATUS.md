@@ -6,16 +6,8 @@ Co-op: local co-op for two players is a core pillar of game 1 (D-176); solo is a
 Agency: premise and stakes are authored, method is the player's. Deeds over meters and cutscenes; choices never labelled; consequences stick; replay value. Minimal hand-holding, never confusing: teach through level design, light, sound and one in-scene prompt at a time; no quest markers or text walls; a failed player can see why.
 Feel: heavy, serious, rare wonder; lighting carries it. Light and shade are both surrender, neither good nor evil; corruption harms the world, not out of malice. Depth over breadth.
 
-## Now: M-043 Full game 1: Foundations
-9 of 10 tickets done.
-
-Goal: Make data, saves, input, localisation, UI and settings safe and data-driven so the rest of the full game can be built on them.
-
-Exit criteria:
-- Every ticket in the milestone landed or deferred with a reason
-
-Open:
-- T-048 [active] Wire the locked Elias and Alma heads into the player models
+## Now
+No active milestone.
 
 ## Milestones
 - M-001 Early prototype: shipped v0.1.0 on 2026-11-20 (0/0)
@@ -60,7 +52,7 @@ Open:
 - M-040 Playtest feedback 2026-12-18: shipped v0.13.2 on 2026-12-18 (4/4)
 - M-041 Bigger jobs and nice to haves 2026-12-18: shipped v0.14.0 on 2026-12-18 (24/24)
 - M-042 Demo polish: first minute, scars and enemy wounds: shipped v0.15.0 on 2026-12-20 (17/17)
-- M-043 Full game 1: Foundations: active (9/10)
+- M-043 Full game 1: Foundations: shipped v0.15.1 on 2026-12-22 (10/10)
 - M-044 Full game 2: Combat and death: planned (0/2)
 - M-045 Full game 3: Chapter 1 rework: planned (1/4)
 - M-046 Full game 4: Co-op: planned (0/0)
@@ -70,7 +62,7 @@ Open:
 - M-050 Full game 8: Polish and docs: planned (0/2)
 - M-051 Camera in tight spaces: planned (0/0)
 - M-052 Chapter 1 wake rework: planned (0/1)
-- M-053 Video trailer: planned (0/0)
+- M-053 Video trailer: planned (0/1)
 
 ## Waiting for you
 0 tickets, 0 draft specs. Unassigned open tickets: 0.
