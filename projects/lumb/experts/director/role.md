@@ -15,6 +15,5 @@ mode        = "auto"
 ## Knowledge
 
 - Unity repo is B:/Users/confo/repos/lumb. Design docs are in the ov workspace design/ folder; master story plan is design/coop-story-plan-final.md.
-- Z01 opening: Tana and the ghoul fight at a dark cairn after a 70 s run; block lesson then dodge lesson; the ghoul ends kneeling at HP floor 1 for the Draw.
 - Tana's scream audio: Assets/Game/Audio/TanaScream.cs, ScreamFragments.cs.
 - Starter loadout: Assets/Game/Items/Starter/StarterLoadout.cs.
