@@ -74,6 +74,7 @@ Ids in quotes are literal strings in the check; other names are compile-time ref
 
 ## 4. Not covered
 
+- Death cost and co-op death (T-957): the death scar, the `FallenEcho` pocket (its Restore, Absorb, Leave draw), the "You fell here." line, the downed countdown and call, the mend offer and the shared Draw window ring. Not covered by a check; EditMode `DeathCostRulesTests`, `DrawResolverTests` and `CoopDeathCueTests` cover the rules. Bot deaths now add scars and pockets to the save.
 - Performance graphs overlay (T-904): `PerformanceOverlay` (Lumb.Hud), off by default, toggled by `PerformancePrefs.Graphs` in Settings, Display. Not covered by a check and the bot never turns it on; EditMode `SampleRingTests` and `PerformanceOverlayTests` cover the ring, the off state and create or destroy.
 - Weak-point lesson (T-902): the prompt "The pale bloom holds the growth together. Strike it or shoot it. {Attack}" (`OnboardingLessons.WeakPointPrompt`) beside the bloom gate, and the wither of the wall after it opens. Not covered by a check; EditMode `WeakPointTeachTests` and `Ch1BloomGateTests` cover the prompt text, the lesson state and the open-state transitions.
 - Guard-without-a-shield lesson (T-954): `OnboardingLessons.WeaponGuardPrompt` for 5 s on the first guard press with no shield. Not covered by a check; EditMode `WeaponGuardLessonTests` covers it.
