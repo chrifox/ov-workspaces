@@ -12,6 +12,10 @@ One place for numbers still to be playtested. Code values win over this page; up
 | Knockback per target | once per 0.8 s | `CombatTuning.KnockbackRepeatSeconds` |
 | Time to kill band | sword against each Ch1 enemy, +-15% | `BalanceValidator.TtkBand` |
 | Weapon timings and stamina | see data | `Resources/ItemData/weapons.json` |
+| Light attack totals (s) | sword, falchion 0.94; shortsword, dagger 0.80; axe, mace, bow 1.61 | `weapons.json`; never below clip length / `PlayerAnimation.MaxAttackPlayback` |
+| Hit window | seconds = event position x the span on `HitClose` | clip import events; extra length in `weapons.json` is recovery |
+| Bow draw | 1.61 s | `BowFriction.DrawSeconds` |
+| Boar walk playback cap | 3x (exempt from the stride match) | `CreatureSpawner.BoarStridePlaybackCap` |
 | Ability cost, cooldown, damage | see data | same file, `abilities` |
 
 ## Attunement ([guess], see attunement-rules.md)
