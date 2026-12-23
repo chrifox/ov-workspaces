@@ -9,7 +9,7 @@
       "wall": { "base": 0.25, "macro_amp": 0.3, "strata_amp": 0.15, "crack_amp": 0.2, "fine_amp": 0.08, "bulge": 0.1, "ramp": 1.0 },
       "ceiling": { "dome": 0.05, "fbm_amp": 0.3, "ridge_amp": 0.15 }
     },
-    "link": { "amp_base": 0.15, "amp_noise": 0.3 },
+    "link": { "amp_base": 0.15, "amp_noise": 0.3, "opening": { "shape": "arch", "shoulder": 0.5 }, "relief": { "join": true, "points": 25, "round": 0, "floor_points": 9, "segment": 1.0 } },
     "scatter": {
       "zones": { "default": [], "webs": ["mine_webs"], "ceiling-drop": ["rubble"] },
       "sets": {
@@ -17,7 +17,7 @@
         "mine_webs": [{ "kind": "web_fan", "area_div": 100, "param": "webs", "default": 2, "door_margin": 3, "inset": 0.4, "lift": 0.1, "spread": [1.5, 3], "drop": [1, 2], "strands": 6, "push": 0.6, "sag": 0.15, "cross": [0.45, 0.75], "cross_sag": 0.1, "radius": 0.012, "points": 6 }]
       }
     },
-    "collision": { "max_feature": 1.0 }
+    "collision": { "max_feature": 0.5 }
   },
   "output": {
     "fbx": "out/mine/ch1-mine.fbx",

@@ -79,7 +79,7 @@ const fen = () => [
 
 const tor = () => [
   relief([[478, 62], [492, 62]], 8, 3.5),
-  { type: "cliff", path: [[474, 56], [482, 50], [494, 52]], tiers: [{ rise: 2.2, run: 1.2, ledge: 1.5 }, { rise: 1.8, run: 1.0 }], breakup: 0.3, foot_noise: 1, tier_noise: 0.3, drop: "left" },
+  { type: "cliff", path: [[474, 56], [482, 50], [494, 52]], tiers: [{ rise: 2.2, run: 1.2, ledge: 1.5 }, { rise: 1.8, run: 1.0 }], breakup: 0.3, foot_noise: 1, tier_noise: 0.3, rise: "right" },
   bowl([480, 66], 3.5, 1.5, 2, 0.2), bowl([491, 64], 3.5, 1.5, 2, 0.2),
   relief([[483, 66], [488, 64]], 1.5, -1.0),
   ...hummocks([[470, 66, 3, 2], [496, 58, 3, 2], [474, 72, 3, 2], [490, 72, 3, 2]], 1.0),

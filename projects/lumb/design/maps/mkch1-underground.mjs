@@ -29,12 +29,29 @@ const scaleAll = (value, k, key) => {
   if (value && typeof value === "object") return Object.fromEntries(Object.entries(value).map(([name, v]) => [name, scaleAll(v, k, name)]));
   return value;
 };
+const flatten = (z, p, toward, half) => {
+  const at = z.outline.findIndex((q) => Math.hypot(q[0] - p[0], q[1] - p[1]) < 0.1);
+  if (at < 0) return;
+  const length = Math.hypot(toward[0] - p[0], toward[1] - p[1]);
+  const side = [(-(toward[1] - p[1]) / length) * half, ((toward[0] - p[0]) / length) * half];
+  const ends = [[round(p[0] + side[0]), round(p[1] + side[1])], [round(p[0] - side[0]), round(p[1] - side[1])]];
+  const before = z.outline[(at + z.outline.length - 1) % z.outline.length];
+  if (Math.hypot(ends[1][0] - before[0], ends[1][1] - before[1]) < Math.hypot(ends[0][0] - before[0], ends[0][1] - before[1])) ends.reverse();
+  z.outline.splice(at, 1, ...ends);
+};
 const build = (name, height, zones, linkSpecs, exitSpec, features, route, scale = 1) => {
   const byId = Object.fromEntries(zones.map((z) => [z.id, z]));
+  const centres = Object.fromEntries(zones.map((z) => [z.id, centre(z)]));
+  const half = 3 / scale;
+  for (const [from, to, a, b] of linkSpecs) {
+    flatten(byId[from], a, b, half);
+    flatten(byId[to], b, a, half);
+  }
+  flatten(byId[exitSpec.from], exitSpec.at, [exitSpec.at[0] + exitSpec.dir[0], exitSpec.at[1] + exitSpec.dir[1]], half);
   const links = linkSpecs.map(([from, to, a, b, extra = {}]) => ({ from, to, a: snap(a, byId[from].outline), b: snap(b, byId[to].outline), width: 4, ...extra }));
   const a = snap(exitSpec.at, byId[exitSpec.from].outline);
   const exit = { from: exitSpec.from, a, b: [round(a[0] + exitSpec.dir[0] * EXIT_RUN), round(a[1] + exitSpec.dir[1] * EXIT_RUN)], width: 4, elevation: byId[exitSpec.from].elevation, label: exitSpec.label };
-  let scene = { version: 1, name, map: { height, z_origin: height, units: "metres" }, defaults: { door_width: 4, corridor_height: 3.5, max_ramp_grade: 0.4, max_ramp_length: 40 }, zones, links, exits: [exit], features: [{ type: "path", role: "main", path: route.map((id) => centre(byId[id])), width: 3 }, ...features] };
+  let scene = { version: 1, name, map: { height, z_origin: height, units: "metres" }, defaults: { door_width: 4, corridor_height: 3.5, max_ramp_grade: 0.4, max_ramp_length: 40 }, zones, links, exits: [exit], features: [{ type: "path", role: "main", path: route.map((id) => centres[id]), width: 3 }, ...features] };
   for (const f of scene.features) if (f.at && !f.centre) f.centre = f.at;
   if (scale !== 1) {
     scene = scaleAll(scene, scale);
