@@ -67,14 +67,15 @@ const camp = () => [
 ];
 
 const fen = () => [
-  bowl([838, 108], 6, 2.5, 3, 0.8),
-  ridge([[828, 116], [844, 122]], 2, 1.5, 3, 3),
+  { type: "pit", path: [[849, 125], [851, 125]], floor: 3, level: 5, tiers: [{ rise: 2.6, run: 2.2, ledge: 4 }, { rise: 2.6, run: 2.2, ledge: 4 }], beyond: 1, open: { toward: [0, -1], slope: 0.55 }, foot_noise: 0.5 },
+  ridge([[860, 119], [861, 129]], 1, 0.8, 2, 2),
+  relief([[842, 141], [858, 141]], 14, 6),
   bowl([836, 100], 24, 0.5, 14),
   pool([840, 92], [5, 3.5]), pool([852, 104], [4, 3]),
   creek([[826, 106], [814, 118], [800, 126]], 1.8),
-  ...hummocks([[830, 92], [846, 96], [820, 108], [852, 114]], 0.3),
-  trail([[782, 100], [800, 103], [818, 106], [832, 108]], 1.6),
-  mark("bone-pit-cache", "cache", "Z04", [846, 114], { note: "essence cache on the far side of the pit" }),
+  ...hummocks([[830, 92], [846, 96], [820, 108]], 0.3),
+  trail([[782, 100], [800, 103], [818, 106], [832, 108], [842, 114], [850, 115]], 1.6),
+  mark("bone-pit-cache", "cache", "Z04", [850, 137], { note: "essence cache on the far ledge of the pit" }),
 ];
 
 const tor = () => [
