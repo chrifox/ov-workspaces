@@ -90,6 +90,7 @@ Ids in quotes are literal strings in the check; other names are compile-time ref
 - Spade grave slab (T-915): the push on `Ch1GraveSlab` (deed `grave-slab-opened`), the grave note pickup `find-spade-grave` and the spade pickup gated on the open slab. Not covered by a check; the Z03 spade-ends-ghoul check equips the spade directly. EditMode `Ch1SpadeTests` and `Ch1SpadeGraveTests` cover the mound clearance, the closed and open slab, the once-per-player claim, the colliders on the stone, mounds, slab and spade, the slab not being solid while it slides, and the note glowing before the slab is open while the spade does not.
 
 - `ch1.hollow.lead` (`DogTuning.LeadFlag`): set in the cairn rest menu, which the bot does not open.
+- Player IK, bow nock and aim-walk, shield bash and sheath sockets (T-979): visuals and input are not covered; EditMode `IkSolverTests`, `PlayerIkRigTests`, `BowAndBashTests`, `ShieldBashTests` and `SheathSocketTests` cover the rules.
 - Deed options other than the one Labs presets use: golden checks ask only that the deed exists (`PlaytestSpots.HasDeed`). Only Z03-RUIN-TORCH checks an option.
 - Combat through input (attack, block, dodge, bow aim). Enemies die to `ThreatAssist` or to the check's own damage. Only the monkey presses attack and block.
 - Pickups, herbs, keepsakes, the Draw, menus, dialogue cards, chapter end.

@@ -174,3 +174,13 @@ Checked against `concept_art/board.json` on 2026-12-03.
 2. Reacting pilgrim at the ruin (Z03 beat 4): no board shot. Orrin Pell also has no model or character sheet; the build uses a player-rig stand-in.
 3. Dying pilgrim character sheet (`chars-ch1`): needed.
 4. Bow at W1: no board shot.
+
+## Sightlines, landmarks and the Z04 rim (T-985)
+
+Checked against the built `Ch1.unity` terrain and structure colliders by `Ch1SightlineTests`. Foliage is not counted. Choices marked [assumed] were made by the agent.
+
+- Opening: from the spawn, at 1.6 m, some road within 60 m is visible. [assumed reading of "opening sightline"]
+- Ford: `cue-z02-ford` (308,262) is on the river centre line, a path crosses it, and the banks are within 2 m of its bed.
+- Z03 scar: visible from within 12 m of `vista-z03-scar`. At the marker itself, standing height, the ground just east rises and hides it; the author should check the roof ledge in play.
+- Hero landmarks [assumed], each seen from a road point 15 to 250 m away: the Windthrow Stone (`lm-z01-erratic`), the Long Wall (`lm-z01-wall`), the Burnt House (`lm-z03-ruin`), the Yard Well (`lm-z03-well`), the Knoll Arch (`lm-z06-arch`), the Tor (`lm-z06-tor-1`). `ferry-hut` is not used: its marker is not in the installed terrain sidecar.
+- Z04 [assumed]: an earth rim 0.9 m high at 19.5 m from the ring centre, open for 64 degrees toward the approach, with three slabs and three decorative keepsakes on it, and a dark floor disc 9 m in radius. The terrain itself is not lowered; the depression reads from the rim. The unaged hand is outside every Z04 vista frame.
