@@ -45,3 +45,5 @@ torch_wall (Quaternius, CC0 1.0) converted to Ch1_TorchWall.fbx (Body plus separ
 
 ## Letter scroll
 https://poly.pizza/m/MWGB9nxMIc "Scroll", Quaternius, CC0. 956 tris, beige paper + dark red seal. convert_static.py, 0.3 m long, lying flat. Lumb: Ch1_Letter.fbx, used by the hollow letter pickup. Alternatives left unused: Parchment IrjGNYRB3f, Scroll QDfuU9mE6V.
+
+Note: the tools/lumb-art scripts named here are deleted; they are in the workspace git history.
