@@ -1,8 +1,0 @@
-{
- "root": "out/fixed",
- "out": "out/fixed",
- "sets": [
-  {"name": "Fence_Wood", "profile": "tileable", "albedo": "Fence_Wood_Albedo.png", "metres": 2, "normal": "Fence_Wood_Normal.png", "mask": "Fence_Wood_Mask.png"},
-  {"name": "Slate_Roof", "profile": "tileable", "albedo": "Slate_Roof_Albedo.png", "metres": 4, "normal": "Slate_Roof_Normal.png", "mask": "Slate_Roof_Mask.png"}
- ]
-}
