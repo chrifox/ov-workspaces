@@ -1,6 +1,7 @@
 import { writeFileSync } from "node:fs";
 import { z01Relief, z02Relief, z03Relief, z04Relief, z05Cliffs, z05Relief, z06Relief } from "./mkch1-relief.mjs";
 import { landmarks } from "./mkch1-landmarks.mjs";
+import { roadsideEncounters } from "./mkch1-encounters.mjs";
 import { detourFeatures, detourLinks, farBankZone } from "./mkch1-detours.mjs";
 
 const STEP = 0.25;
@@ -54,7 +55,7 @@ const river = [[900, 284], [850, 270], [830, 262], [770, 268], [710, 284], [650,
 const cliffNorth = [[914, 40], [942, 18], [980, 14], [1008, 28], [1017, 52]];
 const cliffSouth = [[1019, 70], [1016, 96], [996, 126], [958, 138]];
 const cliffWest = [[914, 40], [909, 56], [906, 70], [905.6, 82]];
-const cliffSouthWest = [[922, 128], [958, 138]];
+const cliffSouthWest = [[934, 131.3], [958, 138]];
 
 const inside = (p, o) => o.reduce((c, q, i) => { const r = o[(i + o.length - 1) % o.length]; return (q[1] > p[1]) !== (r[1] > p[1]) && p[0] < ((r[0] - q[0]) * (p[1] - q[1])) / (r[1] - q[1]) + q[0] ? !c : c; }, false);
 const zoneAt = (p) => zones.findIndex((q) => inside(p, q.outline));
@@ -167,9 +168,8 @@ const scene = {
     {type:"shrine", id:"S1b", n:6, zone:"Z02", at:[262, 204]},
     {type:"shrine", id:"S2b", n:7, zone:"Z02", at:[438, 222]},
     {type:"shrine", id:"S2c", n:8, zone:"Z03", at:[528, 203]},
-    {type:"shrine", id:"S3b", n:9, zone:"Z03", at:[684, 204]},
-    {type:"shrine", id:"S3c", n:10, zone:"Z04", at:[775, 115]},
-    {type:"shrine", id:"S4b", n:11, zone:"Z05", at:[910, 110]},
+    {type:"shrine", id:"S3b", n:9, zone:"Z03", at:[729, 157]},
+    {type:"shrine", id:"S3d", n:10, zone:"Z04", at:[830, 113]},
     { type: "lookout", id: "L-arches", zone: "Z06", at: [482, 46], sees: "Ch 3 arches, about 650 m north-north-west" },
     { type: "boss", id: "B-guide", zone: "Z05", at: [972, 60], label: "Guide (boss, restore or kill)" },
     { type: "marker", id: "spawn", kind: "spawn", zone: "Z01", at: [34, 297], clear: 8 },
@@ -204,16 +204,15 @@ const scene = {
     { type: "marker", id: "hearth", kind: "hearth", zone: "Z03", at: [634, 146] },
     { type: "marker", id: "E-Z03-patrol", kind: "encounter", zone: "Z03", at: [540, 225], count: 1, species: "boar", role: "standard", aggro_radius: 20, patrol: [[540, 225], [600, 232], [660, 236], [715, 215]] },
     {type:"marker", id:"E-Z03-link-west", kind:"encounter", zone:"Z03", at:[472.6, 182], count:1, species:"boar", role:"standard", aggro_radius:20},
-    {type:"marker", id:"E-Z03-link-east", kind:"encounter", zone:"Z03", at:[507.4, 214.1], count:2, species:"boar", role:"standard", aggro_radius:20},
     {type:"marker", id:"E-Z03-yard-west", kind:"encounter", zone:"Z03", at:[571.7, 170.2], count:1, species:"ghoul", role:"standard", aggro_radius:20},
     {type:"marker", id:"E-Z03-yard-east", kind:"encounter", zone:"Z03", at:[703.9, 181.1], count:1, species:"boar", role:"standard", aggro_radius:20},
-    {type:"marker", id:"E-Z03-link-hollow", kind:"encounter", zone:"Z03", at:[767.1, 153.9], count:1, species:"ghoul", role:"standard", aggro_radius:20},
     { type: "marker", id: "seed-clean-spring", kind: "fair-play-seed", zone: "Z02", at: [322, 236.9], note: "a still spring at the road edge in plain sight: glass-still water, thin pale ice rim, black growth stops a pace from the basin" },
     { type: "marker", id: "pilgrim-ruin", kind: "reacting-pilgrim", zone: "Z03", at: [626, 134] },
     { type: "marker", id: "guide-halt", kind: "guide-halt", zone: "Z04", at: [800, 104] },
     { type: "marker", id: "remains-ring", kind: "remains-ring", zone: "Z04", at: [800, 78], radius: 30 },
     { type: "marker", id: "seed-preserved-hand", kind: "fair-play-seed", zone: "Z04", at: [790, 86], note: "one of the dead whose hand shows no decay; reads as peaceful" },
-    { type: "marker", id: "E-Z04-edge", kind: "encounter", zone: "Z04", at: [846, 96], count: 1, species: "ghoul", role: "standard", aggro_radius: 14 },
+    { type: "marker", id: "E-Z04-edge", kind: "encounter", zone: "Z04", at: [848, 82], count: 1, species: "ghoul", role: "standard", aggro_radius: 14 },
+    ...roadsideEncounters(),
     { type: "marker", id: "body-1", kind: "body", zone: "Z04", at: [812, 70], keepsake: "kp-body-1" },
     { type: "marker", id: "body-2", kind: "body", zone: "Z04", at: [778, 66], keepsake: "kp-body-2" },
     { type: "marker", id: "body-3", kind: "body", zone: "Z04", at: [806, 94], keepsake: "kp-body-3" },
