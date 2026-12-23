@@ -257,6 +257,7 @@ module_files = 80
 feature_dependencies = true
 
 [projects.lumb.qa]
+max_memory_mb = 18432
 command         = '"B:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Unity.exe" -projectPath . -executeMethod Ov.Qa.Editor.QaEditorEntry.Play -ovQaOut {out} -ovQaSeconds 120 -logFile {out}/unity.log'
 timeout_minutes = 30
 proof_command   = '"B:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Unity.exe" -projectPath . -executeMethod Ov.Qa.Editor.QaEditorEntry.Play -ovQaOut {out} -ovQaScenario proof -ovQaWidth 1920 -ovQaHeight 1080 -ovQaSeconds 600 -logFile {out}/unity.log'
