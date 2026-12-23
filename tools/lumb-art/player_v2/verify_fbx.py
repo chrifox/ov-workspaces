@@ -4,7 +4,7 @@ bpy.ops.wm.read_factory_settings(use_empty=True); bpy.ops.import_scene.fbx(filep
 arm = next(o for o in bpy.data.objects if o.type == "ARMATURE"); meshes = [o for o in bpy.data.objects if o.type == "MESH"]
 names = [b.name for b in arm.data.bones if b.name.startswith("mixamorig:")]
 req = ["Hips","Spine","Spine1","Spine2","Neck","Head","LeftArm","LeftForeArm","LeftHand","RightArm","RightForeArm","RightHand","LeftUpLeg","LeftLeg","LeftFoot","RightUpLeg","RightLeg","RightFoot","LeftHandThumb4","RightHandThumb4"]
-print("VERIFY bones", len(names), "== 65:", len(names) == 65, " required present:", all("mixamorig:" + r in names for r in req))
+print("VERIFY bones", len(names), "== 67:", len(names) == 67," required present:", all("mixamorig:" + r in names for r in req))
 for o in meshes:
     mx = max(len([g for g in v.groups if g.weight > 1e-4]) for v in o.data.vertices)
     bad = sum(1 for v in o.data.vertices if abs(sum(g.weight for g in v.groups) - 1) > 0.02)
@@ -12,7 +12,7 @@ for o in meshes:
 # --- seam checks (single joined mesh, 2 slots)
 import numpy as np
 from mathutils import kdtree
-o = meshes[0]; me = o.data; print("VERIFY objects: meshes", len(meshes), "armatures", len([x for x in bpy.data.objects if x.type == "ARMATURE"]), "slots", [m.name for m in me.materials], "custom normals", me.has_custom_normals)
+o = next(m for m in meshes if "_Mesh" in m.name); me = o.data; print("VERIFY objects: meshes", len(meshes), "armatures", len([x for x in bpy.data.objects if x.type == "ARMATURE"]), "slots", [m.name for m in me.materials], "custom normals", me.has_custom_normals)
 mi = np.array([p.material_index for p in me.polygons]); hv = set(); bv = set()
 for p in me.polygons: (hv if p.material_index == 1 else bv).update(p.vertices)
 shared = hv & bv; V = np.array([v.co[:] for v in me.vertices]); hz = V[list(hv)][:, 2].min()

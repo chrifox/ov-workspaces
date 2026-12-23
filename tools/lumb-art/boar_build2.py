@@ -22,7 +22,7 @@ def S(t, c=1, ph=0.0):
     return math.sin(TAU * (t * c) + ph)
 
 
-FLIP = os.environ.get("BOAR_FLIP", "0") == "1"
+FLIP = os.environ.get("BOAR_FLIP", "1") == "1"
 GLB = "B:/Users/confo/ov-workspace/projects/lumb/refs/polypizza/boar3/boar3.glb"
 HEIGHT_FIT = 0.87
 
@@ -91,7 +91,94 @@ for _n, _s in (("L", 1), ("R", -1)):
 SPEC = {k: (par, (h[0], h[1], h[2] * HEIGHT_FIT), (t[0], t[1], t[2] * HEIGHT_FIT)) for k, (par, h, t) in SPEC0.items()}
 
 
+FPS = 24
+RUN_FRAMES = 8
+STANCE_FRAMES = 2
+RUN_SPEED = float(os.environ.get("BOAR_RUN_SPEED", "5.4"))
+TOUCHDOWN = {"LegBL": 0, "LegBR": 1, "LegFL": 4, "LegFR": 5}
+BOB = (-0.2, -0.4, 0.2, 0.5, -0.2, -1.0, 0.0, 1.0)
+PITCH = (3, 7, 5, 0, -7, -5, -1, 2)
+ARCH = (-3, 1, 4, 6, 2, -2, -4, -6)
+BOB_AMP = 0.024
+TUCK = 0.065
+SOLE = 0.035
+FIT_PASSES = 6
+FIX = {(leg, k): Vector((0, 0, 0)) for leg in TOUCHDOWN for k in range(RUN_FRAMES)}
+
+
+def turn(v, deg):
+    return Matrix.Rotation(math.radians(deg), 3, "X") @ v
+
+
+def forward_angle(v):
+    return math.degrees(math.atan2(v.y, -v.z))
+
+
+def hoof(leg, frame):
+    travel = RUN_SPEED * STANCE_FRAMES / FPS
+    since = (frame - TOUCHDOWN[leg]) % RUN_FRAMES
+    if since <= STANCE_FRAMES:
+        return travel * (0.5 - since / STANCE_FRAMES), 0.0
+    s = (since - STANCE_FRAMES) / (RUN_FRAMES - STANCE_FRAMES)
+    return travel * (rk.smooth(s) - 0.5), TUCK * math.sin(math.pi * s)
+
+
+def run_pose(t):
+    k = int(round(t * RUN_FRAMES)) % RUN_FRAMES
+    pitch, arch = PITCH[k], ARCH[k]
+    lift = Vector((0, 0, BOB_AMP * BOB[k]))
+    root = Vector(SPEC["Root"][1])
+    spine = Vector(SPEC["Spine"][1])
+    p = {
+        "Root": {"loc": tuple(lift), "rot": [("x", pitch)]},
+        "Spine": {"rot": [("x", arch)]},
+        "Neck": {"rot": [("x", -0.6 * pitch)]},
+        "Head": {"rot": [("x", -8 - 0.4 * pitch - arch)]},
+        "Tail": {"rot": [("x", -30 - 10 * S(t, 2))]},
+    }
+    for leg in TOUCHDOWN:
+        hip = Vector(SPEC[leg][1])
+        rest = Vector((hip.x, SPEC[leg][2][1], 0))
+        off, up = hoof(leg, k)
+        posed = root + lift + turn(spine + turn(hip - spine, arch) - root, pitch)
+        reach = Vector((hip.x, rest.y + off, up)) + FIX[leg, k] - posed
+        bone = rest - hip
+        stretch = reach.normalized() * (reach.length - bone.length)
+        p[leg] = {
+            "loc": tuple(turn(stretch, -(pitch + arch))),
+            "rot": [("x", forward_angle(reach) - forward_angle(bone) - pitch - arch)],
+        }
+    return p
+
+
+def fit_run(arm, obj):
+    rest = [v.co.copy() for v in obj.data.vertices]
+    feet = {}
+    for leg in TOUCHDOWN:
+        hip = SPEC[leg][1]
+        feet[leg] = [i for i, v in enumerate(rest) if v.z < SOLE and (v.x > 0) == (hip[0] > 0) and (v.y > -0.2) == (hip[1] > -0.2)]
+    for n in range(FIT_PASSES):
+        act = rk.pose_clip(arm, "Boar_Run", RUN_FRAMES, run_pose)
+        worst = 0.0
+        for k in range(RUN_FRAMES):
+            bpy.context.scene.frame_set(1 + k)
+            ev = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
+            for leg, ids in feet.items():
+                off, up = hoof(leg, k)
+                posed = [ev.data.vertices[i].co for i in ids]
+                want_y = sum(rest[i].y for i in ids) / len(ids) + off
+                miss = Vector((0, want_y - sum(v.y for v in posed) / len(ids), up - min(v.z for v in posed)))
+                FIX[leg, k] += miss
+                if up == 0.0:
+                    worst = max(worst, miss.length)
+        print("RUN_FIT", n, round(worst, 4), {leg: len(ids) for leg, ids in feet.items()})
+        bpy.data.actions.remove(act)
+    return rk.pose_clip(arm, "Boar_Run", RUN_FRAMES, run_pose)
+
+
 def pose(clip, t):
+    if clip == "run":
+        return run_pose(t)
     p = {}
     if clip == "idle":
         p["Root"] = {"loc": (0, 0, 0.006 * S(t))}
@@ -167,8 +254,8 @@ def pose(clip, t):
     return p
 
 
-CLIPS = (("Boar_Idle", "idle", 48), ("Boar_Walk", "walk", 24), ("Boar_Attack", "attack", 60), ("Boar_Sleep", "sleep", 72), ("Boar_Hit", "hit", 14), ("Boar_Death", "death", 36))
-PEAK = {"idle": 0.25, "walk": 0.25, "attack": 0.46, "sleep": 0.25, "hit": 0.25, "death": 1.0}
+CLIPS = (("Boar_Idle", "idle", 48), ("Boar_Walk", "walk", 24), ("Boar_Attack", "attack", 60), ("Boar_Sleep", "sleep", 72), ("Boar_Hit", "hit", 14), ("Boar_Death", "death", 36), ("Boar_Run", "run", RUN_FRAMES))
+PEAK = {"idle": 0.25, "walk": 0.25, "run": 0.0, "attack": 0.46, "sleep": 0.25, "hit": 0.25, "death": 1.0}
 
 
 def world_min_z(obj):
@@ -186,7 +273,7 @@ def main():
     arm = rk.make_armature("Rig", SPEC)
     rk.skin(obj, arm, SPEC)
     for name, clip, frames in CLIPS:
-        act = rk.pose_clip(arm, clip, frames, lambda t, c=clip: pose(c, t))
+        act = fit_run(arm, obj) if clip == "run" else rk.pose_clip(arm, clip, frames, lambda t, c=clip: pose(c, t))
         act.name = name
     pts = [v.co for v in obj.data.vertices]
     print("FINAL_BOUNDS", [(round(min(p[i] for p in pts), 3), round(max(p[i] for p in pts), 3)) for i in range(3)])
@@ -201,6 +288,12 @@ def main():
         bpy.ops.render.render(write_still=True)
         if clip == "death":
             print("DEATH_MIN_Z", round(world_min_z(obj), 3))
+    arm.animation_data.action = bpy.data.actions["Boar_Run"]
+    for k in range(RUN_FRAMES):
+        bpy.context.scene.frame_set(1 + k)
+        print("RUN_MIN_Z", k, round(world_min_z(obj), 3))
+        bpy.context.scene.render.filepath = os.path.join(out, "Boar_run_%d.png" % k)
+        bpy.ops.render.render(write_still=True)
     bpy.context.scene.frame_set(1)
     arm.animation_data.action = None
     for pb in arm.pose.bones:
