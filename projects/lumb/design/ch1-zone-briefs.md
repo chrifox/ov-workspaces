@@ -34,7 +34,7 @@ Rules for every optional zone: optional, so the critical path never needs it; a 
 
 - Story: who profited. Ore shipped while the town died.
 - Place: on the Z04 to Z05 approach, before the arena (the arena stays clear). Entry at the adit mouth (`mine-entry`). The loop ends in the lift chamber, where a bar lifts a gate onto the Z04 rim path.
-- Footprint: about 110 by 50 m, folded so it stays under the Z04 to Z05 approach only: entry at (876,143), lift gate at (836,120), 45 m apart. It never runs under the arena, the road or any other zone.
+- Footprint: about 110 by 50 m, folded so it stays under the Z04 to Z05 approach only: entry at (876,143), lift gate at (840,118), 44 m apart. It never runs under the arena, the road or any other zone.
 - Rooms: M01 adit mouth, M02 ore gallery (carts, quiet), M03 burial adit (optional, burial pits), M04 web gallery, M05 deep end (ledge climb, the steward), M06 lift chamber (rest, gate, exit).
 - Beats: ore carts and a shipment tally that keeps counting after the burials start; the burial pits; a webbed doorway; a ledge climb with a ladder; the lift bar.
 - Enemies: ghouls in the burial adit among the bodies (`E-M03-ghouls`); web spiders in the web gallery (`E-M04-spiders`). The ore gallery is quiet. Mini-boss at the deep end: the mine steward (`E-M05-steward`), a corrupted person who kept the shipment tally, kneel Draw target; the lift chamber is behind him.

@@ -79,7 +79,7 @@ export const z05Cliffs = (north, south, west, southWest) => [
   { type: "cliff", path: north, ...face, scree: SCREE_CUT, boulders: { count: 24, spread: 14, scale: [1.2, 2.6] } },
   { type: "cliff", path: south, ...face, boulders: { count: 10, spread: 12, scale: [1.2, 2.2] } },
   { type: "cliff", path: west, ...face, boulders: { count: 12, spread: 12, scale: [1.2, 2.4] } },
-  { type: "cliff", path: southWest, ...face, boulders: { count: 10, spread: 12, scale: [1.2, 2.2] } },
+  { type: "cliff", path: southWest, ...face, tiers: TIERS.map((t) => ({ ...t, run: Math.max(t.run, t.rise * 1.2) })), boulders: { count: 10, spread: 12, scale: [1.2, 2.2] } },
 ];
 
 export const z05Relief = () => [
