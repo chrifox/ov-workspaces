@@ -5950,7 +5950,7 @@
    "breakup": 0.3,
    "foot_noise": 1,
    "tier_noise": 0.3,
-   "drop": "left"
+   "rise": "right"
   },
   {
    "type": "bowl",
