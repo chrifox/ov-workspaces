@@ -36,6 +36,6 @@ max_turns = 30
 args = ["-p", "--allowedTools", "Read Grep Glob Bash(ov:*) Bash(git status:*)", "--exclude-dynamic-system-prompt-sections", "--disable-slash-commands", "--strict-mcp-config"]
 
 [agent.planner]
-model = "sonnet"
+model = "opus"
 max_turns = 30
 args = ["-p", "--allowedTools", "Read Grep Glob Bash(ov:*)", "--tools", "Bash,Read,Grep,Glob", "--exclude-dynamic-system-prompt-sections", "--disable-slash-commands", "--strict-mcp-config"]
