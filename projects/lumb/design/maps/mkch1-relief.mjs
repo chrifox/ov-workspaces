@@ -39,16 +39,20 @@ export const z02Relief = (river, main) => [
   {
     type: "cutbank",
     path: river.filter((p) => p[0] >= 440 && p[0] <= 500),
-    right: { height: 2.5, slope: 1.2, start: 5 },
+    right: { height: 1.4, slope: 1.2, start: 5 },
     left: { height: 0.6, slope: 0.12 },
+    terrace: { side: "right", at: 7.7, height: 1.1, run: 1.0 },
     reach: 26,
+    graded: false,
   },
   {
     type: "cutbank",
     path: river.filter((p) => p[0] >= 340 && p[0] <= 400),
-    right: { height: 3, slope: 1.2, start: 5 },
+    right: { height: 1.6, slope: 1.2, start: 5 },
     left: { height: 0.6, slope: 0.12 },
+    terrace: { side: "right", at: 8.0, height: 1.4, run: 1.2 },
     reach: 26,
+    graded: false,
   },
   { type: "terrace", path: river.filter((p) => p[0] >= 290 && p[0] <= 500), step: 2, count: 1, run: 12, tread: 40, side: "right", start: 28, fade: 40 },
 ];
