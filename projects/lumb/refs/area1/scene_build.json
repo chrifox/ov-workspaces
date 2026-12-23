@@ -7,10 +7,7 @@
     "shots": {
       "water_name": "lake"
     },
-    "kit": {
-      "module": "../../../../tools/lumb-art/kit.py",
-      "class": "Kit"
-    },
+    "kit": {"builtin": "cave", "args": {"inbox": "B:/Users/confo/ov-workspace/projects/lumb/refs/area1/inbox"}},
     "lights": [
       {
         "kind": "SPOT",

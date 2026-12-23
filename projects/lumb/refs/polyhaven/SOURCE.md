@@ -33,3 +33,5 @@ stone_fire_pit, tree_stump_01 and fern_02 converted by tools/lumb-art/ch1_props_
 All CC0.
 
 shrub_01 is six tall thin plants (pale flower clusters, Crofton weed look) laid in a row, 2.6 m wide. Not bilberry. Converted once to polypizza/out/Ch1_Bilberry.fbx (15.6k tris), not installed. Better fit: meadowsweet (tall, creamy flower heads) once split into single plants.
+
+Note: the tools/lumb-art scripts named here are deleted; they are in the workspace git history.

@@ -1,0 +1,86 @@
+{
+  "target": "B:/Users/confo/repos/lumb/Assets/Resources/Creatures/Ch1/Ch1_Crow.fbx",
+  "source": "SOURCE_PACK.glb",
+  "output": "out/crow.fbx",
+  "clips": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "hop": "Hop",
+    "take_off": "Take_Off",
+    "land": "Land",
+    "death": "Death",
+    "attack": "Hop",
+    "hit": "Idle"
+  },
+  "bones": {
+    "tripo::Root": "hips",
+    "tripo::Spine_0": "spine_0",
+    "tripo::Spine_1": "spine_1",
+    "tripo::Spine_2": "spine_2",
+    "tripo::Spine_3": "spine_3",
+    "tripo::Spine_4": "spine_3",
+    "tripo::Spine_5": "spine_3",
+    "tripo::Head_0": "head",
+    "tripo::Head_1": "head",
+    "tripo::Head_2": "mouth_upper",
+    "bone_16": "mouth_lower",
+    "bone_17": "mouth_lower",
+    "tripo::0_Right_Limb_0": "tail_1",
+    "tripo::0_Right_Limb_1": "tail_2",
+    "tripo::Tail_0": "tail_3",
+    "bone_21": "tail_3",
+    "tripo::0_Right_Limb_2": "tail_tip",
+    "tripo::0_Left_Limb_0": "UpperLeg_L",
+    "tripo::0_Left_Limb_1": "LowerLeg_L",
+    "tripo::0_Left_Limb_2": "Foot_L",
+    "bone_1": "UpperLeg_R",
+    "bone_2": "LowerLeg_R",
+    "bone_3": "Foot_R"
+  },
+  "root": {
+    "target": "tripo::Root",
+    "source": "hips",
+    "scale": 1.0,
+    "floor": true
+  },
+  "align": {
+    "axis": "z",
+    "degrees": 180
+  },
+  "extra_rotations": {
+    "attack": [
+      {
+        "axis": "x",
+        "degrees": -25,
+        "pulse": [
+          0.3,
+          0.5,
+          0.8
+        ]
+      }
+    ],
+    "hit": [
+      {
+        "axis": "x",
+        "degrees": 18,
+        "pulse": [
+          0,
+          0.25,
+          1
+        ]
+      }
+    ]
+  },
+  "rotate_z": -90,
+  "flip_normals": true,
+  "damp": {
+    "tripo::Head_0": 0.5,
+    "tripo::Head_1": 0.5,
+    "tripo::Head_2": 0.5,
+    "bone_16": 0.5,
+    "bone_17": 0.5,
+    "tripo::Spine_4": 0.5,
+    "tripo::Spine_5": 0.5
+  },
+  "ref_action": "Idle"
+}

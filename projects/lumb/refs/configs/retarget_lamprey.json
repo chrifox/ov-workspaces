@@ -1,0 +1,85 @@
+{
+  "target": "B:/Users/confo/repos/lumb/Assets/Resources/Creatures/Ch1/Ch1_Lamprey.fbx",
+  "source": "SOURCE_PACK.glb",
+  "output": "out/lamprey.fbx",
+  "clips": {
+    "idle": "Idle",
+    "walk": "Swim_Horizontal",
+    "attack": "Bite",
+    "hit": "Hit",
+    "death": "Dead_Floating"
+  },
+  "bones": {
+    "tripo::Root": "pelvis",
+    "tripo::Head_0": "neck",
+    "tripo::Head_1": "neck",
+    "tripo::Head_2": "head",
+    "tripo::Head_3": "head",
+    "tripo::Tail_0": "tail_1",
+    "tripo::Tail_1": "tail_3",
+    "tripo::Tail_2": "tail_5",
+    "tripo::Spine_0": "front_fin_0_l",
+    "bone_13": "front_fin_1_l",
+    "bone_14": "front_fin_2_l",
+    "bone_15": "front_fin_tip_l",
+    "bone_16": "front_fin_0_r",
+    "bone_17": "front_fin_1_r",
+    "bone_18": "front_fin_2_r",
+    "bone_19": "front_fin_tip_r"
+  },
+  "root": {
+    "target": "tripo::Root",
+    "source": "pelvis",
+    "scale": 0.19,
+    "floor": true
+  },
+  "align": {
+    "axis": "x",
+    "degrees": -90
+  },
+  "extra_rotations": {
+    "attack": [
+      {
+        "axis": "x",
+        "degrees": -12,
+        "pulse": [
+          0,
+          0.4,
+          0.5
+        ]
+      },
+      {
+        "axis": "x",
+        "degrees": 25,
+        "pulse": [
+          0.45,
+          0.55,
+          0.85
+        ]
+      }
+    ],
+    "hit": [
+      {
+        "axis": "x",
+        "degrees": -14,
+        "pulse": [
+          0,
+          0.25,
+          1
+        ]
+      }
+    ],
+    "death": [
+      {
+        "axis": "x",
+        "degrees": -85,
+        "ramp": [
+          0,
+          0.7
+        ]
+      }
+    ]
+  },
+  "rotate_z": 180,
+  "flip_normals": true
+}

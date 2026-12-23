@@ -31,3 +31,5 @@ Status: own = made by us with our tools; licensed = licence text in the repo; un
 3. Guide rig and animations: resolved as own (T-432, 2026-12-03).
 4. Logo and glyph: confirm origin.
 5. Any AI-generated item: none is recorded, none is known to be present.
+
+Note: the tools/lumb-art scripts named here are deleted; they are in the workspace git history.
