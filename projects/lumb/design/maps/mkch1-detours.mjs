@@ -55,7 +55,7 @@ export const detourFeatures = () => [
   mark("ruts-marsh", "glimpse", "Z07", [556, 342], { prop: "cart-ruts" }),
   mark("cellar-entry", "dungeon-entry", "Z03", [668, 180], { map: "ch1-cellar", via: "collapsed-yard-floor", also: [688, 200], note: "A1 plague cellar; well shaft ladder is the second way in" }),
   mark("cellar-exit", "dungeon-exit", "Z03", [731, 158], { map: "ch1-cellar", note: "cracked cellar wall into the hollow-way east of the yard; stays open once used" }),
-  { type: "pit", path: [[876, 144], [884, 147], [898, 137]], floor: 4, level: 13, tiers: [{ rise: 6, run: 5.5, ledge: 4 }, { rise: 5, run: 4.6, ledge: 4 }], beyond: 1.2, open: { toward: [-0.5, -1], slope: 0.55 }, foot_noise: 0.5 },
+  { type: "pit", path: [[876, 144], [884, 147], [898, 137]], floor: 4, level: 13, tiers: [{ rise: 6, run: 5.5, ledge: 4 }, { rise: 5, run: 4.6, ledge: 4 }], beyond: 1.2, open: { toward: [-0.5, -1], slope: 0.55 }, foot_noise: 0.5, scree: { height: 2, width: 3 } },
   mark("mine-entry", "dungeon-entry", "Z05", [876, 143], { map: "ch1-mine", note: "A2 drift mine adit in the rock face on the Z04 to Z05 approach, before the arena" }),
   mark("mine-exit-gate", "dungeon-exit", "Z04", [840, 118], { map: "ch1-mine", note: "the loop: a bar lifted from inside opens a gate onto the Z04 rim path; stays open" }),
   { type: "water", centre: [818, 100], radii: [8, 5], depth: 0.4 },
