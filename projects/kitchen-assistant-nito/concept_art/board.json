@@ -1,0 +1,56 @@
+{
+  "style": {
+    "profiles": []
+  },
+  "rules": [],
+  "chapters": [
+    {
+      "id": "redesign",
+      "title": "Redesign",
+      "group": "pages",
+      "summary": "Home page mockups for the platform redesign, in light and dark."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "culinary-workspace",
+      "title": "Culinary workspace",
+      "purpose": "Home page direction with serif headings and food photography, without characters.",
+      "chapter": "redesign",
+      "shots": [
+        {
+          "label": "Light",
+          "status": "draft",
+          "brief": "Desktop home page, light. \"Import any recipe. Cook with confidence.\" beside a recipe URL bar, a rigatoni recipe card, and three steps below.",
+          "image": "redesign_culinary_workspace_001.jpg"
+        },
+        {
+          "label": "Dark",
+          "status": "draft",
+          "brief": "Desktop home page, dark. The same layout and content as the light version.",
+          "image": "redesign_culinary_workspace_002.jpg"
+        }
+      ]
+    },
+    {
+      "id": "calm-kitchen",
+      "title": "Calm kitchen",
+      "purpose": "Home page direction with food and utensil characters around the interface.",
+      "chapter": "redesign",
+      "shots": [
+        {
+          "label": "Light",
+          "status": "draft",
+          "brief": "Desktop home page, light. \"Your calm space to save, plan, and cook.\" centred above a recipe URL bar and a My Kitchen panel, with garlic, pot, tomato and whisk characters.",
+          "image": "redesign_calm_kitchen_001.jpg"
+        },
+        {
+          "label": "Dark",
+          "status": "draft",
+          "brief": "Desktop home page, dark. \"Cook without the chaos.\" beside a ramen recipe card, weekly plan and chaos meter, with croissant, chilli and ramen bowl characters.",
+          "image": "redesign_calm_kitchen_002.jpg"
+        }
+      ]
+    }
+  ]
+}
