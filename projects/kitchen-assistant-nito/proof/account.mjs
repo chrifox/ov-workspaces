@@ -1,5 +1,7 @@
 import { need, open, prepare, setStorage, shotAt } from "./lib/app.js";
 
+export const target = { node: "account", level: "page" };
+
 export default async function run(qa) {
   const { page } = qa;
   await prepare(qa);
@@ -17,12 +19,10 @@ export default async function run(qa) {
 
   await open(qa, "/recipes/favourites", "Favourite recipes");
   await page.waitForLoadState("networkidle");
-  await qa.shot("Favourite recipes");
-  await open(qa, "/shopping-list", "Shopping list");
-  await qa.shot("Shopping list, signed in");
+  await qa.shot("Favourite recipes", null, { node: "recipes" });
 
   await setStorage(qa, { "nitoka-simple-mode": "true" });
   await open(qa, "/", /./);
   await need(qa, page.getByRole("heading", { name: "Tonight" }), "the Tonight card");
-  await qa.shot("Home in simple mode");
+  await qa.shot("Home in simple mode", null, { node: "home" });
 }

@@ -1,20 +1,24 @@
 import { need, openFirstRecipe, prepare, shotAt } from "./lib/app.js";
 
+export const target = { node: "cook-mode", level: "page" };
+
+const RECIPES = { node: "recipes" };
+
 export default async function run(qa) {
   const { page } = qa;
   await prepare(qa);
   await openFirstRecipe(qa);
-  await qa.shot("Recipe page");
+  await qa.shot("Recipe page", null, RECIPES);
 
   const scale = page.getByRole("group", { name: "Recipe scale" });
   await scale.getByRole("button", { name: "Double recipe" }).click();
-  await shotAt(qa, "Recipe scaled to double", scale);
+  await shotAt(qa, "Recipe scaled to double", scale, RECIPES);
   await scale.getByRole("button", { name: "Reset scale" }).click();
-  await shotAt(qa, "Recipe ingredients", page.getByRole("heading", { level: 3, name: "Ingredients" }));
+  await shotAt(qa, "Recipe ingredients", page.getByRole("heading", { level: 2, name: "Ingredients" }), RECIPES);
 
-  const start = page.getByRole("button", { name: "Start cook mode" });
-  await need(qa, start, "Start cook mode");
-  await shotAt(qa, "Recipe steps", start);
+  const start = page.getByRole("button", { name: "Start cooking" });
+  await need(qa, start, "Start cooking");
+  await shotAt(qa, "Recipe steps", start, RECIPES);
   await start.click();
   const cookMode = page.getByRole("dialog", { name: /^Cook mode/ });
   await need(qa, cookMode, "cook mode");

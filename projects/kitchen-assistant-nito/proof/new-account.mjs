@@ -30,6 +30,8 @@ async function pretendNewAccount(page) {
   });
 }
 
+export const target = { node: "home", level: "page" };
+
 export default async function run(qa) {
   const { page } = qa;
   await prepare(qa);

@@ -1,4 +1,6 @@
-import { need, open, prepare } from "./lib/app.js";
+import { need, open, prepare, settled } from "./lib/app.js";
+
+export const target = { node: "recipe-books", level: "page" };
 
 export default async function run(qa) {
   const { page } = qa;
@@ -18,7 +20,7 @@ export default async function run(qa) {
 
   await open(qa, "/my-books", "My Recipe Books");
   await qa.shot("My recipe books");
-  const ownBook = page.locator('main a[href^="/my-books/"]');
+  const ownBook = page.locator('main a[href^="/my-books/"]:not([href="/my-books/create"])');
   await need(qa, ownBook, "a recipe book of your own");
   await ownBook.first().click();
   const edit = page.getByRole("button", { name: "Edit Book" });
@@ -26,5 +28,6 @@ export default async function run(qa) {
   await qa.shot("My recipe book");
   await edit.click();
   await need(qa, page.getByRole("heading", { level: 1, name: "Edit Recipe Book" }), "the edit page");
+  await settled(qa);
   await qa.shot("Edit recipe book");
 }

@@ -43,6 +43,45 @@ These two are direction only [assumed]; their rooms are not built into the game 
 | Grain | +0.05 [assumed] | 0 | -0.10 [assumed] |
 | Motion | black growth, river darkens | normal | particles still |
 
+## River reflections (T-1051)
+
+Method: URP screen-space reflections (SSR) traced on transparents. Planar reflection was rejected: river levels run from -4 m to 27 m, so one mirror plane is wrong, and it adds a scene render per camera. Source: the URP 17.7.0 package source shipped with Unity 6000.7 (`ScreenSpaceReflectionRendererFeature.cs`, `ScreenSpaceReflectionVolumeSettings.cs`, `ScreenSpaceReflectionPass.cs`, `SampleScreenSpaceReflection.hlsl`).
+
+- `Ch1Water` writes its ripple normal and smoothness 0.9 in a `DepthNormals` pass. URP traces from those, keeps history per camera (so each split-screen player has their own), and the water samples the result with its own viewport's screen UV.
+- The SSR colour is blended by its alpha over a sky term and weighted by fresnel. Where a ray leaves the screen or misses, the sky term shows. `Ch1Look` publishes its horizon, zenith, moon colour and moon direction; `Ch1SkyColour.hlsl` is shared with `Ch1Sky`. No clouds or stars are reflected.
+- Flame particles write no depth, so they may not appear. Torch and fire light show as additional-light specular, also when the source is off screen. These highlights are unshadowed.
+- `_SkyReflect` on `Ch1_Water` scales the sky term only.
+
+| Tier | SSR | Settings | Minimum / full smoothness | Additional-light specular |
+|---|---|---|---|---|
+| High | opaques and transparents | half resolution, linear, 32 steps, roughness blur | 0.45 / 0.55 | yes |
+| Medium | opaques and transparents | half resolution, linear, 16 steps, no roughness blur | 0.80 / 0.85 | yes |
+| Low | off | none | none | no |
+
+Medium's threshold keeps wet terrain out (at most about 0.2). Lit materials that multiply a gloss map by 1 (Chapter 4, player skin) would reflect on Medium only where the map is above 0.8; the maps were not measured.
+
+Frame cost against `FrameBudget` (median 16.6 ms, p99 22.2 ms). Median / p99 in ms, best of 3 runs of 10 s, editor batch mode on Direct3D 11, 1920x1080, one synchronous render and GPU readback per frame. These are comparable with each other, not with player-build frame times, and the machine is shared.
+
+| Tier | View | Before | After |
+|---|---|---|---|
+| High | riverbend-0 | 6.25 / 8.48 | 5.20 / 6.30 |
+| High | riverbend-1 | 3.78 / 4.87 | 3.59 / 4.27 |
+| High | riverbend-2 | 5.55 / 6.97 | 5.42 / 6.68 |
+| Medium | riverbend-0 | 4.40 / 7.19 | 4.85 / 5.96 |
+| Medium | riverbend-1 | 2.80 / 3.18 | 2.94 / 3.55 |
+| Medium | riverbend-2 | 4.60 / 5.62 | 4.91 / 5.68 |
+| Low | riverbend-0 | 4.29 / 5.28 | 4.12 / 5.11 |
+| Low | riverbend-1 | 2.56 / 4.09 | 2.48 / 2.92 |
+| Low | riverbend-2 | 4.50 / 6.11 | 4.33 / 5.15 |
+
+Every view passes. High shows no measurable increase (differences are within run-to-run noise), Medium adds up to about 0.5 ms median.
+
+Command: `Unity.exe -batchmode -force-d3d11 -projectPath . -executeMethod Lumb.Performance.Editor.Ch1PerfRunner.RunBatch -ch1perf -ch1perf-tier <0|1|2> -ch1perf-only riverbend`.
+
+Not covered:
+- Aquifer water (Chapter 4): it has its own `AquiferStream` shader, with no `DepthNormals` pass and no SSR sampling, and its own reflection probes.
+- Main menu vignette: it builds no water.
+
 ## Colour difference test
 
 `Ch1ZoneLookTests.EveryPairOfZonesDiffersInColour` grades fog, sky horizon and ambient equator by filter, exposure and saturation, and requires a mean RGB distance of at least 0.02 between every pair of Z01 to Z07 [assumed].

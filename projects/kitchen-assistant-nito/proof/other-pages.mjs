@@ -7,6 +7,8 @@ const PUBLIC_PAGES = [
   ["/imprint", "Imprint"],
 ];
 
+export const target = { node: "info-pages", level: "page" };
+
 export default async function run(qa) {
   const { page } = qa;
   await prepare(qa);
@@ -19,10 +21,12 @@ export default async function run(qa) {
 
   await qa.goto("/join/not-a-real-invite");
   await need(qa, page.getByText("This invite link is invalid or has expired."), "the invalid invite message");
-  await qa.shot("Join a household, expired invite");
+  await qa.shot("Join a household, expired invite", null, { node: "planner" });
 
   await qa.goto("/premium");
   await need(qa, page.getByRole("heading", { level: 1 }), "Premium or Home");
   const isPremiumOn = new URL(page.url()).pathname === "/premium";
-  await qa.shot(isPremiumOn ? "Premium" : "Premium is switched off: opens Home instead");
+  if (isPremiumOn) {
+    await qa.shot("Premium", null, { node: "account" });
+  }
 }
