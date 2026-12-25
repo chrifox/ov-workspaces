@@ -6,7 +6,7 @@ export default async function run(qa) {
   await open(qa, "/recipes/create", "Create Recipe");
   await qa.shot("Create recipe, with import from a link");
   await page.locator('input[name="title"]').fill("Tomato soup");
-  await page.locator('[name="description"]').fill("A quick weekday soup");
+  await page.locator('input[name="description"]').fill("A quick weekday soup");
   await shotAt(qa, "Create recipe, details filled in", page.locator('input[name="title"]'));
   await shotAt(qa, "Create recipe, ingredients", page.getByRole("button", { name: "Add ingredient" }));
   await shotAt(qa, "Create recipe, steps", page.getByRole("button", { name: "Add step" }));
