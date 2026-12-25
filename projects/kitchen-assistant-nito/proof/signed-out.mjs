@@ -1,7 +1,8 @@
-import { need, open, openFirstRecipe, setStorage, shotAt, signOut } from "./lib/app.js";
+import { need, needApi, open, openFirstRecipe, setStorage, shotAt, signOut } from "./lib/app.js";
 
 export default async function run(qa) {
   const { page } = qa;
+  await needApi(qa);
   await signOut(qa);
   await setStorage(qa, { "nitoka-locale": "en" });
   await open(qa, "/", /./);
