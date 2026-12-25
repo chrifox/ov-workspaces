@@ -1,6 +1,6 @@
 # Ch1 finds: lore and armour off the road (T-792)
 
-Code: `Ch1Finds` (positions, `Assets/Game/Regions/LowRoad`), `FindLore` (text, `Assets/Game/Menus`), `GearCatalog` armour tiers. Each find is a `Ch1PickupProp` placed 2 to 3 m off an existing marker, claimed once per player by deed `pickup-<id>`. Lore goes to the journal (`CollectionStore`, id `find_<id>`). The Journal tab is the collection (`JournalView`, `CollectionPage`): the left pane lists the sections (Lore, Keepsakes, Weapons, Shields, Armour, Trinkets) with found out of total, the middle pane is the grid of the chosen section, and the right pane shows the focused or clicked item (lore: title and full text; other items: large icon, name and description; unfound: "???" only). Unfound weapons show as a flat grey silhouette (`CollectionIcons.Silhouette`); other unfound items keep the greyed render. Placeholder cube props until art exists. No new weapons: weapon types belong to the design ticket.
+Code: `Ch1Finds` (positions, `Assets/Game/Regions/LowRoad`), `FindLore` (text, `Assets/Game/Menus`), `GearCatalog` armour tiers. Each find is a `Ch1PickupProp` placed 2 to 3 m off an existing marker, claimed once per player by deed `pickup-<id>`. Lore goes to the journal (`CollectionStore`, id `find_<id>`). The Journal tab is the collection (`JournalView`, `CollectionPage`): the left pane lists the sections (Lore, Keepsakes, Weapons, Shields, Armour, Jewellery) with found out of total, the middle pane is the grid of the chosen section, and the right pane shows the focused or clicked item (lore: title and full text; other items: large icon, name and description; unfound: "???" only). Unfound weapons show as a flat grey silhouette (`CollectionIcons.Silhouette`); other unfound items keep the greyed render. Placeholder cube props until art exists. No new weapons: weapon types belong to the design ticket.
 
 ## Lore finds (text is in `FindLore.cs`)
 
@@ -57,7 +57,11 @@ Nine chests, built from one table (`Ch1Chests`), each at least 12 m from the roa
 | chest-z05-heater-shield | Z05 | W5 | Heater Shield |
 | knoll-chest | Z06 | knoll-chest | Knoll Plate |
 
-## Trinkets
+## Keepsake slot (T-1054)
+
+A character has two ring slots and one keepsake slot, shown in one row of the Equipped panel (Finger 1, Finger 2, Keepsake). Choosing the slot lists that player's own keepsakes in the inventory grid; choosing one carries it, and it is put away with the details button or E / pad West. Back or any tab leaves the list unchanged. The carried flag is saved on the keepsake record (`KeepsakeLog.Carried(player)`). A carried keepsake gives no stats and shows no effect text, stays listed in the Journal and appears in no inventory tab. Gaining a keepsake does not carry it.
+
+## Jewellery
 
 | Item | Id | Slot | Stats (first guess) | Description |
 |---|---|---|---|---|

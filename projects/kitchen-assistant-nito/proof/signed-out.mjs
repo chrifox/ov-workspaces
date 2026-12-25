@@ -1,5 +1,7 @@
 import { need, needApi, open, openFirstRecipe, setStorage, shotAt, signOut } from "./lib/app.js";
 
+export const target = { node: "shopping-list", level: "page" };
+
 export default async function run(qa) {
   const { page } = qa;
   await needApi(qa);
@@ -9,20 +11,18 @@ export default async function run(qa) {
   await page.evaluate(() => localStorage.removeItem("nitoka-consent"));
   await open(qa, "/", /./);
   await need(qa, page.getByRole("button", { name: "Reject" }), "the cookie choice");
-  await qa.shot("First visit: cookie choice on Home");
+  await qa.shot("First visit: cookie choice on Home", null, { node: "home" });
   await page.getByRole("button", { name: "Reject" }).click();
-  await qa.shot("Home, signed out");
+  await qa.shot("Home, signed out", null, { node: "home" });
 
-  await page.getByRole("button", { name: "Account menu" }).click();
-  await need(qa, page.getByRole("menuitem", { name: /Log In/ }), "the Log In button");
-  await qa.shot("Account menu, signed out");
+  await need(qa, page.getByRole("button", { name: "Sign in" }), "the Sign in button");
 
   await open(qa, "/shopping-list", "Shopping list");
   await need(qa, page.getByText("Your list is empty"), "the empty list message");
   await qa.shot("Shopping list, empty");
 
   await openFirstRecipe(qa);
-  await qa.shot("Recipe page, signed out");
+  await qa.shot("Recipe page, signed out", null, { node: "recipes" });
   await page.getByRole("button", { name: "Add to shopping list" }).click();
   await page.waitForLoadState("networkidle");
 

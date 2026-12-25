@@ -42,14 +42,20 @@ export async function need(qa, locator, what) {
   }
 }
 
+export async function settled(qa) {
+  const isLoaded = () => ![...document.querySelectorAll('[role="status"]')].some((element) => element.textContent.includes("Loading"));
+  await qa.page.waitForFunction(isLoaded, undefined, { timeout: HEADING_TIMEOUT_MS });
+}
+
 export async function open(qa, route, heading) {
   await qa.goto(route);
   await need(qa, qa.page.getByRole("heading", { level: 1, name: heading }), `heading "${heading}"`);
+  await settled(qa);
 }
 
-export async function shotAt(qa, caption, locator) {
+export async function shotAt(qa, caption, locator, meta) {
   await locator.first().evaluate((element) => element.scrollIntoView({ block: "center", behavior: "instant" }));
-  await qa.shot(caption);
+  await qa.shot(caption, null, meta);
 }
 
 export async function openFirstRecipe(qa) {
@@ -57,5 +63,5 @@ export async function openFirstRecipe(qa) {
   const card = qa.page.getByRole("link", { name: /^View / });
   await need(qa, card, "a public recipe");
   await card.first().click();
-  await need(qa, qa.page.getByRole("heading", { level: 3, name: "Ingredients" }), "the recipe ingredients");
+  await need(qa, qa.page.getByRole("heading", { level: 2, name: "Ingredients" }), "the recipe ingredients");
 }

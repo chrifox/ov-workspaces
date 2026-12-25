@@ -1,5 +1,7 @@
 import { need, open, prepare, shotAt } from "./lib/app.js";
 
+export const target = { node: "recipes", level: "page" };
+
 export default async function run(qa) {
   const { page } = qa;
   await prepare(qa);
