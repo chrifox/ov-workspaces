@@ -6,6 +6,8 @@ export default async function run(qa) {
   await signOut(qa);
   await setStorage(qa, { "nitoka-locale": "en" });
   await open(qa, "/", /./);
+  await page.evaluate(() => localStorage.removeItem("nitoka-consent"));
+  await open(qa, "/", /./);
   await need(qa, page.getByRole("button", { name: "Reject" }), "the cookie choice");
   await qa.shot("First visit: cookie choice on Home");
   await page.getByRole("button", { name: "Reject" }).click();
