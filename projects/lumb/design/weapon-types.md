@@ -20,7 +20,7 @@ Code (`Assets/Game/Combat`):
 
 Meshes (`Assets/Game/Player/Resources/Weapons`, Quaternius CC0): `Sword.fbx`, `Shield.fbx`, `Hammer_Double.fbx`, `Bow_Wooden.fbx`, `Arrow.fbx`.
 
-Arrows: the quiver is finite (12 to start, cap 30). Fired and lodged arrows use `Arrow.fbx`, fall under gravity, lodge tip-first along their flight and can be walked over to retrieve. An arrow that hits an enemy drops flat to the ground at the hit point as the same walk-over pickup; corpses hold no arrows. Each player has their own quiver, refilled to at least 12 at a cairn and topped up by four 6-arrow bundles in Z02 to Z05. The count shows above the weapon tile in the bottom-right HUD of that player while the bow is the held weapon.
+Arrows: the quiver is finite (12 to start, cap 30). Fired and lodged arrows use `Arrow.fbx`, fall under gravity, lodge tip-first along their flight and can be walked over to retrieve. An arrow that lands on an enemy stays in the struck bone and is taken back with "Take arrows" once the enemy is dead for good; shield-blocked and non-enemy hits drop flat to the ground as the walk-over pickup. Fired arrows never glow. Each player has their own quiver, refilled to at least 12 at a cairn and topped up by four 6-arrow bundles in Z02 to Z05. The count shows above the weapon tile in the bottom-right HUD of that player while the bow is the held weapon.
 
 Clips (`Assets/Art/Player/Mixamo`):
 - Sword and shield: 49 `SwordShield_*` clips (attack 1-4, slash 1-5, block, crouch block, kick, run, strafe, walk, idle, impact, death, turn, jump, sheath, casting, power up).
@@ -85,7 +85,7 @@ Clip names are proposed. Core set per melee type: idle, walk, run, strafe (x4 or
 
 ## Constraints
 
-- Co-op, Ch1 and the torch flow rely on the current loadout. Ch1 solo opens with torch only, then sword and shield from Tana's gear (D-164). Do not change Ch1 loadouts.
+- Co-op, Ch1 and the torch flow rely on the current loadout. Ch1 players wake gearless and take the sword and shield from cairn 1 (D-165, D-182). Do not change Ch1 loadouts.
 - Playtest bot (`design/playtest.md` coupling table): any change to weapon ids, classes or tuning constants touches checks. Update `Assets/Game/Playtest` and that doc in the same change.
 - QA scenarios: player animation rows are added only when a clip is added. Player shots only front and left side.
 - Items: no loot treadmill, so each type is a few hand-placed finds, not random drops.
@@ -132,4 +132,4 @@ Estimates are rough and assume Mixamo-style sourced clips. Hand-authored Blender
 
 ## Ch1 chest weapons (T-895)
 
-Built as player items: falchion (sword family, sword combo), shortsword and dagger (Stab chain), axe (axe chain), mace (mace chain). The Filleting knife reuses the dagger definition. Each lies in a hidden Ch1 chest (see `ch1-finds.md`). Light attack numbers are first guesses in `CombatTuning`. No golden sword, spear or hammer item.
+Built as player items: falchion (sword family, sword combo), shortsword and dagger (two-step Stab chain: Stab_3, clip 13, then Stab_2, clip 12, as the finisher), axe (axe chain), mace (mace chain). The Filleting knife reuses the dagger definition. Each lies in a hidden Ch1 chest (see `ch1-finds.md`). Light attack numbers are first guesses in `CombatTuning`. No golden sword, spear or hammer item.

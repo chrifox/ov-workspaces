@@ -16,7 +16,7 @@ Four suites, one scenario class each, all reading `QaManifest.cs` (Assets/Game/Q
 |---|---|---|---|
 | `world`, `character`, `cast`, `ui` | self | everything in the suite | under 5 min |
 | `ch1-vistas` | world | Ch1 area wide + Z01..Z06 authored vistas + 11 subzone and far-bank vistas (18 shots) | about 4 min |
-| `ch1-beats` | world | beat shots B01..B19 (section 3) | 1.5 min |
+| `ch1-beats` | world | beat shots B06..B16 (section 3) | 1.5 min |
 | `player-rest` | character | Elias and Alma rigs, balanced, dark, light, front + left | 40 s |
 | `player-anims` | character | all clips, balanced, spread 0; walk/run both rigs | 1.5 min |
 | `player-weapon-anims` | character | review set: every imported `SwordShield_*` and `Longbow_*` clip on Elias with sword, shield or bow in hand (57 rows, front + left, GIF when animated); remove once the clips are wired into the controller | 5 min |
@@ -79,12 +79,12 @@ Y values are metres above `Ch1Ground.Snap` at that XZ (eye / look), except the a
 
 | Zone | Camera (x, z) / eye above ground | Look-at (x, z) / above ground | FOV | Concept art |
 |---|---|---|---|---|
-| Z01 Road Start | (118.5, 141.5) / 1.8 m, crest apex on the road | (172, 142) / 0.2 m, down the road to W1, tall cairn at the left third | 62 | low_road_road_start_001 |
-| Z02 Riverbend | (305, 108) / 3 m, river bank on the ford spur | (372, 102) / 0 m, along the river to the cut bank | 62 | low_road_riverbend_001/002 |
-| Z03 Waystation Yard | (616, 175) / 2 m, on the road | (640, 214) / 3 m, yard cresset, lip wall, ruin roofline | 65 | low_road_waystation_001 |
-| Z04 Hollow | (788, 252) / 1.6 m | (822, 282) / 0.8 m, ring at the left third | 45 | low_road_hollow_002/003 |
-| Z05 Cliff Foot | (930, 268) / 4 m, S5 rise | (924, 322) / 6 m, north to the cliff, arena torch at 22 m | 65 | board "Fight at the cliff foot" |
-| Z06 Arch Knoll | (482, 274) / 2 m, lip | (470, 303) / 4 m, NNW to the arches | 66 | low_road_arch_knoll_001/002 |
+| Z01 Road Start | (118.5, 141.5) / 3 m, crest apex on the road | (172, 142) / 8 m, down the road to W1, tall cairn at the left third | 75 | low_road_road_start_001 |
+| Z02 Riverbend | (305, 108) / 2 m, river bank on the ford spur | (372, 102) / 8 m, along the river to the cut bank | 70 | low_road_riverbend_001/002 |
+| Z03 Waystation Yard | (616, 175) / 4 m, on the road | (640, 214) / 8 m, yard cresset, lip wall, ruin roofline | 72 | low_road_waystation_001 |
+| Z04 Hollow | (788, 252) / 2 m | (822, 282) / 5 m, ring at the left third | 45 | low_road_hollow_002/003 |
+| Z05 Cliff Foot | (930, 268) / 8 m, S5 rise | (924, 322) / 8 m, north to the cliff, arena torch at 22 m | 72 | board "Fight at the cliff foot" |
+| Z06 Arch Knoll | (482, 274) / 20 m, lip | (486, 310) / 12 m, north to the arches | 78 | low_road_arch_knoll_001/002 |
 | Z01a Pilgrim Camp | (172, 142) / 2 m | (159, 154) / 1.5 m | 65 | none |
 | Z01b Hollow-Way Ledge | (143, 167) / 2 m, on the ledge | (172, 120) / 1 m, down to the road | 65 | none |
 | Z01c Sheepfold | (112, 105) / 2 m | (98, 89) / 1.5 m | 65 | none |
@@ -118,7 +118,7 @@ Beat rows are separate rows tagged `beat`, for scene direction against concept a
 | B15 | Leave, Tana left kneeling | Z05 | cheap (deed flag) | over-shoulder back |
 | B16 | Exit look-back, 4 deed variants (Restore, Absorb, mixed, Leave) | Z05 exit | scripted | wide back |
 
-B01 to B16 stage values are from the 2026-12-08 plan. Mini-boss kneel and end-state beats get rows when built. Beats built so far: B05, B06, B08, B09, B10 (cheap ones with no new hooks); B13 to B15 only when a deed-flag hook exists.
+B01 to B16 stage values are from the 2026-12-08 plan. Mini-boss kneel and end-state beats get rows when built. Beats built so far: B06, B08, B09, B10 (cheap ones with no new hooks); B13 to B15 only when a deed-flag hook exists. B01 to B05 belonged to the dropped opening (D-165) and their numbers are not reused.
 
 Checks and traps:
 - No hostile dogs (Scruff friendly), no inspect text at the spring, no highlight on the unaged hand, Z06 knoll beat optional.

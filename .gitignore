@@ -8,3 +8,4 @@
 **/*.log
 bin/
 projects/*/refs/area1/build/
+/local.toml

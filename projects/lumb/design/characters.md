@@ -11,6 +11,7 @@ Status: current as of 2026-12-10. Source: D-139, D-144 and `coop-story-plan-fina
 - No faces in close-up on camera in the game, no MetaHuman, no new bodies. Head close-ups exist only as model references (see Concept art needed). They are told apart at 40 m by silhouette plus one accent colour, never by face.
 - Tint, decal, prop, material state or particle on the existing rigs only.
 - Marks sit on the drawing arm: scar (one pale raised line, cap 2, cleared at a rest or by a Restore), vein (dark thread from the palm, one segment per Absorb, never cleared, neutral black-blue, never an accent colour). Restore leaves no mark.
+- Fingertip corruption is drawn in the skin, never as attached geometry (T-1041). `CorrosionOverlay` builds a mask at runtime from the distal finger bone weights and the position along the last phalanx, and `Corrosion.shader` blends a soft gradient to the tip: near black for shade, gold glow for light. It is driven by `CorruptionStage.FingertipGlow`, shows from stage 1 without waiting for the vein front, and is skin-only (gloves, other garments, creatures and the guide never draw it).
 - Both Draws share one gesture (Spell_Simple Enter, Idle, Exit; standing, arm outstretched); only colour and VFX differ. A partner who does not Draw turns and lowers the head.
 
 ## Elias (male rig)

@@ -1,0 +1,173 @@
+{
+    "startedUtc": "2026-12-24T16:36:31.5110144Z",
+    "unityVersion": "6000.7.1f1",
+    "seed": 1,
+    "zones": [
+        {
+            "zone": "Z01",
+            "checkId": "COOP-P2-RESPAWN",
+            "status": "pass",
+            "measured": "saved with ProgressSaver; after Continue player two was alive again 10.0 s after the kill (limit 12 s = CoopTuning.RespawnDelay + 2)",
+            "mutation": "RespawnRule.Tick: return RespawnOutcome.Wait where it returns Respawn (expect red: player two still dead 12 s after the kill); or DeathOverlay.TickParty: delete the RespawnAlone() call (expect red likewise)",
+            "seconds": 20.26557731628418,
+            "gameplayFrames": 903,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z01",
+                "x": 34.042236328125,
+                "y": -1.4413050413131714,
+                "z": 62.93556594848633,
+                "time": 20.937414169311523,
+                "flags": [
+                    "ch1.scruff.led"
+                ],
+                "deeds": []
+            }
+        },
+        {
+            "zone": "Z01",
+            "checkId": "CONTINUE-S1",
+            "status": "pass",
+            "measured": "Continue from a save at cairn S1: 5.0 s after loading the player is at (127.7, 3.1, 128.3), -1.2 m below the cairn at (128.5, 1.8, 127.0), 1.5 m from it, grounded True, ground under the player at 2.0",
+            "mutation": "Ch1Level.SavedVisit: return `point + Vector3.down * 40f` (expect red: fell out of the world after Continue); or ProgressSaver.HostSnapshot: write `shrineId = \"\"` (expect red: the save does not name cairn S1)",
+            "seconds": 44.08675765991211,
+            "gameplayFrames": 2340,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z01",
+                "x": 127.73319244384766,
+                "y": 3.0851500034332275,
+                "z": 128.27215576171875,
+                "time": 64.83232116699219,
+                "flags": [
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1"
+                ],
+                "deeds": []
+            }
+        },
+        {
+            "zone": "Z06",
+            "checkId": "CONTINUE-S4",
+            "status": "pass",
+            "measured": "Continue from a save at cairn S4: 5.0 s after loading the player is at (519.5, 8.7, 300.9), -1.1 m below the cairn at (520.0, 7.7, 300.0), 1.0 m from it, grounded True, ground under the player at 7.7",
+            "mutation": "Ch1Level.SavedVisit: return `point + Vector3.down * 40f` (expect red: fell out of the world after Continue); or ProgressSaver.HostSnapshot: write `shrineId = \"\"` (expect red: the save does not name cairn S4)",
+            "seconds": 21.552169799804688,
+            "gameplayFrames": 1012,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z06",
+                "x": 519.5292358398438,
+                "y": 8.743770599365234,
+                "z": 300.88275146484375,
+                "time": 86.3447265625,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1.shrine.S4",
+                    "ch1.shrine.S5",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4",
+                    "waymark.W5"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 ch1-z04-body-1=take",
+                    "p1 ch1-z04-body-2=take",
+                    "p1 ch1-z04-body-3=take",
+                    "p1 dying-pilgrim=leave",
+                    "p1 guide-dog=leave",
+                    "p1 guide-ending=restore",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 ch1-z04-body-1=take",
+                    "p2 ch1-z04-body-2=take",
+                    "p2 ch1-z04-body-3=take",
+                    "p2 dying-pilgrim=leave",
+                    "p2 guide-dog=leave",
+                    "p2 guide-ending=restore"
+                ]
+            }
+        },
+        {
+            "zone": "Z03",
+            "checkId": "NEWGAME-STALE-CAIRN",
+            "status": "pass",
+            "measured": "no leftover of an unlit cairn seen: a game started in Z03 has last visited cairn none",
+            "mutation": "Ch1Rest.ClearRespawn does not clear `_visited`, so this is red today in any session where an earlier game visited a cairn this game has not lit; once fixed, delete the new `_visited.Clear()` again (expect red: the last visited cairn is left over from the previous game)",
+            "seconds": 3.0006484985351563,
+            "gameplayFrames": 181,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z03",
+                "x": 615.9607543945313,
+                "y": 6.7595930099487305,
+                "z": 174.99581909179688,
+                "time": 92.8100814819336,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1_starter_gift_bow",
+                    "waymark.W1",
+                    "waymark.W2"
+                ],
+                "deeds": [
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        }
+    ],
+    "softLocks": [],
+    "errors": [
+        {
+            "key": "Error: Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)",
+            "type": "Error",
+            "message": "Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)\nThe following scene GameObjects were found:\nSession\n",
+            "stack": "",
+            "count": 2,
+            "state": {
+                "scene": "Bootstrap",
+                "zone": "Z06",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "time": 64.88232421875,
+                "flags": [],
+                "deeds": []
+            }
+        }
+    ],
+    "droppedErrorClusters": 0,
+    "frameSpikes": 9,
+    "worstFrameMs": 3569.708740234375,
+    "spikeThresholdMs": 100.0
+}

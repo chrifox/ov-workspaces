@@ -1,0 +1,268 @@
+{
+    "startedUtc": "2026-12-24T16:39:05.6093790Z",
+    "unityVersion": "6000.7.1f1",
+    "seed": 1,
+    "zones": [
+        {
+            "zone": "Z01",
+            "checkId": "Z01-WAKE-LEAD",
+            "status": "fail",
+            "measured": "stuck: moved under 1 m with no new flag or deed for 20 s: wake wounds 2 (wounded); opening running False; input locked False; Scruff led True; cairn 1 visited False",
+            "mutation": "ScruffLead.Handoff: delete `QuestFlags.Set(ScruffTuning.LedFlag)` (expect red: Scruff never led); or Ch1Wake.Apply: return at once (expect red: not wounded at wake)",
+            "seconds": 89.31005096435547,
+            "gameplayFrames": 5333,
+            "softLock": true,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z01",
+                "x": 306.1205139160156,
+                "y": 0.7319514155387878,
+                "z": 130.71641540527344,
+                "time": 92.60514831542969,
+                "flags": [
+                    "ch1.scruff.led"
+                ],
+                "deeds": []
+            }
+        },
+        {
+            "zone": "Z02",
+            "checkId": "Z02-NO-REGEN",
+            "status": "pass",
+            "measured": "wounds 1 after the wound, 1 after 20 s (needs 20 s without a wound closing)",
+            "mutation": "HealthComponent: call `MendWound` on the player every second (expect red: the wound count fell below its starting value)",
+            "seconds": 20.004737854003906,
+            "gameplayFrames": 1201,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z02",
+                "x": 223.2801513671875,
+                "y": 5.673280239105225,
+                "z": 137.46742248535156,
+                "time": 116.09249877929688,
+                "flags": [
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1_starter_gift_bow",
+                    "waymark.W1"
+                ],
+                "deeds": [
+                    "p1 pickup-w1-bow=taken"
+                ]
+            }
+        },
+        {
+            "zone": "Z03",
+            "checkId": "Z03-SPADE-ENDS-GHOUL",
+            "status": "fail",
+            "measured": "bot start, not a walked route: player dropped 15.1 m below W3 after the start teleport",
+            "mutation": "DownedBody.TakeHit: return 0 before `_owner.Finish()` (expect red: the ghoul rises again); or EnemyController.Finish: delete the Die call chain (expect red: never Dead)",
+            "seconds": 0.0,
+            "gameplayFrames": 0,
+            "softLock": true,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z03",
+                "x": 513.391357421875,
+                "y": -7.96990442276001,
+                "z": 166.0863800048828,
+                "time": 120.86089324951172,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1_starter_gift_bow",
+                    "waymark.W1",
+                    "waymark.W2"
+                ],
+                "deeds": [
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z05",
+            "checkId": "Z05-GUIDE-STAGES",
+            "status": "fail",
+            "measured": "hit the 180 s zone cap: stages seen Idle > Meeting > Transforming > Fighting > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting; kneel options not yet",
+            "mutation": "GuideBoss.Intro: skip the Transforming stage (expect red: stage order missing Transforming); or GuideBoss.Ending: do not build the Absorb option object (expect red: kneel options missing)",
+            "seconds": 180.0162811279297,
+            "gameplayFrames": 10661,
+            "softLock": true,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z05",
+                "x": 958.174072265625,
+                "y": 13.10680866241455,
+                "z": 281.7571105957031,
+                "time": 305.9444580078125,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1.shrine.S4",
+                    "ch1_guide_intro_seen",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 ch1-z04-body-1=take",
+                    "p1 ch1-z04-body-2=take",
+                    "p1 ch1-z04-body-3=take",
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 ch1-z04-body-1=take",
+                    "p2 ch1-z04-body-2=take",
+                    "p2 ch1-z04-body-3=take",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        }
+    ],
+    "softLocks": [
+        {
+            "zone": "Z01",
+            "checkId": "Z01-WAKE-LEAD",
+            "reason": "stuck: moved under 1 m with no new flag or deed for 20 s: wake wounds 2 (wounded); opening running False; input locked False; Scruff led True; cairn 1 visited False",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z01",
+                "x": 306.1205139160156,
+                "y": 0.7319514155387878,
+                "z": 130.71641540527344,
+                "time": 92.60514831542969,
+                "flags": [
+                    "ch1.scruff.led"
+                ],
+                "deeds": []
+            }
+        },
+        {
+            "zone": "Z03",
+            "checkId": "Z03-SPADE-ENDS-GHOUL",
+            "reason": "bot start, not a walked route: player dropped 15.1 m below W3 after the start teleport",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z03",
+                "x": 513.391357421875,
+                "y": -7.96990442276001,
+                "z": 166.0863800048828,
+                "time": 120.86089324951172,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1_starter_gift_bow",
+                    "waymark.W1",
+                    "waymark.W2"
+                ],
+                "deeds": [
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z05",
+            "checkId": "Z05-GUIDE-STAGES",
+            "reason": "hit the 180 s zone cap: stages seen Idle > Meeting > Transforming > Fighting > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting > Transforming > Meeting; kneel options not yet",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z05",
+                "x": 958.174072265625,
+                "y": 13.10680866241455,
+                "z": 281.7571105957031,
+                "time": 305.9444580078125,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1.shrine.S4",
+                    "ch1_guide_intro_seen",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 ch1-z04-body-1=take",
+                    "p1 ch1-z04-body-2=take",
+                    "p1 ch1-z04-body-3=take",
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 ch1-z04-body-1=take",
+                    "p2 ch1-z04-body-2=take",
+                    "p2 ch1-z04-body-3=take",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        }
+    ],
+    "errors": [
+        {
+            "key": "Error: Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)",
+            "type": "Error",
+            "message": "Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)\nThe following scene GameObjects were found:\nSession\n",
+            "stack": "",
+            "count": 2,
+            "state": {
+                "scene": "Bootstrap",
+                "zone": "Z03",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "time": 116.29049682617188,
+                "flags": [],
+                "deeds": []
+            }
+        }
+    ],
+    "droppedErrorClusters": 0,
+    "frameSpikes": 1,
+    "worstFrameMs": 155.3115997314453,
+    "spikeThresholdMs": 100.0
+}

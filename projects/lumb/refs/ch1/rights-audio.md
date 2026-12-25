@@ -20,6 +20,8 @@ Status values: `credited` (licence known, credit line present where required), `
 | boar_death, boar_charge_2, boar_charge_3, boar_scrape | Boar | credited; Freesound 492654 and 492655 by TheVeoMammoth11, CC BY 3.0, credit on the credits screen |
 | amb_river, shrine_rest, bloom_open, stone_scrape, death | Z02 river, shrine, growth gate, slab, Kill ending | credited; CC BY 4.0, credit on the credits screen |
 | arrow_release, arrow_impact | Arrow fire and hit | credited; Freesound 179996, CC0, 2026-12-16 (replaced the unproven clips) |
+| spider_alert.wav | A spider noticing the player | credited; CC0, cut from spider_chitter ("Spider Chattering.wav" by spookymodem, Freesound 202108): 0.5 s from 1.75 s, mono, 40 Hz high-pass, 0.08 s fade-out, peak -3 dB, with unity-tools `audio/trim_sfx.py`, 2026-12-25 |
+| water_splash_small.wav | Landing in shallow water (caption "[Small splash]", volume 0.45, World bus, in `Ch1Cues`) | credited; CC0, cut from water_splash.wav ("Splash.ogg" by egomassive, Freesound 536740) with unity-tools `audio/clean_cue.py`, 2026-12-25 |
 | All other Freesound cues (footsteps, swings, parry, impacts, bell_toll, heartbeat, boar, ghoul, boss, spider, chest, take_item, water_splash, kill_hush, restore_drain, spider_screech and the rest) | Ch1 | credited; CC0 per proof-log.csv |
 
 Deleted 2026-12-06 for no provable source and since replaced: ambience_loop, submerged, main_menu.mp3 and the old unproven menu, parry, sword_swing, heartbeat, spider and footstep clips. Nothing in the build is `unknown` for audio.

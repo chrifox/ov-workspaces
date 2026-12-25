@@ -1,0 +1,281 @@
+{
+    "startedUtc": "2026-12-24T16:46:31.4404556Z",
+    "unityVersion": "6000.7.1f1",
+    "seed": 1,
+    "zones": [
+        {
+            "zone": "Z01",
+            "checkId": "Z01-MONKEY",
+            "status": "pass",
+            "measured": "random pad input for 45 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones",
+            "mutation": "Ch1WaymarkStone.Interact: add `PlayerInputLock.SetPrimary(true)` with no release (expect red in a zone where the monkey reads a waymark: input locked over 20 s); or disable the ground MeshCollider under the zone start (expect red: player below the ground)",
+            "seconds": 44.995384216308594,
+            "gameplayFrames": 2664,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z01",
+                "x": 51.44198226928711,
+                "y": 0.33396676182746887,
+                "z": 96.05603790283203,
+                "time": 48.94274139404297,
+                "flags": [
+                    "ch1.scruff.led"
+                ],
+                "deeds": []
+            }
+        },
+        {
+            "zone": "Z02",
+            "checkId": "Z02-MONKEY",
+            "status": "pass",
+            "measured": "random pad input for 45 s; deepest 0.0 m under the ground, furthest 14.3 m outside the zones",
+            "mutation": "Ch1WaymarkStone.Interact: add `PlayerInputLock.SetPrimary(true)` with no release (expect red in a zone where the monkey reads a waymark: input locked over 20 s); or disable the ground MeshCollider under the zone start (expect red: player below the ground)",
+            "seconds": 44.99284362792969,
+            "gameplayFrames": 2637,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z02",
+                "x": 225.37884521484375,
+                "y": 6.688287734985352,
+                "z": 146.23837280273438,
+                "time": 98.49224090576172,
+                "flags": [
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1_starter_gift_bow",
+                    "waymark.W1"
+                ],
+                "deeds": [
+                    "p1 pickup-w1-bow=taken"
+                ]
+            }
+        },
+        {
+            "zone": "Z03",
+            "checkId": "Z03-MONKEY",
+            "status": "pass",
+            "measured": "random pad input for 45 s; deepest 0.0 m under the ground, furthest 15.0 m outside the zones",
+            "mutation": "Ch1WaymarkStone.Interact: add `PlayerInputLock.SetPrimary(true)` with no release (expect red in a zone where the monkey reads a waymark: input locked over 20 s); or disable the ground MeshCollider under the zone start (expect red: player below the ground)",
+            "seconds": 44.98558807373047,
+            "gameplayFrames": 2688,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z03",
+                "x": 517.9539184570313,
+                "y": 8.357073783874512,
+                "z": 141.89820861816406,
+                "time": 147.98988342285156,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S2c",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3"
+                ],
+                "deeds": [
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z04",
+            "checkId": "Z04-MONKEY",
+            "status": "pass",
+            "measured": "random pad input for 45 s; deepest 0.0 m under the ground, furthest 4.8 m outside the zones",
+            "mutation": "Ch1WaymarkStone.Interact: add `PlayerInputLock.SetPrimary(true)` with no release (expect red in a zone where the monkey reads a waymark: input locked over 20 s); or disable the ground MeshCollider under the zone start (expect red: player below the ground)",
+            "seconds": 44.98576354980469,
+            "gameplayFrames": 2695,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z04",
+                "x": 769.9387817382813,
+                "y": 9.59371280670166,
+                "z": 231.2620391845703,
+                "time": 197.5259246826172,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.ghoul.kill",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z05",
+            "checkId": "Z05-MONKEY",
+            "status": "pass",
+            "measured": "random pad input for 45 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones",
+            "mutation": "Ch1WaymarkStone.Interact: add `PlayerInputLock.SetPrimary(true)` with no release (expect red in a zone where the monkey reads a waymark: input locked over 20 s); or disable the ground MeshCollider under the zone start (expect red: player below the ground)",
+            "seconds": 44.996337890625,
+            "gameplayFrames": 2688,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z05",
+                "x": 913.046875,
+                "y": 14.922274589538574,
+                "z": 263.4242248535156,
+                "time": 247.0142822265625,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1.shrine.S4",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.ghoul.kill",
+                    "echo.ch1.echo.lace.take",
+                    "echo.ch1.echo.walked",
+                    "echo.ch1.echo.whistle.take",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 ch1-z04-body-1=take",
+                    "p1 ch1-z04-body-2=take",
+                    "p1 ch1-z04-body-3=take",
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 ch1-z04-body-1=take",
+                    "p2 ch1-z04-body-2=take",
+                    "p2 ch1-z04-body-3=take",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-MONKEY",
+            "status": "pass",
+            "measured": "random pad input for 45 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones",
+            "mutation": "Ch1WaymarkStone.Interact: add `PlayerInputLock.SetPrimary(true)` with no release (expect red in a zone where the monkey reads a waymark: input locked over 20 s); or disable the ground MeshCollider under the zone start (expect red: player below the ground)",
+            "seconds": 44.994537353515625,
+            "gameplayFrames": 2692,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z06",
+                "x": 490.6615905761719,
+                "y": 12.183867454528809,
+                "z": 271.57684326171875,
+                "time": 295.44598388671875,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1.shrine.S4",
+                    "ch1.shrine.S5",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4",
+                    "waymark.W5"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 ch1-z04-body-1=take",
+                    "p1 ch1-z04-body-2=take",
+                    "p1 ch1-z04-body-3=take",
+                    "p1 dying-pilgrim=leave",
+                    "p1 guide-dog=leave",
+                    "p1 guide-ending=restore",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 ch1-z04-body-1=take",
+                    "p2 ch1-z04-body-2=take",
+                    "p2 ch1-z04-body-3=take",
+                    "p2 dying-pilgrim=leave",
+                    "p2 guide-dog=leave",
+                    "p2 guide-ending=restore"
+                ]
+            }
+        }
+    ],
+    "softLocks": [],
+    "errors": [
+        {
+            "key": "Error: Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)",
+            "type": "Error",
+            "message": "Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)\nThe following scene GameObjects were found:\nSession\n",
+            "stack": "",
+            "count": 2,
+            "state": {
+                "scene": "Bootstrap",
+                "zone": "Z03",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "time": 98.54224395751953,
+                "flags": [],
+                "deeds": []
+            }
+        }
+    ],
+    "droppedErrorClusters": 0,
+    "frameSpikes": 1,
+    "worstFrameMs": 350.2919006347656,
+    "spikeThresholdMs": 100.0
+}

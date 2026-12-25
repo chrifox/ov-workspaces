@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Failed(Child)" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-24 16:44:50Z" end-time="2026-12-24 16:46:19Z" duration="89.0636737">
+  <test-suite type="TestSuite" id="1058" name="Lumb" fullname="Lumb" runstate="Runnable" testcasecount="43" result="Failed" site="Child" start-time="2026-12-24 16:44:50Z" end-time="2026-12-24 16:46:19Z" duration="89.063674" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1052" name="Lumb.Playtest.dll" fullname="B:/Users/confo/repos/_wt/lumb-playtest/Library/ScriptAssemblies/Lumb.Playtest.dll" runstate="Runnable" testcasecount="43" result="Failed" site="Child" start-time="2026-12-24 16:44:50Z" end-time="2026-12-24 16:46:19Z" duration="89.056463" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="35704" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1053" name="Lumb" fullname="Lumb" runstate="Runnable" testcasecount="43" result="Failed" site="Child" start-time="2026-12-24 16:44:50Z" end-time="2026-12-24 16:46:19Z" duration="89.042770" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1054" name="Playtest" fullname="Lumb.Playtest" runstate="Runnable" testcasecount="43" result="Failed" site="Child" start-time="2026-12-24 16:44:50Z" end-time="2026-12-24 16:46:19Z" duration="89.026220" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1025" name="Ch1TargetTests" fullname="Lumb.Playtest.Ch1TargetTests" classname="Lumb.Playtest.Ch1TargetTests" runstate="Runnable" testcasecount="1" result="Failed" site="Child" start-time="2026-12-24 16:44:50Z" end-time="2026-12-24 16:46:19Z" duration="89.008720" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties>
+              <property name="Category" value="Playtest" />
+            </properties>
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1026" name="Z03_RuinTorch" fullname="Lumb.Playtest.Ch1TargetTests.Z03_RuinTorch" methodname="Z03_RuinTorch" classname="Lumb.Playtest.Ch1TargetTests" runstate="Runnable" seed="90996859" result="Failed" start-time="2026-12-24 16:44:50Z" end-time="2026-12-24 16:46:19Z" duration="88.986845" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Order" value="0" />
+                <property name="Timeout" value="600000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[Unhandled log message: '[Assert] This will cause a leak and performance issues, LumbInput.Interface.Disable() has not been called.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                <stack-trace><![CDATA[Lumb.Controls.LumbInput:Finalize () (at Assets/Game/Player/Input/LumbInput.cs:1270)
+
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[
+IgnoreFailingMessages:true
+Compilation was requested for method `UnityEngine.Animations.ProcessAnimationJobStruct`1[[UnityEngine.Animations.Rigging.MultiPositionConstraintJob, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::Execute(UnityEngine.Animations.Rigging.MultiPositionConstraintJob&, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|Unity.Jobs.LowLevel.Unsafe.JobRanges&, UnityEngine.ManagedKernelModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)` but it is not a known Burst entry point. This may be because the [BurstCompile] method is defined in a generic class, and the generic class is not instantiated with concrete types anywhere in your code.
+Compilation was requested for method `UnityEngine.Animations.ProcessAnimationJobStruct`1[[UnityEngine.Animations.Rigging.MultiRotationConstraintJob, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::Execute(UnityEngine.Animations.Rigging.MultiRotationConstraintJob&, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|Unity.Jobs.LowLevel.Unsafe.JobRanges&, UnityEngine.ManagedKernelModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)` but it is not a known Burst entry point. This may be because the [BurstCompile] method is defined in a generic class, and the generic class is not instantiated with concrete types anywhere in your code.
+Compilation was requested for method `UnityEngine.Animations.ProcessAnimationJobStruct`1[[UnityEngine.Animations.Rigging.TwoBoneIKConstraintJob, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::Execute(UnityEngine.Animations.Rigging.TwoBoneIKConstraintJob&, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|Unity.Jobs.LowLevel.Unsafe.JobRanges&, UnityEngine.ManagedKernelModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)` but it is not a known Burst entry point. This may be because the [BurstCompile] method is defined in a generic class, and the generic class is not instantiated with concrete types anywhere in your code.
+Compilation was requested for method `UnityEngine.Animations.ProcessAnimationJobStruct`1[[UnityEngine.Animations.Rigging.MultiAimConstraintJob, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::Execute(UnityEngine.Animations.Rigging.MultiAimConstraintJob&, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|Unity.Jobs.LowLevel.Unsafe.JobRanges&, UnityEngine.ManagedKernelModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)` but it is not a known Burst entry point. This may be because the [BurstCompile] method is defined in a generic class, and the generic class is not instantiated with concrete types anywhere in your code.
+Compilation was requested for method `UnityEngine.Animations.ProcessAnimationJobStruct`1[[UnityEngine.Animations.Rigging.RigSyncSceneToStreamJob, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::Execute(UnityEngine.Animations.Rigging.RigSyncSceneToStreamJob&, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|Unity.Jobs.LowLevel.Unsafe.JobRanges&, UnityEngine.ManagedKernelModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)` but it is not a known Burst entry point. This may be because the [BurstCompile] method is defined in a generic class, and the generic class is not instantiated with concrete types anywhere in your code.
+Ch1 landmark cue-far-bank-rope has unknown model broken-ferry-rope
+Ch1 landmark ferry-hut has unknown model ferry-hut
+Ch1 landmark cue-ferry-light has unknown model window-light
+Encounter E-Z07-marsh-walker skipped: species 'marsh-walker' is not built yet.
+Sfx: no clip boar_tell for cue BoarTell; using boar_scrape
+playtest start W3 marker (513.40, 7.09, 166.10) ground under marker 7.09 road start (513.30, 6.86, 161.15)
+playtest trail Z03-RUIN-TORCH t=4.9 player (513.3, 7.9, 161.1) grounded True guide (511.6, 6.7, 160.0) routeS 430.5 following True: torch lure or E-Z03-ruin ghoul not found
+playtest trail Z03-RUIN-TORCH t=9.9 player (526.5, 8.5, 168.0) grounded True guide (526.3, 6.9, 157.3) routeS 432.2 following False: walking to the torch, 131.5 m away; torch lit True, ghoul Idle
+playtest trail Z03-RUIN-TORCH t=14.9 player (539.3, 8.9, 175.6) grounded True guide (527.1, 6.9, 157.2) routeS 432.2 following False: walking to the torch, 117.3 m away; torch lit True, ghoul Idle
+playtest trail Z03-RUIN-TORCH t=19.9 player (553.0, 8.0, 172.0) grounded True guide (527.1, 6.9, 157.2) routeS 432.2 following False: walking to the torch, 104.9 m away; torch lit True, ghoul Idle
+playtest trail Z03-RUIN-TORCH t=24.9 player (567.5, 7.9, 173.0) grounded True guide (527.7, 6.9, 157.4) routeS 491.5 following True: walking to the torch, 90.7 m away; torch lit True, ghoul Idle
+playtest trail Z03-RUIN-TORCH t=29.9 player (581.3, 5.7, 178.4) grounded True guide (542.0, 6.8, 162.2) routeS 508.7 following True: walking to the torch, 75.9 m away; torch lit True, ghoul Idle
+playtest trail Z03-RUIN-TORCH t=34.9 player (594.6, 5.1, 177.1) grounded True guide (555.9, 6.0, 167.6) routeS 523.7 following True: walking to the torch, 63.7 m away; torch lit True, ghoul Idle
+playtest trail Z03-RUIN-TORCH t=39.9 player (608.4, 6.1, 174.0) grounded True guide (570.7, 5.4, 169.7) routeS 542.1 following True: walking to the torch, 52.5 m away; torch lit True, ghoul Idle
+playtest trail Z03-RUIN-TORCH t=44.9 player (622.9, 6.5, 177.4) grounded True guide (585.6, 5.4, 170.9) routeS 556.6 following True: walking to the torch, 38.5 m away; torch lit True, ghoul Idle
+playtest trail Z03-RUIN-TORCH t=49.9 player (637.3, 6.0, 181.1) grounded True guide (600.4, 5.3, 173.2) routeS 573.5 following True: walking to the torch, 25.3 m away; torch lit True, ghoul Idle
+playtest trail Z03-RUIN-TORCH t=54.9 player (651.0, 6.5, 186.9) grounded True guide (615.2, 5.3, 175.9) routeS 587.1 following True: walking to the torch, 13.5 m away; torch lit True, ghoul Idle
+playtest trail Z03-RUIN-TORCH t=59.9 player (650.4, 8.7, 197.1) grounded True guide (624.7, 5.3, 178.3) routeS 562.8 following False: torch out and ghoul roused 0.02 s after the shot; deed ch1-z03-ghoul not recorded yet
+playtest trail Z03-RUIN-TORCH t=64.9 player (652.0, 8.7, 197.1) grounded True guide (627.2, 5.3, 179.0) routeS 594.5 following False: torch out and ghoul roused 0.02 s after the shot; deed ch1-z03-ghoul not recorded yet
+playtest trail Z03-RUIN-TORCH t=69.9 player (652.9, 9.2, 197.1) grounded False guide (629.9, 5.3, 179.7) routeS 594.4 following False: torch out and ghoul roused 0.02 s after the shot; deed ch1-z03-ghoul not recorded yet
+playtest trail Z03-RUIN-TORCH t=74.9 player (652.7, 8.8, 197.1) grounded True guide (634.4, 5.3, 180.9) routeS 594.5 following False: torch out and ghoul roused 0.02 s after the shot; deed ch1-z03-ghoul not recorded yet
+playtest trail Z03-RUIN-TORCH t=79.9 player (653.0, 8.7, 197.0) grounded True guide (638.6, 5.3, 182.1) routeS 591.9 following True: torch out and ghoul roused 0.02 s after the shot; deed ch1-z03-ghoul not recorded yet
+playtest Z03-RUIN-TORCH fail: stuck: moved under 1 m with no new flag or deed for 20 s: torch out and ghoul roused 0.02 s after the shot; deed ch1-z03-ghoul not recorded yet -> B:\Users\confo\repos\_wt\lumb-playtest\Logs\Playtest\PlaytestReport.json
+Saving results to: B:/Users/confo/AppData/LocalLow/ScratchRune/Lumb\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

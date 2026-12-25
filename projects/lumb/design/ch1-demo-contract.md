@@ -56,7 +56,7 @@ A = assert, R = rubric frames scored by the Reviewer. Workers expand each row in
 | CL-PH | scene | A: every primitive stand-in carries a marker naming what it is and is tinted; no NPC on the player mesh; no default UI sprite or font, no TODO or lorem text | 0 hits |
 | CL-SND | audio event | A: plays a clip, right mixer group, peak below 0 dBFS, not silent | all |
 | CL-OPEN | opening check (qa-plan.md section 3, D-139) | A | all |
-| PO-feel, PO-read, PO-beat | impact frame per weapon; tell frame per enemy attack in dark; beat B01..B19 in the build | R | 4 or higher; PO-beat waivable |
+| PO-feel, PO-read, PO-beat | impact frame per weapon; tell frame per enemy attack in dark; beat B06..B16 in the build | R | 4 or higher; PO-beat waivable |
 | INV | run | A, every frame: player inside world bounds and above ground, no NaN transform, no bind pose, camera not inside geometry, no enemy without path progress for 10 s (d), time scale restored, no duplicate prompt | 0 hits |
 | BLD | once | A: batchmode player build | 0 errors |
 
