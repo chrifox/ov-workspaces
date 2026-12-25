@@ -11,9 +11,9 @@ version_files = ["ProjectSettings/ProjectSettings.asset"]
 [stack.unity]
 kind      = "unity"
 dir       = "."
-lint      = '"B:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Unity.exe" -batchmode -nographics -projectPath . -quit -logFile -'
+lint      = '"B:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Unity.exe" -batchmode -nographics -projectPath . -quit -logFile -'
 test      = ''
-build     = '"B:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Unity.exe" -batchmode -nographics -projectPath . -quit -executeMethod Lumb.Player.Editor.PlayerAssetBuilder.Build -logFile -'
+build     = '"B:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Unity.exe" -batchmode -nographics -projectPath . -quit -executeMethod Lumb.Player.Editor.PlayerAssetBuilder.Build -logFile -'
 build_art = '"B:/Program Files/Blender Foundation/Blender 5.3/blender.exe" -b --python <temp_script>.py -- <out_dir>'
 dead      = ""
 tests     = ["*Tests.cs", "**/Tests/**"]
@@ -40,9 +40,9 @@ max_unreviewed = 0
 
 [qa]
 max_memory_mb   = 18432
-command         = '"B:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Unity.exe" -projectPath . -executeMethod Ov.Qa.Editor.QaEditorEntry.Play -ovQaOut {out} -ovQaSeconds 120 -logFile {out}/unity.log'
+command         = '"B:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Unity.exe" -projectPath . -executeMethod Ov.Qa.Editor.QaEditorEntry.Play -ovQaOut {out} -ovQaSeconds 120 -logFile {out}/unity.log'
 timeout_minutes = 30
-proof_command   = '"B:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Unity.exe" -projectPath . -executeMethod Ov.Qa.Editor.QaEditorEntry.Play -ovQaOut {out} -ovQaScenario proof -ovQaWidth 1920 -ovQaHeight 1080 -ovQaSeconds 600 -logFile {out}/unity.log'
+proof_command   = '"B:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Unity.exe" -projectPath . -executeMethod Ov.Qa.Editor.QaEditorEntry.Play -ovQaOut {out} -ovQaScenario proof -ovQaWidth 1920 -ovQaHeight 1080 -ovQaSeconds 600 -logFile {out}/unity.log'
 scenarios       = "Assets/Game/QaScenarios"
 enabled = true
 

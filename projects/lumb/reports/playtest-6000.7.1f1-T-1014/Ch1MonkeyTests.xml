@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="6" result="Failed(Child)" total="6" passed="0" failed="6" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-24 16:46:31Z" end-time="2026-12-24 16:51:50Z" duration="318.87934">
+  <test-suite type="TestSuite" id="1058" name="Lumb" fullname="Lumb" runstate="Runnable" testcasecount="43" result="Failed" site="Child" start-time="2026-12-24 16:46:31Z" end-time="2026-12-24 16:51:50Z" duration="318.879340" total="6" passed="0" failed="6" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1052" name="Lumb.Playtest.dll" fullname="B:/Users/confo/repos/_wt/lumb-playtest/Library/ScriptAssemblies/Lumb.Playtest.dll" runstate="Runnable" testcasecount="43" result="Failed" site="Child" start-time="2026-12-24 16:46:31Z" end-time="2026-12-24 16:51:50Z" duration="318.869005" total="6" passed="0" failed="6" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="31256" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1053" name="Lumb" fullname="Lumb" runstate="Runnable" testcasecount="43" result="Failed" site="Child" start-time="2026-12-24 16:46:31Z" end-time="2026-12-24 16:51:50Z" duration="318.855703" total="6" passed="0" failed="6" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1054" name="Playtest" fullname="Lumb.Playtest" runstate="Runnable" testcasecount="43" result="Failed" site="Child" start-time="2026-12-24 16:46:31Z" end-time="2026-12-24 16:51:50Z" duration="318.838879" total="6" passed="0" failed="6" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1013" name="Ch1MonkeyTests" fullname="Lumb.Playtest.Ch1MonkeyTests" classname="Lumb.Playtest.Ch1MonkeyTests" runstate="Runnable" testcasecount="6" result="Failed" site="Child" start-time="2026-12-24 16:46:31Z" end-time="2026-12-24 16:51:50Z" duration="318.821481" total="6" passed="0" failed="6" inconclusive="0" skipped="0" asserts="0">
+            <properties>
+              <property name="Category" value="Playtest" />
+            </properties>
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1014" name="Z01_Monkey" fullname="Lumb.Playtest.Ch1MonkeyTests.Z01_Monkey" methodname="Z01_Monkey" classname="Lumb.Playtest.Ch1MonkeyTests" runstate="Runnable" seed="1309943572" result="Failed" start-time="2026-12-24 16:46:31Z" end-time="2026-12-24 16:47:25Z" duration="54.347051" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Order" value="0" />
+                <property name="Timeout" value="600000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[Unhandled log message: '[Assert] This will cause a leak and performance issues, LumbInput.Interface.Disable() has not been called.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                <stack-trace><![CDATA[Lumb.Controls.LumbInput:Finalize () (at Assets/Game/Player/Input/LumbInput.cs:1270)
+
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[
+IgnoreFailingMessages:true
+Compilation was requested for method `UnityEngine.Animations.ProcessAnimationJobStruct`1[[UnityEngine.Animations.Rigging.MultiPositionConstraintJob, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::Execute(UnityEngine.Animations.Rigging.MultiPositionConstraintJob&, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|Unity.Jobs.LowLevel.Unsafe.JobRanges&, UnityEngine.ManagedKernelModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)` but it is not a known Burst entry point. This may be because the [BurstCompile] method is defined in a generic class, and the generic class is not instantiated with concrete types anywhere in your code.
+Compilation was requested for method `UnityEngine.Animations.ProcessAnimationJobStruct`1[[UnityEngine.Animations.Rigging.MultiRotationConstraintJob, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::Execute(UnityEngine.Animations.Rigging.MultiRotationConstraintJob&, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|Unity.Jobs.LowLevel.Unsafe.JobRanges&, UnityEngine.ManagedKernelModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)` but it is not a known Burst entry point. This may be because the [BurstCompile] method is defined in a generic class, and the generic class is not instantiated with concrete types anywhere in your code.
+Compilation was requested for method `UnityEngine.Animations.ProcessAnimationJobStruct`1[[UnityEngine.Animations.Rigging.TwoBoneIKConstraintJob, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::Execute(UnityEngine.Animations.Rigging.TwoBoneIKConstraintJob&, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|Unity.Jobs.LowLevel.Unsafe.JobRanges&, UnityEngine.ManagedKernelModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)` but it is not a known Burst entry point. This may be because the [BurstCompile] method is defined in a generic class, and the generic class is not instantiated with concrete types anywhere in your code.
+Compilation was requested for method `UnityEngine.Animations.ProcessAnimationJobStruct`1[[UnityEngine.Animations.Rigging.MultiAimConstraintJob, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::Execute(UnityEngine.Animations.Rigging.MultiAimConstraintJob&, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|Unity.Jobs.LowLevel.Unsafe.JobRanges&, UnityEngine.ManagedKernelModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)` but it is not a known Burst entry point. This may be because the [BurstCompile] method is defined in a generic class, and the generic class is not instantiated with concrete types anywhere in your code.
+Compilation was requested for method `UnityEngine.Animations.ProcessAnimationJobStruct`1[[UnityEngine.Animations.Rigging.RigSyncSceneToStreamJob, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::Execute(UnityEngine.Animations.Rigging.RigSyncSceneToStreamJob&, Unity.Animation.Rigging, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|Unity.Jobs.LowLevel.Unsafe.JobRanges&, UnityEngine.ManagedKernelModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)` but it is not a known Burst entry point. This may be because the [BurstCompile] method is defined in a generic class, and the generic class is not instantiated with concrete types anywhere in your code.
+Ch1 landmark cue-far-bank-rope has unknown model broken-ferry-rope
+Ch1 landmark ferry-hut has unknown model ferry-hut
+Ch1 landmark cue-ferry-light has unknown model window-light
+playtest trail Z01-MONKEY t=4.0 player (42.3, 0.7, 84.3) grounded True guide (41.9, -0.2, 83.9) routeS 0.0 following True: not started
+playtest trail Z01-MONKEY t=9.0 player (43.8, 0.9, 91.4) grounded True guide (54.5, 0.5, 92.1) routeS 0.0 following True: random pad input for 5 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z01-MONKEY t=14.0 player (45.0, 0.9, 97.0) grounded True guide (67.0, 1.2, 100.4) routeS 0.0 following True: random pad input for 10 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z01-MONKEY t=19.0 player (42.3, 0.6, 85.8) grounded True guide (79.5, 1.9, 108.6) routeS 0.0 following True: random pad input for 15 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z01-MONKEY t=24.0 player (47.6, 0.8, 88.8) grounded True guide (92.1, 2.6, 116.8) routeS 0.0 following True: random pad input for 20 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z01-MONKEY t=29.0 player (52.7, 0.7, 85.4) grounded True guide (104.7, 3.3, 125.0) routeS 0.0 following True: random pad input for 25 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z01-MONKEY t=34.0 player (51.3, 0.7, 87.1) grounded True guide (117.2, 4.0, 133.2) routeS 0.0 following True: random pad input for 30 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z01-MONKEY t=39.0 player (52.9, 0.4, 93.1) grounded True guide (129.1, 4.7, 141.0) routeS 0.0 following True: random pad input for 35 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z01-MONKEY t=44.0 player (55.2, 0.1, 95.4) grounded True guide (129.1, 4.7, 141.0) routeS 0.0 following True: random pad input for 40 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest Z01-MONKEY pass: random pad input for 45 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones -> B:\Users\confo\repos\_wt\lumb-playtest\Logs\Playtest\PlaytestReport.json
+]]></output>
+            </test-case>
+            <test-case id="1015" name="Z02_Monkey" fullname="Lumb.Playtest.Ch1MonkeyTests.Z02_Monkey" methodname="Z02_Monkey" classname="Lumb.Playtest.Ch1MonkeyTests" runstate="Runnable" seed="1335067268" result="Failed" start-time="2026-12-24 16:47:25Z" end-time="2026-12-24 16:48:18Z" duration="53.077675" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Order" value="2" />
+                <property name="Timeout" value="600000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[Unhandled log message: '[Assert] This will cause a leak and performance issues, LumbInput.Interface.Disable() has not been called.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                <stack-trace><![CDATA[Lumb.Controls.LumbInput:Finalize () (at Assets/Game/Player/Input/LumbInput.cs:1270)
+
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[
+IgnoreFailingMessages:true
+Ch1 landmark cue-far-bank-rope has unknown model broken-ferry-rope
+Ch1 landmark ferry-hut has unknown model ferry-hut
+Ch1 landmark cue-ferry-light has unknown model window-light
+Encounter E-Z07-marsh-walker skipped: species 'marsh-walker' is not built yet.
+Sfx: no clip spider_alert for cue SpiderAlert; using spider_screech
+Sfx: no clip spider_tell for cue SpiderTell; using spider_chitter
+playtest start fork-z01-road marker (223.20, 4.61, 137.50) ground under marker 4.60 road start (223.20, 4.60, 137.50)
+playtest trail Z02-MONKEY t=53.5 player (223.3, 5.7, 137.5) grounded True guide (221.2, 4.9, 136.9) routeS 95.6 following True: not started
+playtest trail Z02-MONKEY t=58.5 player (217.1, 10.4, 129.9) grounded True guide (222.7, 4.9, 136.0) routeS 96.6 following True: random pad input for 5 s; deepest 0.0 m under the ground, furthest 9.0 m outside the zones
+playtest trail Z02-MONKEY t=63.5 player (220.5, 10.2, 129.7) grounded True guide (222.7, 4.9, 136.0) routeS 96.6 following True: random pad input for 10 s; deepest 0.0 m under the ground, furthest 10.0 m outside the zones
+playtest trail Z02-MONKEY t=68.5 player (225.1, 8.6, 130.3) grounded True guide (231.9, 3.9, 134.7) routeS 105.3 following True: random pad input for 15 s; deepest 0.0 m under the ground, furthest 14.3 m outside the zones
+playtest trail Z02-MONKEY t=73.5 player (219.0, 7.0, 135.6) grounded True guide (231.9, 3.9, 134.7) routeS 105.3 following True: random pad input for 20 s; deepest 0.0 m under the ground, furthest 14.3 m outside the zones
+playtest trail Z02-MONKEY t=78.6 player (215.6, 6.4, 136.8) grounded True guide (231.9, 3.9, 134.7) routeS 105.3 following True: random pad input for 25 s; deepest 0.0 m under the ground, furthest 14.3 m outside the zones
+playtest trail Z02-MONKEY t=83.6 player (217.6, 6.7, 136.4) grounded True guide (231.9, 3.9, 134.7) routeS 105.3 following True: random pad input for 30 s; deepest 0.0 m under the ground, furthest 14.3 m outside the zones
+playtest trail Z02-MONKEY t=88.6 player (222.6, 6.4, 142.6) grounded False guide (231.9, 3.9, 134.7) routeS 105.3 following True: random pad input for 35 s; deepest 0.0 m under the ground, furthest 14.3 m outside the zones
+playtest trail Z02-MONKEY t=93.6 player (225.7, 6.9, 148.3) grounded True guide (231.9, 3.9, 134.7) routeS 105.3 following True: random pad input for 40 s; deepest 0.0 m under the ground, furthest 14.3 m outside the zones
+playtest Z02-MONKEY pass: random pad input for 45 s; deepest 0.0 m under the ground, furthest 14.3 m outside the zones -> B:\Users\confo\repos\_wt\lumb-playtest\Logs\Playtest\PlaytestReport.json
+]]></output>
+            </test-case>
+            <test-case id="1016" name="Z03_Monkey" fullname="Lumb.Playtest.Ch1MonkeyTests.Z03_Monkey" methodname="Z03_Monkey" classname="Lumb.Playtest.Ch1MonkeyTests" runstate="Runnable" seed="1817650274" result="Failed" start-time="2026-12-24 16:48:18Z" end-time="2026-12-24 16:49:11Z" duration="53.094150" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Order" value="3" />
+                <property name="Timeout" value="600000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[Unhandled log message: '[Error] Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)
+The following scene GameObjects were found:
+Session
+'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                <stack-trace><![CDATA[
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[
+IgnoreFailingMessages:true
+Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)
+The following scene GameObjects were found:
+Session
+
+Ch1 landmark cue-far-bank-rope has unknown model broken-ferry-rope
+Ch1 landmark ferry-hut has unknown model ferry-hut
+Ch1 landmark cue-ferry-light has unknown model window-light
+Encounter E-Z07-marsh-walker skipped: species 'marsh-walker' is not built yet.
+Sfx: no clip boar_tell for cue BoarTell; using boar_scrape
+playtest start W3 marker (513.40, 7.09, 166.10) ground under marker 7.09 road start (513.30, 6.86, 161.15)
+playtest trail Z03-MONKEY t=103.0 player (513.3, 7.9, 161.1) grounded True guide (511.5, 6.7, 160.0) routeS 430.5 following True: not started
+playtest trail Z03-MONKEY t=108.0 player (514.1, 7.8, 158.9) grounded True guide (526.3, 6.9, 157.3) routeS 432.3 following False: random pad input for 5 s; deepest 0.0 m under the ground, furthest 2.4 m outside the zones
+playtest trail Z03-MONKEY t=113.0 player (517.8, 7.5, 152.0) grounded True guide (527.1, 6.9, 157.2) routeS 432.3 following False: random pad input for 10 s; deepest 0.0 m under the ground, furthest 2.4 m outside the zones
+playtest trail Z03-MONKEY t=118.0 player (517.8, 7.5, 152.0) grounded True guide (527.1, 6.9, 157.2) routeS 432.3 following False: random pad input for 15 s; deepest 0.0 m under the ground, furthest 2.4 m outside the zones
+playtest trail Z03-MONKEY t=123.0 player (522.3, 8.2, 150.8) grounded False guide (526.7, 6.9, 157.7) routeS 441.2 following True: random pad input for 20 s; deepest 0.0 m under the ground, furthest 2.4 m outside the zones
+playtest trail Z03-MONKEY t=128.0 player (522.4, 8.5, 150.9) grounded False guide (532.7, 7.5, 168.3) routeS 456.2 following True: random pad input for 25 s; deepest 0.0 m under the ground, furthest 2.4 m outside the zones
+playtest trail Z03-MONKEY t=133.0 player (524.9, 7.6, 151.7) grounded True guide (538.2, 7.7, 172.2) routeS 459.4 following True: random pad input for 30 s; deepest 0.0 m under the ground, furthest 2.4 m outside the zones
+playtest trail Z03-MONKEY t=138.0 player (510.3, 6.9, 145.7) grounded True guide (538.2, 7.7, 172.2) routeS 459.4 following True: random pad input for 35 s; deepest 0.0 m under the ground, furthest 10.8 m outside the zones
+playtest trail Z03-MONKEY t=143.0 player (510.4, 6.9, 146.3) grounded True guide (538.2, 7.7, 172.2) routeS 459.4 following True: random pad input for 40 s; deepest 0.0 m under the ground, furthest 15.0 m outside the zones
+playtest Z03-MONKEY pass: random pad input for 45 s; deepest 0.0 m under the ground, furthest 15.0 m outside the zones -> B:\Users\confo\repos\_wt\lumb-playtest\Logs\Playtest\PlaytestReport.json
+]]></output>
+            </test-case>
+            <test-case id="1017" name="Z04_Monkey" fullname="Lumb.Playtest.Ch1MonkeyTests.Z04_Monkey" methodname="Z04_Monkey" classname="Lumb.Playtest.Ch1MonkeyTests" runstate="Runnable" seed="1647649642" result="Failed" start-time="2026-12-24 16:49:11Z" end-time="2026-12-24 16:50:05Z" duration="53.292599" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Order" value="4" />
+                <property name="Timeout" value="600000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[Unhandled log message: '[Error] Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)
+The following scene GameObjects were found:
+Session
+'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                <stack-trace><![CDATA[
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[
+IgnoreFailingMessages:true
+Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)
+The following scene GameObjects were found:
+Session
+
+Ch1 landmark cue-far-bank-rope has unknown model broken-ferry-rope
+Ch1 landmark ferry-hut has unknown model ferry-hut
+Ch1 landmark cue-ferry-light has unknown model window-light
+playtest start W4 marker (770.40, 7.34, 234.10) ground under marker 7.47 road start (774.03, 7.43, 230.66)
+playtest trail Z04-MONKEY t=152.5 player (774.1, 8.5, 230.7) grounded True guide (773.8, 7.6, 228.6) routeS 742.5 following True: not started
+playtest trail Z04-MONKEY t=157.6 player (772.7, 8.9, 226.9) grounded True guide (783.0, 7.3, 234.0) routeS 752.9 following True: random pad input for 5 s; deepest 0.0 m under the ground, furthest 1.9 m outside the zones
+playtest trail Z04-MONKEY t=162.6 player (773.9, 8.7, 228.4) grounded True guide (793.2, 9.3, 239.5) routeS 766.7 following True: random pad input for 10 s; deepest 0.0 m under the ground, furthest 4.8 m outside the zones
+playtest trail Z04-MONKEY t=167.6 player (767.3, 8.9, 236.1) grounded True guide (793.8, 9.3, 239.7) routeS 767.4 following False: random pad input for 15 s; deepest 0.0 m under the ground, furthest 4.8 m outside the zones
+playtest trail Z04-MONKEY t=172.6 player (767.2, 8.9, 233.2) grounded True guide (793.8, 9.3, 239.7) routeS 767.4 following False: random pad input for 20 s; deepest 0.0 m under the ground, furthest 4.8 m outside the zones
+playtest trail Z04-MONKEY t=177.6 player (772.5, 8.2, 236.5) grounded True guide (793.8, 9.3, 239.7) routeS 767.4 following False: random pad input for 25 s; deepest 0.0 m under the ground, furthest 4.8 m outside the zones
+playtest trail Z04-MONKEY t=182.6 player (771.7, 8.8, 242.8) grounded True guide (793.8, 9.3, 239.7) routeS 767.4 following False: random pad input for 30 s; deepest 0.0 m under the ground, furthest 4.8 m outside the zones
+playtest trail Z04-MONKEY t=187.6 player (765.1, 9.2, 233.7) grounded True guide (793.8, 9.3, 239.7) routeS 767.4 following True: random pad input for 35 s; deepest 0.0 m under the ground, furthest 4.8 m outside the zones
+playtest trail Z04-MONKEY t=192.6 player (764.1, 9.3, 230.2) grounded True guide (793.8, 9.3, 239.7) routeS 767.4 following True: random pad input for 40 s; deepest 0.0 m under the ground, furthest 4.8 m outside the zones
+playtest Z04-MONKEY pass: random pad input for 45 s; deepest 0.0 m under the ground, furthest 4.8 m outside the zones -> B:\Users\confo\repos\_wt\lumb-playtest\Logs\Playtest\PlaytestReport.json
+]]></output>
+            </test-case>
+            <test-case id="1018" name="Z05_Monkey" fullname="Lumb.Playtest.Ch1MonkeyTests.Z05_Monkey" methodname="Z05_Monkey" classname="Lumb.Playtest.Ch1MonkeyTests" runstate="Runnable" seed="232950283" result="Failed" start-time="2026-12-24 16:50:05Z" end-time="2026-12-24 16:50:58Z" duration="53.069032" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Order" value="5" />
+                <property name="Timeout" value="600000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[Unhandled log message: '[Assert] This will cause a leak and performance issues, LumbInput.Interface.Disable() has not been called.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                <stack-trace><![CDATA[Lumb.Controls.LumbInput:Finalize () (at Assets/Game/Player/Input/LumbInput.cs:1270)
+
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[
+IgnoreFailingMessages:true
+Ch1 landmark cue-far-bank-rope has unknown model broken-ferry-rope
+Ch1 landmark ferry-hut has unknown model ferry-hut
+Ch1 landmark cue-ferry-light has unknown model window-light
+playtest start W5 marker (920.80, 11.84, 280.00) ground under marker 11.88 road start (918.99, 12.38, 275.31)
+playtest trail Z05-MONKEY t=202.0 player (918.8, 13.4, 275.2) grounded True guide (917.5, 12.3, 273.9) routeS 941.3 following True: not started
+playtest trail Z05-MONKEY t=207.0 player (915.2, 15.2, 267.8) grounded False guide (926.2, 13.3, 273.1) routeS 949.3 following True: random pad input for 5 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z05-MONKEY t=212.0 player (916.9, 14.5, 267.8) grounded True guide (934.8, 11.8, 281.2) routeS 963.1 following True: random pad input for 10 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z05-MONKEY t=217.1 player (905.1, 12.7, 270.7) grounded True guide (935.3, 11.8, 281.3) routeS 963.5 following True: random pad input for 15 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z05-MONKEY t=222.1 player (906.7, 12.7, 263.8) grounded True guide (935.3, 11.8, 281.3) routeS 963.5 following True: random pad input for 20 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z05-MONKEY t=227.1 player (914.0, 14.0, 259.7) grounded True guide (935.3, 11.8, 281.3) routeS 963.5 following True: random pad input for 25 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z05-MONKEY t=232.1 player (912.9, 14.2, 255.9) grounded False guide (935.3, 11.8, 281.3) routeS 963.5 following True: random pad input for 30 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z05-MONKEY t=237.1 player (913.6, 14.0, 260.3) grounded True guide (935.3, 11.8, 281.3) routeS 963.5 following True: random pad input for 35 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z05-MONKEY t=242.1 player (917.3, 15.0, 262.1) grounded True guide (935.3, 11.8, 281.3) routeS 963.5 following True: random pad input for 40 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest Z05-MONKEY pass: random pad input for 45 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones -> B:\Users\confo\repos\_wt\lumb-playtest\Logs\Playtest\PlaytestReport.json
+]]></output>
+            </test-case>
+            <test-case id="1019" name="Z06_Monkey" fullname="Lumb.Playtest.Ch1MonkeyTests.Z06_Monkey" methodname="Z06_Monkey" classname="Lumb.Playtest.Ch1MonkeyTests" runstate="Runnable" seed="1597912145" result="Failed" start-time="2026-12-24 16:50:58Z" end-time="2026-12-24 16:51:50Z" duration="51.918405" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Order" value="6" />
+                <property name="Timeout" value="600000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[Unhandled log message: '[Assert] This will cause a leak and performance issues, LumbInput.Interface.Disable() has not been called.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                <stack-trace><![CDATA[Lumb.Controls.LumbInput:Finalize () (at Assets/Game/Player/Input/LumbInput.cs:1270)
+
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[
+IgnoreFailingMessages:true
+Ch1 landmark cue-far-bank-rope has unknown model broken-ferry-rope
+Ch1 landmark ferry-hut has unknown model ferry-hut
+Ch1 landmark cue-ferry-light has unknown model window-light
+Encounter E-Z06 skipped: species 'stag' is not built yet.
+playtest trail Z06-MONKEY t=250.5 player (481.9, 12.7, 273.7) grounded True guide (40.6, -0.3, 83.0) routeS 0.0 following False: not started
+playtest trail Z06-MONKEY t=255.5 player (484.6, 13.5, 273.6) grounded True guide (40.6, -0.3, 83.0) routeS 0.0 following False: random pad input for 5 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z06-MONKEY t=260.5 player (480.0, 14.5, 277.8) grounded True guide (40.6, -0.3, 83.0) routeS 0.0 following False: random pad input for 10 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z06-MONKEY t=265.5 player (477.7, 15.5, 282.0) grounded True guide (40.6, -0.3, 83.0) routeS 0.0 following False: random pad input for 15 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z06-MONKEY t=270.5 player (476.2, 15.4, 281.5) grounded False guide (40.6, -0.3, 83.0) routeS 0.0 following False: random pad input for 20 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z06-MONKEY t=275.5 player (479.9, 14.9, 279.4) grounded True guide (40.6, -0.3, 83.0) routeS 0.0 following False: random pad input for 25 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z06-MONKEY t=280.5 player (480.2, 14.6, 277.8) grounded True guide (40.6, -0.3, 83.0) routeS 0.0 following False: random pad input for 30 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z06-MONKEY t=285.5 player (484.9, 12.8, 271.8) grounded True guide (40.6, -0.3, 83.0) routeS 0.0 following False: random pad input for 35 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest trail Z06-MONKEY t=290.5 player (484.9, 12.9, 271.9) grounded True guide (40.6, -0.3, 83.0) routeS 0.0 following False: random pad input for 40 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones
+playtest Z06-MONKEY pass: random pad input for 45 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones -> B:\Users\confo\repos\_wt\lumb-playtest\Logs\Playtest\PlaytestReport.json
+Saving results to: B:/Users/confo/AppData/LocalLow/ScratchRune/Lumb\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

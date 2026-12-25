@@ -8,7 +8,8 @@ Player-facing text is read from keys through `Loc.Get` (Assets/Game/Localisation
 | --- | --- |
 | corruption | The sickness the bargain moved onto the wilds. Lower case in prose. |
 | the Shade | What corruption does to people and land. "the Shade", capital S. |
-| the Still | The stopped, held state. "the Still", capital S. |
+| the Still | The light variant of corruption: the stopped, held state. "the Still", capital S. |
+| the Clear | Balance (D-188). "the Clear", capital C. |
 | Draw, Restore, Absorb, Leave | The four Draw verbs. Capitalised when named as an action. |
 | Lumb | The place and the people. Always capitalised in prose. |
 

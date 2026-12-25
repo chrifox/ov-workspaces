@@ -37,6 +37,7 @@ Fixed by the author: the Draw, Elias and Alma, Bleklund and the tally stick, cai
 | 5 | Solo and co-op both choose their pilgrim; once one player locks a choice the other cannot take it | DECIDED 2026-12-09 |
 | 8 | Half pip (both absorb) spends as x1.5 and half stagger fill | Settled (D-140) |
 | 10 | Tana's face: face paint and wraps on the existing head (D-140) | DECIDED 2026-12-09 |
+| 11 | Ch1 wake in co-op (T-1034): each player sees their own close-up, wide shot and look-around in their own viewport on one shared clock, and both get control together. One skip hold ends it for both. Subtitles for cues with no clip are drawn once, full screen, above the black | [assumed] T-1034, 2026-12-24 |
 
 ## 1. Story spine and origin
 
@@ -62,7 +63,7 @@ Fixed by the author: the Draw, Elias and Alma, Bleklund and the tally stick, cai
 
 ## 2. The two pilgrims
 
-Silent, unvoiced. No creator, no faces in close-up. They play identically: any mechanical difference implies a class.
+Silent, unvoiced (wordless breaths and groans only). No creator. The one face close-up is the wake (decision T-983, 2026-12-24). They play identically: any mechanical difference implies a class.
 
 | | Elias (male rig) | Alma (female rig) |
 |---|---|---|
@@ -103,8 +104,8 @@ Protagonists never speak. **Every spoken line is six words or fewer; there is no
 | # | Beat | Action and exact lines | 1P | 2P |
 |---|---|---|---|---|
 | 1 | Card | Chapter card over black: wind, a coal ticking. No lore | | |
-| 2 | Wake | Black held 1.5 s, 2 s fade in on the pilgrim lying wounded on the river bank, no gear. `player_breath` | | both lie, P2 a little way downriver |
-| 3 | Growl and get-up | Camera top-down, Scruff growls unseen, one eased sweep over the get-up | | |
+| 2 | Wake | Black 1.5 s, then a 5.5 s close-up of the face (eyelids flutter, a groan), then a 3 s wide dusk shot of the pilgrim alone. `player_breath` | | both lie, P2 a little way downriver; own viewport, one clock |
+| 3 | Get-up and look around | 5 s get-up, 4 s look around as the camera settles behind, then control after 0.3 s. Skippable by holding Tab or East. Scruff growls unseen 3 s after control | | control returns to both together |
 | 4 | Injured | "You are injured. Find a place to rest." (tutorial text, 8 s). Limp, no sprint until a rest | | |
 | 5 | Bark | 4 s after getting up, two barks from behind a tree | | |
 | 6 | Scruff | 2.5 s later he comes out, amber eyes | | |

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="16" result="Passed" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.0931072">
+  <test-suite type="TestSuite" id="1058" name="Lumb" fullname="Lumb" runstate="Runnable" testcasecount="43" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.093107" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1052" name="Lumb.Playtest.dll" fullname="B:/Users/confo/repos/_wt/lumb-playtest/Library/ScriptAssemblies/Lumb.Playtest.dll" runstate="Runnable" testcasecount="43" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.084724" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="21676" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1053" name="Lumb" fullname="Lumb" runstate="Runnable" testcasecount="43" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.071573" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1054" name="Playtest" fullname="Lumb.Playtest" runstate="Runnable" testcasecount="43" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.055006" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1035" name="PlaytestLogicTests" fullname="Lumb.Playtest.PlaytestLogicTests" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.037512" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1048" name="AimAxisFlipsOnlyWhenTheErrorGrowsOutsideTheRing" fullname="Lumb.Playtest.PlaytestLogicTests.AimAxisFlipsOnlyWhenTheErrorGrowsOutsideTheRing" methodname="AimAxisFlipsOnlyWhenTheErrorGrowsOutsideTheRing" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" seed="1634916755" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.006358" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1051" name="ArgsReadOutDirAndSeed" fullname="Lumb.Playtest.PlaytestLogicTests.ArgsReadOutDirAndSeed" methodname="ArgsReadOutDirAndSeed" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" seed="1199587633" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.002567" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1043" name="AssistStrikesOnlyLivingAwareEnemiesInReach" fullname="Lumb.Playtest.PlaytestLogicTests.AssistStrikesOnlyLivingAwareEnemiesInReach" methodname="AssistStrikesOnlyLivingAwareEnemiesInReach" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" seed="475251470" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.000140" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1047" name="CairnIsStaleOnlyWhenThisGameNeverLitIt" fullname="Lumb.Playtest.PlaytestLogicTests.CairnIsStaleOnlyWhenThisGameNeverLitIt" methodname="CairnIsStaleOnlyWhenThisGameNeverLitIt" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" seed="2145997725" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.000239" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1046" name="ContinueNeedsThePlayerOnTheGroundByTheCairn" fullname="Lumb.Playtest.PlaytestLogicTests.ContinueNeedsThePlayerOnTheGroundByTheCairn" methodname="ContinueNeedsThePlayerOnTheGroundByTheCairn" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" seed="206460936" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.000639" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1042" name="ErrandLeavesTheRoadOnlyBesideItsTarget" fullname="Lumb.Playtest.PlaytestLogicTests.ErrandLeavesTheRoadOnlyBesideItsTarget" methodname="ErrandLeavesTheRoadOnlyBesideItsTarget" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" seed="971186439" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.000097" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1050" name="ErrorKeyIgnoresNumbersAndLaterLines" fullname="Lumb.Playtest.PlaytestLogicTests.ErrorKeyIgnoresNumbersAndLaterLines" methodname="ErrorKeyIgnoresNumbersAndLaterLines" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" seed="590776121" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.001993" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1040" name="FallNeedsThirtyMetersBelowTheLastGround" fullname="Lumb.Playtest.PlaytestLogicTests.FallNeedsThirtyMetersBelowTheLastGround" methodname="FallNeedsThirtyMetersBelowTheLastGround" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" seed="807838552" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.000172" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1037" name="FootprintGapIsZeroInsideAndDiagonalAtCorners" fullname="Lumb.Playtest.PlaytestLogicTests.FootprintGapIsZeroInsideAndDiagonalAtCorners" methodname="FootprintGapIsZeroInsideAndDiagonalAtCorners" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" seed="214224932" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.000851" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1041" name="GoldenAsksOnlyForWhatTheNextZoneAdds" fullname="Lumb.Playtest.PlaytestLogicTests.GoldenAsksOnlyForWhatTheNextZoneAdds" methodname="GoldenAsksOnlyForWhatTheNextZoneAdds" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" seed="707933448" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.000824" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1049" name="MonkeyFailsUnderGroundOutOfBoundsOrLocked" fullname="Lumb.Playtest.PlaytestLogicTests.MonkeyFailsUnderGroundOutOfBoundsOrLocked" methodname="MonkeyFailsUnderGroundOutOfBoundsOrLocked" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" seed="1181176290" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.001593" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1039" name="MovingOrANewFlagClearsStuck" fullname="Lumb.Playtest.PlaytestLogicTests.MovingOrANewFlagClearsStuck" methodname="MovingOrANewFlagClearsStuck" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" seed="574873534" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.000249" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1045" name="PartnerMustBeAliveWithinTheRespawnDelayPlusMargin" fullname="Lumb.Playtest.PlaytestLogicTests.PartnerMustBeAliveWithinTheRespawnDelayPlusMargin" methodname="PartnerMustBeAliveWithinTheRespawnDelayPlusMargin" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" seed="250032077" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.000117" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1044" name="RuinTorchNeedsBothTheSnuffAndTheRousedGhoul" fullname="Lumb.Playtest.PlaytestLogicTests.RuinTorchNeedsBothTheSnuffAndTheRousedGhoul" methodname="RuinTorchNeedsBothTheSnuffAndTheRousedGhoul" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" seed="1213827241" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.000077" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1038" name="StuckOnlyAfterTwentyStillSecondsWithoutProgress" fullname="Lumb.Playtest.PlaytestLogicTests.StuckOnlyAfterTwentyStillSecondsWithoutProgress" methodname="StuckOnlyAfterTwentyStillSecondsWithoutProgress" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" seed="1425682319" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.000087" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1036" name="WaymarkSidePointsSurroundTheFootprint" fullname="Lumb.Playtest.PlaytestLogicTests.WaymarkSidePointsSurroundTheFootprint" methodname="WaymarkSidePointsSurroundTheFootprint" classname="Lumb.Playtest.PlaytestLogicTests" runstate="Runnable" seed="578282936" result="Passed" start-time="2026-12-24 16:38:52Z" end-time="2026-12-24 16:38:52Z" duration="0.000729" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: B:/Users/confo/AppData/LocalLow/ScratchRune/Lumb\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

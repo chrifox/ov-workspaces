@@ -1,0 +1,375 @@
+{
+    "startedUtc": "2026-12-24T16:52:14.0981263Z",
+    "unityVersion": "6000.7.1f1",
+    "seed": 1,
+    "zones": [
+        {
+            "zone": "Z01",
+            "checkId": "Z01-GOLDEN",
+            "status": "fail",
+            "measured": "hit the 180 s zone cap: 3/4 flags and deeds earned by play; missing ch1_starter_gift_bow; Scruff has not stopped at the boot; bot on: open the bow chest in the hollow",
+            "mutation": "Ch1WaymarkStone.Interact: delete `QuestFlags.Set(FlagPrefix + _id)` (expect red: missing waymark.W1); or Ch1HollowLead.Detour: delete `QuestFlags.Set(DogTuning.DetourFlag)` (expect red: missing ch1.hollow.detour-line); or Ch1StarterGift.MarkReceived: delete `QuestFlags.Set(BowFlag)` (expect red: bow errand never done)",
+            "seconds": 180.00340270996094,
+            "gameplayFrames": 10755,
+            "softLock": true,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z01",
+                "x": 158.7408447265625,
+                "y": 2.338101387023926,
+                "z": 165.8255157470703,
+                "time": 183.8076934814453,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "waymark.W1"
+                ],
+                "deeds": []
+            }
+        },
+        {
+            "zone": "Z02",
+            "checkId": "Z02-GOLDEN",
+            "status": "pass",
+            "measured": "3/3 flags and deeds earned by play; bot on: walk to cairn S2; not asked for: ch1.hollow.lead (set by resting in the cairn menu, which the bot does not open), ch1.hollow.detour-line (earned beside the Z01 hollow and asked for by Z01-GOLDEN)",
+            "mutation": "DyingPilgrimDeed.Choose: return before `DeedLog.TryRecord` (expect red: missing dying-pilgrim); or DyingPilgrimPrompt: drop the `_deed.Choose` call (expect red: the same); or Ch1Shrine.Visit: delete `QuestFlags.Set(Ch1Rest.FlagPrefix + _id)` (expect red: missing ch1.shrine.S2)",
+            "seconds": 43.342926025390625,
+            "gameplayFrames": 2601,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z02",
+                "x": 338.8567199707031,
+                "y": -0.7002320289611816,
+                "z": 132.70306396484375,
+                "time": 232.01766967773438,
+                "flags": [
+                    "bloom-gate-z02.open",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2"
+                ],
+                "deeds": [
+                    "p1 dying-pilgrim=leave",
+                    "p1 pickup-w1-bow=taken"
+                ]
+            }
+        },
+        {
+            "zone": "Z03",
+            "checkId": "Z03-GOLDEN",
+            "status": "fail",
+            "measured": "stuck: moved under 1 m with no new flag or deed for 20 s: 2/3 flags and deeds earned by play; missing ch1-z03-ghoul; bot on: end the E-Z03-ruin ghoul with the spade",
+            "mutation": "Ch1EncounterSpawner.ConfigureRuinGhoul: delete `AddComponent<Ch1GhoulDeed>()` (expect red: missing ch1-z03-ghoul); or Ch1WaymarkStone.Interact: delete the QuestFlags.Set line (expect red: missing waymark.W3)",
+            "seconds": 82.02101135253906,
+            "gameplayFrames": 4908,
+            "softLock": true,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z03",
+                "x": 652.9266967773438,
+                "y": 9.745938301086426,
+                "z": 197.2030792236328,
+                "time": 318.65228271484375,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3"
+                ],
+                "deeds": [
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z04",
+            "checkId": "Z04-GOLDEN",
+            "status": "fail",
+            "measured": "hit the 180 s zone cap: 1/4 flags and deeds earned by play; missing ch1-z04-body-1, ch1-z04-body-2, ch1-z04-body-3; bot on: kneel at body-3; not asked for: ch1.shrine.S4 (that cairn stands on the Arch Knoll and is asked for by Z06-GOLDEN-DETOUR)",
+            "mutation": "Ch1Z04.Choose: return false before `deeds.TryRecord` (expect red: missing ch1-z04-body-1, -2 and -3); or Ch1BodyChoice.OnEnable: delete `Interactor.Register(this)` (expect red: kneel at body-3 never opens the row, the same three missing)",
+            "seconds": 180.00173950195313,
+            "gameplayFrames": 10780,
+            "softLock": true,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z04",
+                "x": 806.9000244140625,
+                "y": 6.729015827178955,
+                "z": 264.4651184082031,
+                "time": 503.20849609375,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.ghoul.kill",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z05",
+            "checkId": "Z05-GOLDEN",
+            "status": "fail",
+            "measured": "hit the 180 s zone cap: 2/4 flags and deeds earned by play; missing guide-ending, guide-dog; bot on: fight the guide in the arena",
+            "mutation": "GuideBoss.Resolve(EndingAction): return false before `_ending.Resolve` (expect red: missing the guide ending deed and guide-dog); or DogCompanion.OnResolved: delete `BuildOptions()` (expect red: missing guide-dog)",
+            "seconds": 180.00042724609375,
+            "gameplayFrames": 10797,
+            "softLock": true,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z05",
+                "x": 959.6631469726563,
+                "y": 13.203710556030273,
+                "z": 286.0910339355469,
+                "time": 687.73876953125,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1.shrine.S4",
+                    "ch1.shrine.S5",
+                    "ch1_guide_intro_seen",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4",
+                    "waymark.W5"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 ch1-z04-body-1=take",
+                    "p1 ch1-z04-body-2=take",
+                    "p1 ch1-z04-body-3=take",
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 ch1-z04-body-1=take",
+                    "p2 ch1-z04-body-2=take",
+                    "p2 ch1-z04-body-3=take",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        }
+    ],
+    "softLocks": [
+        {
+            "zone": "Z01",
+            "checkId": "Z01-GOLDEN",
+            "reason": "hit the 180 s zone cap: 3/4 flags and deeds earned by play; missing ch1_starter_gift_bow; Scruff has not stopped at the boot; bot on: open the bow chest in the hollow",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z01",
+                "x": 158.7408447265625,
+                "y": 2.338101387023926,
+                "z": 165.8255157470703,
+                "time": 183.8076934814453,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "waymark.W1"
+                ],
+                "deeds": []
+            }
+        },
+        {
+            "zone": "Z03",
+            "checkId": "Z03-GOLDEN",
+            "reason": "stuck: moved under 1 m with no new flag or deed for 20 s: 2/3 flags and deeds earned by play; missing ch1-z03-ghoul; bot on: end the E-Z03-ruin ghoul with the spade",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z03",
+                "x": 652.9266967773438,
+                "y": 9.745938301086426,
+                "z": 197.2030792236328,
+                "time": 318.65228271484375,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3"
+                ],
+                "deeds": [
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z04",
+            "checkId": "Z04-GOLDEN",
+            "reason": "hit the 180 s zone cap: 1/4 flags and deeds earned by play; missing ch1-z04-body-1, ch1-z04-body-2, ch1-z04-body-3; bot on: kneel at body-3; not asked for: ch1.shrine.S4 (that cairn stands on the Arch Knoll and is asked for by Z06-GOLDEN-DETOUR)",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z04",
+                "x": 806.9000244140625,
+                "y": 6.729015827178955,
+                "z": 264.4651184082031,
+                "time": 503.20849609375,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.ghoul.kill",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z05",
+            "checkId": "Z05-GOLDEN",
+            "reason": "hit the 180 s zone cap: 2/4 flags and deeds earned by play; missing guide-ending, guide-dog; bot on: fight the guide in the arena",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z05",
+                "x": 959.6631469726563,
+                "y": 13.203710556030273,
+                "z": 286.0910339355469,
+                "time": 687.73876953125,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1.shrine.S4",
+                    "ch1.shrine.S5",
+                    "ch1_guide_intro_seen",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4",
+                    "waymark.W5"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 ch1-z04-body-1=take",
+                    "p1 ch1-z04-body-2=take",
+                    "p1 ch1-z04-body-3=take",
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 ch1-z04-body-1=take",
+                    "p2 ch1-z04-body-2=take",
+                    "p2 ch1-z04-body-3=take",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        }
+    ],
+    "errors": [
+        {
+            "key": "Error: Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)",
+            "type": "Error",
+            "message": "Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)\nThe following scene GameObjects were found:\nSession\n",
+            "stack": "",
+            "count": 2,
+            "state": {
+                "scene": "Bootstrap",
+                "zone": "Z02",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "time": 183.8656463623047,
+                "flags": [],
+                "deeds": []
+            }
+        }
+    ],
+    "droppedErrorClusters": 0,
+    "frameSpikes": 0,
+    "worstFrameMs": 0.0,
+    "spikeThresholdMs": 100.0
+}

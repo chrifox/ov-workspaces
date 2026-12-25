@@ -1,0 +1,84 @@
+{
+    "startedUtc": "2026-12-24T16:44:50.6630207Z",
+    "unityVersion": "6000.7.1f1",
+    "seed": 1,
+    "zones": [
+        {
+            "zone": "Z03",
+            "checkId": "Z03-RUIN-TORCH",
+            "status": "fail",
+            "measured": "stuck: moved under 1 m with no new flag or deed for 20 s: torch out and ghoul roused 0.02 s after the shot; deed ch1-z03-ghoul not recorded yet",
+            "mutation": "Ch1TorchLure.OnFireSnuffed: delete `_ghoul.Brain.Alert()` and the `_feed.Interrupt()` line (expect red: ghoul still unaware 3 s after the shot); or Ch1GhoulDeed.OnDied: record RestoreOption instead of KillOption (expect red: deed option restore)",
+            "seconds": 79.14200592041016,
+            "gameplayFrames": 4746,
+            "softLock": true,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z03",
+                "x": 653.0999145507813,
+                "y": 8.790630340576172,
+                "z": 197.1142120361328,
+                "time": 84.02454376220703,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2"
+                ],
+                "deeds": [
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        }
+    ],
+    "softLocks": [
+        {
+            "zone": "Z03",
+            "checkId": "Z03-RUIN-TORCH",
+            "reason": "stuck: moved under 1 m with no new flag or deed for 20 s: torch out and ghoul roused 0.02 s after the shot; deed ch1-z03-ghoul not recorded yet",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z03",
+                "x": 653.0999145507813,
+                "y": 8.790630340576172,
+                "z": 197.1142120361328,
+                "time": 84.02454376220703,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2"
+                ],
+                "deeds": [
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        }
+    ],
+    "errors": [],
+    "droppedErrorClusters": 0,
+    "frameSpikes": 0,
+    "worstFrameMs": 0.0,
+    "spikeThresholdMs": 100.0
+}
