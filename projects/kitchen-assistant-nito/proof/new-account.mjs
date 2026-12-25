@@ -9,6 +9,9 @@ async function pretendNewAccount(page) {
       return route.continue();
     }
     const response = await route.fetch();
+    if (!response.ok()) {
+      return route.fulfill({ response });
+    }
     const body = await response.json();
     const user = body.data ?? body;
     user.created_at = new Date().toISOString();
@@ -19,6 +22,9 @@ async function pretendNewAccount(page) {
       return route.continue();
     }
     const response = await route.fetch();
+    if (!response.ok()) {
+      return route.fulfill({ response });
+    }
     const body = await response.json();
     return route.fulfill({ response, json: { ...body, recipes: [], pagination: { ...body.pagination, totalCount: 0 } } });
   });

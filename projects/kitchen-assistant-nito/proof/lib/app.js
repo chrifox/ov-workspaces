@@ -11,7 +11,15 @@ export async function setStorage(qa, values) {
   }, Object.entries(values));
 }
 
+export async function needApi(qa) {
+  const reply = await qa.page.request.get(new URL("/api/recipes?all=true", qa.baseUrl).href, { timeout: HEADING_TIMEOUT_MS });
+  if (!reply.ok()) {
+    throw new Error(`the API answered ${reply.status()}: start it with "npm run dev:api" in the nito repo`);
+  }
+}
+
 export async function prepare(qa) {
+  await needApi(qa);
   await setStorage(qa, { "nitoka-consent": "denied", "nitoka-locale": "en" });
 }
 
