@@ -24,7 +24,9 @@ One place for numbers still to be playtested. Code values win over this page; up
 |---|---|
 | Deed weight: small / quest / boss | 1 / 3 / 8 |
 | Share of weight that sets attunement | 60% |
-| Stage thresholds | 10, 25, 50 points |
+| Full corruption, either way | 65 points |
+| Body: mist from / light glow from / eyes from | 35% / 35% / 60% |
+| Stage thresholds (benefits and penalties only) | 10, 25, 50 points |
 | Bonus and penalty per stage | 5%, 10%, 15% |
 | Respec fee after first boss | flat essence fee per node |
 | Partner Mend: accept window / cooldown / stamina | 4 s / 20 s / 25 |

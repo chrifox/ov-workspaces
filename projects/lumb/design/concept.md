@@ -73,7 +73,7 @@ Deeds come from every part of play:
 
 Rules:
 - Choices carry no moral or attunement tags and no numbered meters (the Character tab lean bar has no numbers, D-210). Prompts name the action (Restore, Absorb, Leave) and the player sees consequences and reactions (D-166, co-op story plan).
-- Attunement has visible stages with distinct body, gear and NPC reactions (face, posture, skin, eyes, hair, clothing wear) on a few thresholds, not a smooth meter.
+- Attunement has visible stages with distinct body, gear and NPC reactions (face, posture, skin, eyes, hair, clothing wear) on a few thresholds. The player's own corruption marks are the exception: they change gradually with the lean bar (author decision "corruption pacing", 2026-12-26).
 - Some deeds leave permanent marks that stay regardless of later attunement.
 - The three attunements are equal builds: equal on average and different in shape (D-086). Both extremes are traps the player can read on their own body.
 - Alignment is not a separate axis: deeds are remembered by specific NPCs and places instead. An NPC reacts to what they saw you do. Some choices lock doors permanently.
