@@ -280,11 +280,11 @@ criteria = ["Each of the eleven tickets landed or deferred with a reason", "Auth
 
 [M-036]
 title    = "Ch1 rework playtest"
-goal     = "Update the playtest bot and design/playtest.md for the M-035 Ch1 rework, run the automated playtest, and turn failures into bugfix tickets"
+goal     = "Update the playtest bot and archive/design/playtest.md for the M-035 Ch1 rework, run the automated playtest, and turn failures into bugfix tickets"
 status   = "shipped"
 version  = "v0.12.0"
 shipped  = "2026-12-15"
-criteria = ["Every playtest check matches the reworked Ch1 and design/playtest.md is current", "The playtest ran against main after M-035 landed and each failure is fixed or filed"]
+criteria = ["Every playtest check matches the reworked Ch1 and archive/design/playtest.md is current", "The playtest ran against main after M-035 landed and each failure is fixed or filed"]
 
 [M-037]
 title    = "Playtest feedback 2026-12-16"
@@ -336,7 +336,7 @@ criteria = ["Main menu, wake sequence and first prompts are polished, with tests
 
 [M-043]
 title    = "Full game 1: Foundations"
-goal     = "Make data, saves, input, localisation, UI and settings safe and data-driven so the rest of the full game can be built on them."
+goal     = "Make data, saves, input, localisation, UI and settings safe and data-driven so the rest of the full game can be built on them. The third-person camera stays readable and stable in corridors, caves and low ceilings: it collides only with structure and has one owner for distance smoothing."
 status   = "shipped"
 version  = "v0.15.1"
 shipped  = "2026-12-22"
@@ -344,81 +344,105 @@ criteria = ["Every ticket in the milestone landed or deferred with a reason"]
 
 [M-044]
 title    = "Full game 2: Combat and death"
-goal     = "Retune combat feel, balance weapons, build the death cost and make wounds readable."
-status   = "planned"
-version  = ""
-shipped  = ""
+goal     = "Retune combat feel, balance weapons, build the death cost and make wounds readable. Bring co-op back as a core pillar with the shared Draw window and readable split screen."
+status   = "shipped"
+version  = "v0.16.0"
+shipped  = "2026-12-22"
 criteria = ["Every ticket in the milestone landed or deferred with a reason"]
 
 [M-045]
 title    = "Full game 3: Chapter 1 rework"
 goal     = "Rework Chapter 1 to the settled decisions: new NPCs, grave ghoul, start kit, wayfinding and a reactive world."
-status   = "planned"
-version  = ""
-shipped  = ""
+status   = "shipped"
+version  = "v0.17.0"
+shipped  = "2026-12-22"
 criteria = ["Every ticket in the milestone landed or deferred with a reason"]
 
 [M-046]
-title    = "Full game 4: Co-op"
-goal     = "Bring co-op back as a core pillar with the shared Draw window and readable split screen."
-status   = "planned"
-version  = ""
-shipped  = ""
+title    = "Full game 5: Art and animation"
+goal     = "Finish the hero look, clothing, weapons, IK, animation events and enemy animation."
+status   = "shipped"
+version  = "v0.17.1"
+shipped  = "2026-12-23"
 criteria = ["Every ticket in the milestone landed or deferred with a reason"]
 
 [M-047]
-title    = "Full game 5: Art and animation"
-goal     = "Finish the hero look, clothing, weapons, IK, animation events and enemy animation."
-status   = "planned"
-version  = ""
-shipped  = ""
+title    = "Full game 6: Environment"
+goal     = "Colour script, terrain, per-zone looks, landmarks and budgets."
+status   = "shipped"
+version  = "v0.18.0"
+shipped  = "2026-12-23"
 criteria = ["Every ticket in the milestone landed or deferred with a reason"]
 
 [M-048]
-title    = "Full game 6: Environment"
-goal     = "Colour script, terrain, per-zone looks, landmarks and budgets."
-status   = "planned"
-version  = ""
-shipped  = ""
+title    = "Full game 7: Audio"
+goal     = "Fill gaps, adaptive music, designed SFX, voice plan and the rights register."
+status   = "shipped"
+version  = "v0.19.0"
+shipped  = "2026-12-24"
 criteria = ["Every ticket in the milestone landed or deferred with a reason"]
 
 [M-049]
-title    = "Full game 7: Audio"
-goal     = "Fill gaps, adaptive music, designed SFX, voice plan and the rights register."
-status   = "planned"
-version  = ""
-shipped  = ""
+title    = "Full game 8: Polish and docs"
+goal     = "Leftover Medium and Low review items, once the earlier milestones land."
+status   = "shipped"
+version  = "v0.20.0"
+shipped  = "2026-12-24"
 criteria = ["Every ticket in the milestone landed or deferred with a reason"]
 
 [M-050]
-title    = "Full game 8: Polish and docs"
-goal     = "Leftover Medium and Low review items, once the earlier milestones land."
-status   = "planned"
-version  = ""
-shipped  = ""
-criteria = ["Every ticket in the milestone landed or deferred with a reason"]
-
-[M-051]
-title    = "Camera in tight spaces"
-goal     = "The third-person camera stays readable and stable in corridors, caves and low ceilings: it collides only with structure and has one owner for distance smoothing."
-status   = "planned"
-version  = ""
-shipped  = ""
+title    = "Chapter 1 wake rework"
+goal     = "AAA wake opening: face close-up with eyelid flutter, establishing shot, slow stand, look around, handoff to control, then Scruff."
+status   = "shipped"
+version  = "v0.21.0"
+shipped  = "2026-12-24"
 criteria = ["Every ticket in the milestone landed or deferred with a reason"]
 
 [M-052]
-title    = "Chapter 1 wake rework"
-goal     = "AAA wake opening: face close-up with eyelid flutter, establishing shot, slow stand, look around, handoff to control, then Scruff."
-status   = "planned"
-version  = ""
-shipped  = ""
-criteria = ["Every ticket in the milestone landed or deferred with a reason"]
+title    = "Upgrade to Unity 6.7"
+goal     = "Move lumb from Unity 6000.6.11f1 to Unity 6.7 (6000.7) with no regressions."
+status   = "shipped"
+version  = "v0.21.1"
+shipped  = "2026-12-24"
+criteria = ["Project opens and builds on Unity 6.7 with no compile errors or deprecation warnings", "Packages are on versions supported by 6.7", "Existing tests pass and Chapter 1 plays as it did before the upgrade"]
 
 [M-053]
-title    = "Video trailer"
-goal     = "Video trailer"
+title    = "Visual upgrades on Unity 6.7"
+goal     = "Use Unity 6.7 lighting features to strengthen the light and dark look, after the upgrade is judged good."
+status   = "shipped"
+version  = "v0.21.2"
+shipped  = "2026-12-24"
+criteria = ["Each feature is gated per quality tier, with frame time and video memory measured, and kept or dropped by the author"]
+
+[M-055]
+title    = "Playtest feedback 2026-12-24"
+goal     = "Every point from the author's 2026-12-24 playtest of Lumb is fixed to shipping quality: arrows, wounds, dagger combo, spider audio, falls and water, Scruff, controller, inventory, pickup notices, opening screens, river reflections, torch light, cairn gear and fingertips."
+status   = "shipped"
+version  = "v0.22.0"
+shipped  = "2026-12-26"
+criteria = ["Every ticket in the milestone landed or deferred with a reason"]
+
+[M-056]
+title    = "Unity 7 and CoreCLR readiness (after playtest feedback)"
+goal     = "lumb is ready for Unity's CoreCLR runtime with no change to how it plays"
+status   = "active"
+version  = ""
+shipped  = ""
+criteria = ["Project Auditor's CoreCLR analysis reports no static state findings in Assets/Game"]
+
+[M-057]
+title    = "Playtest feedback 2026-12-26: fixes"
+goal     = "Fix the confirmed defects from the 2026-12-26 playtest: icons, HUD layering, the Chapter 1 ending, the choice at Tana, the cliff opening and settings that reset."
 status   = "planned"
 version  = ""
 shipped  = ""
-criteria = ["Have a 30-60 second trailer of the game"]
+criteria = ["Every ticket in the milestone landed or deferred with a written reason", "No test or editor tool writes the real player settings or PlayerPrefs"]
+
+[M-058]
+title    = "Playtest feedback 2026-12-26: look, companions and menus"
+goal     = "Ground and river look right, ghouls are ended by the Draw, Scruff stays beside the player, and the menus, passive tree and settings match the mood of the game."
+status   = "planned"
+version  = ""
+shipped  = ""
+criteria = ["Every ticket in the milestone landed or deferred with a written reason", "Design docs and decisions record the new ghoul, Scruff, Tana and keepsake rules"]
 

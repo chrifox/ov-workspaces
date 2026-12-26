@@ -167,7 +167,7 @@ A kneeling corrupted person only: the four targets in section 0. Never standing 
 
 **End states.** Tana: section 4. Mini-bosses (PROPOSAL, no prop built): a restored one sits where they worked and stays a still figure with no AI and no line; an absorbed one leaves residue and an empty coat there. Orderly: on the floor of his room beside the ledger. Steward: against the wall, tally book in his lap (absorbed: the book lies on the empty coat). Marsh walker: on the edge of the plank walkway, facing the peat dead. The end state appears within 1.5 m of where the boss knelt; if the spot is farther, it stays at the kneel position, turned toward the ledger or the peat dead, and the book goes with the steward. A mixed co-op result shows the coat.
 
-**Ledger (per player).** Fields: deed, gesture (restore, absorb, leave, hesitated), role (resolver, split, echo, witness), weight, pips, scar. A deed records what you did, not what the world did, so an echo records full weight on their own ledger. Attunement: absorb leans Shade, completed restore leans toward the Still, weight 1 small, 3 quest and 8 boss, skip and hesitation 0 (`attunement-rules.md` section 2).
+**Ledger (per player).** Fields: deed, gesture (restore, absorb, leave, hesitated), role (resolver, split, echo, witness), weight, pips, scar. A deed records what you did, not what the world did, so an echo records full weight on their own ledger. Attunement: absorb leans Shade, completed restore leans toward the Still, weight 1 small, 3 quest and 8 boss, skip and hesitation 0 (`attunement-rules.md` section 2). Ch1 gives at most 11 of 65 points.
 
 **Solo:** same kneel and gestures; solo absorb takes the full pip and scar.
 

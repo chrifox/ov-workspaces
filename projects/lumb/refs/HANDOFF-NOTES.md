@@ -36,5 +36,5 @@ Facts that lived only in assistant memory until 2026-12-21. Design decisions are
 - `unity-tools texture review|fix|duplicates|install` is committed and pushed. Open items: regenerate Ground and Rock at higher resolution (installed at 369 and 246 px per metre against a 512 target, no ticket), 57 MB of identical PNGs across Ch1 and Village, Rock and Aquifer_Moss normals not unit length, thresholds calibrated only on these textures.
 
 ## Playtest bot
-- Runs only in `B:\Users\confo\repos\_wt\lumb-playtest` (rule in lumb `CLAUDE.md`). The command block is in `reports/ch1-playtest-run-2026-12-13.md`; bot documentation is `design/playtest.md`.
+- Runs only in `B:\Users\confo\repos\_wt\lumb-playtest` (rule in lumb `CLAUDE.md`). The command block is in `reports/ch1-playtest-run-2026-12-13.md`; bot documentation is `archive/design/playtest.md`.
 - Branch `ov-parked/T-718` in lumb holds the parked Gate runner; do not restart it.

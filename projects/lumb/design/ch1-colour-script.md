@@ -96,6 +96,8 @@ Not covered:
 
 Night, not dusk; these replace the Chapter 1 colours on these two screens only. The far plate is shown with no grade (no tonemapping, colour adjustment, lift or vignette). Moonlight is cold (`SharedLook.MoonKey`) from the upper right, fog is the plate's mist `#2A353D`, rocks, ground and tufts are dimmed, and the cairn cracks stay the only strong teal. The handoff to play fades from this night into the Chapter 1 light.
 
+Moving background and horizon (T-1085): the sky drifts and the smoke curls slowly, while moon glow, stars and hills hold still (all still under Reduce Motion). The ground is dim moonlit earth (mud, grass, stone, matte) and ends in a hard edge under the plate's dark hill line; it never fades into the sky.
+
 ## Colour difference test
 
 `Ch1ZoneLookTests.EveryPairOfZonesDiffersInColour` grades fog, sky horizon and ambient equator by filter, exposure and saturation, and requires a mean RGB distance of at least 0.02 between every pair of Z01 to Z07 [assumed].
