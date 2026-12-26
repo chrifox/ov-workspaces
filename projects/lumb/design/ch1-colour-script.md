@@ -30,6 +30,16 @@ Fog scales are distance / layer, applied to the base. Grade is the colour filter
 
 These two are direction only [assumed]; their rooms are not built into the game yet, so no code reads them.
 
+## Held torch in the dark (T-1052)
+
+- Open road (ambient 0.2 or above): 9 m, 3.5, no fill. Very dark (0.06 or below): 14 m, 5.5, warm fill of 7 m at 1.2 [assumed]. Linear between.
+- Dark places are the fall cave and the Aquifer. A new underground room (cellar, mine) registers itself with `DarkPlaces`; only the player's own held torch reacts.
+
+## Corruption smoke (T-1082)
+
+- Ribbons `#0A0B0D`, opacity 0.72; ember cracks `#E87A24` cooling to `#B83A14`, intensity 0.7 [assumed], never bright enough to bloom or light anything.
+- Ash flecks: 80% charcoal, 20% dim ember. Ember belongs to corruption smoke only; cairns stay teal.
+
 ## Shade and Still
 
 `Ch1ValleyState.ShadeLook` and `Ch1ValleyState.StillLook`, applied over the zone look.
@@ -81,6 +91,10 @@ Command: `Unity.exe -batchmode -force-d3d11 -projectPath . -executeMethod Lumb.P
 Not covered:
 - Aquifer water (Chapter 4): it has its own `AquiferStream` shader, with no `DepthNormals` pass and no SSR sampling, and its own reflection probes.
 - Main menu vignette: it builds no water.
+
+## Main menu and loading screen (T-1050)
+
+Night, not dusk; these replace the Chapter 1 colours on these two screens only. The far plate is shown with no grade (no tonemapping, colour adjustment, lift or vignette). Moonlight is cold (`SharedLook.MoonKey`) from the upper right, fog is the plate's mist `#2A353D`, rocks, ground and tufts are dimmed, and the cairn cracks stay the only strong teal. The handoff to play fades from this night into the Chapter 1 light.
 
 ## Colour difference test
 
