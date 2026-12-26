@@ -143,8 +143,8 @@ Cairn light colours by area (D-139): dark areas use the menu colour `7FD6C8` (Sh
 - Depth: foreground out-of-focus black reeds and a half-buried rock at the lower edge (depth of field); mid: character, cairn, a dead tree rim-lit from behind with a bright haze patch behind the crown (never behind a UI panel), 3 leaning tombstones (6.2) and one tattered cloth on a branch; far: the backdrop plate (6.6). Fog in three layers: far 30% band hiding the horizon, mid mist around the tree and cairn, near black reeds and a rock.
 - The cost shows: offerings on the cairn (a spoon, a scarf, a bone), dead grass at its base, a freshly set stone beside it, the pilgrim's shadow falling toward the dark.
 - Cairn stones stay dark with moss, offerings and a fresh stone; zero stone emission. Use `Lumb/CairnGlow` for crack veins (`_GlowColor #3FD6C4`, intensity about 2.5 at peak, crack scale 4.5, width 0.05, rim 0.1). Real additive HDR motes (12, colour `#3FD6C4`, 0.03 to 0.06 m, rising about 0.05 m/s), mist cards darker than the glow, crow rimmed with moon-bone. A pale road leads to Kvarstad dot.
-- No warm key, no warm front fill, no embers (they imply fire).
-- Cut: gore, skulls, spikes; orange-and-teal blockbuster grade; a bright rim light on everything; ember particles; lens flares; heavy volumetric shafts (fake with one fog card).
+- No warm key, no warm front fill, no embers (they imply fire). Exception (T-1082): faint hairline ember cracks and dim ember flecks inside corruption smoke. Cairns stay teal with no embers.
+- Cut: gore, skulls, spikes; orange-and-teal blockbuster grade; a bright rim light on everything; ember particles (except in corruption smoke, above); lens flares; heavy volumetric shafts (fake with one fog card).
 
 ### 6.5 UI and states
 
