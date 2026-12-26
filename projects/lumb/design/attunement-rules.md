@@ -36,10 +36,12 @@ The three attunements (the Still, the Clear, the Shade) are equal builds. They a
 ## 2. How attunement is earned
 
 - Only deeds move it. No points, no toggle, no numbers, no respec of attunement; the Character tab shows a Still to Shade lean bar with no numbers (D-210) (attributes can be moved at an obelisk, section 6). Deeds are never tagged in the UI.
-- Three kinds of deed leave a mark: keeping (the Still), changing (the Shade), returning (the Clear). Leaving is always valid and moves nothing. At a kneeling corrupted person, Absorb leans the Shade (change) and a completed Restore leans the Clear (return); Keep is a world deed (section 7).
-- Weight [guess](tuning-sheet.md): small deed 1, quest deed 3, boss or big deed 8. The Ch1 Draw ledger uses the same scale (`coop-story-plan-final.md` section 6; Ch1 stops at stage 1).
+- Three kinds of deed leave a mark: keeping (the Still), changing (the Shade), returning (toward the Still on the lean bar). Leaving is always valid and moves nothing. At a kneeling corrupted person, Absorb leans the Shade (change) and a completed Restore leans the Still (return); Keep is a world deed (section 7). Opposite deeds undo each other, and the Clear is the middle of the bar (author decision "corruption pacing", 2026-12-26).
+- Weight [guess](tuning-sheet.md): small deed 1, quest deed 3, boss or big deed 8. The Ch1 Draw ledger uses the same scale (`coop-story-plan-final.md` section 6). Full corruption is 65 points either way, so Ch1 gives at most 11 points (17%) and full is only possible at the end of Ch7. Weights live in `DeedWeights.cs`; a new deed counts as small until it is given a weight there.
+- Related deeds count once: the dying pilgrim, and the three Z04 bodies together. A deed with no alternative (the Z03 ghoul kill) weighs 0.
+- Every choice is recorded per player even when it weighs 0, so a later end-of-run screen can list them.
 - Attunement [guess](tuning-sheet.md): the kind holding at least 60% of the total weight. Below that, it stays where it was.
-- Stages [guess](tuning-sheet.md): the body changes at 10, 25 and 50 points. No stage 3 before Ch4.
+- Body: a new character shows nothing. The body then changes gradually with the bar, never in fixed stages: skin and fingertips from the first point, mist from 35%, eyes from 60%. The light side is only slightly paler until 35%, then its gold glow begins. Stages [guess](tuning-sheet.md) at 10, 25 and 50 points apply only to benefits and penalties.
 - Only a rare, costly atonement reverses a mark.
 
 ## 3. What each attunement gives
@@ -118,4 +120,4 @@ Written once here; chapter files link to this section.
 
 ## 8. By design
 
-- Ch1 has no keeping deed (D-063), so the Still cannot be reached until Ch3. The Ch1 demo shows the Shade and the Clear only. The end card adds one hint line that does not name the Still, such as "Something else waits further up the road."
+- Ch1 has no keeping deed (D-063), so the Still cannot be reached until Ch3. A Ch1 Restore leans toward it but shows only slight paling, no glow. The end card adds one hint line that does not name the Still, such as "Something else waits further up the road."

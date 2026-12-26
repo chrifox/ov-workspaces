@@ -76,7 +76,7 @@ Silent, unvoiced (wordless breaths and groans only). No creator. The one face cl
 
 **Pick rule.** Solo: one-button Elias or Alma at the title, Elias default. Co-op: P2's picker shows the taken rig greyed and pre-selects the other; first confirm locks. Slot does not imply gender. Late join: P2 enters as the other pilgrim.
 
-**Marks, on the drawing arm.** Scar: one pale raised line (cap 2), cleared at a rest or by a restore. Vein: dark thread from the palm, one segment per absorb, never cleared, neutral black-blue (not accent). Restore leaves no mark. Two players who chose differently look different at 40 m. Posture only: both Draws share one gesture (section 8); a partner who does not Draw turns and lowers the head.
+**Marks, on the drawing arm.** Scar: one pale raised line (cap 2), cleared at a rest or by a restore. Vein: dark thread from the palm, one segment per absorb, never cleared, neutral black-blue (not accent). Restore adds no scar or vein; its lean pales the skin slightly. Two players who chose differently look different at 40 m. Posture only: both Draws share one gesture (section 8); a partner who does not Draw turns and lowers the head.
 
 ## 3. World, folklore, home
 
@@ -155,7 +155,7 @@ A kneeling corrupted person only: the four targets in section 0. Never standing 
 3. Restore-only: the ring completes at 3.0 s.
 4. Mixed: the restorer keeps holding over the empty coat, completes, gets recovery and records "restore". Let go early: no recovery, hesitation recorded.
 5. A hit cancels only the one hit. Absorb in the last 0.5 s of a restore ring is locked out.
-6. A player who commits after the window has closed is a witness and records nothing.
+6. A player who commits after the window has closed is a witness; their record is "leave", which moves nothing.
 
 | Case | Pips | Scar | Recovery | Target | Cairn ring |
 |---|---|---|---|---|---|
@@ -167,7 +167,7 @@ A kneeling corrupted person only: the four targets in section 0. Never standing 
 
 **End states.** Tana: section 4. Mini-bosses (PROPOSAL, no prop built): a restored one sits where they worked and stays a still figure with no AI and no line; an absorbed one leaves residue and an empty coat there. Orderly: on the floor of his room beside the ledger. Steward: against the wall, tally book in his lap (absorbed: the book lies on the empty coat). Marsh walker: on the edge of the plank walkway, facing the peat dead. The end state appears within 1.5 m of where the boss knelt; if the spot is farther, it stays at the kneel position, turned toward the ledger or the peat dead, and the book goes with the steward. A mixed co-op result shows the coat.
 
-**Ledger (per player).** Fields: deed, gesture (restore, absorb, leave, hesitated), role (resolver, split, echo, witness), weight, pips, scar. A deed records what you did, not what the world did, so an echo records full weight on their own ledger. Attunement: absorb leans Shade, completed restore leans Clear, weight 1 small and 3 boss, skip and hesitation 0.
+**Ledger (per player).** Fields: deed, gesture (restore, absorb, leave, hesitated), role (resolver, split, echo, witness), weight, pips, scar. A deed records what you did, not what the world did, so an echo records full weight on their own ledger. Attunement: absorb leans Shade, completed restore leans toward the Still, weight 1 small, 3 quest and 8 boss, skip and hesitation 0 (`attunement-rules.md` section 2).
 
 **Solo:** same kneel and gestures; solo absorb takes the full pip and scar.
 

@@ -131,9 +131,9 @@ Checks and traps:
 - Animations: shot on one balanced body, front and left side, at the clip's peak frame (animated runs record the whole animation as a GIF), always at balanced spread 0. Clips run first in each rig block and reset to `Ch1Outcome.None` before any clip row (`PlayerBodyMark.AttachFixed` is never left applied).
   - Walk and run are the only clips that differ by rig: shot for both.
   - All other clips are shot once: idle, crouch, crawl, roll, back-jump, dodge left, dodge right, jump, fall, land, freefall, swim, climb, wall-climb, push, loot, block, hit, dead, sword attack, bow draw, bow attack. The Draw gesture (Spell_Simple Enter, Idle, Exit; Restore and Absorb share it, D-141) is added when built. The staff is not a player weapon.
-- Corruption stages (`player-corruption`, male rig, idle pose, nothing else): `CorrosionOverlay.Attach(..., SpreadPlan.Heart)`, `SetLight`, `SetSpread`. Spread to bones: 0.00 chest, 0.08 neck, 0.14 head, 0.30 shoulders, 0.38 spine, 0.50 hips, 0.56 upper arms, 0.66 upper legs, 0.76 lower arms, 0.86 lower legs, 0.95 hands, 1.00 feet.
-  - Dark: 0.00, 0.15, 0.30, 0.40 (in-game Killed outcome), 0.45, 0.60, 0.80, 1.00
-  - Light: 0.00, 0.15, 0.30 (in-game Restored outcome), 0.45, 0.60, 0.80, 1.00
+- Corruption stages (`player-corruption`, male rig, idle pose, nothing else): `CorrosionOverlay.Attach(..., SpreadPlan.Heart)`, `SetLight`, `SetSpread`. Spread to bones: 0.00 chest, 0.08 neck, 0.14 head, 0.30 shoulders, 0.38 spine, 0.50 hips, 0.56 upper arms, 0.66 upper legs, 0.76 lower arms, 0.86 lower legs, 0.95 hands, 1.00 feet. In game, the Tana choice alone gives 0.12 and all of Ch1 at most 0.17.
+  - Dark: 0.00, 0.15, 0.30, 0.40, 0.45, 0.60, 0.80, 1.00
+  - Light: 0.00, 0.15, 0.30, 0.45, 0.60, 0.80, 1.00
   - The Draw marks (scar cap 2, vein segment per Absorb, on the drawing arm: right for Elias, left for Alma) get stage rows when built.
 
 ## 5. cast

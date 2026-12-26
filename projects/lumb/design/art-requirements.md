@@ -77,7 +77,7 @@ Pilgrims (D-139, plan `coop-story-plan-final.md` sections 2 and 10): fixed Elias
 | Stick | belt hook, left hip | neck cord |
 | Draw arm | right | left |
 
-Marks are tint, decal, prop, material state or particle on existing models; no new bodies. Vein: dark thread from the palm, one segment per Absorb, never cleared, neutral black-blue (not accent). Scar: one pale raised line (cap 2), cleared at a rest or by a Restore. Restore leaves no mark. Two players who chose differently look different at 40 m. Fixed Elias and Alma models, concept art and unity-tools updates are tracked in the asset ticket and the character-docs ticket (D-141).
+Marks are tint, decal, prop, material state or particle on existing models; no new bodies. Vein: dark thread from the palm, one segment per Absorb, never cleared, neutral black-blue (not accent). Scar: one pale raised line (cap 2), cleared at a rest or by a Restore. Restore adds no scar or vein; its lean pales the skin slightly. Two players who chose differently look different at 40 m. Fixed Elias and Alma models, concept art and unity-tools updates are tracked in the asset ticket and the character-docs ticket (D-141).
 
 ## 5. Ch1 concept briefs (T-660)
 
