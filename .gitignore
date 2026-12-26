@@ -9,3 +9,18 @@
 bin/
 projects/*/refs/area1/build/
 /local.toml
+
+# Trial builds, test renders and old copies
+**/proof_view/
+projects/lumb/refs/player_v2/build/out_*/
+projects/lumb/refs/player_v2/build/head_t014/
+projects/lumb/refs/player_v2/build/scratch_*/
+projects/lumb/refs/player_v2/build/probe_*/
+projects/lumb/refs/player_v2/shots/*
+!projects/lumb/refs/player_v2/shots/t976_*
+projects/lumb/refs/player_v2/hand/shots/
+projects/lumb/refs/player_v2/backup/
+projects/lumb/refs/player_swap/renders/
+projects/lumb/refs/area1/shots/
+projects/lumb/refs/area1/perf/
+projects/lumb/archive/concept_art_unused/
