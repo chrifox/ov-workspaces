@@ -1,0 +1,1529 @@
+{
+    "spikes": [
+        {
+            "zone": "Z01",
+            "checkId": "COOP-P2-RESPAWN",
+            "ms": 1413.0048828125,
+            "loading": true,
+            "time": 6.508280277252197,
+            "position": {
+                "x": 41.0,
+                "y": 21.100000381469727,
+                "z": 369.5
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z01",
+            "checkId": "COOP-P2-RESPAWN",
+            "ms": 4589.34765625,
+            "loading": true,
+            "time": 11.590906143188477,
+            "position": {
+                "x": 186.9046630859375,
+                "y": 1.1993944644927979,
+                "z": 138.0328369140625
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z01",
+            "checkId": "COOP-P2-RESPAWN",
+            "ms": 576.97900390625,
+            "loading": false,
+            "time": 11.765453338623047,
+            "position": {
+                "x": 186.1072998046875,
+                "y": 1.0744843482971191,
+                "z": 138.076904296875
+            },
+            "work": "PlayerLoop 4594 ms > UpdateScene 4594 ms > EarlyUpdate.UpdatePreloading 3223 ms > Loading.UpdatePreloading 3223 ms > UpdatePreloading 3223 ms > Application.Integrate Assets in Background 3223 ms > Preload Single Step 3223 ms > Application.LoadLevelAsync Integrate 3219 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 312 ms > UnityBuildPostprocessor.OnProcessScene 312 ms > StaticBatching.Combine 312 ms > StaticBatching.Finish 246 ms > Loading.LockPersistentManager 239 ms > "
+        },
+        {
+            "zone": "Z01",
+            "checkId": "COOP-P2-RESPAWN",
+            "ms": 3959.094970703125,
+            "loading": true,
+            "time": 19.844667434692383,
+            "position": {
+                "x": 34.042236328125,
+                "y": -1.4410524368286133,
+                "z": 62.93556594848633
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z01",
+            "checkId": "COOP-P2-RESPAWN",
+            "ms": 738.615234375,
+            "loading": false,
+            "time": 20.19384765625,
+            "position": {
+                "x": 34.042236328125,
+                "y": -1.4413049221038818,
+                "z": 62.93556594848633
+            },
+            "work": "PlayerLoop 3960 ms > UpdateScene 3960 ms > EarlyUpdate.UpdatePreloading 3039 ms > Loading.UpdatePreloading 3039 ms > UpdatePreloading 3039 ms > Application.Integrate Assets in Background 3039 ms > Preload Single Step 3039 ms > Application.LoadLevelAsync Integrate 3027 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 323 ms > UnityBuildPostprocessor.OnProcessScene 323 ms > StaticBatching.Combine 323 ms > StaticBatching.Finish 256 ms > Loading.LockPersistentManager 251 ms > "
+        },
+        {
+            "zone": "Z01",
+            "checkId": "CONTINUE-S1",
+            "ms": 3965.586181640625,
+            "loading": true,
+            "time": 40.04536819458008,
+            "position": {
+                "x": 186.9046630859375,
+                "y": 1.1993944644927979,
+                "z": 138.0328369140625
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z01",
+            "checkId": "CONTINUE-S1",
+            "ms": 515.1935424804688,
+            "loading": false,
+            "time": 40.195098876953125,
+            "position": {
+                "x": 186.1072998046875,
+                "y": 1.0744843482971191,
+                "z": 138.076904296875
+            },
+            "work": "PlayerLoop 3971 ms > UpdateScene 3971 ms > EarlyUpdate.UpdatePreloading 2953 ms > Loading.UpdatePreloading 2953 ms > UpdatePreloading 2953 ms > Application.Integrate Assets in Background 2953 ms > Preload Single Step 2953 ms > Application.LoadLevelAsync Integrate 2949 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 303 ms > UnityBuildPostprocessor.OnProcessScene 303 ms > StaticBatching.Combine 303 ms > StaticBatching.Finish 240 ms > Loading.LockPersistentManager 232 ms > "
+        },
+        {
+            "zone": "Z01",
+            "checkId": "CONTINUE-S1",
+            "ms": 3836.0078125,
+            "loading": true,
+            "time": 80.83521270751953,
+            "position": {
+                "x": 128.16612243652344,
+                "y": 3.5345940589904785,
+                "z": 127.64952087402344
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z01",
+            "checkId": "CONTINUE-S1",
+            "ms": 662.2207641601563,
+            "loading": false,
+            "time": 81.11641693115234,
+            "position": {
+                "x": 128.10748291015625,
+                "y": 3.5553948879241943,
+                "z": 127.73582458496094
+            },
+            "work": "PlayerLoop 3837 ms > UpdateScene 3836 ms > EarlyUpdate.UpdatePreloading 2988 ms > Loading.UpdatePreloading 2988 ms > UpdatePreloading 2988 ms > Application.Integrate Assets in Background 2988 ms > Preload Single Step 2988 ms > Application.LoadLevelAsync Integrate 2977 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 299 ms > UnityBuildPostprocessor.OnProcessScene 299 ms > StaticBatching.Combine 299 ms > StaticBatching.FilterObjects 283 ms > Loading.IDRemapping 273 ms > "
+        },
+        {
+            "zone": "Z06",
+            "checkId": "CONTINUE-S4",
+            "ms": 3945.22802734375,
+            "loading": true,
+            "time": 91.83597564697266,
+            "position": {
+                "x": 479.9139404296875,
+                "y": 14.972871780395508,
+                "z": 279.8303527832031
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z06",
+            "checkId": "CONTINUE-S4",
+            "ms": 3856.203369140625,
+            "loading": true,
+            "time": 110.2590560913086,
+            "position": {
+                "x": 519.666015625,
+                "y": 9.349400520324707,
+                "z": 300.64947509765625
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z06",
+            "checkId": "CONTINUE-S4",
+            "ms": 650.802490234375,
+            "loading": false,
+            "time": 110.54995727539063,
+            "position": {
+                "x": 519.6075439453125,
+                "y": 9.37075424194336,
+                "z": 300.735595703125
+            },
+            "work": "PlayerLoop 3856 ms > UpdateScene 3856 ms > EarlyUpdate.UpdatePreloading 3017 ms > Loading.UpdatePreloading 3017 ms > UpdatePreloading 3017 ms > Application.Integrate Assets in Background 3017 ms > Preload Single Step 3017 ms > Application.LoadLevelAsync Integrate 3006 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 315 ms > UnityBuildPostprocessor.OnProcessScene 315 ms > StaticBatching.Combine 315 ms > StaticBatching.Finish 290 ms > Loading.LockPersistentManager 284 ms > "
+        },
+        {
+            "zone": "Z03",
+            "checkId": "NEWGAME-STALE-CAIRN",
+            "ms": 4030.58203125,
+            "loading": true,
+            "time": 121.42454528808594,
+            "position": {
+                "x": 472.25079345703125,
+                "y": 6.94870138168335,
+                "z": 177.6642303466797
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z03",
+            "checkId": "NEWGAME-STALE-CAIRN",
+            "ms": 513.3453979492188,
+            "loading": false,
+            "time": 121.55142974853516,
+            "position": {
+                "x": 471.8583984375,
+                "y": 6.787485599517822,
+                "z": 177.55392456054688
+            },
+            "work": "PlayerLoop 4036 ms > UpdateScene 4036 ms > EarlyUpdate.UpdatePreloading 2964 ms > Loading.UpdatePreloading 2964 ms > UpdatePreloading 2964 ms > Application.Integrate Assets in Background 2964 ms > Preload Single Step 2964 ms > Application.LoadLevelAsync Integrate 2960 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 314 ms > UnityBuildPostprocessor.OnProcessScene 314 ms > StaticBatching.Combine 314 ms > StaticBatching.Finish 250 ms > Loading.LockPersistentManager 245 ms > "
+        },
+        {
+            "zone": "Z01",
+            "checkId": "Z01-GOLDEN",
+            "ms": 3966.4990234375,
+            "loading": true,
+            "time": 132.0334014892578,
+            "position": {
+                "x": 186.9046630859375,
+                "y": 1.1993944644927979,
+                "z": 138.0328369140625
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z02",
+            "checkId": "Z02-GOLDEN",
+            "ms": 4134.01708984375,
+            "loading": true,
+            "time": 319.8124084472656,
+            "position": {
+                "x": 476.0106506347656,
+                "y": -1.923351526260376,
+                "z": 124.0383071899414
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z02",
+            "checkId": "Z02-GOLDEN",
+            "ms": 507.4151306152344,
+            "loading": false,
+            "time": 319.93212890625,
+            "position": {
+                "x": 476.0106506347656,
+                "y": -1.9237991571426392,
+                "z": 124.0383071899414
+            },
+            "work": "PlayerLoop 4137 ms > UpdateScene 4137 ms > EarlyUpdate.UpdatePreloading 2997 ms > Loading.UpdatePreloading 2997 ms > UpdatePreloading 2997 ms > Application.Integrate Assets in Background 2997 ms > Preload Single Step 2997 ms > Application.LoadLevelAsync Integrate 2994 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 345 ms > UnityBuildPostprocessor.OnProcessScene 345 ms > StaticBatching.Combine 345 ms > StaticBatching.Finish 280 ms > Loading.LockPersistentManager 275 ms > "
+        },
+        {
+            "zone": "Z03",
+            "checkId": "Z03-GOLDEN",
+            "ms": 3940.50146484375,
+            "loading": true,
+            "time": 371.8949279785156,
+            "position": {
+                "x": 472.25079345703125,
+                "y": 6.94870138168335,
+                "z": 177.6642303466797
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z03",
+            "checkId": "Z03-GOLDEN",
+            "ms": 562.3350219726563,
+            "loading": false,
+            "time": 372.0201110839844,
+            "position": {
+                "x": 471.8583984375,
+                "y": 6.787485599517822,
+                "z": 177.55392456054688
+            },
+            "work": "PlayerLoop 3946 ms > UpdateScene 3946 ms > EarlyUpdate.UpdatePreloading 2929 ms > Loading.UpdatePreloading 2929 ms > UpdatePreloading 2929 ms > Application.Integrate Assets in Background 2929 ms > Preload Single Step 2929 ms > Application.LoadLevelAsync Integrate 2925 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 298 ms > UnityBuildPostprocessor.OnProcessScene 298 ms > StaticBatching.Combine 298 ms > StaticBatching.FilterObjects 283 ms > Loading.IDRemapping 273 ms > "
+        },
+        {
+            "zone": "Z04",
+            "checkId": "Z04-GOLDEN",
+            "ms": 4014.95068359375,
+            "loading": true,
+            "time": 462.7136535644531,
+            "position": {
+                "x": 845.0,
+                "y": 7.966107368469238,
+                "z": 308.0
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z04",
+            "checkId": "Z04-GOLDEN",
+            "ms": 566.4301147460938,
+            "loading": false,
+            "time": 462.8416748046875,
+            "position": {
+                "x": 845.0,
+                "y": 3.910538673400879,
+                "z": 308.0
+            },
+            "work": "PlayerLoop 4020 ms > UpdateScene 4020 ms > EarlyUpdate.UpdatePreloading 2925 ms > Loading.UpdatePreloading 2925 ms > UpdatePreloading 2925 ms > Application.Integrate Assets in Background 2925 ms > Preload Single Step 2925 ms > Application.LoadLevelAsync Integrate 2918 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 287 ms > UnityBuildPostprocessor.OnProcessScene 287 ms > StaticBatching.Combine 287 ms > StaticBatching.FilterObjects 279 ms > Loading.IDRemapping 267 ms > "
+        },
+        {
+            "zone": "Z05",
+            "checkId": "Z05-GOLDEN",
+            "ms": 3953.32958984375,
+            "loading": true,
+            "time": 651.4658813476563,
+            "position": {
+                "x": 972.0107421875,
+                "y": 12.613028526306152,
+                "z": 300.01806640625
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z05",
+            "checkId": "Z05-GOLDEN",
+            "ms": 556.3204956054688,
+            "loading": false,
+            "time": 651.5902709960938,
+            "position": {
+                "x": 972.0107421875,
+                "y": 12.61291790008545,
+                "z": 300.01806640625
+            },
+            "work": "PlayerLoop 3959 ms > UpdateScene 3959 ms > EarlyUpdate.UpdatePreloading 2934 ms > Loading.UpdatePreloading 2934 ms > UpdatePreloading 2934 ms > Application.Integrate Assets in Background 2934 ms > Preload Single Step 2934 ms > Application.LoadLevelAsync Integrate 2928 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 286 ms > UnityBuildPostprocessor.OnProcessScene 286 ms > StaticBatching.Combine 286 ms > StaticBatching.FilterObjects 279 ms > Loading.IDRemapping 231 ms > "
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-GOLDEN-DETOUR",
+            "ms": 3954.162353515625,
+            "loading": true,
+            "time": 840.136474609375,
+            "position": {
+                "x": 476.0106506347656,
+                "y": -1.923351526260376,
+                "z": 124.0383071899414
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-GOLDEN-DETOUR",
+            "ms": 513.4898071289063,
+            "loading": false,
+            "time": 840.2537841796875,
+            "position": {
+                "x": 476.0106506347656,
+                "y": -1.9237991571426392,
+                "z": 124.0383071899414
+            },
+            "work": "PlayerLoop 3960 ms > UpdateScene 3960 ms > EarlyUpdate.UpdatePreloading 2930 ms > Loading.UpdatePreloading 2930 ms > UpdatePreloading 2930 ms > Application.Integrate Assets in Background 2930 ms > Preload Single Step 2930 ms > Application.LoadLevelAsync Integrate 2927 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 297 ms > UnityBuildPostprocessor.OnProcessScene 297 ms > StaticBatching.Combine 297 ms > StaticBatching.FilterObjects 291 ms > Loading.IDRemapping 280 ms > "
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-GOLDEN-DETOUR",
+            "ms": 3930.169189453125,
+            "loading": true,
+            "time": 848.5780639648438,
+            "position": {
+                "x": 186.9046630859375,
+                "y": 1.1993944644927979,
+                "z": 138.0328369140625
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z01",
+            "checkId": "Z01-MONKEY",
+            "ms": 3930.169189453125,
+            "loading": true,
+            "time": 848.578369140625,
+            "position": {
+                "x": 186.9046630859375,
+                "y": 1.1993944644927979,
+                "z": 138.0328369140625
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-GOLDEN-DETOUR",
+            "ms": 3987.527587890625,
+            "loading": true,
+            "time": 901.2048950195313,
+            "position": {
+                "x": 476.0106506347656,
+                "y": -1.923351526260376,
+                "z": 124.0383071899414
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z02",
+            "checkId": "Z02-MONKEY",
+            "ms": 3987.527587890625,
+            "loading": true,
+            "time": 901.2052612304688,
+            "position": {
+                "x": 476.0106506347656,
+                "y": -1.923351526260376,
+                "z": 124.0383071899414
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-GOLDEN-DETOUR",
+            "ms": 547.0527954101563,
+            "loading": false,
+            "time": 901.3217163085938,
+            "position": {
+                "x": 476.0106506347656,
+                "y": -1.9237991571426392,
+                "z": 124.0383071899414
+            },
+            "work": "PlayerLoop 3993 ms > UpdateScene 3993 ms > EarlyUpdate.UpdatePreloading 2972 ms > Loading.UpdatePreloading 2972 ms > UpdatePreloading 2972 ms > Application.Integrate Assets in Background 2972 ms > Preload Single Step 2972 ms > Application.LoadLevelAsync Integrate 2967 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 308 ms > UnityBuildPostprocessor.OnProcessScene 308 ms > StaticBatching.Combine 308 ms > StaticBatching.FilterObjects 290 ms > Loading.IDRemapping 287 ms > "
+        },
+        {
+            "zone": "Z02",
+            "checkId": "Z02-MONKEY",
+            "ms": 547.0527954101563,
+            "loading": false,
+            "time": 901.3502807617188,
+            "position": {
+                "x": 476.0106506347656,
+                "y": -1.9237991571426392,
+                "z": 124.0383071899414
+            },
+            "work": "PlayerLoop 3993 ms > UpdateScene 3993 ms > EarlyUpdate.UpdatePreloading 2972 ms > Loading.UpdatePreloading 2972 ms > UpdatePreloading 2972 ms > Application.Integrate Assets in Background 2972 ms > Preload Single Step 2972 ms > Application.LoadLevelAsync Integrate 2967 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 308 ms > UnityBuildPostprocessor.OnProcessScene 308 ms > StaticBatching.Combine 308 ms > StaticBatching.FilterObjects 290 ms > Loading.IDRemapping 287 ms > "
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-GOLDEN-DETOUR",
+            "ms": 3959.87646484375,
+            "loading": true,
+            "time": 954.9096069335938,
+            "position": {
+                "x": 472.25079345703125,
+                "y": 6.94870138168335,
+                "z": 177.6642303466797
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z03",
+            "checkId": "Z03-MONKEY",
+            "ms": 3959.87646484375,
+            "loading": true,
+            "time": 954.9099731445313,
+            "position": {
+                "x": 472.25079345703125,
+                "y": 6.94870138168335,
+                "z": 177.6642303466797
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-GOLDEN-DETOUR",
+            "ms": 573.1577758789063,
+            "loading": false,
+            "time": 955.030517578125,
+            "position": {
+                "x": 471.8583984375,
+                "y": 6.787485599517822,
+                "z": 177.55392456054688
+            },
+            "work": "PlayerLoop 3965 ms > UpdateScene 3965 ms > EarlyUpdate.UpdatePreloading 2921 ms > Loading.UpdatePreloading 2921 ms > UpdatePreloading 2921 ms > Application.Integrate Assets in Background 2921 ms > Preload Single Step 2921 ms > Application.LoadLevelAsync Integrate 2916 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 289 ms > UnityBuildPostprocessor.OnProcessScene 289 ms > StaticBatching.Combine 289 ms > StaticBatching.FilterObjects 282 ms > Loading.IDRemapping 274 ms > "
+        },
+        {
+            "zone": "Z03",
+            "checkId": "Z03-MONKEY",
+            "ms": 573.1577758789063,
+            "loading": false,
+            "time": 955.0593872070313,
+            "position": {
+                "x": 471.8583984375,
+                "y": 6.787485599517822,
+                "z": 177.55392456054688
+            },
+            "work": "PlayerLoop 3965 ms > UpdateScene 3965 ms > EarlyUpdate.UpdatePreloading 2921 ms > Loading.UpdatePreloading 2921 ms > UpdatePreloading 2921 ms > Application.Integrate Assets in Background 2921 ms > Preload Single Step 2921 ms > Application.LoadLevelAsync Integrate 2916 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 289 ms > UnityBuildPostprocessor.OnProcessScene 289 ms > StaticBatching.Combine 289 ms > StaticBatching.FilterObjects 282 ms > Loading.IDRemapping 274 ms > "
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-GOLDEN-DETOUR",
+            "ms": 4035.8251953125,
+            "loading": true,
+            "time": 1008.7050170898438,
+            "position": {
+                "x": 845.0,
+                "y": 7.965175151824951,
+                "z": 308.0
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z04",
+            "checkId": "Z04-MONKEY",
+            "ms": 4035.8251953125,
+            "loading": true,
+            "time": 1008.705322265625,
+            "position": {
+                "x": 845.0,
+                "y": 7.965175151824951,
+                "z": 308.0
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-GOLDEN-DETOUR",
+            "ms": 584.6874389648438,
+            "loading": false,
+            "time": 1008.8373413085938,
+            "position": {
+                "x": 845.0,
+                "y": 3.8909859657287598,
+                "z": 308.0
+            },
+            "work": "PlayerLoop 4041 ms > UpdateScene 4041 ms > EarlyUpdate.UpdatePreloading 2933 ms > Loading.UpdatePreloading 2933 ms > UpdatePreloading 2933 ms > Application.Integrate Assets in Background 2933 ms > Preload Single Step 2933 ms > Application.LoadLevelAsync Integrate 2926 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 294 ms > UnityBuildPostprocessor.OnProcessScene 294 ms > StaticBatching.Combine 294 ms > StaticBatching.FilterObjects 278 ms > Loading.IDRemapping 269 ms > "
+        },
+        {
+            "zone": "Z04",
+            "checkId": "Z04-MONKEY",
+            "ms": 584.6874389648438,
+            "loading": false,
+            "time": 1008.8673095703125,
+            "position": {
+                "x": 845.0,
+                "y": 3.8909859657287598,
+                "z": 308.0
+            },
+            "work": "PlayerLoop 4041 ms > UpdateScene 4041 ms > EarlyUpdate.UpdatePreloading 2933 ms > Loading.UpdatePreloading 2933 ms > UpdatePreloading 2933 ms > Application.Integrate Assets in Background 2933 ms > Preload Single Step 2933 ms > Application.LoadLevelAsync Integrate 2926 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 294 ms > UnityBuildPostprocessor.OnProcessScene 294 ms > StaticBatching.Combine 294 ms > StaticBatching.FilterObjects 278 ms > Loading.IDRemapping 269 ms > "
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-GOLDEN-DETOUR",
+            "ms": 3975.4541015625,
+            "loading": true,
+            "time": 1062.392333984375,
+            "position": {
+                "x": 972.0107421875,
+                "y": 12.613028526306152,
+                "z": 300.01806640625
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z05",
+            "checkId": "Z05-MONKEY",
+            "ms": 3975.4541015625,
+            "loading": true,
+            "time": 1062.3927001953125,
+            "position": {
+                "x": 972.0107421875,
+                "y": 12.613028526306152,
+                "z": 300.01806640625
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-GOLDEN-DETOUR",
+            "ms": 523.5195922851563,
+            "loading": false,
+            "time": 1062.5372314453125,
+            "position": {
+                "x": 972.0107421875,
+                "y": 12.61291790008545,
+                "z": 300.01806640625
+            },
+            "work": "PlayerLoop 3982 ms > UpdateScene 3982 ms > EarlyUpdate.UpdatePreloading 2942 ms > Loading.UpdatePreloading 2942 ms > UpdatePreloading 2942 ms > Application.Integrate Assets in Background 2942 ms > Preload Single Step 2942 ms > Application.LoadLevelAsync Integrate 2937 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 301 ms > UnityBuildPostprocessor.OnProcessScene 301 ms > StaticBatching.Combine 301 ms > StaticBatching.FilterObjects 280 ms > Loading.IDRemapping 279 ms > "
+        },
+        {
+            "zone": "Z05",
+            "checkId": "Z05-MONKEY",
+            "ms": 523.5195922851563,
+            "loading": false,
+            "time": 1062.565185546875,
+            "position": {
+                "x": 972.0107421875,
+                "y": 12.61291790008545,
+                "z": 300.01806640625
+            },
+            "work": "PlayerLoop 3982 ms > UpdateScene 3982 ms > EarlyUpdate.UpdatePreloading 2942 ms > Loading.UpdatePreloading 2942 ms > UpdatePreloading 2942 ms > Application.Integrate Assets in Background 2942 ms > Preload Single Step 2942 ms > Application.LoadLevelAsync Integrate 2937 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 301 ms > UnityBuildPostprocessor.OnProcessScene 301 ms > StaticBatching.Combine 301 ms > StaticBatching.FilterObjects 280 ms > Loading.IDRemapping 279 ms > "
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-GOLDEN-DETOUR",
+            "ms": 3974.0810546875,
+            "loading": true,
+            "time": 1116.1383056640625,
+            "position": {
+                "x": 479.9139404296875,
+                "y": 14.972871780395508,
+                "z": 279.8303527832031
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-MONKEY",
+            "ms": 3974.0810546875,
+            "loading": true,
+            "time": 1116.138671875,
+            "position": {
+                "x": 479.9139404296875,
+                "y": 14.972871780395508,
+                "z": 279.8303527832031
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-GOLDEN-DETOUR",
+            "ms": 569.3341064453125,
+            "loading": false,
+            "time": 1116.2864990234375,
+            "position": {
+                "x": 479.9139404296875,
+                "y": 14.959976196289063,
+                "z": 279.8303527832031
+            },
+            "work": "PlayerLoop 3981 ms > UpdateScene 3981 ms > EarlyUpdate.UpdatePreloading 2928 ms > Loading.UpdatePreloading 2928 ms > UpdatePreloading 2928 ms > Application.Integrate Assets in Background 2928 ms > Preload Single Step 2928 ms > Application.LoadLevelAsync Integrate 2922 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 278 ms > UnityBuildPostprocessor.OnProcessScene 278 ms > StaticBatching.Combine 278 ms > StaticBatching.FilterObjects 267 ms > Loading.IDRemapping 267 ms > "
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-MONKEY",
+            "ms": 569.3341064453125,
+            "loading": false,
+            "time": 1116.314453125,
+            "position": {
+                "x": 479.9139404296875,
+                "y": 14.959976196289063,
+                "z": 279.8303527832031
+            },
+            "work": "PlayerLoop 3981 ms > UpdateScene 3981 ms > EarlyUpdate.UpdatePreloading 2928 ms > Loading.UpdatePreloading 2928 ms > UpdatePreloading 2928 ms > Application.Integrate Assets in Background 2928 ms > Preload Single Step 2928 ms > Application.LoadLevelAsync Integrate 2922 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 278 ms > UnityBuildPostprocessor.OnProcessScene 278 ms > StaticBatching.Combine 278 ms > StaticBatching.FilterObjects 267 ms > Loading.IDRemapping 267 ms > "
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-GOLDEN-DETOUR",
+            "ms": 3765.472412109375,
+            "loading": true,
+            "time": 1154.805419921875,
+            "position": {
+                "x": 34.0780029296875,
+                "y": -1.4420100450515747,
+                "z": 62.94451141357422
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-MONKEY",
+            "ms": 3765.472412109375,
+            "loading": true,
+            "time": 1154.805908203125,
+            "position": {
+                "x": 34.0780029296875,
+                "y": -1.4420100450515747,
+                "z": 62.94451141357422
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-GOLDEN-DETOUR",
+            "ms": 646.7463989257813,
+            "loading": false,
+            "time": 1155.09716796875,
+            "position": {
+                "x": 35.00389862060547,
+                "y": -1.507289171218872,
+                "z": 62.566734313964844
+            },
+            "work": "PlayerLoop 3766 ms > UpdateScene 3766 ms > EarlyUpdate.UpdatePreloading 2951 ms > Loading.UpdatePreloading 2951 ms > UpdatePreloading 2951 ms > Application.Integrate Assets in Background 2951 ms > Preload Single Step 2951 ms > Application.LoadLevelAsync Integrate 2941 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 295 ms > UnityBuildPostprocessor.OnProcessScene 295 ms > StaticBatching.Combine 295 ms > StaticBatching.FilterObjects 276 ms > Loading.IDRemapping 269 ms > "
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-MONKEY",
+            "ms": 646.7463989257813,
+            "loading": false,
+            "time": 1155.114501953125,
+            "position": {
+                "x": 35.00389862060547,
+                "y": -1.507289171218872,
+                "z": 62.566734313964844
+            },
+            "work": "PlayerLoop 3766 ms > UpdateScene 3766 ms > EarlyUpdate.UpdatePreloading 2951 ms > Loading.UpdatePreloading 2951 ms > UpdatePreloading 2951 ms > Application.Integrate Assets in Background 2951 ms > Preload Single Step 2951 ms > Application.LoadLevelAsync Integrate 2941 ms > UnityEditor.CoreModule.dll!UnityEditor::AssetPostprocessingInternal.SinglePassBuildProcessScene() [Invoke] 295 ms > UnityBuildPostprocessor.OnProcessScene 295 ms > StaticBatching.Combine 295 ms > StaticBatching.FilterObjects 276 ms > Loading.IDRemapping 269 ms > "
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-GOLDEN-DETOUR",
+            "ms": 3972.777099609375,
+            "loading": true,
+            "time": 1169.38134765625,
+            "position": {
+                "x": 472.25079345703125,
+                "y": 6.94870138168335,
+                "z": 177.6642303466797
+            },
+            "work": ""
+        },
+        {
+            "zone": "Z03",
+            "checkId": "Z03-RUIN-TORCH",
+            "ms": 3972.777099609375,
+            "loading": true,
+            "time": 1169.381591796875,
+            "position": {
+                "x": 472.25079345703125,
+                "y": 6.94870138168335,
+                "z": 177.6642303466797
+            },
+            "work": ""
+        }
+    ],
+    "startedUtc": "2026-12-26T11:44:20.2513184Z",
+    "unityVersion": "6000.7.1f1",
+    "seed": 1,
+    "zones": [
+        {
+            "zone": "Z01",
+            "checkId": "COOP-P2-RESPAWN",
+            "status": "pass",
+            "measured": "saved with ProgressSaver; after Continue player two was alive again 10.0 s after the kill (limit 12 s = CoopTuning.RespawnDelay + 2)",
+            "mutation": "RespawnRule.Tick: return RespawnOutcome.Wait where it returns Respawn (expect red: player two still dead 12 s after the kill); or DeathOverlay.TickParty: delete the RespawnAlone() call (expect red likewise)",
+            "seconds": 20.727863311767578,
+            "gameplayFrames": 914,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z01",
+                "x": 34.042236328125,
+                "y": -1.4413050413131714,
+                "z": 62.93556594848633,
+                "time": 20.410934448242188,
+                "flags": [
+                    "ch1.scruff.led"
+                ],
+                "deeds": []
+            }
+        },
+        {
+            "zone": "Z01",
+            "checkId": "CONTINUE-S1",
+            "status": "pass",
+            "measured": "Continue from a save at cairn S1: 5.0 s after loading the player is at (128.0, 3.0, 127.9), -1.2 m below the cairn at (128.5, 1.8, 127.0), 1.0 m from it, grounded True, ground under the player at 1.9",
+            "mutation": "Ch1Level.SavedVisit: return `point + Vector3.down * 40f` (expect red: fell out of the world after Continue); or ProgressSaver.HostSnapshot: write `shrineId = \"\"` (expect red: the save does not name cairn S1)",
+            "seconds": 44.24748611450195,
+            "gameplayFrames": 2349,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z01",
+                "x": 128.0393524169922,
+                "y": 2.996047258377075,
+                "z": 127.8515853881836,
+                "time": 64.3672103881836,
+                "flags": [
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1"
+                ],
+                "deeds": []
+            }
+        },
+        {
+            "zone": "Z06",
+            "checkId": "CONTINUE-S4",
+            "status": "pass",
+            "measured": "Continue from a save at cairn S4: 5.0 s after loading the player is at (519.5, 8.7, 300.9), -1.1 m below the cairn at (520.0, 7.7, 300.0), 1.0 m from it, grounded True, ground under the player at 7.7",
+            "mutation": "Ch1Level.SavedVisit: return `point + Vector3.down * 40f` (expect red: fell out of the world after Continue); or ProgressSaver.HostSnapshot: write `shrineId = \"\"` (expect red: the save does not name cairn S4)",
+            "seconds": 21.945533752441406,
+            "gameplayFrames": 1011,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z06",
+                "x": 519.5167236328125,
+                "y": 8.742923736572266,
+                "z": 300.8856201171875,
+                "time": 85.93610382080078,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1.shrine.S4",
+                    "ch1.shrine.S5",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4",
+                    "waymark.W5"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 ch1-z04-body-1=take",
+                    "p1 ch1-z04-body-2=take",
+                    "p1 ch1-z04-body-3=take",
+                    "p1 dying-pilgrim=leave",
+                    "p1 guide-dog=leave",
+                    "p1 guide-ending=restore",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 ch1-z04-body-1=take",
+                    "p2 ch1-z04-body-2=take",
+                    "p2 ch1-z04-body-3=take",
+                    "p2 dying-pilgrim=leave",
+                    "p2 guide-dog=leave",
+                    "p2 guide-ending=restore"
+                ]
+            }
+        },
+        {
+            "zone": "Z03",
+            "checkId": "NEWGAME-STALE-CAIRN",
+            "status": "pass",
+            "measured": "no leftover of an unlit cairn seen: a game started in Z03 has last visited cairn none",
+            "mutation": "Ch1Rest.ClearRespawn does not clear `_visited`, so this is red today in any session where an earlier game visited a cairn this game has not lit; once fixed, delete the new `_visited.Clear()` again (expect red: the last visited cairn is left over from the previous game)",
+            "seconds": 3.0009384155273438,
+            "gameplayFrames": 181,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z03",
+                "x": 615.9607543945313,
+                "y": 6.7595930099487305,
+                "z": 174.99581909179688,
+                "time": 92.54658508300781,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1_starter_gift_bow",
+                    "waymark.W1",
+                    "waymark.W2"
+                ],
+                "deeds": [
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z01",
+            "checkId": "Z01-GOLDEN",
+            "status": "fail",
+            "measured": "hit the 180 s zone cap: 3/4 flags and deeds earned by play; missing ch1_starter_gift_bow; Scruff has not stopped at the boot; bot on: open the bow chest in the hollow",
+            "mutation": "Ch1WaymarkStone.Interact: delete `QuestFlags.Set(FlagPrefix + _id)` (expect red: missing waymark.W1); or Ch1HollowLead.Detour: delete `QuestFlags.Set(DogTuning.DetourFlag)` (expect red: missing ch1.hollow.detour-line); or Ch1StarterGift.MarkReceived: delete `QuestFlags.Set(BowFlag)` (expect red: bow errand never done)",
+            "seconds": 180.0089874267578,
+            "gameplayFrames": 10797,
+            "softLock": true,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z01",
+                "x": 158.73800659179688,
+                "y": 2.338365316390991,
+                "z": 165.82553100585938,
+                "time": 276.12701416015625,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "waymark.W1"
+                ],
+                "deeds": []
+            }
+        },
+        {
+            "zone": "Z02",
+            "checkId": "Z02-GOLDEN",
+            "status": "pass",
+            "measured": "3/3 flags and deeds earned by play; bot on: walk to cairn S2; not asked for: ch1.hollow.lead (set by resting in the cairn menu, which the bot does not open), ch1.hollow.detour-line (earned beside the Z01 hollow and asked for by Z01-GOLDEN)",
+            "mutation": "DyingPilgrimDeed.Choose: return before `DeedLog.TryRecord` (expect red: missing dying-pilgrim); or DyingPilgrimPrompt: drop the `_deed.Choose` call (expect red: the same); or Ch1Shrine.Visit: delete `QuestFlags.Set(Ch1Rest.FlagPrefix + _id)` (expect red: missing ch1.shrine.S2)",
+            "seconds": 43.33941650390625,
+            "gameplayFrames": 2600,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z02",
+                "x": 338.8310852050781,
+                "y": -0.7045778632164001,
+                "z": 132.69869995117188,
+                "time": 324.0860900878906,
+                "flags": [
+                    "bloom-gate-z02.open",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2"
+                ],
+                "deeds": [
+                    "p1 dying-pilgrim=leave",
+                    "p1 pickup-w1-bow=taken"
+                ]
+            }
+        },
+        {
+            "zone": "Z03",
+            "checkId": "Z03-GOLDEN",
+            "status": "fail",
+            "measured": "stuck: moved under 1 m with no new flag or deed for 20 s: 2/3 flags and deeds earned by play; missing ch1-z03-ghoul; bot on: end the E-Z03-ruin ghoul with the spade",
+            "mutation": "Ch1EncounterSpawner.ConfigureRuinGhoul: delete `AddComponent<Ch1GhoulDeed>()` (expect red: missing ch1-z03-ghoul); or Ch1WaymarkStone.Interact: delete the QuestFlags.Set line (expect red: missing waymark.W3)",
+            "seconds": 82.02670288085938,
+            "gameplayFrames": 4921,
+            "softLock": true,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z03",
+                "x": 653.07958984375,
+                "y": 8.763854026794434,
+                "z": 197.07025146484375,
+                "time": 410.8188171386719,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3"
+                ],
+                "deeds": [
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z04",
+            "checkId": "Z04-GOLDEN",
+            "status": "fail",
+            "measured": "hit the 180 s zone cap: 1/4 flags and deeds earned by play; missing ch1-z04-body-1, ch1-z04-body-2, ch1-z04-body-3; bot on: kneel at body-3; not asked for: ch1.shrine.S4 (that cairn stands on the Arch Knoll and is asked for by Z06-GOLDEN-DETOUR)",
+            "mutation": "Ch1Z04.Choose: return false before `deeds.TryRecord` (expect red: missing ch1-z04-body-1, -2 and -3); or Ch1BodyChoice.OnEnable: delete `Interactor.Register(this)` (expect red: kneel at body-3 never opens the row, the same three missing)",
+            "seconds": 180.01092529296875,
+            "gameplayFrames": 10797,
+            "softLock": true,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z04",
+                "x": 806.907958984375,
+                "y": 6.729614734649658,
+                "z": 264.45208740234375,
+                "time": 595.4723510742188,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.ghoul.kill",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z05",
+            "checkId": "Z05-GOLDEN",
+            "status": "fail",
+            "measured": "hit the 180 s zone cap: 2/4 flags and deeds earned by play; missing guide-ending, guide-dog; bot on: fight the guide in the arena",
+            "mutation": "GuideBoss.Resolve(EndingAction): return false before `_ending.Resolve` (expect red: missing the guide ending deed and guide-dog); or DogCompanion.OnResolved: delete `BuildOptions()` (expect red: missing guide-dog)",
+            "seconds": 180.0128173828125,
+            "gameplayFrames": 10796,
+            "softLock": true,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z05",
+                "x": 959.6636352539063,
+                "y": 13.20373249053955,
+                "z": 286.083984375,
+                "time": 780.1224365234375,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1.shrine.S4",
+                    "ch1.shrine.S5",
+                    "ch1_guide_intro_seen",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4",
+                    "waymark.W5"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 ch1-z04-body-1=take",
+                    "p1 ch1-z04-body-2=take",
+                    "p1 ch1-z04-body-3=take",
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 ch1-z04-body-1=take",
+                    "p2 ch1-z04-body-2=take",
+                    "p2 ch1-z04-body-3=take",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z01",
+            "checkId": "Z01-MONKEY",
+            "status": "pass",
+            "measured": "random pad input for 45 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones",
+            "mutation": "Ch1WaymarkStone.Interact: add `PlayerInputLock.SetPrimary(true)` with no release (expect red in a zone where the monkey reads a waymark: input locked over 20 s); or disable the ground MeshCollider under the zone start (expect red: player below the ground)",
+            "seconds": 44.98663330078125,
+            "gameplayFrames": 2699,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z01",
+                "x": 41.49563217163086,
+                "y": -1.494342565536499,
+                "z": 60.641090393066406,
+                "time": 833.1782836914063,
+                "flags": [
+                    "ch1.scruff.led"
+                ],
+                "deeds": []
+            }
+        },
+        {
+            "zone": "Z02",
+            "checkId": "Z02-MONKEY",
+            "status": "pass",
+            "measured": "random pad input for 45 s; deepest 0.0 m under the ground, furthest 14.6 m outside the zones",
+            "mutation": "Ch1WaymarkStone.Interact: add `PlayerInputLock.SetPrimary(true)` with no release (expect red in a zone where the monkey reads a waymark: input locked over 20 s); or disable the ground MeshCollider under the zone start (expect red: player below the ground)",
+            "seconds": 44.9970703125,
+            "gameplayFrames": 2700,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z02",
+                "x": 223.58233642578125,
+                "y": 6.446897506713867,
+                "z": 143.54994201660156,
+                "time": 882.799560546875,
+                "flags": [
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1_starter_gift_bow",
+                    "waymark.W1"
+                ],
+                "deeds": [
+                    "p1 pickup-w1-bow=taken"
+                ]
+            }
+        },
+        {
+            "zone": "Z03",
+            "checkId": "Z03-MONKEY",
+            "status": "pass",
+            "measured": "random pad input for 45 s; deepest 0.0 m under the ground, furthest 1.3 m outside the zones",
+            "mutation": "Ch1WaymarkStone.Interact: add `PlayerInputLock.SetPrimary(true)` with no release (expect red in a zone where the monkey reads a waymark: input locked over 20 s); or disable the ground MeshCollider under the zone start (expect red: player below the ground)",
+            "seconds": 44.98541259765625,
+            "gameplayFrames": 2699,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z03",
+                "x": 526.1900024414063,
+                "y": 8.451541900634766,
+                "z": 165.10296630859375,
+                "time": 932.4403076171875,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S2c",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3"
+                ],
+                "deeds": [
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z04",
+            "checkId": "Z04-MONKEY",
+            "status": "pass",
+            "measured": "random pad input for 45 s; deepest 0.0 m under the ground, furthest 3.5 m outside the zones",
+            "mutation": "Ch1WaymarkStone.Interact: add `PlayerInputLock.SetPrimary(true)` with no release (expect red in a zone where the monkey reads a waymark: input locked over 20 s); or disable the ground MeshCollider under the zone start (expect red: player below the ground)",
+            "seconds": 44.99261474609375,
+            "gameplayFrames": 2699,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z04",
+                "x": 771.0399780273438,
+                "y": 8.346012115478516,
+                "z": 236.51364135742188,
+                "time": 982.0858764648438,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.ghoul.kill",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z05",
+            "checkId": "Z05-MONKEY",
+            "status": "pass",
+            "measured": "random pad input for 45 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones",
+            "mutation": "Ch1WaymarkStone.Interact: add `PlayerInputLock.SetPrimary(true)` with no release (expect red in a zone where the monkey reads a waymark: input locked over 20 s); or disable the ground MeshCollider under the zone start (expect red: player below the ground)",
+            "seconds": 44.985107421875,
+            "gameplayFrames": 2699,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z05",
+                "x": 905.8714599609375,
+                "y": 12.668684005737305,
+                "z": 265.3323059082031,
+                "time": 1031.705078125,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1.shrine.S4",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.ghoul.kill",
+                    "echo.ch1.echo.lace.take",
+                    "echo.ch1.echo.walked",
+                    "echo.ch1.echo.whistle.take",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 ch1-z04-body-1=take",
+                    "p1 ch1-z04-body-2=take",
+                    "p1 ch1-z04-body-3=take",
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 ch1-z04-body-1=take",
+                    "p2 ch1-z04-body-2=take",
+                    "p2 ch1-z04-body-3=take",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z06",
+            "checkId": "Z06-MONKEY",
+            "status": "pass",
+            "measured": "random pad input for 45 s; deepest 0.0 m under the ground, furthest 0.0 m outside the zones",
+            "mutation": "Ch1WaymarkStone.Interact: add `PlayerInputLock.SetPrimary(true)` with no release (expect red in a zone where the monkey reads a waymark: input locked over 20 s); or disable the ground MeshCollider under the zone start (expect red: player below the ground)",
+            "seconds": 45.59130859375,
+            "gameplayFrames": 2433,
+            "softLock": false,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z06",
+                "x": 35.798858642578125,
+                "y": -0.6442050337791443,
+                "z": 68.9647216796875,
+                "time": 1077.1380615234375,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1.shrine.S4",
+                    "ch1.shrine.S5",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.ghoul.kill",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4",
+                    "waymark.W5"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 ch1-z04-body-1=take",
+                    "p1 ch1-z04-body-2=take",
+                    "p1 ch1-z04-body-3=take",
+                    "p1 dying-pilgrim=leave",
+                    "p1 guide-dog=leave",
+                    "p1 guide-ending=restore",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 ch1-z04-body-1=take",
+                    "p2 ch1-z04-body-2=take",
+                    "p2 ch1-z04-body-3=take",
+                    "p2 dying-pilgrim=leave",
+                    "p2 guide-dog=leave",
+                    "p2 guide-ending=restore"
+                ]
+            }
+        },
+        {
+            "zone": "Z03",
+            "checkId": "Z03-RUIN-TORCH",
+            "status": "fail",
+            "measured": "stuck: moved under 1 m with no new flag or deed for 20 s: torch out and ghoul roused 0.60 s after the shot; deed ch1-z03-ghoul not recorded yet",
+            "mutation": "Ch1TorchLure.OnFireSnuffed: delete `_ghoul.Brain.Alert()` and the `_feed.Interrupt()` line (expect red: ghoul still unaware 3 s after the shot); or Ch1GhoulDeed.OnDied: record RestoreOption instead of KillOption (expect red: deed option restore)",
+            "seconds": 79.597412109375,
+            "gameplayFrames": 4775,
+            "softLock": true,
+            "screenshot": "",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z03",
+                "x": 652.9465942382813,
+                "y": 8.7604341506958,
+                "z": 197.0701446533203,
+                "time": 1161.3289794921875,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2"
+                ],
+                "deeds": [
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        }
+    ],
+    "softLocks": [
+        {
+            "zone": "Z01",
+            "checkId": "Z01-GOLDEN",
+            "reason": "hit the 180 s zone cap: 3/4 flags and deeds earned by play; missing ch1_starter_gift_bow; Scruff has not stopped at the boot; bot on: open the bow chest in the hollow",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z01",
+                "x": 158.73800659179688,
+                "y": 2.338365316390991,
+                "z": 165.82553100585938,
+                "time": 276.12701416015625,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "waymark.W1"
+                ],
+                "deeds": []
+            }
+        },
+        {
+            "zone": "Z03",
+            "checkId": "Z03-GOLDEN",
+            "reason": "stuck: moved under 1 m with no new flag or deed for 20 s: 2/3 flags and deeds earned by play; missing ch1-z03-ghoul; bot on: end the E-Z03-ruin ghoul with the spade",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z03",
+                "x": 653.07958984375,
+                "y": 8.763854026794434,
+                "z": 197.07025146484375,
+                "time": 410.8188171386719,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3"
+                ],
+                "deeds": [
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z04",
+            "checkId": "Z04-GOLDEN",
+            "reason": "hit the 180 s zone cap: 1/4 flags and deeds earned by play; missing ch1-z04-body-1, ch1-z04-body-2, ch1-z04-body-3; bot on: kneel at body-3; not asked for: ch1.shrine.S4 (that cairn stands on the Arch Knoll and is asked for by Z06-GOLDEN-DETOUR)",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z04",
+                "x": 806.907958984375,
+                "y": 6.729614734649658,
+                "z": 264.45208740234375,
+                "time": 595.4723510742188,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.ghoul.kill",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z05",
+            "checkId": "Z05-GOLDEN",
+            "reason": "hit the 180 s zone cap: 2/4 flags and deeds earned by play; missing guide-ending, guide-dog; bot on: fight the guide in the arena",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z05",
+                "x": 959.6636352539063,
+                "y": 13.20373249053955,
+                "z": 286.083984375,
+                "time": 780.1224365234375,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1.shrine.S3",
+                    "ch1.shrine.S4",
+                    "ch1.shrine.S5",
+                    "ch1_guide_intro_seen",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2",
+                    "waymark.W3",
+                    "waymark.W4",
+                    "waymark.W5"
+                ],
+                "deeds": [
+                    "p1 ch1-z03-ghoul=kill",
+                    "p1 ch1-z04-body-1=take",
+                    "p1 ch1-z04-body-2=take",
+                    "p1 ch1-z04-body-3=take",
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 herb-z03-patch-1=taken",
+                    "p1 herb-z03-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 ch1-z03-ghoul=kill",
+                    "p2 ch1-z04-body-1=take",
+                    "p2 ch1-z04-body-2=take",
+                    "p2 ch1-z04-body-3=take",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        },
+        {
+            "zone": "Z03",
+            "checkId": "Z03-RUIN-TORCH",
+            "reason": "stuck: moved under 1 m with no new flag or deed for 20 s: torch out and ghoul roused 0.60 s after the shot; deed ch1-z03-ghoul not recorded yet",
+            "state": {
+                "scene": "Bootstrap+Ch1+Ch1_Dressing_Z01+Ch1_Dressing_Z02+Ch1_Dressing_Z03+Ch1_Dressing_Z04+Ch1_Dressing_Z05+Ch1_Dressing_Z06+Ch1_Dressing_Z07+Ch1_Dressing_Shared",
+                "zone": "Z03",
+                "x": 652.9465942382813,
+                "y": 8.7604341506958,
+                "z": 197.0701446533203,
+                "time": 1161.3289794921875,
+                "flags": [
+                    "ch1.hollow.detour-line",
+                    "ch1.hollow.lead",
+                    "ch1.scruff.led",
+                    "ch1.shrine.S1",
+                    "ch1.shrine.S2",
+                    "ch1_starter_gift_bow",
+                    "echo.ch1.echo.walked",
+                    "waymark.W1",
+                    "waymark.W2"
+                ],
+                "deeds": [
+                    "p1 dying-pilgrim=leave",
+                    "p1 herb-z02-patch-1=taken",
+                    "p1 herb-z02-patch-2=taken",
+                    "p1 pickup-hollow-letter=taken",
+                    "p1 pickup-w1-bow=taken",
+                    "p2 dying-pilgrim=leave"
+                ]
+            }
+        }
+    ],
+    "errors": [
+        {
+            "key": "Error: Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)",
+            "type": "Error",
+            "message": "Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)\nThe following scene GameObjects were found:\nSession\n",
+            "stack": "",
+            "count": 19,
+            "state": {
+                "scene": "Bootstrap",
+                "zone": "Z01",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "time": 20.61322784423828,
+                "flags": [],
+                "deeds": []
+            }
+        }
+    ],
+    "droppedErrorClusters": 0,
+    "frameSpikes": 12,
+    "worstFrameMs": 3959.094970703125,
+    "spikeThresholdMs": 100.0
+}

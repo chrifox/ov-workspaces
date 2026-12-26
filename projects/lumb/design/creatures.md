@@ -85,7 +85,7 @@ Replaces the cur. A feral boar, not a Shade monster. **Family (T-813):** a group
 - Dark state only, no balanced version. Teal veins and orange bulbs over the existing black film; the orange glows faintly so it reads coming out of fog.
 - Ordinary ghouls are kill-only, with no kneel. The Ch1 Draw targets are the Z05 boss and the three mini-bosses (the cellar orderly, the mine steward, the marsh walker), each a corrupted person (D-213); rules in `coop-story-plan-final.md` section 6.
 - **Rise again (D-165, T-810).** A killed ghoul is Downed, not Dead: it rises after 12 s at 50% health with a stir tell (eye flicker, 3 s) unless a player holding the gravedigger's spade hits it. The spade is a unique Mainhand weapon found in a half-dug grave 15 to 25 m off the road beside cairn 1, hinted by Scruff and a cut-mark stone at the grave's head (inspect line: "Gravedigger's spade. Edge worn bright."); the spade stands in its own dirt mound beside the grave and can only be taken once the grave slab is pushed open (T-915), and the journal note "The gravedigger's mark" (find-spade-grave) inside says the spade ends ghouls for good; one item, whoever holds it ends ghouls (no second spade or fist burial). It replaces the T-741 unkillable ghoul plan. Constants: `EnemyTuning.GhoulRise*`, `GhoulStirTell`.
-- Open: whether a Tana left kneeling (skip) is later met as a Shade ghoul.
+- Settled (author 2026-12-26): a Tana left behind dies, so she is not met later.
 
 ## 5. Per-chapter wildlife
 

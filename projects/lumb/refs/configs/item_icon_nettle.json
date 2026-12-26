@@ -1,0 +1,8 @@
+{
+  "output": "B:/Users/confo/ov-workspace/.cache/item_icon_nettle_stage",
+  "size": 256,
+  "grey": 0.5,
+  "items": [
+    {"name": "item_herb_nettle", "model": "B:/Users/confo/repos/lumb/Assets/Scenery/Content/Ch1/Props/Ch1_Nettle.fbx"}
+  ]
+}

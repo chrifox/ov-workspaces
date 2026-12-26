@@ -53,7 +53,7 @@ Fixed by the author: the Draw, Elias and Alma, Bleklund and the tally stick, cai
 | Ch | Journal line (PROPOSAL) | What pays off |
 |---|---|---|
 | 1 | "Reach the cliff foot." | The Draw; the figure or residue it leaves |
-| 2 | "Climb. The arches are above." | Sense truth after a Restore of Tana, sense life after an Absorb; a kneeling figure at the switchback after Leave |
+| 2 | "Climb. The arches are above." | Sense truth after a Restore of Tana, sense life after an Absorb; nothing at the switchback after Leave, because Tana dies when left (author 2026-12-26) |
 | 3 | "Cross the rim. Do not stay." | Light-area cairns: light is the other way to stop |
 | 4 | "Find the way up through the water." | Restore seeps back up; absorb shows in the vein |
 | 6 | "Reach the gate. Decide what you will pay." | Gate takes one keepsake. Which keepsake is likeliest is OPEN for the author |
@@ -95,7 +95,7 @@ Tana, mid-late 30s: tired, exact, never noble. She has walked seven pilgrim part
 
 **Scruff (D-165, T-807).** Comes out of the trees with glowing amber eyes, barks and leads to cairn 1, then is the Ch1 guide with freedom to explore. He never lunges and is never targetable. Tana waits at the arena.
 
-**Boss.** Kneels at 1 HP. "Now." Restore: the black runs from her left arm into the ground, arm clears, one pale ring stays, 4 s silence, "Scruff." Scruff then goes to the players: a prompt lets a player take him (D-077: Restore only, no kill option; a taken dog follows through the Ch1 demo with no combat). Absorb: she ends, coat and staff stay, Scruff lies on her and is scared of the player (he cannot be taken). Leave: walk 14 m, "Scruff. Here.", she stays kneeling.
+**Boss.** Kneels at 1 HP. "Now." Restore: the black runs from her left arm into the ground, arm clears, one pale ring stays, 4 s silence, "Scruff." Scruff then goes to the players: a prompt lets a player take him (D-077: Restore only, no kill option; a taken dog follows through the Ch1 demo with no combat). Absorb: she ends, coat and staff stay, Scruff lies on her and is scared of the player (he cannot be taken). Leave: every living player walks out of the arena, "Scruff. Here.", she succumbs and dies, with no reward, scar or essence. The mid-fight offer stays open until a player chooses or strikes her again (author 2026-12-26).
 
 ## 5. Chapter 1 beat sheet and script
 
@@ -127,7 +127,7 @@ Protagonists never speak. **Every spoken line is six words or fewer; there is no
 | 26 | Z06 (optional) | Arch knoll, S4, one spider guard, lookout | | |
 | 27 | S5 | Rest before the arena. One lit torch at the arena edge | rest | each rests |
 | 28 | Boss | Tana sick against a cairn. "Hurt, and still walking." "Stay back. It's spreading." "Don't let him watch." Transform: "Hnh. Damn it." Phases: "Back." / "Not you. Not-- go." Kneel at 1 HP: "Now." Restore, Absorb or Leave as section 4 | | |
-| 29 | Cliff foot, look-back (6 s, skippable after 1 s, one shared viewport) | Chain of teal cairns down the valley; restore rings wide, absorb narrow. Restore: cliff scar one band thicker, faint stain at the Z02 river, a warm point at S5 (optional). Absorb: rings narrow, new vein in the foreground, Scruff sits by the coat and staff. Mixed: absorb result, one vein hand and one clean hand. Leave: kneeling black figure and a dog, light gutters | | |
+| 29 | Cliff foot, look-back (6 s, skippable after 1 s, one shared viewport) | Chain of teal cairns down the valley; restore rings wide, absorb narrow. Restore: cliff scar one band thicker, faint stain at the Z02 river, a warm point at S5 (optional). Absorb: rings narrow, new vein in the foreground, Scruff sits by the coat and staff. Mixed: absorb result, one vein hand and one clean hand. Leave: a dog by her coat, no figure, light gutters | | |
 
 **Optional areas (unordered branches, `ch1-zone-briefs.md`).** Z01a pilgrim camp, Z01b ledge, Z01c sheepfold, Z02a cut-bank cave, Z03a plague cellar (the orderly), Z03b roof ledge, Z04a rim fen and bone pit, Z04b drift mine (the steward), Z06a tor chambers, Z07a to Z07c far bank (the marsh walker). Each mini-boss kneels and is a Draw target. None is needed to finish the chapter.
 
@@ -147,7 +147,7 @@ A kneeling corrupted person only: the four targets in section 0. Never standing 
 | You | clears one scar, closes one wound, refills stamina, no pip | +1 pip (cap 2), scar -10% max stamina (cap 2), vein segment |
 | Cairn ring | ~12 m | ~6 m |
 
-**The kneel:** 2.0 s settle so both players get equal reaction time; nothing is timed until a player commits. Leave is walking 14 m away; in co-op both players must be 14 m out (open for review, D-187).
+**The kneel:** 2.0 s settle so both players get equal reaction time; nothing is timed until a player commits. Leave is walking 14 m away; in co-op both players must be 14 m out (open for review, D-187). At Tana, Leave is leaving the arena instead: every living player outside it (author 2026-12-26).
 
 **Resolution (shared decision window, D-187).**
 1. After the settle, the first commit opens a window of 4 s [guess] for every present player (D-187 has it open right after the settle; the build opens it at the first commit). Each commits Restore, Absorb or Leave and sees the others' commit state. It resolves when all have committed or the window ends, so no player wins by reflex. The world follows Absorb if any player absorbed; every ledger records its own verb.
