@@ -2,7 +2,7 @@
 
 Status: current as of 2026-12-20 (terrain and landmarks reworked 2026-12-10; optional zones, cellar, mine and far bank added by D-211 to D-215, see `ch1-zone-briefs.md`)
 
-> **AMENDMENT 2026-12-14 (T-808, author feedback in `ch1-feedback-2026-12-14.md`). Wins over any line below that conflicts.**
+> **AMENDMENT 2026-12-14 (T-808, author feedback in `archive/design/ch1-feedback-2026-12-14.md`). Wins over any line below that conflicts.**
 > - There is no Snett and no Z00. A new game starts on the river bank at the west end of Z01 (spawn about (34,297)), wounded, with no weapons, torch or gear; Player 2 wakes a little way down the river (`spawn-p2`). A worn path runs from the bank up to the road at about (84,226) and on to cairn 1. Both pilgrims spawn at yaw 35, looking up that path toward the road glimpses (T-1030; `Ch1SpawnFacingTests`).
 > - The pilgrims came to fish and have never met Tana. No names are spoken at the wake. A fishing rod, a bait tin and two creels lie on the bank as props (marker kind `glimpse`, props `rod`, `bait-tin`, `creel`) with a line on the rod only: "Split cane. The line is still wet." No fishing mechanic.
 > - The Tana opening fight, the forced-sprint run, the run obstacles (`run-jump-1`, the tree fall), the pinned-guide crest and the chipped blade are deleted. The Scruff lead (T-807), the dog guide (T-814) and the boss intro (T-815) replace them.

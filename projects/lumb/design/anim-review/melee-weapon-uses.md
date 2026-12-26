@@ -51,7 +51,7 @@ Shortlist for the demo: sword baseline, hatchet, mace, dagger. Spear and two-han
 ## Open points
 
 - Clips are Mixamo S&S: left arm holds the shield; every attack will show the shield arm in the guard pose, so two-hand weapons will clip against the off-hand unless the pose is overridden or a new set is sourced.
-- Numbers need a tuning pass against the tuning table in the demo contract (item 2). Update `design/playtest.md` coupling table if weapon ids change.
+- Numbers need a tuning pass against the tuning table in the demo contract (item 2). Update `archive/design/playtest.md` coupling table if weapon ids change.
 
 ## Author decisions (2026-12-14)
 

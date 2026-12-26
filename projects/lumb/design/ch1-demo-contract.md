@@ -19,7 +19,7 @@ Rubric reference (was "a named reference", none existed): the written anchors he
 
 ## Supporting technical layers
 
-1. Complete (SETTLED): source is design/ch1-plan.md plus design/ch1-world-rework-plan.md (D-148). Items cut in either are excluded; one gate item per remaining beat, zone, deed and ending.
+1. Complete (SETTLED): source is design/ch1-plan.md plus archive/design/ch1-world-rework-plan.md (D-148). Items cut in either are excluded; one gate item per remaining beat, zone, deed and ending.
 2. Playable (SETTLED): five runs from the river bank to the end card: solo restore, solo kill, solo skip, one co-op, one save/load. Each starts at the main menu and ends back at it; at least one is driven through a gamepad device.
 3. Stable (SETTLED): 60 fps average with the 1% low at 45 or higher in every zone; zero exceptions in the log. Measured as main-thread frame time (median 16.6 ms or less, 99th percentile 22.2 ms or less, best of 3 samples of 10 s) because batchmode fps on a machine shared with other runs is noisy. `Debug.LogError` counts as an exception.
 4. Clean (SETTLED): the only accepted placeholder is a missing model as a tinted primitive that reads as what it represents (D-148). Default materials, player-rig NPCs, missing sounds and placeholder UI fail. "Missing sound" means the event plays no clip; an existing clip reused as a stand-in passes (see Waivers).
@@ -84,3 +84,35 @@ The registry (X) and plan list (CP) are data rows in the runner, written once fr
 4. PlayMode tests in batchmode render the game camera and play audio events on this machine; if frame time is not representative, ST-FPS falls back to draw-call, triangle and GC budgets per zone.
 5. The Worker tool allowlist (`Bash(*Unity.exe*)`) cannot launch a built player, so BLD proves the build only; launching it is the author's ad hoc check.
 6. Injected input (Input System test devices) can drive two local players for the co-op run.
+
+## What the demo proves
+
+One beat per pillar, and the check that covers it. A check proves the rules work. The author judges feel and look in game.
+
+### Combat
+- Beat: the lone boar at Z01 (snort, scrape, 1.5 s head-low freeze; lock-on, dodge, swap).
+- Check: `Ch1BoarEncounterTests` (EditMode).
+
+### Co-op
+- Beat: two pilgrims wake on the river bank; the co-op boost ledge above the Z01 hollow.
+- Check: `CoopFollowUpTests` (EditMode).
+
+### Deeds on the body
+- Beat: a wound leaves a scar at the site it was taken.
+- Check: `PlayerScarsTests` (EditMode).
+
+### Agency
+- Beat: the Tana ending at Z05, with unlabelled choices and lasting outcomes.
+- Check: `GuideEndingOutcomeTests` (EditMode).
+
+### Feel
+- Beat: the near-silent Z04 ring.
+- Check: `Ch1ZoneLookTests` (EditMode).
+
+### Length
+Main path about 18.5 min, optional about 9 to 11 min (D-212). This is the design figure: no timed playthrough is on record.
+
+### Review items closed without work
+- M-18 (jump and crouch unused on the route): deferred to the map rework (D-208).
+- M-24 (revisit and backtrack design): deferred to the map rework (D-208).
+- M-42 (timing assists): dropped. No timing assists.

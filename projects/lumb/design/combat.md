@@ -150,3 +150,15 @@ Answers are recorded here as they are decided.
 - Hit-stop: `HitFeelStop` froze the animator while the swing timer kept running, so the swing ended up to 0.25 s ahead of the animation; `CombatAttacker` now ticks at `HitFeelStop.SwingScale`, and `HitStopDriftTests` keeps the drift under one frame.
 - Audit (T-932, code and tests): `EnemyTimingAuditTests` and `BossTimingAuditTests` check that every enemy and guide boss clip strike frame lands on the end of `AttackSpec.Windup` (where the hitbox opens), that each windup leaves time to guard inside the parry windows, that the boss parry window is the tighter `BossParryWindow`, and that enemy bodies carry no `CombatAttacker`, so enemy swings never get the player's strike assist. Clip events beyond the sampled strike fractions need a play run.
 - Not done here: the Aquifer and Cliff bosses keep their health pools (not Chapter 1).
+
+## 12. Torch swing (T-766)
+
+- Attack: Torch_Attack02 (trimmed 0.10-0.48) then Torch_Combo05_1 (AttackPlan.TorchSteps = 2). A third press restarts at step 0. Windup, active, recovery and stamina are unchanged.
+- Damage: base 2.5 (WeaponLoadout.TorchDamage), step 1 is 2.875 (1.15 follow-up). Fist jab is 5.
+- Hit effect (TorchHitFx, only on a landed Hit or Kill, torch lit; none on miss, block, parry or a snuffed torch):
+  - Embers: 12 (step 0) / 16 (step 1), life 0.55 s, speed 1.5-3.5 / 2-4.5, size 0.03-0.06, gravity 0.6, orange to red.
+  - Flash: one point light 0.15 m along the normal, colour (1, 0.62, 0.25), intensity 3.5 / 5.0, range 4 / 5, linear fade over 0.12 s, no shadows, replaced by a new hit, skipped when 4 lights are active.
+  - Flare (TorchFireView.Flare): flame rate x2 and size x1.4 for 0.25 s, ease back over 0.15 s, 6-particle burst, torch light x1.3 for 0.2 s, flame particles capped at 40.
+  - At most 2 ember bursts alive per player; the oldest is destroyed.
+- Not built: puff and smoke wisps, audio cues (no clips yet), scorch.
+- Co-op: TorchHitFx is per player.

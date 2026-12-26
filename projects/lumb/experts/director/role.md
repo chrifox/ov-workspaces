@@ -14,6 +14,6 @@ mode        = "auto"
 
 ## Knowledge
 
-- Unity repo is B:/Users/confo/repos/lumb. Design docs are in the ov workspace design/ folder; master story plan is design/coop-story-plan-final.md.
+- Unity repo is B:/Users/confo/repos/lumb. Read design docs with `ov doc list` and `ov doc get <path>`, never from the workspace folder; master story plan is design/coop-story-plan-final.md.
 - Tana's scream audio: Assets/Game/Audio/TanaScream.cs, ScreamFragments.cs.
 - Starter loadout: Assets/Game/Items/Starter/StarterLoadout.cs.

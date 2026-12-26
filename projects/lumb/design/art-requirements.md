@@ -218,3 +218,9 @@ Each chapter storyboard follows the Ch1 form in `ch1-zones.md` and `ch1-plan.md`
 - The ruler's child stays unnamed until needed (D-145); the lintel art carries no name.
 - Telegraph sentences per creature before boss and creature sheets are briefed.
 - How many state redraws can be afforded: if budget is tight, do dark and light only for Ch2 Z01, Ch3 Z04, Ch4 Z03, Ch6 Z03 and Ch7 Z04.
+
+## 10. Ch1 placeholders to replace (monkey art)
+
+| Placeholder | Where | Replace with |
+|---|---|---|
+| Held spade grip (T-915) | `GripTable` row `(spade, Bone)` places the shaft midpoint at the sword bone grip point; numbers were derived without seeing the pose, the author checks the look in hand | Author tweaks the row in `GripTable` if the blade or hand sits wrong |

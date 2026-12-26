@@ -86,7 +86,7 @@ Clip names are proposed. Core set per melee type: idle, walk, run, strafe (x4 or
 ## Constraints
 
 - Co-op, Ch1 and the torch flow rely on the current loadout. Ch1 players wake gearless and take the sword and shield from cairn 1 (D-165, D-182). Do not change Ch1 loadouts.
-- Playtest bot (`design/playtest.md` coupling table): any change to weapon ids, classes or tuning constants touches checks. Update `Assets/Game/Playtest` and that doc in the same change.
+- Playtest bot (`archive/design/playtest.md` coupling table): any change to weapon ids, classes or tuning constants touches checks. Update `Assets/Game/Playtest` and that doc in the same change.
 - QA scenarios: player animation rows are added only when a clip is added. Player shots only front and left side.
 - Items: no loot treadmill, so each type is a few hand-placed finds, not random drops.
 - Animation source: Mixamo or Mesh2Motion (existing pipeline) or `unity-tools` in Blender. Blender runs need author approval first.
