@@ -1,0 +1,28 @@
+{
+ "entries": [
+  {
+   "name": "elias",
+   "model": "candidate/PlayerMale.fbx",
+   "mesh": "PlayerMale_Mesh",
+   "body_albedo": "../../../../../../repos/lumb/Assets/Art/Player/Male/male_albedo.png",
+   "head_albedo": "../../../../../../repos/lumb/Assets/Art/Player/Male/male_head_albedo.png",
+   "output": "candidate/male_albedo.png"
+  }
+ ],
+ "report": "skin_measure_elias.json",
+ "hand_bones": [
+  "Hand"
+ ],
+ "forearm_bones": [
+  "ForeArm"
+ ],
+ "tuning": {
+  "max_darken": 30.0,
+  "max_lighten": 30.0,
+  "smooth_radius": 0.008,
+  "neck_reach": 0.03,
+  "wrist_strength": 0,
+  "chroma_floor": 0.0,
+  "light_floor": 0.0
+ }
+}

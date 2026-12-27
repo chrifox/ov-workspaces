@@ -1,0 +1,28 @@
+{
+ "entries": [
+  {
+   "name": "alma",
+   "model": "candidate/PlayerFemale.fbx",
+   "mesh": "PlayerFemale_Mesh",
+   "body_albedo": "../../../../../../repos/lumb/Assets/Art/Player/Female/female_albedo.png",
+   "head_albedo": "../../../../../../repos/lumb/Assets/Art/Player/Female/female_head_albedo.png",
+   "output": "candidate/female_albedo.png"
+  }
+ ],
+ "report": "skin_measure_alma.json",
+ "hand_bones": [
+  "Hand"
+ ],
+ "forearm_bones": [
+  "ForeArm"
+ ],
+ "tuning": {
+  "max_darken": 30.0,
+  "max_lighten": 30.0,
+  "smooth_radius": 0.008,
+  "neck_reach": 0.03,
+  "wrist_strength": 0,
+  "chroma_floor": 0.0,
+  "light_floor": 0.0
+ }
+}

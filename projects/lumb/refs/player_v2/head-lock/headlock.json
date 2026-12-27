@@ -1,0 +1,76 @@
+{
+ "entries": [
+  {
+   "name": "elias",
+   "model": "../../../../../../repos/lumb/Assets/Art/Player/PlayerMale.fbx",
+   "mesh": "PlayerMale_Mesh",
+   "output": "candidate/PlayerMale.fbx",
+   "front": [
+    -0.0555,
+    0.805
+   ],
+   "back": [
+    0.0601,
+    0.828
+   ],
+   "blend": 0.08,
+   "spread": 0.09
+  },
+  {
+   "name": "alma",
+   "model": "../../../../../../repos/lumb/Assets/Art/Player/PlayerFemale.fbx",
+   "mesh": "PlayerFemale_Mesh",
+   "output": "candidate/PlayerFemale.fbx",
+   "front": [
+    -0.0068,
+    0.827
+   ],
+   "back": [
+    0.0832,
+    0.8455
+   ],
+   "blend": 0.06,
+   "refine": {
+    "front": [
+     -0.03,
+     0.738
+    ],
+    "back": [
+     0.06,
+     0.772
+    ],
+    "width": 0.042,
+    "passes": 150,
+    "reach": 0.008,
+    "above": 0.028,
+    "crease": {
+     "at": [
+      0.046,
+      0.832
+     ],
+     "radius": 0.035,
+     "passes": 150
+    },
+    "hair": [
+     0.016,
+     0.0475
+    ]
+   },
+   "base": {
+    "front": [
+     -0.03,
+     0.742
+    ],
+    "back": [
+     0.06,
+     0.752
+    ],
+    "sides": [
+     0.04,
+     0.09
+    ]
+   },
+   "keep": 0.9
+  }
+ ]
+}
