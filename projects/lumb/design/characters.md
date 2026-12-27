@@ -40,6 +40,8 @@ Status: current as of 2026-12-10. Source: D-139, D-144 and `coop-story-plan-fina
 
 ## Worn gear
 
+Build standard for hair and worn gear (shapes, bones, textures, budgets, fit over the tunic): `hair-and-gear.md`.
+
 Both pilgrims wear the same set, each with their own strap colour. Approved pictures: concept board, Equipment (worn), Worn gear. Where a picture and this list differ, this list wins.
 
 | Piece | Elias | Alma |

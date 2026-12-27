@@ -1,0 +1,14 @@
+neck cord closest mm -4.1
+tunic bones reproduce the game's tunic, mm error 0.25
+vertices 13284 triangles 25732 pivots {'tail': [0.057, -0.152, 1.223], 'satchel': [-0.16, -0.125, 1.077], 'herbs': [-0.031, -0.145, 1.096], 'bedroll': [0.0, 0.268, 0.98], 'stick': [-0.001, -0.076, 1.456]}
+tail     outward deg: Idle 0..2 | Walk 0..6 | Run 0..16   sideways deg: Idle 0..0 | Walk -4..5 | Run -15..17
+satchel  outward deg: Idle 0..1 | Walk 0..17 | Run 1..55   sideways deg: Idle 0..0 | Walk -3..5 | Run -16..15
+herbs    outward deg: Idle 0..6 | Walk 6..10 | Run 0..42   sideways deg: Idle 0..0 | Walk -4..5 | Run -17..18
+stick    outward deg: Idle 20..30 | Walk 20..28 | Run 16..62   sideways deg: Idle 0..0 | Walk -3..4 | Run -7..10
+bedroll pushed back cm {'Idle_A': 0.0, 'Walk': 0.0, 'Run_Female': 0.3}
+deepest point below the cloth surface, mm: {'satchel': {'Idle': 0.0, 'Walk': 5.2, 'Run': 25.7}, 'herbs': {'Idle': 6.2, 'Walk': 6.7, 'Run': 19.7}, 'stick': {'Idle': 0.0, 'Walk': 0.0, 'Run': 29.9}, 'bedroll': {'Idle': 2.2, 'Walk': 2.0, 'Run': 25.5}, 'strap': {'Idle': 8.1, 'Walk': 10.4, 'Run': 10.4}, 'belt': {'Idle': 0.0, 'Walk': 0.0, 'Run': 2.5}}
+arms/hands into gear, cm (share of frames over 3 mm): {'satchel': {'Walk': (0.9, '4%'), 'Run': (2.7, '31%')}, 'herbs': {'Run': (2.2, '10%')}, 'bedroll': {'Run': (3.3, '43%')}}
+strap length change % -8.8 5.9 lift max mm 28.1
+belt length change % -7.8 0.7 lift max mm 9.5
+twitch cm/frame3 (tunic itself 8.5) {'tail': [0.0, 0.4, 1.8], 'satchel': [0.0, 0.4, 3.3], 'herbs': [0.1, 0.4, 1.9], 'stick': [0.1, 1.0, 2.3], 'bedroll': [0.1, 0.5, 2.4], 'strap': [0.0, 0.8, 3.2]}
+braid moved out cm {'Idle': 0.0, 'Walk': 0.0, 'Run': 0.0}

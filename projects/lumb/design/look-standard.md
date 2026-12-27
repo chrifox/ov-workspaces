@@ -4,6 +4,8 @@
 Semi-realistic stylised materials; lighting does the heavy lifting (concept.md). Not painterly, not photoreal.
 Cloth is matte (smoothness 0.12), skin keeps its mask-map smoothness, no glow on the body.
 
+Hair and worn gear have their own standard: `hair-and-gear.md`.
+
 ## Texel density
 Measured on the installed assets. Targets are minimums for new or changed character assets.
 
@@ -36,6 +38,11 @@ Comparison render: `compare_pilgrims.py`, output in `refs/player_v2/shots/t976_*
 Body, head and lid materials use `Lumb/SkinLit`: URP Lit plus a red-shifted wrap at the light-to-shadow edge and a second, sharper highlight. Hair (scatter map G) gets neither. Low tier draws plain lit.
 Tested: at the edge, red/green is at least 1.3x URP Lit and the ramp at least 1.2x wider; front-lit mid-tones are within 5% of URP Lit.
 Thin skin (scatter map R: ears, nose, fingers) lets the sun and the torch through from behind, tinted red and gone in shadow (T-1118, `SkinTransmissionTests`). This is transmitted light, not emission: "no glow on the body" still bans emission.
+
+## Hair shading (T-1128, `HairLitTests`)
+Hair strips use `Lumb/HairLit`: URP Lit cut out by the albedo alpha (no blending, two-sided), with casts and receives shadows.
+On top: two broad highlights across the strands (a pale one and a hair-coloured one) that move with the light, and a rim from lights behind, which is how the moon rim reads. Nothing is emissive. Low tier draws plain lit.
+V runs root to tip, as in `hair-and-gear.md`; the highlight direction comes from it. `_MaskMap`: R shifts the highlight per clump (white = no shift), G occlusion, A smoothness. B (root-to-tip) is not used yet.
 
 ## Ground and water (T-1097)
 Flat ground in Chapter 1 and the main menu share `Ch1GroundCover.hlsl`. Terrain is matte: smoothness at most 0.2 outside the waterline, Shade decay patches stay black and matte, and no screen-space reflections on the ground. Ground fog stays. Only water reflects: screen, then river probe.

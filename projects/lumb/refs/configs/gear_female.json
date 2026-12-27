@@ -1,0 +1,33 @@
+{
+  "body": "Assets/Art/Player/PlayerFemale.fbx",
+  "cloth": "Assets/Resources/Clothing/ClothBonesFemale.bytes",
+  "fabrics": "Assets/Resources/Clothing/Fabrics",
+  "out": "Assets/Resources/Gear",
+  "import_scale": 1.8367,
+  "suffix": "_Female",
+  "size": {
+    "female": true,
+    "strap_width": 0.04,
+    "shoulder_x": 0.112,
+    "shoulder_z": 1.45,
+    "hip_z": 1.0,
+    "ring_x": -0.01,
+    "tail": 0.15,
+    "flat": [0.15, 0.17, 0.034],
+    "round": 0.036,
+    "round_x": -0.062,
+    "roll_radius": 0.085,
+    "roll_length": 0.46,
+    "roll_z": 0.95,
+    "neck_z": 1.485,
+    "chest_z": 1.385,
+    "stick": [0.098, 0.01]
+  },
+  "items": {
+    "Gear_Strap": {"triangles": 3000, "materials": ["leather", "accent", "rope", "iron", "bone"]},
+    "Gear_PouchFlat": {"triangles": 2000, "materials": ["leather", "accent", "rope"]},
+    "Gear_PouchRound": {"triangles": 1500, "materials": ["leather", "rope"]},
+    "Gear_Bedroll": {"triangles": 3000, "materials": ["rope", "wool"]},
+    "Gear_Tally": {"triangles": 800, "materials": ["rope", "wood"]}
+  }
+}
