@@ -1,0 +1,51 @@
+{
+  "size": 2048,
+  "canvas": 1024,
+  "reach": 0.03,
+  "models": [
+    {
+      "fbx": "B:/Users/confo/repos/lumb/Assets/Art/Player/PlayerMale.fbx",
+      "mesh": "PlayerMale_Mesh",
+      "surfaces": [
+        {
+          "material": "PlayerMale_Head",
+          "out": "B:/Users/confo/repos/lumb/Assets/Art/Player/Male/male_head_scatter.png",
+          "hair": {
+            "skin": [[312, 343], [804, 696], [945, 440], [485, 565], [518, 71], [961, 912], [917, 193]],
+            "painted": [[228, 745]],
+            "polygons": [
+              [[15, 483], [113, 483], [196, 498], [244, 530], [226, 573], [180, 556], [150, 554], [109, 569], [75, 584], [47, 605], [23, 618], [11, 573]],
+              [[244, 528], [301, 550], [353, 558], [391, 584], [406, 641], [429, 694], [444, 737], [432, 786], [425, 823], [406, 865], [376, 906], [331, 937], [263, 960], [196, 983], [188, 949], [226, 911], [263, 881], [289, 850], [293, 832], [278, 798], [267, 779], [271, 731], [301, 708], [312, 678], [297, 663], [286, 625], [263, 599], [226, 573]],
+              [[15, 870], [45, 873], [60, 904], [94, 930], [143, 934], [188, 922], [226, 911], [215, 965], [196, 983], [113, 994], [15, 986], [11, 911]]
+            ],
+            "bare": [[316, 771, 17, 23]],
+            "strokes": [
+              {"width": 10, "points": [[171, 646], [160, 670], [158, 701], [167, 733]]},
+              {"width": 10, "points": [[158, 780], [150, 810], [149, 832], [158, 857]]}
+            ]
+          }
+        },
+        {"material": "PlayerMale_Body", "out": "B:/Users/confo/repos/lumb/Assets/Art/Player/Male/male_scatter.png"}
+      ]
+    },
+    {
+      "fbx": "B:/Users/confo/repos/lumb/Assets/Art/Player/PlayerFemale.fbx",
+      "mesh": "PlayerFemale_Mesh",
+      "surfaces": [
+        {
+          "material": "PlayerFemale_Head",
+          "out": "B:/Users/confo/repos/lumb/Assets/Art/Player/Female/female_head_scatter.png",
+          "hair": {
+            "skin": [[513, 738], [590, 623], [306, 608], [581, 146], [648, 323], [773, 802], [598, 318], [258, 660]],
+            "painted": [[161, 712]],
+            "strokes": [
+              {"width": 9, "points": [[227, 853], [251, 836], [266, 817], [278, 793]]},
+              {"width": 9, "points": [[309, 758], [338, 742], [362, 720], [378, 695]]}
+            ]
+          }
+        },
+        {"material": "PlayerFemale_Body", "out": "B:/Users/confo/repos/lumb/Assets/Art/Player/Female/female_scatter.png"}
+      ]
+    }
+  ]
+}
