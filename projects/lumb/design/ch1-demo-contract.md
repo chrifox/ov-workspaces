@@ -36,7 +36,7 @@ A = assert, R = rubric frames scored by the Reviewer. Workers expand each row in
 | L-POP | zone | A: run the road; nothing (renderer, LOD, chunk) appears inside the view nearer than the zone's fog limit | 0 events |
 | L-EXP | vista x state | A: capture luminance: clipped white 1% or less; pure black 40% or less, 60% in dark (d) | in band |
 | F-TUNE | tuning table row | A: measured value vs table | timings within 1 frame at 60 Hz, costs exact |
-| F-RESP | hit, block, parry, dodge x weapon and enemy archetype | A: sound, spark, hit-stop and animation all start within 2 frames (d) | all four |
+| F-RESP | hit, block, parry, dodge x weapon and enemy archetype | A: sound, contact effect (hit on flesh: blood, or dust where nothing bleeds, never a spark; block and parry: spark), hit-stop and animation all start within 2 frames (d). Hit-stop tiers in frames at 60 fps: normal, block and parry 2; last wound 3 to 4; kill 4 to 5; a rising ghoul's downing 2; shorter on a player, except their parry | all four |
 | F-INPUT | action | A: 200 injected inputs across states; none dropped; no state held 0.5 s past its table duration | 0 drops, 0 stuck |
 | G-SOCK | gear piece x clip | A: grip, sheath or armour anchor vs target, every 5th frame | 2 cm and 5 degrees or less (d) |
 | G-CLIP | gear piece x clip | A: mesh penetration into body or other gear | 1.5 cm or less (d); waivable |

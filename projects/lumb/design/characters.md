@@ -18,10 +18,10 @@ Status: current as of 2026-12-10. Source: D-139, D-144 and `coop-story-plan-fina
 
 | | |
 |---|---|
-| Look | Nordic Viking-age man, 180 cm, about 30, slim, lean and toned from labour, not muscular; rugged, tired, poor, ragged and weathered, never polished. Blond hair short at the sides and back or fully tied back, one or two side braids, nothing long and loose; full blond beard, short to medium. Weathered road clothes, a bedroll slung across the back, round shoulders, wide planted stance. Plain, ragged, nothing heroic |
-| Silhouette | The bedroll gives a bar across the back and a wide shape at 40 m. Reads heavy, grounded |
-| Accent | Rust-orange on three surfaces: sash, wraps, strap. Warm and muted, never the bright orange of a torch |
-| Tally stick | Hangs from a belt hook on the left hip |
+| Look | Nordic Viking-age man, 180 cm, about 30, slim, lean and toned from labour, not muscular; rugged, tired, poor, ragged and weathered, never polished. Blond hair short at the sides and back or fully tied back, one or two side braids, nothing long and loose; full blond beard, short to medium. Weathered road clothes and the worn gear below, round shoulders, wide planted stance. Plain, ragged, nothing heroic |
+| Silhouette | Broad, round-shouldered and wide in stance, short braid, no mantle; the larger bedroll makes a bar across the lower back. Reads heavy, grounded at 40 m |
+| Accent | Rust-orange on three surfaces: wraps, strap, flat pouch patch (no sash: the tunic hangs straight). Warm and muted, never the bright orange of a torch |
+| Tally stick | Hangs on a neck cord; the left hip is free for the sword |
 | Draw arm | Right (scar and vein sit on the right forearm) |
 | Posture | Squared, weight back on the heels when waiting; low, hand open for Restore; rocks back one step when Absorbing |
 | Never | Speaks, laughs, flinches on camera, plays differently from Alma |
@@ -30,13 +30,32 @@ Status: current as of 2026-12-10. Source: D-139, D-144 and `coop-story-plan-fina
 
 | | |
 |---|---|
-| Look | Nordic Viking-age woman, 175 cm, about 30, slim, lean and toned from labour, not muscular; fierce, tired and weathered yet attractive, no scars, never polished. Blond hair fully braided, one thick back braid or two crown braids, no long loose hair. Weathered road clothes, a short hooded mantle, narrower frame. Plain, ragged, nothing heroic |
-| Silhouette | The hooded mantle gives a peaked head and a short cape line at 40 m. Reads narrower and upright |
-| Accent | Deeper blue-teal about 2F6F8F on three surfaces: mantle trim, wraps, strap. It must never be confused with cairn teal 7FD6C8 (bright, luminous, pulsing). Alma's colour is dull cloth, never emissive |
+| Look | Nordic Viking-age woman, 175 cm, about 30, slim, lean and toned from labour, not muscular; fierce, tired and weathered yet attractive, no scars, never polished. Blond hair fully braided, one thick back braid or two crown braids, no long loose hair. Weathered road clothes, the worn gear below, a short hooded mantle, narrower frame. Plain, ragged, nothing heroic |
+| Silhouette | The hooded mantle gives a peaked head and a short cape line at 40 m, with the long braid when the hood is down. The bedroll is on both pilgrims, so it does not tell them apart. Reads narrower and upright |
+| Accent | Deeper blue-teal about 2F6F8F on four surfaces: mantle trim, wraps, strap, flat pouch patch. It must never be confused with cairn teal 7FD6C8 (bright, luminous, pulsing). Alma's colour is dull cloth, never emissive |
 | Tally stick | Hangs on a neck cord |
 | Draw arm | Left (scar and vein sit on the left forearm) |
 | Posture | Upright, hands low; low, hand open for Restore; rocks back one step when Absorbing |
 | Never | Speaks, laughs, flinches on camera, plays differently from Elias |
+
+## Worn gear
+
+Both pilgrims wear the same set, each with their own strap colour. Approved pictures: concept board, Equipment (worn), Worn gear. Where a picture and this list differ, this list wins.
+
+| Piece | Elias | Alma |
+|---|---|---|
+| Strap | About 6 cm wide, right shoulder to left hip, closed by an iron ring; a second plain strap lies loosely round the hips | About 4 cm wide, left shoulder to right hip, closed by a bone toggle |
+| Flat pouch (lore, keepsakes) | Right hip, about 17 x 19 cm, stitched patch | Right hip, about 15 x 17 cm, stitched patch |
+| Round pouch (herbs, materials, ingredients) | Drawstring, beside the flat pouch | Drawstring, beside the flat pouch |
+| Bedroll | 50 cm long, 18 cm thick | 46 cm long, 17 cm thick |
+| Forearm wraps | Rust-orange | Blue-teal |
+| Tally stick | On a loose neck cord that drapes over the collarbones; the stick hangs on the breastbone, outside the tunic and in front of the strap | Same |
+
+- The bedroll is sized to hold a real one-person blanket. It lies level across the lower back just above the tunic hem, tied and hung from the strap with thick rope, about 13 mm.
+- Each end of a forearm wrap has a folded cloth cuff, tucked under at the rim, with a cord wound twice round it and knotted, so the wrap cannot unwind.
+- Nothing pulls in the waist of the tunic. The left hip and upper back stay clear for the sword, shield, bow and quiver.
+- The tally stick swings more freely than the pouches: it sways, lifts and bounces lightly with movement, then settles hanging straight down.
+- The arms swing slightly wider while a bedroll is worn, so they do not pass through it or the pouches.
 
 ## Tally sticks
 
@@ -49,8 +68,8 @@ Rules for all: grimdark but readable, semi-realistic stylised and painterly, clo
 1. Elias base model: 180 cm, slim and weathered, plain worn briefs only, T-pose; full body front, side and back plus head close-ups front, side and back (blond braids, full beard). Board group Base models.
 2. Alma base model: 175 cm, slim and weathered, plain worn briefs and strapless bandeau (nothing over the shoulders), T-pose; same six views (blond braids). Board group Base models.
 3. Both: 40 m silhouette strip, from behind, against a pale dusk road, accent only readable as one colour band each.
-4. Accent placement sheet: rust-orange (sash, wraps, strap) and blue-teal 2F6F8F (mantle trim, wraps, strap) next to a swatch of cairn teal 7FD6C8 to prove they differ.
-5. Props: bedroll (tied, untied), short hooded mantle, kit (sword, shield), belt hook and neck cord with the stick.
+4. Accent placement sheet: rust-orange (wraps, strap, pouch patch) and blue-teal 2F6F8F (mantle trim, wraps, strap, pouch patch) next to a swatch of cairn teal 7FD6C8 to prove they differ.
+5. Props: bedroll (tied, untied), short hooded mantle, kit (sword, shield), neck cord with the stick.
 6. Tally stick: inspect close-up, deep crossed notch plus about 50 shallow notches in another hand, BLEKLUND brand, grain match for the pair.
 7. Draw poses: Restore (low, hand open), Absorb (hand closes, rock back), witness (turned, head lowered), each for both pilgrims.
 8. Marks: scar and vein on the drawing arm at 0, 1, 2 segments.

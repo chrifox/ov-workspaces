@@ -14,7 +14,7 @@ Fixed by the author: the Draw, Elias and Alma, Bleklund and the tally stick, cai
 
 **The Draw in 6 lines.**
 1. The pilgrim's one otherworldly power: handle the corruption in a KNEELING corrupted person. Nothing else.
-2. Chapter 1 has four targets: the Z05 boss (Tana) and three mini-bosses, the cellar orderly (Z03a), the mine steward (Z04b) and the marsh walker (Z07c) (D-213). Ordinary ghouls are kill-only and cairn 1 has no Draw (D-165, T-846). No first Draw is forced or named: it depends on where the player goes.
+2. Chapter 1 has four targets: the Z05 boss (Tana) and three mini-bosses, the cellar orderly (Z03a), the mine steward (Z04b) and the marsh walker (Z07c) (D-213). Downed ordinary ghouls also kneel for a weightless Draw (T-1099, section 6); cairn 1 has no Draw (T-846). No first Draw is forced or named: it depends on where the player goes.
 3. RESTORE: hold Y 3 s, exposed. The corruption leaves outward into the land. The person lives. No pip; clears one scar, closes one wound, refills stamina. The land pays later (Ch4).
 4. ABSORB (the target ends): X, resolves in about 1 s. The corruption goes into you. +1 pip (cap 2), one scar of -10% max stamina (cap 2), a vein segment.
 5. Restore asks, absorb takes (concept.md decision 9). Leave: walk away.
@@ -24,7 +24,7 @@ Fixed by the author: the Draw, Elias and Alma, Bleklund and the tally stick, cai
 1. Fade in from black on Elias and Alma lying injured by the river with no gear; rod, bait tin and creels lie on the bank. As they start to get up the tutorial line shows: "You are injured. Find a place to rest."
 2. Scruff barks from the trees, unseen, then comes out with glowing amber eyes and leads to cairn 1, staying ahead but near; he barks only when the player strays from his path and stands on the side he wants them to go.
 3. Cairn 1 lights on approach like every other cairn and is the first rest. It has no Draw, no black film and no Restore, Absorb or Leave prompt (T-846). A sword and a shield lean against it (D-182).
-4. Scruff guides along the road; a killed ghoul rises again unless the gravedigger's spade ends it (D-183).
+4. Scruff guides along the road; a killed ghoul kneels, and rises again unless a player ends it with a Draw (T-1099).
 5. Tana is found sick against a cairn, transforms, the boss fight, the kneel and "Now."
 
 ### AUTHOR DECISIONS
@@ -67,7 +67,7 @@ Silent, unvoiced (wordless breaths and groans only). No creator. The one face cl
 
 | | Elias (male rig) | Alma (female rig) |
 |---|---|---|
-| Accent (3 surfaces) | rust-orange sash, wraps, strap | deeper blue-teal ~2F6F8F, NOT cairn teal 7FD6C8 |
+| Accent | rust-orange wraps, strap (no sash) | deeper blue-teal ~2F6F8F, NOT cairn teal 7FD6C8 |
 | Silhouette | bedroll, round shoulders, wide stance | short hooded mantle, narrower |
 | Stick | belt hook, left hip | neck cord |
 | Draw arm | right | left |
@@ -122,7 +122,7 @@ Protagonists never speak. **Every spoken line is six words or fewer; there is no
 | 21 | Scruff's hollow (optional) | He stops at the treeline and whines. Lean-to, snuffed torch, letter "Left at first light." | one cache | per-player caches |
 | 22 | Bow | In the hollow's hidden chest (D-175). Interact takes it | swap prompt once | each takes own |
 | 23 | Z02 | Clean spring, river, bloom gate, two sleeping boars. Dying pilgrim on the road, NOT a Draw target: sit, take the token, or walk on. His lines: "Water. Please.", "Don't leave me cold.", "It was hers. Keep it warm.", "Take it. Someone should."; token gone: "Water. Please.", "Stay. Only a while." | alone | independent choices, each recorded |
-| 24 | Z03 | Boars, S3 rest, ruin ghoul lured by a torch (kill only). Orrin Pell reacts to the Z02 deed (below) | | |
+| 24 | Z03 | Boars, S3 rest, ruin ghoul lured by a torch (kill, then Draw). Orrin Pell reacts to the Z02 deed (below) | | |
 | 25 | Z04 | Ring of the dead. Three bodies (Bootlace, Whistle, Wooden horse), each a prompt row: Take it, Lay it back, Leave. No cairn and no enemy inside the ring (30 m); cairn S3d sits east of it. Scruff halts among the dead and looks, sits by the nearest undecided body, leads on | halt shared | each takes own |
 | 26 | Z06 (optional) | Arch knoll, S4, one spider guard, lookout | | |
 | 27 | S5 | Rest before the arena. One lit torch at the arena edge | rest | each rests |
@@ -137,17 +137,19 @@ Protagonists never speak. **Every spoken line is six words or fewer; there is no
 
 ## 6. The Draw: rules, shared choices, ledger
 
-A kneeling corrupted person only: the four targets in section 0. Never standing enemies, never healthy people, no ordinary ghoul, no cairn, no ranged, no mana, no scar transfer.
+A kneeling corrupted person only: the four targets in section 0. Never standing enemies, never healthy people, no cairn, no ranged, no mana, no scar transfer. The one addition is the downed ordinary ghoul (T-1099): it kneels, Restore or Absorb with any weapon ends it, and left alone it rises after 12 s. That Draw gives no scar, no pip and no stamina refill, has weight 0 on the Corruption bar, is not shared, and pays essence the first time only.
 
 | | Restore (asks) | Absorb (takes) |
 |---|---|---|
-| Input | hold Y within ~2 m, 3.0 s | X, resolves ~1.0 s; cancel before 0.3 s |
+| Input | hold Y within 3.5 m, 3.0 s; releasing early cancels | hold X within 3.5 m, 1.0 s; releasing early cancels, with no effect on the target (author 2026-12-27) |
 | Exposed | whole hold; a hit resets it | 1.0 s |
 | Target | wakes one breath, sits | ends: residue, empty coat |
 | You | clears one scar, closes one wound, refills stamina, no pip | +1 pip (cap 2), scar -10% max stamina (cap 2), vein segment |
 | Cairn ring | ~12 m | ~6 m |
 
 **The kneel:** 2.0 s settle so both players get equal reaction time; nothing is timed until a player commits. Leave is walking 14 m away; in co-op both players must be 14 m out (open for review, D-187). At Tana, Leave is leaving the arena instead: every living player outside it (author 2026-12-26).
+
+**Aim.** No need to face the target. With two in range, the one nearest the centre of the view is chosen, and it stays chosen for as long as a Draw button is held (T-1140).
 
 **Resolution (shared decision window, D-187).**
 1. After the settle, the first commit opens a window of 4 s [guess] for every present player (D-187 has it open right after the settle; the build opens it at the first commit). Each commits Restore, Absorb or Leave and sees the others' commit state. It resolves when all have committed or the window ends, so no player wins by reflex. The world follows Absorb if any player absorbed; every ledger records its own verb.
@@ -241,7 +243,7 @@ Never: faces, Timeline.
 
 **Ghoul tuning (PROPOSAL).** Jump-slam only as a 6 to 10 m gap closer, 1 in 5 and only after a long run, never from melee or as the first attack; 0.8 s crouch tell, rasp, ground marker where the target WAS; miss recovery 1.2 s. Close pool Slash, Punch, Headbutt.
 
-**Counts.** Co-op: still the same bodies, HP x1.6 (`PartyScaling`); optional encounters scale by players present. Ghouls are kill-only; only the four targets kneel. Down: revive within 10 s; both down restarts at the rest.
+**Counts.** Co-op: still the same bodies, HP x1.6 (`PartyScaling`); optional encounters scale by players present. Downed ghouls kneel for a Draw (section 6). Down: revive within 10 s; both down restarts at the rest.
 
 **Cairn repel (AI).** Shade area: ghoul flinches ~0.4 s then flees away from the cairn for 1.5 to 2 s. Repel beats a torch.
 

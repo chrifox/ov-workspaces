@@ -3885,6 +3885,43 @@
       ]
     },
     {
+      "id": "worn-gear",
+      "title": "Worn gear: straps, pouches and bedroll",
+      "purpose": "The gear Elias and Alma wear over the loose linen tunic, for the 3D models in T-1127. Paste each brief as it is, without the profile text. Make the two worn sheets first, then make the pieces from the approved worn sheet.",
+      "round": "Round 3",
+      "chapter": "equipment",
+      "shots": [
+        {
+          "label": "Elias, gear worn",
+          "status": "approved",
+          "brief": "Use the first attached image as the exact base: same person, body proportions, pose, clothes, hair, three views (front, right side, back), scale and spacing. Use the second attached image only for painting style and face. Add the gear below on top and change nothing else.\nKeep the tunic loose and hanging straight. The strap lies over it and presses only a shallow crease along its own line. No sash and no belt, and nothing ties or pulls in the waist.\nAdd to the man:\n1. One wide leather strap across the body, from the wearer's left shoulder down to the right hip, front and back. It is about 6 cm wide, with a strip of faded, muted rust-orange cloth stitched along it. It closes on the chest with a plain iron ring and a knotted leather end that hangs loose about 15 cm.\n2. Two pouches on the strap at the right hip: one the size of two fists, one half that size. Soft sagging leather, flap tops tied with cord, each hanging from its own short loop so it can swing.\n3. A thick bedroll lying level across the lower back, just above the hips, as wide as his shoulders. Rolled grey-brown wool blanket with an uneven spiral at each end, tied with two hemp cords whose loose ends hang 10 to 15 cm, and hung from the strap.\n4. A short notched alder stick on a leather thong, hanging from the lower front of the strap.\nRecolour the forearm wraps to the same faded rust-orange. Nothing else is orange.\nLeave these places empty, because weapons hang there in the game: the wearer's left hip (sword) and the upper back between the shoulder blades (shield, bow, quiver).\nLook: poor medieval Nordic traveller, everything old, mended and hand-made. Thick cracked leather, coarse wool and linen, hemp cord, dull iron or bone fittings, big uneven hand stitches. Large simple shapes that read from 10 metres, no fiddly detail. No shiny metal, no emblem, no fantasy ornament, no glow, no weapons, no lantern, no modern buckles, zips or webbing.\nOutput: one landscape image, plain flat mid-grey background, soft even light, no cast shadows. Front, right side and back in a row at the same scale on one baseline, straight-on with no perspective. Full body, nothing cropped. The gear must be identical in all three views and stay on the same side of the body. Semi-realistic painterly concept art with crisp edges. No text, labels or arrows.",
+          "image": "equipment_worn_gear_001.jpg",
+          "profile": "sheet"
+        },
+        {
+          "label": "Alma, gear worn",
+          "status": "approved",
+          "brief": "Use the first attached image as the exact base: same person, body proportions, pose, clothes, hair, three views (front, right side, back), scale and spacing. Use the second attached image only for painting style and face. Add the gear below on top and change nothing else.\nKeep the tunic loose and hanging straight. The strap lies over it and presses only a shallow crease along its own line. No sash and no belt, and nothing ties or pulls in the waist.\nAdd to the woman:\n1. One narrow leather strap across the body, from the wearer's left shoulder down to the right hip, front and back. It is about 4 cm wide, with a strip of dull, dark blue-teal cloth (hex 2F6F8F) stitched along it. It closes on the chest with a carved bone toggle and a loose leather end that hangs about 12 cm.\n2. One flat satchel pouch at the right hip, about 20 cm wide, with a mended flap, and one small round drawstring pouch beside it. Each hangs from its own short loop so it can swing.\n3. A short notched alder stick on a cord around the neck, resting on the chest.\nRecolour the forearm wraps to the same dull blue-teal. It is plain dyed cloth and never glows. Nothing else is blue.\nThe braid hangs straight down the middle of the back, outside the tunic and over the strap. No bedroll, cloak or hood.\nHer outline stays narrower and lighter than the man's.\nLeave these places empty, because weapons hang there in the game: the wearer's left hip (sword) and the upper back between the shoulder blades (shield, bow, quiver).\nLook: poor medieval Nordic traveller, everything old, mended and hand-made. Thick cracked leather, coarse wool and linen, hemp cord, dull iron or bone fittings, big uneven hand stitches. Large simple shapes that read from 10 metres, no fiddly detail. No shiny metal, no emblem, no fantasy ornament, no glow, no weapons, no lantern, no modern buckles, zips or webbing.\nOutput: one landscape image, plain flat mid-grey background, soft even light, no cast shadows. Front, right side and back in a row at the same scale on one baseline, straight-on with no perspective. Full body, nothing cropped. The gear must be identical in all three views and stay on the same side of the body. Semi-realistic painterly concept art with crisp edges. No text, labels or arrows.",
+          "image": "equipment_worn_gear_002.jpg",
+          "profile": "sheet"
+        },
+        {
+          "label": "Elias, gear pieces",
+          "status": "approved",
+          "brief": "Use the attached picture as the only source: redraw exactly the same gear, off the body. No person, no clothes.\nShow each piece on its own, well apart, nothing overlapping, each from the front, side and back at the same scale:\n1. The strap with its rust-orange cloth, iron ring and loose end, laid out as the loop it makes when worn.\n2. The large pouch.\n3. The small pouch.\n4. The bedroll with its two cords and loose ends, plus one view of a rolled end.\n5. The notched stick on its thong.\nPieces that hang or move are drawn hanging straight down. Add three small close-ups at the edge of the image: the strap fastening, how a pouch is attached, and one worn edge.\nOutput: one landscape image, plain flat mid-grey background, soft even light, no cast shadows, straight-on with no perspective, crisp edges, clear materials. Wear is painted on the surface, not into the lighting. No text, labels or arrows.",
+          "image": "equipment_worn_gear_003.jpg",
+          "profile": "model-ref"
+        },
+        {
+          "label": "Alma, gear pieces",
+          "status": "approved",
+          "brief": "Use the attached picture as the only source: redraw exactly the same gear, off the body. No person, no clothes.\nShow each piece on its own, well apart, nothing overlapping, each from the front, side and back at the same scale:\n1. The strap with its blue-teal cloth, bone toggle and loose end, laid out as the loop it makes when worn.\n2. The satchel pouch.\n3. The small drawstring pouch.\n4. The notched stick on its neck cord.\nPieces that hang or move are drawn hanging straight down. Add three small close-ups at the edge of the image: the strap fastening, how a pouch is attached, and one worn edge.\nOutput: one landscape image, plain flat mid-grey background, soft even light, no cast shadows, straight-on with no perspective, crisp edges, clear materials. Wear is painted on the surface, not into the lighting. No text, labels or arrows.",
+          "image": "equipment_worn_gear_004.jpg",
+          "profile": "model-ref"
+        }
+      ]
+    },
+    {
       "id": "basic-weapons",
       "title": "Basic weapons",
       "purpose": "The four basic weapons: sword, shield, bow and staff. Each must read clearly in silhouette at game camera distance.",

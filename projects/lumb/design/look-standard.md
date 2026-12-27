@@ -32,5 +32,13 @@ Measured after T-976: Elias 3.6 (was 6.3), Alma 2.9 (was 5.2). Tools: `unity-too
 Never darken the body by more than 4 L to meet a head pixel: under-chin head pixels are shadowed and leave a patch on the throat.
 Comparison render: `compare_pilgrims.py`, output in `refs/player_v2/shots/t976_*`.
 
+## Skin shading (T-1117, `SkinLitTests`)
+Body, head and lid materials use `Lumb/SkinLit`: URP Lit plus a red-shifted wrap at the light-to-shadow edge and a second, sharper highlight. Hair (scatter map G) gets neither. Low tier draws plain lit.
+Tested: at the edge, red/green is at least 1.3x URP Lit and the ramp at least 1.2x wider; front-lit mid-tones are within 5% of URP Lit.
+Thin skin (scatter map R: ears, nose, fingers) lets the sun and the torch through from behind, tinted red and gone in shadow (T-1118, `SkinTransmissionTests`). This is transmitted light, not emission: "no glow on the body" still bans emission.
+
+## Ground and water (T-1097)
+Flat ground in Chapter 1 and the main menu share `Ch1GroundCover.hlsl`. Terrain is matte: smoothness at most 0.2 outside the waterline, Shade decay patches stay black and matte, and no screen-space reflections on the ground. Ground fog stays. Only water reflects: screen, then river probe.
+
 ## Hands and held items (`HandContactTests`)
 With the grip pose applied, the item's mesh is within 6 cm of the palm and of the middle fingertip.
