@@ -5,6 +5,7 @@
     "dir": "out/ch1_tufts"
   },
   "tuft_sheet": {
+    "grid": [8, 4],
     "cells": [
       {
         "plant": "Ch1_Bracken",
