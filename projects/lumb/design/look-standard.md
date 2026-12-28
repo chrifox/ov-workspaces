@@ -2,7 +2,7 @@
 
 ## Style
 Semi-realistic stylised materials; lighting does the heavy lifting (concept.md). Not painterly, not photoreal.
-Cloth is matte (smoothness 0.12), skin keeps its mask-map smoothness, no glow on the body.
+Cloth is matte (smoothness 0.12), skin is matte (mask-map smoothness x 0.6, no environment or screen-space reflections), no glow on the body.
 
 Hair and worn gear have their own standard: `hair-and-gear.md`.
 
@@ -35,7 +35,7 @@ Never darken the body by more than 4 L to meet a head pixel: under-chin head pix
 Comparison render: `compare_pilgrims.py`, output in `refs/player_v2/shots/t976_*`.
 
 ## Skin shading (T-1117, `SkinLitTests`)
-Body, head and lid materials use `Lumb/SkinLit`: URP Lit plus a red-shifted wrap at the light-to-shadow edge and a second, sharper highlight. Hair (scatter map G) gets neither. Low tier draws plain lit.
+Body, head and lid materials use `Lumb/SkinLit`: URP Lit plus a red-shifted wrap at the light-to-shadow edge and a faint second, sharper highlight. Hair (scatter map G) gets neither. Low tier draws plain lit.
 Tested: at the edge, red/green is at least 1.3x URP Lit and the ramp at least 1.2x wider; front-lit mid-tones are within 5% of URP Lit.
 Thin skin (scatter map R: ears, nose, fingers) lets the sun and the torch through from behind, tinted red and gone in shadow (T-1118, `SkinTransmissionTests`). This is transmitted light, not emission: "no glow on the body" still bans emission.
 

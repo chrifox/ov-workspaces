@@ -1,0 +1,7 @@
+{
+  "import_scale": 1.9565,
+  "entries": [
+    {"model": "Assets/Resources/Clothing/StarterWraps.fbx", "mesh": "StarterWraps", "out": "Assets/Resources/Clothing/StarterWraps.fbx"},
+    {"model": "Assets/Resources/Clothing/StarterWraps_Female.fbx", "mesh": "StarterWraps_Female", "out": "Assets/Resources/Clothing/StarterWraps_Female.fbx"}
+  ]
+}

@@ -53,7 +53,7 @@ The three attunements (the Still, the Clear, the Shade) are equal builds. They a
 | The Shade (dark) | Speed, regeneration and adaptive abilities. | Appetite and instability. The body softens. |
 
 - Weapons are fixed. Attunement never changes a weapon's abilities.
-- The Shade heals by regeneration only. Nothing heals by draining enemies (D-066).
+- The Shade heals by regeneration only. Nothing heals by draining enemies (D-066), with one exception agreed on 2026-12-28 and not built yet: Absorb on a major corrupted target closes the wounds of a hurt player and then gives no power (`herbs.md`).
 - Each attunement's cost also lands in the story, through NPC lines and the world, never a label (modular lines, D-064 #8):
   - The Still: people forget you or avoid you. They look past you, answer late, or leave the fire.
   - The Shade: you forget them. NPC names show garbled or missing on screen, and the player character cannot recall who someone was.

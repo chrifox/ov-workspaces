@@ -8,6 +8,94 @@ Status: current as of 2026-12-09
 - A picked herb is a material item in the bag and is listed under the inventory's Materials tab with the other material items (D-236).
 - Shrine rests already restore everything, so a potion has nothing to fix in a demo with a main path of about 18.5 min. Ch1 has no flasks and no loot treadmill; essence comes only from Draws, first kills and a starter grant (D-159).
 
+## Draft: wounds, Mend, remedies, scars and the Draw (author's rules, 2026-12-28; not built)
+
+These rules come from the author. "To confirm" marks a point that is only proposed. Until this is built, `combat.md` section 6, `attunement-rules.md` section 6 and `coop-story-plan-final.md` sections 6 and 6b describe the game as it is.
+
+### Healing and gathering
+
+- The game must be playable without remedies. They make survival easier and must never feel tedious or mandatory.
+- Full healing happens at a cairn. A rest closes every wound.
+- Gathered items go in the Inventory with no stack limit. Each patch can be picked once and never regrows, and a rest refills nothing, so the world sets the supply.
+- The season is early autumn.
+
+| Item | Job | Used |
+|---|---|---|
+| Yarrow | Dresses a cut, which then leaves no scar at a rest | One press, then 3 to 4 s kneeling |
+| Moss | Dresses a bruise (bruises never scar) | One press, then 3 to 4 s kneeling |
+| Fish skin | Dresses a burn, which then leaves no scar at a rest | One press, then 3 to 4 s kneeling |
+| Willow bark | Halves limb penalties for 20 to 25 s; one dose per cairn rest; wounds still count and still scar | One press, then 1 to 1.5 s |
+| Nettle | Prevents one scar from an undressed cut or burn | At a cairn only, never on the wheel |
+
+- Fish skin first appears in Chapter 4, the first chapter where an enemy burns the player. Chapter 1 has none.
+- Honey is cut. Bilberry, funnel chanterelle and fly agaric are scenery that cannot be picked, kept for a later brewing update.
+
+### Controls
+
+- Holding LT opens a wheel of the owned consumables with their counts. Pointing at one with the right stick selects it straight away, with no button press, and never uses it. An item that cannot be used now is dimmed with a short reason. Time keeps running, and each co-op player has their own wheel.
+- D-pad up uses the selected item. One press starts it. Any damage cancels it, even without a stagger, and so does B. An item is spent only on completion.
+- A dressed limb works again, and dressed wounds no longer stop sprinting or cause a limp. A hit on a body part takes off its oldest dressing, and each further hit takes off the next; that wound hurts and can scar again. A dressed wound still counts toward the wound limit (3 at first).
+- When two wounds suit the selected remedy, it treats the newest undressed one.
+
+| Button | Alone | With LT held |
+|---|---|---|
+| X | Attack; hold near a Draw target to Absorb | Sheathe or draw |
+| Y | Mend; hold near a Draw target to Restore | Free |
+| B | Dodge | Free |
+| A | Jump | Free |
+| RT | Block and parry; with a bow, hold to draw and let go to fire | |
+| D-pad up | Use the selected consumable | |
+| D-pad down | Free | Light or snuff the torch |
+| LB | Lock on | |
+| RB | Interact | |
+
+- To confirm: near a Draw target a quick press of X still attacks, when the button is let go, so a downed ghoul never stops the player fighting others.
+- Both sticks, their clicks and d-pad left and right stay as they are.
+- The "look for the way" hold is removed from the game. The journal goal line and the light over the goal stay.
+- Keyboard: hold Q for the wheel and point with the mouse, R uses the selected item. Every other key stays.
+
+### Mend
+
+- The player wakes with 0 uses. The first cairn rest grants the first. After that it is one use between rests or respawns; the passive tree can raise the maximum. The cooldown stays.
+- Mend closes a cut or burn and always leaves a permanent scar, unless a partner takes the wound. The wound arrives undressed on the partner.
+- If an offer ends with nothing mended, the use is refunded.
+
+### Scars
+
+- Permanent, with no cap and no effect on strength or stamina. They are the visual record of the run.
+- The wounds of the wake never scar.
+- Nettle is always a choice. At a cairn the player picks which undressed cuts and burns to spend it on, or none; it is never spent by itself.
+- Order at a cairn: the nettle choice, the remaining undressed cuts and burns become scars, then the wounds close and Mend refills. Neither a rest nor a Restore removes a scar.
+- On death, undressed cuts and burns become scars too, alongside the death scar, so dying never beats resting.
+- Six body zones: head, torso, each arm, each leg. The newest 4 ordinary scars in a zone are clear and older ones fade into the skin. Fading is only how they look: every scar stays in the record.
+- Death scars never fade, and do not count toward the 4.
+- NPCs react to particular scars, such as a scarred face, a burned arm or a death scar, never to a total.
+
+### Restore and Absorb
+
+- **Restore:** releases the corruption and heals the target. It gives back one Mend use, up to the maximum. It no longer clears a scar.
+- **Absorb:** kills the target. If the player has any wound, dressed and bruised ones included, it closes them all without a scar and gives no power. If unhurt, it gives corruption power.
+- Each Absorb adds a dark vein that never fades and looks different from a scar. NPCs react to it.
+- Healing and the Mend refund come only from major corrupted targets, never from ordinary ghouls or death pockets.
+
+### Places in Chapter 1
+
+Optional areas only where they are built.
+
+| Item | Count | Places |
+|---|---|---|
+| Yarrow | 6 | Z01 road verge between the wake and cairn S1 (the first one a player meets); Z01 by waymark W1; Z03 waystation yard wall; Z03 ruin; Z05 dry ground before cairn S5; Z06 arch knoll |
+| Moss | 4 | Z02 rocks at the clean spring; Z02a cut-bank cave mouth; Z04 stones of the dead ring; the fall cave by its pool |
+| Willow bark | 4 | Riverside willows: Z01 wake bank; Z02 by the ford; Z02 below the spring; Z07c marsh edge |
+| Nettle | 6 | The four existing patches in Z02 and Z03, kept under their ids; Z03 ruin ditch; Z07b war camp |
+
+### Before building
+
+- Fix first: a picked nettle is lost on reload while its patch stays claimed (read in the code, not run).
+- Scar zones need new rendering: the body draws 9 strokes at most today, death scars included.
+- Only Tana's mid-fight choice pays out today. The three mini-bosses are not set up as Draw targets.
+- Docs to revise when built: `combat.md`, `attunement-rules.md`, `coop-story-plan-final.md`, `creatures.md` section 6.
+
 ## Later, not decided
 
 - Brewing at the shrines S1 to S5 where the player already rests, with no separate camp until a story hub wants one (recommended by designer and developer).

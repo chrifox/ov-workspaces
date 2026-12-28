@@ -2268,7 +2268,7 @@
           "label": "Cur, the guide's dog",
           "status": "approved",
           "brief": "Front and side view. A lone feral cur: lean, rangy, short rough coat, ribs showing, wary and half-wild, no collar. Balanced state; dark and light variants follow. Same family of dog as the Counter-Pilgrim's cur, but a different animal.",
-          "image": "creatures_cr_ch1_005.png",
+          "image": "creatures_cr_ch1_001.jpg",
           "profile": "sheet"
         },
         {
@@ -2290,8 +2290,14 @@
           "label": "Crow",
           "status": "approved",
           "brief": "Front and side view. Carrion crow, wings open, glossy black plumage, sharp eye, strong beak. The signature animal.",
-          "image": "creatures_cr_ch1_014.png",
+          "image": "creatures_cr_ch1_002.jpg",
           "profile": "sheet"
+        },
+        {
+          "label": "Crow 003",
+          "status": "rejected",
+          "brief": "",
+          "image": "creatures_cr_ch1_014.png"
         },
         {
           "label": "Crow 002",
@@ -2378,7 +2384,7 @@
           "profile": "creature-light"
         },
         {
-          "label": "Shade",
+          "label": "Shade ghoul",
           "status": "approved",
           "brief": "Front and side view, arms out in a neutral pose. A shade: a tall, gaunt, man-sized dark creature that lurks in the shadow under the alder and is drawn out by light and heat. Glossy near-black skin like wet slate, ribs and sinew showing, a net of fine teal-cyan veins running down the chest and limbs, clusters of orange fungal bulbs swelling on the shoulders, ribs, hips and knees that glow faintly, the one warm colour on the body, so the figure is readable as it comes out of dark fog, over the existing dark palette of black film and tendrils. Tattered strips of black film and rotted cloth hang from the body. Long arms ending in curved black claws, bird-like talons on the feet, a narrow elongated head with a slack open mouth and dripping strands. Dark state only, uneven and restless, heavy at the shoulders.\nRead: lurks in shade, rears back for a telegraphed strike, then rakes with its claws; a raked wound goes darker than it should. First seen in the opening, attacking the guide.",
           "image": "creatures_cr_ch1_015.png",
