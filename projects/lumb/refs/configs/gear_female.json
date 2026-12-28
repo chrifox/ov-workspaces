@@ -20,7 +20,7 @@
     "roll_length": 0.46,
     "roll_z": 0.95,
     "neck_z": 1.485,
-    "chest_z": 1.385,
+    "chest_z": 1.39,
     "stick": [0.098, 0.01]
   },
   "items": {
