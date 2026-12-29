@@ -70,6 +70,13 @@
         "preprompt": "Style: Gritty grimdark fantasy oil painting, a semi-realistic stylised painterly concept piece of one human character, made as input for image-to-3D body and head model generation. Heavy impasto, thick visible brush strokes and palette-knife marks, rough canvas texture, painterly edges. Believable proportions with stylised, painted features, matte painted skin with no gloss or sheen, never polished, glamorous or idealised. Clear gameplay readability.\nNot a clean or smooth digital illustration, not flat, not vector, not cartoon, not storybook. Hair is always braided, tied back or cut short, never long and loose.\nSubject: one character only, centred, fully visible, nothing cropped, nothing overlapping. T-pose: arms straight out to the sides, palms down, hands open with fingers separated and thumbs angled off the palm, feet shoulder-width apart, facing front.\nBackdrop: plain seamless flat neutral mid-grey, no texture, no vignette, no ground, no horizon.\nLighting: soft, even, diffuse studio light from the front. No cast shadow, no ground shadow, no rim light, no glow, no chiaroscuro, no mist, no atmosphere, no effects.\nLayout: one sheet, two rows at the same scale. Top row: full body, front, side and back, aligned on a common baseline, strict orthographic. Bottom row: head and shoulders close-up, front, side and back, aligned on a common eye line, strict orthographic, neutral expression, mouth closed, eyes open looking straight ahead, ears, hairline, hair and neck fully visible, nothing covering the head. Proportions and hair identical in every view.\nNo text, labels, arrows, props, gear, armour, jewellery or hats. Clothing only as the brief states.",
         "camera": "Orthographic, straight-on front, side and back, equal scale, no perspective; head close-ups at the same three angles.",
         "expectations": "The image must be usable as a 3D generator input as it stands: silhouette complete in every view, hands readable with separated fingers, the head readable in all three close-ups, no shadow or background merged into the body, skin and hair colours readable and the same in every view."
+      },
+      {
+        "id": "headshot",
+        "name": "Dialogue headshot",
+        "preprompt": "Style: a stylised, hand-painted character portrait for a grimdark Nordic Viking-age pilgrimage game. Clearly a painting: confident visible brush strokes, broad planes of colour, simplified shapes, a few hard edges against soft lost ones. Most detail in the eyes, brow and mouth; hair, collar and shoulders are painted loosely in big strokes.\nShape: push the character. Slightly exaggerate the features the brief names (a long jaw, a heavy brow, hollow cheeks) so each face has its own silhouette, but keep human proportions and a serious tone. Never a caricature.\nSurface: matte weathered skin built from warm and cool strokes, with creases and dirt suggested, not pores. Hair in large painted clumps, tied back, braided or cut short, never long and loose. Rough wool, linen and worn leather, frayed and mended.\nNot a photograph, not a 3D render, not smooth airbrushed digital art, not cartoon, anime, cel-shaded or storybook. No outlines. No heavy impasto or canvas texture that breaks up the face. Never glamorous or idealised.\nSubject: head and shoulders of one poor, tired, weathered person, for a small portrait beside dialogue text. The face must stay readable at 128 pixels: strong light and shadow shapes, clear eyes, brow and mouth, and one strong recognisable feature.\nHood down and nothing covering the face unless the brief says so. Only the collar and shoulders of the clothing show. No hands, props or weapons.\nIf a reference sheet of this character is attached, keep the same person, hair and clothing. If an approved headshot is attached, match its brushwork, colour and level of detail exactly.\nOutput: a single square 1:1 image, one portrait only, filling the frame edge to edge. No border, frame, text, signature or extra views.\nThe brief below describes the face.",
+        "camera": "The same in every portrait, never varied:\n- Camera at eye level, 85 mm portrait lens look, no tilt and no wide-angle distortion.\n- Head turned about 30 degrees towards the right edge of the image, eyes looking at the viewer. Head upright.\n- Cropped at the upper chest. Head centred left to right, about 60 percent of the image height from chin to crown, eyes about 40 percent down from the top, a small gap above the hair.",
+        "expectations": "- Lighting: one soft, cool overcast key light from the upper left, gentle shadow on the far cheek, both eyes visible. No rim light, glow or coloured light.\n- Backdrop: plain warm charcoal (#2A2926), at most faint brushwork, the same in every portrait, so it sits on the game's near-black dialogue pane. Dark hair must still stand out from it. No scenery, mist or vignette.\n- Palette: muted earth, olive, grey and mud, natural skin, low saturation. This is the balanced state: no black growth, ice or other corruption unless the brief says so.\n- Expression: closed mouth, tired and guarded, unless the brief gives another.\n- No lanterns, crosses or other real-world religious symbols."
       }
     ]
   },
@@ -192,6 +199,12 @@
       "group": "other",
       "summary": "Every named person other than the player, sorted by the chapter they are first seen in.",
       "cover": "characters_cast_late_001.png"
+    },
+    {
+      "id": "dialogue-headshots",
+      "title": "Dialogue headshots",
+      "group": "other",
+      "summary": "One face portrait per speaking NPC for the dialogue pane, sorted by the chapter they are first seen in. Every shot uses the Dialogue headshot profile, so angle, crop and light match."
     },
     {
       "id": "creatures",
@@ -2217,6 +2230,161 @@
           "status": "needed",
           "brief": "Front and side view, T-pose. Tall person in their fifties, a former pilgrim: a weathered travelling coat refined into a dark long coat with a plain high collar and a belted waist, plain boots, a pilgrim's token still on a cord at the neck, short tidy hair, a kind reasonable face. No crown, no crosses.",
           "profile": "sheet"
+        }
+      ]
+    },
+    {
+      "id": "headshots-ch1",
+      "title": "Ch 1: The Low Road",
+      "purpose": "Faces for the dialogue pane.",
+      "round": "Round 3",
+      "chapter": "dialogue-headshots",
+      "shots": [
+        {
+          "label": "Tana",
+          "status": "approved",
+          "brief": "Woman, late 30s. High cheekbones, heavy straight dark brows, firm jaw, tired brown eyes. Near-black hair in a rough bun, loose strands at the temples. A worn band of dark ash paint across both eyes. Charcoal wool cloak. Worn out, relieved.",
+          "image": "dialogue_headshots_headshots_ch1_001.jpg",
+          "profile": "headshot"
+        },
+        {
+          "label": "Tana, corrupted",
+          "status": "approved",
+          "brief": "Same woman as the attached portrait. Grey, feverish skin, pale lips. Black veins up the neck and across the jaw. Glossy black film over the far cheek, breaking the ash band. Far eye black, near eye human. Hair coming loose. Jaw clenched, in pain, dangerous.",
+          "image": "dialogue_headshots_headshots_ch1_002.jpg",
+          "profile": "headshot"
+        },
+        {
+          "label": "Dying pilgrim",
+          "status": "approved",
+          "brief": "Man, 30s. Gaunt, dirty, feverish face, sunken dark eyes, cracked lips slightly parted. Thin dark moustache and chin beard, messy dark hair tied back. Torn brown cloth, edge of a pale bandage. Frightened, pleading.",
+          "image": "dialogue_headshots_headshots_ch1_003.jpg",
+          "profile": "headshot"
+        },
+        {
+          "label": "Orrin Pell",
+          "status": "approved",
+          "brief": "Man, about 60. Long narrow face, heavy eyelids, sharp grey eyes, crooked broken nose. Short grey beard, thin grey hair combed back. Worn grey-green wool cloak. Unimpressed, one eyebrow raised.",
+          "image": "dialogue_headshots_headshots_ch1_004.jpg",
+          "profile": "headshot"
+        },
+        {
+          "label": "Wenna",
+          "status": "approved",
+          "brief": "Woman, late 20s. Round face, wind-burnt cheeks, freckles, short upturned nose, red-rimmed hazel eyes. Cropped, uneven red-brown hair. Thick undyed wool scarf. Flat, decided.",
+          "image": "dialogue_headshots_headshots_ch1_005.jpg",
+          "profile": "headshot"
+        },
+        {
+          "label": "Hob (gravedigger)",
+          "status": "approved",
+          "brief": "Man, about 50. Broad square face, thick neck, bald, small deep-set dark eyes, heavy brow. Thick drooping dark moustache, stubble, soil in the creases of his skin. Stained dark leather over rough linen. Flat, blunt stare.",
+          "image": "dialogue_headshots_headshots_ch1_006.jpg",
+          "profile": "headshot"
+        },
+        {
+          "label": "Sela",
+          "status": "approved",
+          "brief": "Woman, about 70. Small, thin, deeply lined face, pale blue eyes, thin lips. Thick white braid over one shoulder, soot smeared on one cheek. Faded brown wool shawl. Kind, patient.",
+          "image": "dialogue_headshots_headshots_ch1_007.jpg",
+          "profile": "headshot"
+        },
+        {
+          "label": "Anders",
+          "status": "approved",
+          "brief": "Man, mid 30s. Lean face, hollow cheeks, high forehead, narrow nose, pale stubble, very light grey eyes. Fair hair tied back tightly. Undyed linen, thin ash-grey cloak. Unsettlingly calm.",
+          "image": "dialogue_headshots_headshots_ch1_008.jpg",
+          "profile": "headshot"
+        }
+      ]
+    },
+    {
+      "id": "headshots-ch2",
+      "title": "Ch 2: The Climb",
+      "purpose": "Faces for the dialogue pane.",
+      "round": "Round 3",
+      "chapter": "dialogue-headshots",
+      "shots": [
+        {
+          "label": "Ansel, the Counter-Pilgrim (forties)",
+          "status": "needed",
+          "brief": "Face brief to be agreed with the author.",
+          "profile": "headshot"
+        },
+        {
+          "label": "Elder of the ledge settlement",
+          "status": "needed",
+          "brief": "Face brief to be agreed with the author.",
+          "profile": "headshot"
+        }
+      ]
+    },
+    {
+      "id": "headshots-ch3",
+      "title": "Ch 3: The Arches",
+      "purpose": "Faces for the dialogue pane.",
+      "round": "Round 3",
+      "chapter": "dialogue-headshots",
+      "shots": [
+        {
+          "label": "Ansel, older (fifties)",
+          "status": "needed",
+          "brief": "Face brief to be agreed with the author.",
+          "profile": "headshot"
+        },
+        {
+          "label": "The smith's apprentice, 1 restored",
+          "status": "needed",
+          "brief": "Face brief to be agreed with the author.",
+          "profile": "headshot"
+        },
+        {
+          "label": "The smith's apprentice, 2 stilled",
+          "status": "needed",
+          "brief": "Face brief to be agreed with the author.",
+          "profile": "headshot"
+        }
+      ]
+    },
+    {
+      "id": "headshots-ch6",
+      "title": "Ch 6: The Tithe and the Terraces",
+      "purpose": "Faces for the dialogue pane.",
+      "round": "Round 3",
+      "chapter": "dialogue-headshots",
+      "shots": [
+        {
+          "label": "Ansel, oldest (sixties)",
+          "status": "needed",
+          "brief": "Face brief to be agreed with the author.",
+          "profile": "headshot"
+        },
+        {
+          "label": "Cador the Smith",
+          "status": "needed",
+          "brief": "Face brief to be agreed with the author.",
+          "profile": "headshot"
+        },
+        {
+          "label": "Tithe clerk",
+          "status": "needed",
+          "brief": "Face brief to be agreed with the author.",
+          "profile": "headshot"
+        }
+      ]
+    },
+    {
+      "id": "headshots-ch7",
+      "title": "Ch 7: Kvarstad Gate",
+      "purpose": "Faces for the dialogue pane.",
+      "round": "Round 3",
+      "chapter": "dialogue-headshots",
+      "shots": [
+        {
+          "label": "The Keeper of the Gate",
+          "status": "needed",
+          "brief": "Face brief to be agreed with the author.",
+          "profile": "headshot"
         }
       ]
     },
