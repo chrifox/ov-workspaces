@@ -6,6 +6,7 @@
 !**/out/**/backup/
 **/*.blend1
 **/*.log
+__pycache__/
 bin/
 projects/*/refs/area1/build/
 /local.toml
