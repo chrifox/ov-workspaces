@@ -131,7 +131,7 @@ Protagonists never speak. **Every spoken line is six words or fewer; there is no
 
 **Optional areas (unordered branches, `ch1-zone-briefs.md`).** Z01a pilgrim camp, Z01b ledge, Z01c sheepfold, Z02a cut-bank cave, Z03a plague cellar (the orderly), Z03b roof ledge, Z04a rim fen and bone pit, Z04b drift mine (the steward), Z06a tor chambers, Z07a to Z07c far bank (the marsh walker). Each mini-boss kneels and is a Draw target. None is needed to finish the chapter.
 
-**Orrin Pell** (`ReactingPilgrimLines`, reads the Z02 deed): sat "You sat with the dying one."; token "You carry their token." / "Tin. Warm yet." / "Someone will ask for it."; walked on "You walked on from the dying one." (seven words, over the limit; to shorten with the script data pass); killed "You ended the dying one."; no deed "Another one on the road." / "Alone, it seems."
+**Orrin Pell** (`ReactingPilgrimLines`, reads the Z02 deed): sat "You sat with the dying one."; token "You carry their token." / "Tin. Warm yet." / "Someone will ask for it."; walked on "You walked on from the dying one." (seven words, over the limit; to shorten with the script data pass); killed "You ended the dying one."; no deed "Another one on the road." / "Alone, it seems." A player with a death scar then hears `ch1.orrin.death.1` once, saved per player (`design/script.md` section 7).
 
 **Silence list:** Z04 keepsakes, hollow letter, S3, the Draw itself (silence is spent twice: restore breath, absorb dead-cut).
 

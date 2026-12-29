@@ -6,6 +6,8 @@ Status: current as of 2026-12-09
 
 - Ch1 has pickup-only herbs with no effect: no healing, no stat change, no use action, no brewing, no camp (M-025, shipped v0.6.18; T-669). Herb patches sit in Z02 and Z03, placed 3 m beside the first markers of each zone (the map has no herb markers). Scruff stops and looks at each patch once when nearby, then resumes following. Each player can pick up a patch once; the herb count is stored per player, derived from `herb-<id>` deeds so it saves with them. A nettle prop is wired into the patch.
 - A picked herb is a material item in the bag and is listed under the inventory's Materials tab with the other material items (D-236).
+- Yarrow, moss, fish skin, willow bark and nettle are material items with no stack limit (T-1184). Ids: `herb_yarrow`, `herb_sphagnum` (moss), `herb_fish_skin`, `herb_willow_bark`, `herb_nettle`. Gameplay counts and spends them through `IPouch` on the player (`Assets/Game/Remedies`). Using them and finding the four new ones in the world are not built.
+- Bilberry, funnel chanterelle and fly agaric stand in Ch1 as scenery (T-1200): no prompt, no glow, no collider, not items.
 - Shrine rests already restore everything, so a potion has nothing to fix in a demo with a main path of about 18.5 min. Ch1 has no flasks and no loot treadmill; essence comes only from Draws, first kills and a starter grant (D-159).
 
 ## Draft: wounds, Mend, remedies, scars and the Draw (author's rules, 2026-12-28; not built)
@@ -91,7 +93,6 @@ Optional areas only where they are built.
 
 ### Before building
 
-- Fix first: a picked nettle is lost on reload while its patch stays claimed (read in the code, not run).
 - Scar zones need new rendering: the body draws 9 strokes at most today, death scars included.
 - Only Tana's mid-fight choice pays out today. The three mini-bosses are not set up as Draw targets.
 - Docs to revise when built: `combat.md`, `attunement-rules.md`, `coop-story-plan-final.md`, `creatures.md` section 6.

@@ -49,7 +49,7 @@ The three attunements (the Still, the Clear, the Shade) are equal builds. They a
 | Attunement | Benefit | Cost |
 |---|---|---|
 | The Still (light) | Stronger defence and parry windows. Wounds and memories hold. | Cannot heal naturally or change. |
-| The Clear (balance) | Recovery and support: cleansing, sustain, help for a co-op partner. Mend scars cost half and afflictions last half as long. Level in every zone. | Carries the world's scars: wounds stay, healing is slow, mortality is real. Pays for it with the best recovery and support. |
+| The Clear (balance) | Recovery and support: cleansing, sustain, help for a co-op partner. Afflictions last half as long. Level in every zone. | Carries the world's scars: wounds stay, healing is slow, mortality is real. Pays for it with the best recovery and support. |
 | The Shade (dark) | Speed, regeneration and adaptive abilities. | Appetite and instability. The body softens. |
 
 - Weapons are fixed. Attunement never changes a weapon's abilities.
@@ -102,9 +102,9 @@ Mend stays a separate ability (D-140). The Draw owns Y only while a kneeling cor
 Pilgrims say nothing heals for free: a wound is owed, and all you can choose is who carries it. Mend is the old road practice of carrying it.
 
 - What it is: a starting ability. No charges, no flask, no draining of enemies. It moves a wound, it never erases one.
-- How it works: you close your hand on a wound and pass it to the nearest living thing. Alone, it settles on your own body as a visible scar (cap 2; each scar cuts maximum stamina by 10% until a rest or a Restore). With a partner, you hold out a hand and they choose to take it as their own wound (section 6 has the limits).
+- How it works: you close your hand on a wound and pass it to the nearest living thing. Alone, it settles on your own body as a visible scar (permanent and uncapped; no rest or Restore clears it; no stat cost). With a partner, you hold out a hand and they choose to take it as their own wound (section 6 has the limits).
 - What it costs: stamina and a cooldown. Every use is remembered as a deed, and the world and its people answer in their own words. Which kind of deed it is (keep, change or return) is open.
-- What the Clear changes: scars cost half and afflictions last half as long, so the Clear carries more for less.
+- What the Clear changes: afflictions last half as long, so the Clear carries more for less.
 - What the player sees: the scar on your arm, the faint mark on a partner who took your wound, and NPC lines about who has been carrying for whom. Never a tooltip that says "you shifted a wound".
 
 ## 7. Light-afflicted people and the Still (Ch3+)

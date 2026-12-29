@@ -74,6 +74,14 @@ Ch1's mandatory enemies are Shade ghouls, wild boars, and spiders (ch1-plan.md; 
 - **Fear of fire (T-926).** A spider within `SpiderFearRange` (6 m) of a wielded, lit torch enters the existing Flee state for `SpiderFearTime` (2.5 s). While the player swings the torch the range is `SpiderFearSwingRange` (9 m) and a swing start flees for the full `FleeTime`. It re-checks every frame, so a raised torch keeps it away and it starts no attack while afraid; a strike already in Windup, Attack or Recover finishes. Unlit or sheathed torches do nothing. Only spiders are afraid (ghouls are drawn to light). Logic: `SpiderFear`, `EnemyController.Fear.cs`.
 - **Sounds.** The screech (`Cue.SpiderScreech`, `spider_screech`) means fear only: once per scare per group. A scare ends when no spider in the group has been afraid of a torch or fleeing for `SpiderScareEndTime` (3 s), and a new screech also needs `SpiderScreechCooldown` (12 s) since the last one. Noticing the player plays a separate, quieter click (`Cue.SpiderAlert`, `spider_alert`), once per group per `SpiderAlertCooldown` (10 s). A spider with no group counts as its own. Spider sounds are always positional, at full volume to 5 m and about a fifth at 25 m. No other creature uses the spider screech or alert.
 
+### The river lamprey (Ch1, T-1166)
+
+- Chapter 1 starts corrupted by darkness, so the river lampreys are hostile from the start of a new game and stay hostile until the restored valley has been shown (also after a reload) (D-251, T-1217). Every other outcome keeps them hostile.
+- Hostile: it engages a living player within 3 m who is in the water or within 1.5 m of its edge (and no more than 1 m above it). Windup 0.55 s with the head at the surface, aim locking 0.15 s before the strike, then a lunge and a slide back under. A parry or stagger drops it under. At most 2 lampreys attack at once, within the global cap; they hit only players. Killing one awards essence like other enemies.
+- Harmless (restored valley): it lies just under the surface, drifts within about 1.5 m of its spot at 0.35 m/s, and swims away from a player within 3 m at 2 m/s. It never attacks. Killing it awards nothing.
+- The root stays on river water within 10 m of its spot (0.8 m from the bank while drifting, 0.1 m while attacking); it rises above the surface only during a lunge. It never blocks or pushes a player.
+- Melee, arrows and lock-on work on it; the head is its own hit part. It returns after a rest.
+
 ### The wild boar (Ch1)
 
 Replaces the cur. A feral boar, not a Shade monster. **Family (T-813):** a group is male, female and young by spawn index (0 male, 1 female, 2 and up young; every pack of 3 or more has at least one young, the seed picks how many) inside its guard territory (`GuardPoint` and `GuardRadius`). Adults (`OrbitKind.Boar`) take attack tokens and orbit fast at charge range (`BoarOrbitSpeed`); young (`OrbitKind.Young`) never take tokens and keep about 2.5 m behind the nearest adult, away from the player. Boars chase at `BoarChaseSpeed`, faster than the player's sprint (5.5), and charge at 10. Hit volume: the whole head, a capsule from the skull to past the snout (`BoarHitShape.HeadShape`), so any head contact lands; male tusks extend the reach (0.14 of body length against 0.05 for females). Behaviour: roots or sleeps at a fixed spot, never wanders. Tell: snort, hoof scrape, then head-low freeze of at least 1.5 s. Verb: one straight charge that turns slowly (dodge, shield, lock-on; the bow reveals the swap). Placements: Z01 lone boar after W1 (drawn by the blood trail), Z02 two optional sleepers, Z03 patrol boar and a sounder of three guarding the yard. Plan: `ch1-plan.md`.
@@ -111,7 +119,7 @@ Fair-play: in Ch5 the animals leave first. Nothing eats the dead in Ch1 Z04. Ch2
 
 | Ch | Flora |
 |---|---|
-| 1 | alder, willow, bracken, sedge, watercress at the spring |
+| 1 | alder, willow, bracken, sedge, watercress at the spring; early-autumn scenery that cannot be picked: bilberry on spruce and pine floor, funnel chanterelle on mossy conifer floor (at most 12 per zone), fly agaric rarely (at most 6 in the chapter) and only under birch and pine |
 | 2 | wind-bent juniper, lichen, stonecrop on ledges, goat-grazed tussocks; dark settlement has black-vine canopies and pale fungus farms |
 | 3 | scrub oak, thrift, heather; the light valley has white flowers that never bend and grass like glass |
 | 4 | pale roots hanging from swallow holes, cave algae, blind fern at shaft light; black seep from the Ch1 restore |

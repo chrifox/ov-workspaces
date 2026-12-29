@@ -33,7 +33,7 @@ Per-zone geography, beats and shots for Chapter 1. Rules, boss, stones, keepsake
 
 - Beat types: teach, encounter, deed, shrine, lookout, boss, seed (fair-play seed), card (no-art UI card).
 - Shot status uses the board words: approved, draft, needed, rejected. **new** means there is no board entry yet and one must be added.
-- Ch1 variants: dark and balanced only. Ch1 has no keep (light) deed by design, so light is shown only by the dev-only state toggle for the fellowship video (D-063). Time of day: no cycle; dark zones are lit by a fixed moon (D-097).
+- Ch1 starts corrupted by darkness (D-253). Deed variants: dark and balanced only. Ch1 has no keep (light) deed by design, so light is shown only by the dev-only state toggle for the fellowship video (D-063). Time of day: no cycle; dark zones are lit by a fixed moon (D-097).
 - Distances are scene metres. Ch1 is about 980 m: main path about 18.5 min, optional about 9 to 11 min (D-212; no timed playthrough on record).
 
 ## Overview
@@ -77,6 +77,7 @@ Open: the dying pilgrim's token needs one prop design with the keepsakes list.
 - Geography: meander. The road descends about 3 m over about 35 m from the hollow-way roll to the floodplain, runs 15 to 25 m north of the river, then climbs the terrace shoulder (terrace about 1.5 m, 28 to 36 m back from the river) toward Z03. The outer bend at about (478,228) has a 2 to 3 m cut bank, the inner bank a gentle gravel bar. The river is 13 m wide: a shelf about 0.4 m deep with a core 0.85 m deep along the centre line, wadable everywhere. Optional ford: a spur leaves the road near (300,231), crosses a straight reach on a 13 m cobble bar (stones, 0.3 to 0.5 m deep on the shelf, 0.85 m in the core) at about (308,262) and ends on the far bank at about (315,281), which looks back at the spring.
 - Shrine: S2 (345,226).
 - Variants: dark and balanced. Dark: black growth on the bank and the water dark. Balanced: dull river, the same spring (reads clean).
+- River lampreys (T-1166, T-1217): four, not mandatory. Chapter 1 starts corrupted by darkness, so they are hostile and lunge at waders and people on the bank until the restored valley has been shown; then they are harmless eels. They sit at map (300,264) and (316,261) either side of the ford's cobble bar, and (420,241) and (466,227) at the bend. They appear with Z02 and return after a rest. Rules: `creatures.md`.
 
 | # | Beat | What happens | Shot | Status |
 |---|---|---|---|---|
@@ -130,7 +131,8 @@ Open: the board has no combat shot for the Z03 fights.
 - Entry: from Z04 at (905,88). Exit: to Ch2 The Climb at (1047,56).
 - Geography: tiered bedrock cliff about 20 m (7 m face, ledge, 11.5 m face) round the north and east of the arena, broken by a gully about 30 m wide on the west side where the scar runs, with a talus apron at 35 degrees at its mouth and boulders at the foot. The road climbs to S5 with one short switchback.
 - Shrine: S5 (930,96), close before the boss.
-- Variants (the deed): dark, balanced (restore), leave. Absorb gives dark, restore gives balanced, leave leaves the valley as it was. No light state in Ch1 (D-063).
+- Variants (the deed): dark, balanced (restore), leave. Absorb gives dark, restore gives balanced, leave leaves the valley in its starting look. No light state in Ch1 (D-063).
+- Starting look (D-253): the valley and river look corrupted by darkness from the first frame (river darkness 0.5, 25 black growths, between neutral and dark; the player stays neutral). Restore lifts it (no dark water, no growth), dark goes further (river darkness 1, 70 growths including the starting ones). Growth stays 1.5 m off path edges and 3 m from markers.
 
 | # | Beat | What happens | Shot | Status |
 |---|---|---|---|---|
@@ -139,7 +141,7 @@ Open: the board has no combat shot for the Z03 fights.
 | 3 | Deed: restore | Guide on one knee. The black drains into the ground (the Ch1 black sinks upslope and surfaces in Ch4 as a dark seep, D-065). Pale scarred arm, clear eyes | Restored | approved (`guide`) |
 | 4 | Deed: absorb | Land stays dark. Vein on the arm, dim eyes, slight shadow | Fallen | approved (`guide`) |
 | 5 | Deed: leave | The guide is left kneeling at the cliff foot, no mark, no ability | Left kneeling (leave) | approved (`guide`) |
-| 6 | Exit look-back | At the exit the player turns and sees the valley in its new state (D-063); full spec in `coop-story-plan-final.md` section 5 row 29. Tana and the world answer in their own words about what each player's deeds did | Exit look-back, three states | new |
+| 6 | Exit look-back | At the exit the player turns and sees the valley in its new state (D-063); full spec in `coop-story-plan-final.md` section 5 row 29. Tana and the world answer in their own words about what each player's deeds did. Once seen, the outcome look is saved (quest flag `ch1.lookback.seen`) and reapplied when the chapter loads; before that a reload shows the chapter's starting look | Exit look-back, three states | new |
 
 The look-back is short and local; the full payoff view is the first Ch2 switchback (D-062, see `ch2-climb.md`). Both are kept.
 

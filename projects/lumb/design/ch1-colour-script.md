@@ -42,16 +42,16 @@ These two are direction only [assumed]; their rooms are not built into the game 
 
 ## Shade and Still
 
-`Ch1ValleyState.ShadeLook` and `Ch1ValleyState.StillLook`, applied over the zone look.
+`Ch1ValleyState.ShadeLook` and `Ch1ValleyState.StillLook`, applied over the zone look. A new game starts in the Start and leave look (`Ch1ValleyState.Corrupted`, D-253), also kept when the Guide is left.
 
-| | Shade | Clear (no deed) | Still |
+| | Shade | Start and leave | Still |
 |---|---|---|---|
-| Fog | x1.5, teal haze | zone value | x0.45, gold haze, flat (no height falloff) |
-| Sky | darker, lower teal horizon | zone value | violet top, warm low |
-| Ambient | cold, floored at 0.2 | zone value | violet shadows |
-| Grade | cool, saturation -12, exposure -0.45 | none | warm, saturation +38, contrast +22 |
-| Grain | +0.05 [assumed] | 0 | -0.10 [assumed] |
-| Motion | black growth, river darkens | normal | particles still |
+| Fog | x1.5, teal haze | x1.2, light teal haze (weight 0.3) | x0.45, gold haze, flat (no height falloff) |
+| Sky | darker, lower teal horizon | slightly toward teal (weight 0.25) | violet top, warm low |
+| Ambient | cold, floored at 0.2 | slightly cold, floored at 0.2 | violet shadows |
+| Grade | cool, saturation -12, exposure -0.45 | cool, saturation -6, exposure -0.1 [assumed] | warm, saturation +38, contrast +22 |
+| Grain | +0.05 [assumed] | +0.02 [assumed] | -0.10 [assumed] |
+| Motion | 70 black growths, river darkness 1 | 25 black growths, river darkness 0.5 [assumed] | particles still |
 
 ## River reflections (T-1051)
 
