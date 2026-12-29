@@ -6,7 +6,7 @@ Status: current as of 2026-12-09
 
 Tone: terse, plain, heavy. People speak like they are tired. Nobody explains the world. Dialogue options are not labelled (the Draw prompts are the exception); the player picks acts at NPCs, never spoken protagonist lines, and sees consequences. The protagonists, Elias and Alma, never speak.
 
-Tana and Scruff lines, the Ch1 beat sheet (the boss lines and the look-back), Orrin Pell's lines and every co-op variant live in `coop-story-plan-final.md` sections 4 and 5 (max 6 words per line). Waymark stone lines and keepsake lines: `ch1-plan.md`. Lore beats and where they are delivered: `STORY.md` section 7a. Do not duplicate them here.
+Tana and Scruff lines, the Ch1 beat sheet (the boss lines and the look-back), Orrin Pell's lines and every co-op variant live in `coop-story-plan-final.md` sections 4 and 5 (max 6 words per line). Waymark stone lines and keepsake lines: `ch1-plan.md`. Lore beats and where they are delivered: `STORY.md` section 7a. Do not duplicate them here. Exception: scar reaction lines, Orrin Pell's included, are in section 7.
 
 ## 1. Waystation scratch-marks (Ch1 Z03, items)
 
@@ -57,3 +57,16 @@ Player options:
 ## 6. Memory notes (seed lines to pay off in later episodes)
 
 "Keep going. It is not far." scratched in every waystation; the preserved hand; the guide's "Keep to the road."; the child's name carved somewhere unexplained.
+
+## 7. Scar reactions
+
+A chosen character notices one kind of mark and has one line for it. Never a number or a count of scars.
+
+| Speaker | Mark | Line id | Line |
+|---|---|---|---|
+| Orrin Pell (Ch1 Z03) | Death scar | `ch1.orrin.death.1` | "Still at it? Not bad." |
+
+- Said once per player, after the speaker's usual lines, never instead of them.
+- In co-op the speaker reacts to the player who spoke to them.
+- A player without the mark hears only the usual lines.
+- Burned arm and Absorb vein lines belong to other characters in later chapters.
