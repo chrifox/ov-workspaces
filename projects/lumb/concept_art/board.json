@@ -77,6 +77,13 @@
         "preprompt": "Style: a stylised, hand-painted character portrait for a grimdark Nordic Viking-age pilgrimage game. Clearly a painting: confident visible brush strokes, broad planes of colour, simplified shapes, a few hard edges against soft lost ones. Most detail in the eyes, brow and mouth; hair, collar and shoulders are painted loosely in big strokes.\nShape: push the character. Slightly exaggerate the features the brief names (a long jaw, a heavy brow, hollow cheeks) so each face has its own silhouette, but keep human proportions and a serious tone. Never a caricature.\nSurface: matte weathered skin built from warm and cool strokes, with creases and dirt suggested, not pores. Hair in large painted clumps, tied back, braided or cut short, never long and loose. Rough wool, linen and worn leather, frayed and mended.\nNot a photograph, not a 3D render, not smooth airbrushed digital art, not cartoon, anime, cel-shaded or storybook. No outlines. No heavy impasto or canvas texture that breaks up the face. Never glamorous or idealised.\nSubject: head and shoulders of one poor, tired, weathered person, for a small portrait beside dialogue text. The face must stay readable at 128 pixels: strong light and shadow shapes, clear eyes, brow and mouth, and one strong recognisable feature.\nHood down and nothing covering the face unless the brief says so. Only the collar and shoulders of the clothing show. No hands, props or weapons.\nIf a reference sheet of this character is attached, keep the same person, hair and clothing. If an approved headshot is attached, match its brushwork, colour and level of detail exactly.\nOutput: a single square 1:1 image, one portrait only, filling the frame edge to edge. No border, frame, text, signature or extra views.\nThe brief below describes the face.",
         "camera": "The same in every portrait, never varied:\n- Camera at eye level, 85 mm portrait lens look, no tilt and no wide-angle distortion.\n- Head turned about 30 degrees towards the right edge of the image, eyes looking at the viewer. Head upright.\n- Cropped at the upper chest. Head centred left to right, about 60 percent of the image height from chin to crown, eyes about 40 percent down from the top, a small gap above the hair.",
         "expectations": "- Lighting: one soft, cool overcast key light from the upper left, gentle shadow on the far cheek, both eyes visible. No rim light, glow or coloured light.\n- Backdrop: plain warm charcoal (#2A2926), at most faint brushwork, the same in every portrait, so it sits on the game's near-black dialogue pane. Dark hair must still stand out from it. No scenery, mist or vignette.\n- Palette: muted earth, olive, grey and mud, natural skin, low saturation. This is the balanced state: no black growth, ice or other corruption unless the brief says so.\n- Expression: closed mouth, tired and guarded, unless the brief gives another.\n- No lanterns, crosses or other real-world religious symbols."
+      },
+      {
+        "id": "hud",
+        "name": "HUD part",
+        "preprompt": "Style: flat 2D game HUD art matching the approved Dialogue pane (ui_ui_dialogue_006, attach it): cracked blue-black slate, worn dark metal edges, tarnished bronze corners, thin gold lines, bone-white marks.\nShow the HUD art only, on a plain pure black background (#000000). No scenery or characters.\nEach part and each state is drawn separately. No names, numbers or key letters in the art.\nNo glow, no bright colours, no crosses, skulls or hearts, no light or dark meter.",
+        "camera": "Flat, straight-on, no perspective.",
+        "expectations": "PNG, drawn at 4 times the screen size given in the brief (1920x1080 screen). Readable at real size and in greyscale. Parts that stretch keep their ornament at the ends or corners."
       }
     ]
   },
@@ -2890,6 +2897,74 @@
           "status": "rejected",
           "brief": "",
           "image": "ui_ui_hud_003.png"
+        }
+      ]
+    },
+    {
+      "id": "ui-hud-v3",
+      "title": "UI and HUD: overhaul to match the dialogue pane",
+      "purpose": "One brief per HUD part, so the HUD matches the dialogue pane. Start with the whole screen, then the parts. These replace the older scratched HUD sheets once approved.",
+      "chapter": "ui",
+      "shots": [
+        {
+          "label": "HUD v3: whole screen",
+          "status": "needed",
+          "brief": "One 16:9 mock-up with every part in place; the centre stays empty.\nBottom left: stamina bar, with the injury figure and wound marks above it. Bottom right: weapon, ability and remedy tiles. Top right: essence count. Lower centre: prompt. Left: notices. Low centre: boss bar.\nTwo frames: calm, and busy (low stamina, two wounds, a prompt, a notice, a boss).\nNo health bar, level, minimap or quest tracker.",
+          "profile": "hud"
+        },
+        {
+          "label": "HUD v3: stamina bar",
+          "status": "needed",
+          "brief": "Size: 360x12 px, stretches.\nParts: slim metal channel with bronze end caps, bone-white fill, small warning mark.\nStates: full, empty, low (frayed fill plus the mark), refused (amber edge).",
+          "profile": "hud"
+        },
+        {
+          "label": "HUD v3: injury figure",
+          "status": "needed",
+          "brief": "Size: 96 px high.\nA plain standing body carved in pale stone, front view, no face. One male, one female, same pose.\nSix areas as separate layers: head, torso, each arm, each leg.\nStates per area: unhurt, wounded (dark red cut), bandaged (cloth wrap), about to be hit (dashed outline).",
+          "profile": "hud"
+        },
+        {
+          "label": "HUD v3: wound marks",
+          "status": "needed",
+          "brief": "Size: 14 px each, the last one 20 px.\nA small carved socket; a row of them shows how many wounds are left.\nStates: empty, filled (deep red chip), bandaged (cloth strip across the chip), last one (larger, bronze rim).",
+          "profile": "hud"
+        },
+        {
+          "label": "HUD v3: weapon and ability tiles",
+          "status": "needed",
+          "brief": "Size: weapon 88x88 px, ability 72x72 px.\nEmpty slate tiles; the game adds the icons.\nStates: ready, in use (gold edge), cooling down (dark hatching), not enough stamina (dimmed).\nExtra parts: shield-up mark, arrow-count plate, key plate (32 px high).",
+          "profile": "hud"
+        },
+        {
+          "label": "HUD v3: remedy tile",
+          "status": "needed",
+          "brief": "Size: 180x72 px, plus a 66 px ring.\nA tile with space for an icon on the left and a count on the right, thin divider between.\nRing: shown while a remedy is applied.\nStates: ready, none left (dimmed), applying (ring part full), interrupted (broken ring).",
+          "profile": "hud"
+        },
+        {
+          "label": "HUD v3: icons",
+          "status": "needed",
+          "brief": "Size: 40 px, also readable at 26 px.\nOne bone-white carved mark each, same line weight, no frame behind.\nWeapons: sword, shortsword, falchion, sword and shield, great weapon, mace, axe, dagger, spade, bow, torch, fists.\nAbilities: diagonal slash, circular sweep, Mend (open hand).\nRemedies: yarrow, sphagnum moss, nettle, willow bark, fish skin, bandage.\nOther: essence (carved bead with a hole), arrow, shield raised, shield lowered.",
+          "profile": "hud"
+        },
+        {
+          "label": "HUD v3: essence count",
+          "status": "needed",
+          "brief": "Size: 260x26 px.\nA slim dark plate fading out to the left, with space for the essence bead and a number.\nStates: normal, enough to spend (thin gold underline).\nAlso a notice plate, 320x64 px, stretches: space for one icon and one line of text.",
+          "profile": "hud"
+        },
+        {
+          "label": "HUD v3: prompt and waymark card",
+          "status": "needed",
+          "brief": "Prompt: 300x64 px, stretches. Slim slate plate, small bronze corners, thin fill bar along the bottom for held keys.\nWaymark card: 620x360 px, stretches. Slate panel in the dialogue frame, gold divider under the title, two 36 px carved pointers (next and previous) that look clearly different.",
+          "profile": "hud"
+        },
+        {
+          "label": "HUD v3: arrows and boss bar",
+          "status": "needed",
+          "brief": "Arrows: 18 to 50 px, all pointing up, each a different shape: Scruff the dog (paw), enemy nearby (plain), enemy about to strike (heavy, split tip), waymark (carved stone).\nBoss bar: 760x22 px, stretches. Heavy metal channel, bronze end caps, bone-white fill, a notch for a phase change.\nBoss bar states: full, low, empty.",
+          "profile": "hud"
         }
       ]
     },
