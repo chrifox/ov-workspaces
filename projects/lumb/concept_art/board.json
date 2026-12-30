@@ -2900,8 +2900,22 @@
       "chapter": "ui",
       "shots": [
         {
-          "label": "Dialogue box",
+          "label": "Dialogue pane",
           "status": "approved",
+          "brief": "The image sets the look and layout. Its words are placeholder: use the real script lines, never \"One City\" or \"traveler\" (the city is Kvarstad).\nLayout: a pane across the bottom of the screen, about the lower half at its tallest, with even side margins. The rest stays empty so the scene is visible. A square portrait frame on the left stands taller than the text panel and overlaps its left edge. The name plate sits on the panel's top edge, beside the portrait, and ends in a point on the right.\nContains: the speaker's portrait from Dialogue headshots; the name plate; a thin gold divider with a small diamond ornament; the spoken line, left-aligned, two lines of text at the size shown; a teal arrow at the bottom right when the line is finished; below the pane, the Continue prompt with the glyph for the device in use (Space or A).\nName: the role (\"Dying Pilgrim\", \"Gravedigger\") until the character's name is introduced, then the name.\nType: Marcellus SC for the name; a readable upper and lower case serif for the line. Bone-white text. Muted gold only for a place or person's name inside a line, never to hint at a choice.\nSurface: cracked blue-black slate, worn dark metal edges with tarnished bronze corners, a small four-point star above the portrait. Teal only on the continue arrow.\nStates: line appearing (no arrow), line finished (arrow and Continue), speaker with no portrait (text panel only), and co-op, where the pane fits inside the view of the player who is talking.\nDo not: label anything good, evil, light or dark, hint at consequences, or cover the speaker in the scene.",
+          "image": "ui_ui_dialogue_006.jpg",
+          "profile": "ui"
+        },
+        {
+          "label": "Dialogue box: reply options",
+          "status": "approved",
+          "brief": "The reply options that appear when a character waits for an answer. They extend the Dialogue pane; they do not replace it.\nStyle: attach the approved Dialogue pane image (ui_ui_dialogue_006) and match it exactly: cracked blue-black slate, worn dark metal edges, tarnished bronze corners, thin gold dividers, bone-white text, Marcellus SC for labels. Where the UI concept profile disagrees (no ornament, no bevels, rough scratched borders), the Dialogue pane wins.\nLayout: the Dialogue pane stays at the bottom with its portrait, name plate and last spoken line. Two to four reply rows stack directly above the text panel, lined up with its right edge, about 40% of the screen wide. The rest stays empty so the speaker is visible.\nContains: one slim slate plate per reply, same height and same weight, text left-aligned in the readable serif, up to about eight words. The chosen input glyph sits below the pane where Continue was, now reading Choose. No teal arrow while replies are open.\nFocus: a gold edge and a small gold diamond at the left of the row. It looks the same on every row, whatever the reply says.\nCo-op: a small marker per player at the right end of a row, one rust-orange circle and one blue-teal diamond, so shape and colour both tell the players apart. Each player picks for themselves and both picks can sit on different rows.\nStates to show: two replies, four replies, one row focused, one row picked, and co-op with two different picks.\nDo not: label or colour a reply as good, evil, light or dark, hint at what it leads to, number the replies, or show a timer.\nPlaceholder text: \"Reply one\", \"Reply two\".",
+          "image": "ui_ui_dialogue_001.jpg",
+          "profile": "ui"
+        },
+        {
+          "label": "Dialogue box (superseded)",
+          "status": "rejected",
           "brief": "Layout: a box across the lower third; the rest empty so the speaker and scene stay visible.\nContains: speaker name, the spoken line (no voice, so it is read), and two to four reply options. In co-op, each option can show a small marker per player for their own vote, independent of the other.\nDo not: label options as light, dark, good, evil or with consequences; no alignment colouring; no portraits needed.\nStates: single player, two player with different picks.\nType: Marcellus SC, a serif small-caps face, the same as the shared skin sheet (ui_ui_hud_002). No monoline sans.",
           "image": "ui_ui_dialogue_005.png",
           "profile": "ui"
@@ -2914,8 +2928,15 @@
           "profile": "ui"
         },
         {
-          "label": "Restore or kill choice",
+          "label": "Restore or Absorb choice",
           "status": "approved",
+          "brief": "Two small button prompts, side by side, low and centred. Everything else is empty grey.\nStyle: same slate, metal and lettering as the attached Dialogue pane, but much plainer: a slim plate with a thin worn metal edge. No corner ornaments, no star.\nSize: each plate about 18% of the screen wide and 6% high, both identical, with a small gap between them.\nLeft plate: round Y button, then \"Restore\". Right plate: round X button, then \"Absorb\". Button and word are centred together on the plate.\nHold ring: one thin bone-white ring drawn tightly around the round button itself, never beside it. Show Y half filled and X empty.\nText: Marcellus SC, bone-white, same size on both plates.\nDo not add: keyboard keys, a progress bar, player markers, other text, or any colour that favours one choice.",
+          "image": "ui_ui_dialogue_002.jpg",
+          "profile": "ui"
+        },
+        {
+          "label": "Restore or kill choice (superseded)",
+          "status": "rejected",
           "brief": "BOSS STAYS CLEARLY VISIBLE: the kneeling boss is the focus of the screen, so the UI must never cover, dim or crowd them. Leave the whole centre of the frame empty: the middle 60% of the width and the top 75% of the height is plain empty grey, reserved for the live scene (the boss kneeling and the player). Mark nothing inside it.\nLayout: a slim, low band along the bottom 20% of the frame only, centred, about 50% of the width. No full-screen scrim, no dimming of the scene, no modal box, no vignette. Appears when the boss drops to one knee.\nContains: two plain options side by side in the band, restore and kill, as equal, plain, unlabelled choices with nothing implying which is better or worse, and a short plain line above them (placeholder). In co-op, a marker per player under each option.\nStates: nothing selected, one selected, co-op with two different picks. Keyboard and controller focus visible.\nDo not: place anything over the boss, use red and green, good and evil icons, warnings, a timer bar, or a name plate that overlaps the boss. The boss health bar is already gone at this point.\nType: Marcellus SC, a serif small-caps face, the same as the shared skin sheet (ui_ui_hud_002). No monoline sans.",
           "image": "ui_ui_dialogue_004.png",
           "profile": "ui"
