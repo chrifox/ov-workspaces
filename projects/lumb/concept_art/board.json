@@ -2914,14 +2914,16 @@
         },
         {
           "label": "HUD v3: stamina bar",
-          "status": "needed",
+          "status": "approved",
           "brief": "Size: 360x12 px, stretches.\nParts: slim metal channel with bronze end caps, bone-white fill, small warning mark.\nStates: full, empty, low (frayed fill plus the mark), refused (amber edge).",
+          "image": "ui_ui_hud_v3_002.jpg",
           "profile": "hud"
         },
         {
           "label": "HUD v3: injury figure",
-          "status": "needed",
+          "status": "approved",
           "brief": "Size: 96 px high.\nA plain standing body carved in pale stone, front view, no face. One male, one female, same pose.\nSix areas as separate layers: head, torso, each arm, each leg.\nStates per area: unhurt, wounded (dark red cut), bandaged (cloth wrap), about to be hit (dashed outline).",
+          "image": "ui_ui_hud_v3_001.jpg",
           "profile": "hud"
         },
         {
@@ -2932,8 +2934,9 @@
         },
         {
           "label": "HUD v3: weapon and ability tiles",
-          "status": "needed",
+          "status": "approved",
           "brief": "Size: weapon 88x88 px, ability 72x72 px.\nEmpty slate tiles; the game adds the icons.\nStates: ready, in use (gold edge), cooling down (dark hatching), not enough stamina (dimmed).\nExtra parts: shield-up mark, arrow-count plate, key plate (32 px high).",
+          "image": "ui_ui_hud_v3_005.jpg",
           "profile": "hud"
         },
         {
@@ -2950,8 +2953,9 @@
         },
         {
           "label": "HUD v3: essence count",
-          "status": "needed",
+          "status": "approved",
           "brief": "Size: 260x26 px.\nA slim dark plate fading out to the left, with space for the essence bead and a number.\nStates: normal, enough to spend (thin gold underline).\nAlso a notice plate, 320x64 px, stretches: space for one icon and one line of text.",
+          "image": "ui_ui_hud_v3_004.jpg",
           "profile": "hud"
         },
         {
@@ -2962,8 +2966,9 @@
         },
         {
           "label": "HUD v3: arrows and boss bar",
-          "status": "needed",
+          "status": "approved",
           "brief": "Arrows: 18 to 50 px, all pointing up, each a different shape: Scruff the dog (paw), enemy nearby (plain), enemy about to strike (heavy, split tip), waymark (carved stone).\nBoss bar: 760x22 px, stretches. Heavy metal channel, bronze end caps, bone-white fill, a notch for a phase change.\nBoss bar states: full, low, empty.",
+          "image": "ui_ui_hud_v3_003.jpg",
           "profile": "hud"
         }
       ]
