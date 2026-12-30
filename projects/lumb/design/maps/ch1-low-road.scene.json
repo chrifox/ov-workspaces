@@ -7280,25 +7280,6 @@
   },
   {
    "type": "marker",
-   "id": "E-Z01-sheepfold",
-   "kind": "encounter",
-   "zone": "Z01",
-   "at": [
-    100,
-    272
-   ],
-   "aggro_radius": 16,
-   "count": 1,
-   "species": "boar",
-   "role": "standard",
-   "note": "a boar has rooted into the fold in the south forest; the torn turf and snort are the tell",
-   "centre": [
-    100,
-    272
-   ]
-  },
-  {
-   "type": "marker",
    "id": "cutbank-cave",
    "kind": "cave",
    "zone": "Z02",
