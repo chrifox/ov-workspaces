@@ -1,0 +1,30 @@
+{
+  "build": "prop_paint",
+  "output": {"dir": "../../ArtSource/Weapons/build"},
+  "size": 1024,
+  "seed": 1,
+  "models": [
+    {"name": "Sword", "source": "../../ArtSource/Weapons/reference/Sword.fbx", "apply_scalings": "fbx_units",
+     "slots": {"Steel": "steel", "LightSteel": "steel", "DarkSteel": "dark_steel", "DarkWood": "leather", "LightWood": "dark_wood"}},
+    {"name": "Shield", "size": 2048,"source": "../../ArtSource/Weapons/shapes/Shield.fbx", "apply_scalings": "fbx_units",
+     "slots": {"Steel.001": "dark_steel", "LightSteel.001": "steel", "DarkWood.001": "dark_wood", "LightWood.001": "wood"}},
+    {"name": "Sword_2", "scale": 0.2, "seed": 2, "wear": 0.8, "source": "../../ArtSource/Weapons/reference/Sword_2.fbx", "apply_scalings": "all_local",
+     "slots": {"Steel": "steel", "LightSteel": "steel", "DarkSteel": "dark_steel", "DarkWood": "leather", "LightWood": "dark_wood"}},
+    {"name": "Shortsword", "size": 512, "scale": 0.2, "seed": 3, "wear": 1.1, "source": "../../ArtSource/Weapons/reference/Shortsword.fbx", "apply_scalings": "all_local",
+     "slots": {"Steel": "steel", "LightSteel": "steel", "DarkSteel": "dark_steel", "DarkWood": "leather", "LightWood": "dark_wood"}},
+    {"name": "Dagger_2", "size": 512, "scale": 0.2, "seed": 4, "wear": 0.9, "source": "../../ArtSource/Weapons/reference/Dagger_2.fbx", "apply_scalings": "all_local",
+     "slots": {"Steel": "steel", "LightSteel": "steel", "DarkWood": "leather", "LightWood": "dark_wood"}},
+    {"name": "Axe_Small", "scale": 0.2, "seed": 5, "wear": 1.3, "source": "../../ArtSource/Weapons/reference/Axe_Small.fbx", "apply_scalings": "all_local",
+     "slots": {"Steel": "dark_steel", "LightSteel": "steel", "DarkWood": "leather", "LightWood": "dark_wood"}},
+    {"name": "Hammer_Small", "size": 2048, "scale": 0.2, "seed": 6, "wear": 1.2, "source": "../../ArtSource/Weapons/shapes/Hammer_Small.fbx", "apply_scalings": "all_local",
+     "slots": {"Steel": "dark_steel", "LightSteel": "steel", "DarkWood": "leather", "LightWood": "dark_wood"}},
+    {"name": "Shield_Heater", "size": 2048, "scale": 0.2, "seed": 7, "wear": 1.2, "source": "../../ArtSource/Weapons/shapes/Shield_Heater.fbx", "apply_scalings": "all_local",
+     "slots": {"Steel": "dark_steel", "LightSteel": "steel", "DarkWood": "dark_wood", "LightWood": "wood"}},
+    {"name": "Bow_Wooden", "scale": 0.2, "seed": 8, "wear": 0.7, "source": "../../ArtSource/Weapons/reference/Bow_Wooden.fbx", "apply_scalings": "all_local",
+     "slots": {"DarkWood": "dark_wood", "LightWood": "leather", "White": "white"}},
+    {"name": "Arrow", "size": 1024, "scale": 0.25, "seed": 9, "wear": 0.6, "source": "../../ArtSource/Weapons/reference/Arrow.fbx", "apply_scalings": "all_local",
+     "slots": {"LightWood": "wood", "Steel": "dark_steel", "LightSteel": "steel", "Red": "red"}},
+    {"name": "Hammer_Double", "size": 2048, "scale": 0.26, "seed": 10, "wear": 1.4, "source": "../../ArtSource/Weapons/reference/Hammer_Double.fbx", "apply_scalings": "all_local",
+     "slots": {"Steel": "dark_steel", "LightSteel": "steel", "DarkWood": "leather", "LightWood": "dark_wood"}}
+  ]
+}

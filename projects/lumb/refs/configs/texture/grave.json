@@ -1,0 +1,10 @@
+{
+  "root": "B:/Users/confo/ov-workspace/.cache/worktrees/lumb/T-1304/Assets/Scenery/Content/Ch1/Props/Textures",
+  "out": "B:/Users/confo/ov-workspace/.cache/runs/lumb-T-1304-worker-1798738467835/scratch/review",
+  "sets": [
+    {"name": "GraveEarth", "profile": "tileable", "albedo": "Ch1_GraveEarth_albedo.png", "normal": "Ch1_GraveEarth_normal.png", "metres": 2.0},
+    {"name": "GravePit", "profile": "prop", "albedo": "Ch1_GravePit_albedo.png", "normal": "Ch1_GravePit_normal.png", "metres": 2.0},
+    {"name": "GraveSlab", "profile": "prop", "albedo": "Ch1_GraveSlab_albedo.png", "normal": "Ch1_GraveSlab_normal.png", "metres": 2.0},
+    {"name": "GraveCut", "profile": "prop", "albedo": "Ch1_GraveCut_albedo.png", "normal": "Ch1_GraveCut_normal.png", "metres": 2.0}
+  ]
+}

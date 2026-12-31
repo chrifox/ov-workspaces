@@ -129,13 +129,7 @@
       },
       {
         "plant": "Ch1_Bramble",
-        "image": "source/understory/understory_ref.png",
-        "box": [
-          810,
-          535,
-          1000,
-          760
-        ]
+        "procedural": "bramble"
       },
       {
         "plant": "Ch1_Litter",
