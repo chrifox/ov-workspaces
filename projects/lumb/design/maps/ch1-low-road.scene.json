@@ -3300,7 +3300,7 @@
     220.4,
     231
    ],
-   "note": "cache beside the low arch",
+   "note": "cache beside the road",
    "centre": [
     220.4,
     231
@@ -3463,24 +3463,48 @@
     229.7
    ]
   },
-  {
-   "type": "marker",
-   "id": "E-Z06",
-   "kind": "encounter",
-   "zone": "Z06",
-   "at": [
-    470,
-    62
-   ],
-   "count": 1,
-   "species": "stag",
-   "role": "elite",
-   "aggro_radius": 18,
-   "centre": [
-    470,
-    62
-   ]
-  },
+  {"type":"marker","id":"gather-yarrow-1","kind":"gather","zone":"Z01","at":[104,221],"item":"herb_yarrow","centre":[104,221]},
+  {"type":"marker","id":"gather-yarrow-2","kind":"gather","zone":"Z01","at":[178,212],"item":"herb_yarrow","centre":[178,212]},
+  {"type":"marker","id":"gather-yarrow-3","kind":"gather","zone":"Z03","at":[634,164],"item":"herb_yarrow","centre":[634,164]},
+  {"type":"marker","id":"gather-yarrow-4","kind":"gather","zone":"Z03","at":[633,139],"item":"herb_yarrow","centre":[633,139]},
+  {"type":"marker","id":"gather-yarrow-5","kind":"gather","zone":"Z05","at":[924,93],"item":"herb_yarrow","centre":[924,93]},
+  {"type":"marker","id":"gather-yarrow-6","kind":"gather","zone":"Z06","at":[490,46],"item":"herb_yarrow","centre":[490,46]},
+  {"type":"marker","id":"gather-moss-1","kind":"gather","zone":"Z02","at":[320,238.5],"item":"herb_sphagnum","centre":[320,238.5]},
+  {"type":"marker","id":"gather-moss-2","kind":"gather","zone":"Z02","at":[473,236],"item":"herb_sphagnum","centre":[473,236]},
+  {"type":"marker","id":"gather-moss-3","kind":"gather","zone":"Z04","at":[806,72],"item":"herb_sphagnum","centre":[806,72]},
+  {"type":"marker","id":"gather-moss-4","kind":"gather","zone":"Z07","at":[871.5,274.5],"item":"herb_sphagnum","centre":[871.5,274.5]},
+  {"type":"marker","id":"gather-willow-1","kind":"gather","zone":"Z02","at":[380,246],"item":"herb_willow_bark","yaw":0,"scale":2.99,"girth":1.56,"centre":[380,246]},
+  {"type":"marker","id":"gather-willow-2","kind":"gather","zone":"Z02","at":[285.1,247],"item":"herb_willow_bark","yaw":0,"scale":2.02,"girth":1.31,"centre":[285.1,247]},
+  {"type":"marker","id":"gather-willow-3","kind":"gather","zone":"Z02","at":[352.3,239.5],"item":"herb_willow_bark","yaw":0,"scale":2.36,"girth":1.25,"centre":[352.3,239.5]},
+  {"type":"marker","id":"gather-willow-4","kind":"gather","zone":"Z07","at":[550,346],"item":"herb_willow_bark","yaw":45,"scale":2.4,"girth":1.29,"centre":[550,346]},
+  {"type":"marker","id":"gather-willow-5","kind":"gather","zone":"Z02","at":[290,246],"item":"herb_willow_bark","yaw":0,"scale":2.76,"girth":1.27,"centre":[290,246]},
+  {"type":"marker","id":"gather-willow-6","kind":"gather","zone":"Z02","at":[420,240],"item":"herb_willow_bark","yaw":0,"scale":2.3,"girth":1.34,"centre":[420,240]},
+  {"type":"marker","id":"gather-willow-7","kind":"gather","zone":"Z03","at":[572,150],"item":"herb_willow_bark","yaw":0,"scale":3.1,"girth":1.49,"centre":[572,150]},
+  {"type":"marker","id":"gather-willow-8","kind":"gather","zone":"Z01","at":[129.3,204.8],"item":"herb_willow_bark","yaw":0,"scale":1.82,"girth":1.16,"centre":[129.3,204.8]},
+  {"type":"marker","id":"gather-willow-9","kind":"gather","zone":"Z01","at":[175,238.9],"item":"herb_willow_bark","yaw":0,"scale":1.95,"girth":1.11,"centre":[175,238.9]},
+  {"type":"marker","id":"gather-willow-10","kind":"gather","zone":"Z02","at":[439,230.9],"item":"herb_willow_bark","yaw":0,"scale":1.9,"girth":1.41,"centre":[439,230.9]},
+  {"type":"marker","id":"gather-willow-11","kind":"gather","zone":"Z02","at":[386.1,246.1],"item":"herb_willow_bark","yaw":0,"scale":2.35,"girth":1.39,"centre":[386.1,246.1]},
+  {"type":"marker","id":"gather-willow-12","kind":"gather","zone":"Z02","at":[410.5,245.8],"item":"herb_willow_bark","yaw":0,"scale":3,"girth":1.34,"centre":[410.5,245.8]},
+  {"type":"marker","id":"gather-willow-13","kind":"gather","zone":"Z02","at":[423.3,219.9],"item":"herb_willow_bark","yaw":0,"scale":2.09,"girth":1.36,"centre":[423.3,219.9]},
+  {"type":"marker","id":"gather-willow-14","kind":"gather","zone":"Z02","at":[400.9,243.4],"item":"herb_willow_bark","yaw":0,"scale":2.19,"girth":1.39,"centre":[400.9,243.4]},
+  {"type":"marker","id":"gather-willow-15","kind":"gather","zone":"Z02","at":[404.7,229.5],"item":"herb_willow_bark","yaw":0,"scale":1.92,"girth":1.16,"centre":[404.7,229.5]},
+  {"type":"marker","id":"gather-willow-16","kind":"gather","zone":"Z02","at":[421,224.3],"item":"herb_willow_bark","yaw":0,"scale":2.34,"girth":1.49,"centre":[421,224.3]},
+  {"type":"marker","id":"gather-willow-17","kind":"gather","zone":"Z02","at":[410,240],"item":"herb_willow_bark","yaw":0,"scale":1.9,"girth":1.35,"centre":[410,240]},
+  {"type":"marker","id":"gather-willow-18","kind":"gather","zone":"Z02","at":[444,235.1],"item":"herb_willow_bark","yaw":0,"scale":1.84,"girth":1.24,"centre":[444,235.1]},
+  {"type":"marker","id":"gather-willow-19","kind":"gather","zone":"Z02","at":[401.4,233.6],"item":"herb_willow_bark","yaw":0,"scale":2.45,"girth":1.46,"centre":[401.4,233.6]},
+  {"type":"marker","id":"gather-willow-20","kind":"gather","zone":"Z02","at":[379.5,235.8],"item":"herb_willow_bark","yaw":0,"scale":2.43,"girth":1.32,"centre":[379.5,235.8]},
+  {"type":"marker","id":"gather-willow-21","kind":"gather","zone":"Z02","at":[437.8,235.7],"item":"herb_willow_bark","yaw":0,"scale":2.04,"girth":1.26,"centre":[437.8,235.7]},
+  {"type":"marker","id":"gather-willow-22","kind":"gather","zone":"Z02","at":[431.9,244],"item":"herb_willow_bark","yaw":0,"scale":1.9,"girth":1.36,"centre":[431.9,244]},
+  {"type":"marker","id":"z02-patch-1","kind":"gather","zone":"Z02","at":[349.6,231.8],"item":"herb_nettle","centre":[349.6,231.8]},
+  {"type":"marker","id":"z02-patch-2","kind":"gather","zone":"Z02","at":[259,204],"item":"herb_nettle","centre":[259,204]},
+  {"type":"marker","id":"z03-patch-1","kind":"gather","zone":"Z03","at":[599,200],"item":"herb_nettle","centre":[599,200]},
+  {"type":"marker","id":"z03-patch-2","kind":"gather","zone":"Z03","at":[525,203],"item":"herb_nettle","centre":[525,203]},
+  {"type":"marker","id":"gather-nettle-1","kind":"gather","zone":"Z03","at":[655,140],"item":"herb_nettle","centre":[655,140]},
+  {"type":"marker","id":"gather-nettle-2","kind":"gather","zone":"Z07","at":[192,336],"item":"herb_nettle","centre":[192,336]},
+  {"type":"marker","id":"marsh-walkway","kind":"landmark","zone":"Z07","at":[575,352],"model":"marsh-walkway","centre":[575,352]},
+  {"type":"marker","id":"war-camp-footings","kind":"landmark","zone":"Z07","at":[200,338],"model":"war-camp-footings","centre":[200,338]},
+  {"type":"shrine","id":"S2f","n":14,"zone":"Z07","at":[226,338],"centre":[226,338]},
+  {"type":"shrine","id":"S2g","n":15,"zone":"Z07","at":[412,326],"centre":[412,326]},
   {
    "type": "marker",
    "id": "E-Z03-well",
@@ -3902,7 +3926,7 @@
    "zone": "Z05",
    "at": [
     975,
-    128
+    132
    ],
    "count": 2,
    "species": "ghoul",
@@ -3911,7 +3935,7 @@
    "note": "ghoul pair on the south flank of the arena approach",
    "centre": [
     975,
-    128
+    132
    ]
   },
   {
@@ -4053,20 +4077,6 @@
    "centre": [
     906,
     76
-   ]
-  },
-  {
-   "type": "marker",
-   "id": "deer",
-   "kind": "deer",
-   "zone": "Z06",
-   "at": [
-    512,
-    82
-   ],
-   "centre": [
-    512,
-    82
    ]
   },
   {
@@ -6066,13 +6076,13 @@
    "kind": "cache",
    "zone": "Z04",
    "at": [
-    850,
-    141
+    770,
+    45
    ],
-   "note": "essence cache on the far ledge of the pit",
+   "note": "essence cache on the far side of the pit",
    "centre": [
-    850,
-    141
+    846,
+    114
    ]
   },
   {
@@ -6967,8 +6977,8 @@
    "kind": "encounter",
    "zone": "Z07",
    "at": [
-    604,
-    366
+    607,
+    365
    ],
    "aggro_radius": 24,
    "count": 1,
@@ -6978,8 +6988,8 @@
    "fog_only": 1,
    "note": "a corrupted person; moves only in fog; kneeling Draw target",
    "centre": [
-    604,
-    366
+    607,
+    365
    ]
   },
   {
@@ -7154,14 +7164,14 @@
    "kind": "dungeon-exit",
    "zone": "Z04",
    "at": [
-    840,
-    118
+    836,
+    120
    ],
    "map": "ch1-mine",
    "note": "the loop: a bar lifted from inside opens a gate onto the Z04 rim path; stays open",
    "centre": [
-    840,
-    118
+    836,
+    120
    ]
   },
   {
@@ -7182,8 +7192,8 @@
    "kind": "hollow",
    "zone": "Z04",
    "at": [
-    850,
-    126
+    764,
+    50
    ],
    "radius": 6,
    "contains": [
@@ -7193,8 +7203,8 @@
    ],
    "note": "what actually happened; the unaged hand at (790,86) is never touched or framed",
    "centre": [
-    850,
-    126
+    838,
+    108
    ]
   },
   {
