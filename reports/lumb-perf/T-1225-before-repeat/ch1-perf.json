@@ -1,0 +1,66 @@
+{
+    "Commit": "2113611f-before",
+    "Date": "2026-12-31 11:22 UTC",
+    "Gpu": "NVIDIA GeForce RTX 5070",
+    "Cpu": "AMD Ryzen 7 9700X 8-Core Processor ",
+    "Quality": "High",
+    "Resolution": "1920x1080",
+    "Mode": "player",
+    "GcSource": "managed heap growth per frame (the recorder read nothing)",
+    "Development": false,
+    "RunsPerZone": 3,
+    "RunSeconds": 10.0,
+    "Zones": [
+        {
+            "Label": "crowd coop 6 enemies",
+            "Tier": "High",
+            "Best": {
+                "MedianMs": 12.935593605041504,
+                "P99Ms": 16.950298309326172,
+                "WorstMs": 21.140893936157227
+            },
+            "WorstMs": 21.140893936157227,
+            "Seconds": 30.00016975402832,
+            "Gpu": {
+                "MedianMs": 2.4399359226226807,
+                "P99Ms": 4.914432048797607,
+                "WorstMs": 5.825024127960205
+            },
+            "GpuAvailable": true,
+            "Batches": {
+                "Avg": 0.0,
+                "Max": 0.0
+            },
+            "SetPass": {
+                "Avg": 310.0652831820147,
+                "Max": 1142.0
+            },
+            "Triangles": {
+                "Avg": 3561979.175529615,
+                "Max": 15704588.0
+            },
+            "ShadowCasters": {
+                "Avg": 282.5490704712495,
+                "Max": 883.0
+            },
+            "GcBytes": {
+                "Avg": 119988.1850410722,
+                "Max": 548864.0
+            },
+            "GcTotalBytes": 277532672.0,
+            "UsedMemoryMb": {
+                "Avg": 1387.9236681786028,
+                "Max": 1411.962854385376
+            },
+            "SystemMemoryMb": {
+                "Avg": 2059.279209900562,
+                "Max": 2075.3984375
+            },
+            "Errors": 0,
+            "BatchesAvailable": false,
+            "ShadowCastersAvailable": false,
+            "Verdict": "PASS"
+        }
+    ],
+    "Unfinished": []
+}

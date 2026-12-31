@@ -1,0 +1,66 @@
+{
+    "Commit": "9a8dd218",
+    "Date": "2026-12-31 11:24 UTC",
+    "Gpu": "NVIDIA GeForce RTX 5070",
+    "Cpu": "AMD Ryzen 7 9700X 8-Core Processor ",
+    "Quality": "High",
+    "Resolution": "1920x1080",
+    "Mode": "player",
+    "GcSource": "managed heap growth per frame (the recorder read nothing)",
+    "Development": false,
+    "RunsPerZone": 3,
+    "RunSeconds": 10.0,
+    "Zones": [
+        {
+            "Label": "crowd coop 6 enemies",
+            "Tier": "High",
+            "Best": {
+                "MedianMs": 12.503702163696289,
+                "P99Ms": 16.058502197265625,
+                "WorstMs": 21.49320411682129
+            },
+            "WorstMs": 21.49320411682129,
+            "Seconds": 30.004932403564453,
+            "Gpu": {
+                "MedianMs": 2.4011521339416504,
+                "P99Ms": 5.071616172790527,
+                "WorstMs": 5.7244157791137695
+            },
+            "GpuAvailable": true,
+            "Batches": {
+                "Avg": 0.0,
+                "Max": 0.0
+            },
+            "SetPass": {
+                "Avg": 299.5078969243558,
+                "Max": 1201.0
+            },
+            "Triangles": {
+                "Avg": 3657073.3981712386,
+                "Max": 16563443.0
+            },
+            "ShadowCasters": {
+                "Avg": 244.71737323358272,
+                "Max": 698.0
+            },
+            "GcBytes": {
+                "Avg": 123382.21113881962,
+                "Max": 417792.0
+            },
+            "GcTotalBytes": 296857600.0,
+            "UsedMemoryMb": {
+                "Avg": 1361.8416703098135,
+                "Max": 1381.7014055252075
+            },
+            "SystemMemoryMb": {
+                "Avg": 1887.9754779717373,
+                "Max": 1891.296875
+            },
+            "Errors": 0,
+            "BatchesAvailable": false,
+            "ShadowCastersAvailable": false,
+            "Verdict": "PASS"
+        }
+    ],
+    "Unfinished": []
+}

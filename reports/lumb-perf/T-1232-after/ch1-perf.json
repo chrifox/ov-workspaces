@@ -1,0 +1,366 @@
+{
+    "Commit": "T-1232-after",
+    "Date": "2026-12-31 11:53 UTC",
+    "Gpu": "NVIDIA GeForce RTX 5070",
+    "Cpu": "AMD Ryzen 7 9700X 8-Core Processor ",
+    "Quality": "High",
+    "Resolution": "1920x1080",
+    "Mode": "player",
+    "GcSource": "managed heap growth per frame (the recorder read nothing)",
+    "Development": false,
+    "RunsPerZone": 3,
+    "RunSeconds": 10.0,
+    "Zones": [
+        {
+            "Label": "zone Z01",
+            "Tier": "High",
+            "Best": {
+                "MedianMs": 6.978699207305908,
+                "P99Ms": 8.544302940368652,
+                "WorstMs": 11.21519947052002
+            },
+            "WorstMs": 14.69649887084961,
+            "Seconds": 30.003095626831055,
+            "Gpu": {
+                "MedianMs": 4.16102409362793,
+                "P99Ms": 4.954624176025391,
+                "WorstMs": 5.627391815185547
+            },
+            "GpuAvailable": true,
+            "Batches": {
+                "Avg": 0.0,
+                "Max": 0.0
+            },
+            "SetPass": {
+                "Avg": 604.2137586288978,
+                "Max": 1024.0
+            },
+            "Triangles": {
+                "Avg": 5868668.392049512,
+                "Max": 16651701.0
+            },
+            "ShadowCasters": {
+                "Avg": 298.3113544394192,
+                "Max": 562.0
+            },
+            "GcBytes": {
+                "Avg": 50992.81123542014,
+                "Max": 409600.0
+            },
+            "GcTotalBytes": 214220800.0,
+            "UsedMemoryMb": {
+                "Avg": 1313.8914787811882,
+                "Max": 1346.0681648254395
+            },
+            "SystemMemoryMb": {
+                "Avg": 1836.9618747768388,
+                "Max": 1850.515625
+            },
+            "Errors": 0,
+            "BatchesAvailable": false,
+            "ShadowCastersAvailable": false,
+            "Verdict": "PASS"
+        },
+        {
+            "Label": "zone Z02",
+            "Tier": "High",
+            "Best": {
+                "MedianMs": 9.693601608276367,
+                "P99Ms": 11.484899520874023,
+                "WorstMs": 13.328096389770508
+            },
+            "WorstMs": 16.274398803710938,
+            "Seconds": 30.015180587768555,
+            "Gpu": {
+                "MedianMs": 3.8847999572753906,
+                "P99Ms": 4.6287360191345215,
+                "WorstMs": 4.803840160369873
+            },
+            "GpuAvailable": true,
+            "Batches": {
+                "Avg": 0.0,
+                "Max": 0.0
+            },
+            "SetPass": {
+                "Avg": 514.9301648884579,
+                "Max": 670.0
+            },
+            "Triangles": {
+                "Avg": 4563478.298739089,
+                "Max": 5829924.0
+            },
+            "ShadowCasters": {
+                "Avg": 166.8399612027158,
+                "Max": 167.0
+            },
+            "GcBytes": {
+                "Avg": 48117.73682508891,
+                "Max": 798720.0
+            },
+            "GcTotalBytes": 148828160.0,
+            "UsedMemoryMb": {
+                "Avg": 1307.5467720651488,
+                "Max": 1309.5607833862305
+            },
+            "SystemMemoryMb": {
+                "Avg": 1754.222435236825,
+                "Max": 1778.984375
+            },
+            "Errors": 0,
+            "BatchesAvailable": false,
+            "ShadowCastersAvailable": false,
+            "Verdict": "PASS"
+        },
+        {
+            "Label": "zone Z03",
+            "Tier": "High",
+            "Best": {
+                "MedianMs": 7.766000270843506,
+                "P99Ms": 9.414200782775879,
+                "WorstMs": 11.557695388793945
+            },
+            "WorstMs": 13.245294570922852,
+            "Seconds": 30.016599655151367,
+            "Gpu": {
+                "MedianMs": 2.6519041061401367,
+                "P99Ms": 3.3413119316101074,
+                "WorstMs": 3.452159881591797
+            },
+            "GpuAvailable": true,
+            "Batches": {
+                "Avg": 0.0,
+                "Max": 0.0
+            },
+            "SetPass": {
+                "Avg": 468.9246218049035,
+                "Max": 574.0
+            },
+            "Triangles": {
+                "Avg": 4117618.5719874804,
+                "Max": 5120959.0
+            },
+            "ShadowCasters": {
+                "Avg": 138.92514345331247,
+                "Max": 139.0
+            },
+            "GcBytes": {
+                "Avg": 48051.61398017736,
+                "Max": 311296.0
+            },
+            "GcTotalBytes": 184229888.0,
+            "UsedMemoryMb": {
+                "Avg": 1312.1746955800938,
+                "Max": 1313.9840517044067
+            },
+            "SystemMemoryMb": {
+                "Avg": 1713.5089454551382,
+                "Max": 1718.38671875
+            },
+            "Errors": 0,
+            "BatchesAvailable": false,
+            "ShadowCastersAvailable": false,
+            "Verdict": "PASS"
+        },
+        {
+            "Label": "zone Z04",
+            "Tier": "High",
+            "Best": {
+                "MedianMs": 7.266550064086914,
+                "P99Ms": 9.1875,
+                "WorstMs": 10.748795509338379
+            },
+            "WorstMs": 11.76500129699707,
+            "Seconds": 30.009464263916016,
+            "Gpu": {
+                "MedianMs": 3.4544639587402344,
+                "P99Ms": 4.195072174072266,
+                "WorstMs": 4.286975860595703
+            },
+            "GpuAvailable": true,
+            "Batches": {
+                "Avg": 0.0,
+                "Max": 0.0
+            },
+            "SetPass": {
+                "Avg": 297.0209617755857,
+                "Max": 340.0
+            },
+            "Triangles": {
+                "Avg": 3340776.3916152897,
+                "Max": 3924433.0
+            },
+            "ShadowCasters": {
+                "Avg": 254.8478421701603,
+                "Max": 255.0
+            },
+            "GcBytes": {
+                "Avg": 47734.81430332922,
+                "Max": 311296.0
+            },
+            "GcTotalBytes": 193564672.0,
+            "UsedMemoryMb": {
+                "Avg": 1313.820874160315,
+                "Max": 1314.9686584472656
+            },
+            "SystemMemoryMb": {
+                "Avg": 1715.0898013640567,
+                "Max": 1715.58203125
+            },
+            "Errors": 0,
+            "BatchesAvailable": false,
+            "ShadowCastersAvailable": false,
+            "Verdict": "PASS"
+        },
+        {
+            "Label": "zone Z05",
+            "Tier": "High",
+            "Best": {
+                "MedianMs": 7.559552192687988,
+                "P99Ms": 11.602302551269531,
+                "WorstMs": 13.041297912597656
+            },
+            "WorstMs": 13.041297912597656,
+            "Seconds": 30.013996124267578,
+            "Gpu": {
+                "MedianMs": 3.018239974975586,
+                "P99Ms": 3.744256019592285,
+                "WorstMs": 3.902463912963867
+            },
+            "GpuAvailable": true,
+            "Batches": {
+                "Avg": 0.0,
+                "Max": 0.0
+            },
+            "SetPass": {
+                "Avg": 687.3182784272051,
+                "Max": 837.0
+            },
+            "Triangles": {
+                "Avg": 5655603.130180659,
+                "Max": 7868451.0
+            },
+            "ShadowCasters": {
+                "Avg": 136.55047821466525,
+                "Max": 164.0
+            },
+            "GcBytes": {
+                "Avg": 36785.649309245484,
+                "Max": 311296.0
+            },
+            "GcTotalBytes": 138461184.0,
+            "UsedMemoryMb": {
+                "Avg": 1309.0663504600525,
+                "Max": 1310.6106052398682
+            },
+            "SystemMemoryMb": {
+                "Avg": 1715.3639329835282,
+                "Max": 1717.015625
+            },
+            "Errors": 0,
+            "BatchesAvailable": false,
+            "ShadowCastersAvailable": false,
+            "Verdict": "PASS"
+        },
+        {
+            "Label": "zone Z06",
+            "Tier": "High",
+            "Best": {
+                "MedianMs": 6.270801544189453,
+                "P99Ms": 8.216099739074707,
+                "WorstMs": 10.011402130126953
+            },
+            "WorstMs": 13.331704139709473,
+            "Seconds": 30.006147384643555,
+            "Gpu": {
+                "MedianMs": 2.7261440753936768,
+                "P99Ms": 3.437311887741089,
+                "WorstMs": 3.5496959686279297
+            },
+            "GpuAvailable": true,
+            "Batches": {
+                "Avg": 0.0,
+                "Max": 0.0
+            },
+            "SetPass": {
+                "Avg": 225.3891285591027,
+                "Max": 270.0
+            },
+            "Triangles": {
+                "Avg": 1951384.5938308886,
+                "Max": 2204099.0
+            },
+            "ShadowCasters": {
+                "Avg": 36.91997411561691,
+                "Max": 37.0
+            },
+            "GcBytes": {
+                "Avg": 42087.37187230371,
+                "Max": 335872.0
+            },
+            "GcTotalBytes": 195117056.0,
+            "UsedMemoryMb": {
+                "Avg": 1320.5328692711048,
+                "Max": 1322.077576637268
+            },
+            "SystemMemoryMb": {
+                "Avg": 1725.5817885839085,
+                "Max": 1725.79296875
+            },
+            "Errors": 0,
+            "BatchesAvailable": false,
+            "ShadowCastersAvailable": false,
+            "Verdict": "PASS"
+        },
+        {
+            "Label": "zone Z07",
+            "Tier": "High",
+            "Best": {
+                "MedianMs": 5.768651008605957,
+                "P99Ms": 7.9666032791137695,
+                "WorstMs": 9.421499252319336
+            },
+            "WorstMs": 10.407299041748047,
+            "Seconds": 30.007780075073242,
+            "Gpu": {
+                "MedianMs": 2.844928026199341,
+                "P99Ms": 3.532543897628784,
+                "WorstMs": 3.6377599239349365
+            },
+            "GpuAvailable": true,
+            "Batches": {
+                "Avg": 0.0,
+                "Max": 0.0
+            },
+            "SetPass": {
+                "Avg": 85.28219884897797,
+                "Max": 90.0
+            },
+            "Triangles": {
+                "Avg": 693984.0825560627,
+                "Max": 696640.0
+            },
+            "ShadowCasters": {
+                "Avg": 76.94721174836278,
+                "Max": 77.0
+            },
+            "GcBytes": {
+                "Avg": 40773.85512998611,
+                "Max": 573440.0
+            },
+            "GcTotalBytes": 205459456.0,
+            "UsedMemoryMb": {
+                "Avg": 1320.0587976038942,
+                "Max": 1322.0442600250244
+            },
+            "SystemMemoryMb": {
+                "Avg": 1717.981305194483,
+                "Max": 1725.69921875
+            },
+            "Errors": 0,
+            "BatchesAvailable": false,
+            "ShadowCastersAvailable": false,
+            "Verdict": "PASS"
+        }
+    ],
+    "Unfinished": []
+}
