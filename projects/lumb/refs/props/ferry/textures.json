@@ -1,0 +1,8 @@
+{
+  "root": "B:/Users/confo/repos/lumb/Assets/Scenery/Content/Ch1/Props/Textures",
+  "out": "out/review",
+  "sets": [
+    {"name": "Ch1_FerryHut", "profile": "prop", "albedo": "Ch1_FerryHut_albedo.png", "normal": "Ch1_FerryHut_normal.png", "metres": 4.0, "metres_source": "measured"},
+    {"name": "Ch1_FerryRope", "profile": "prop", "albedo": "Ch1_FerryRope_albedo.png", "normal": "Ch1_FerryRope_normal.png", "metres": 1.6, "metres_source": "measured", "limits": {"pixels_per_metre": 640}}
+  ]
+}
